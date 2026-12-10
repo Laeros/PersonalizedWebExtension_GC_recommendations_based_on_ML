@@ -36,3 +36,4 @@ Claude outputs/
 
 # Clave privada de la extensión (fija su ID; necesaria para publicarla en la Chrome Web Store)
 05-piloto/secretos/
+dist-demo/

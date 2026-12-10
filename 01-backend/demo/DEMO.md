@@ -5,7 +5,12 @@ El demo usa el sistema real: la extensión de Chrome con el panel nuevo, el back
 ## Requisitos
 
 - Windows con PostgreSQL 15 o superior instalado en `C:\Program Files\PostgreSQL` (el demo no usa tu base de datos ni tus credenciales: crea su propio servidor).
-- El entorno de Python del backend (`01-backend\.venv`) y la extensión compilada (`02-extension-frontend\dist`, se genera con `npm run build`).
+- El entorno de Python del backend (`01-backend\.venv`) y la extensión compilada para el demo en `02-extension-frontend\dist-demo`. La carpeta `dist` es la compilación del piloto (apunta a Render) y no sirve para el demo. Para compilar el demo, desde `02-extension-frontend`:
+
+  ```powershell
+  $env:HCAI_OUT_DIR = 'dist-demo'; $env:VITE_API_BASE_URL = 'http://localhost:8000'; $env:VITE_GOOGLE_CLIENT_ID = ''
+  npm run build
+  ```
 - Google Chrome o Chromium.
 
 ## Iniciar
@@ -18,9 +23,9 @@ El demo usa el sistema real: la extensión de Chrome con el panel nuevo, el back
 
    La primera vez crea un servidor PostgreSQL propio en `demo\pgdata` (puerto 5433, solo localhost). Luego carga el contenido de `demo\semilla` y deja el backend en http://localhost:8000. Para detenerlo, Ctrl+C. El servidor de base de datos se detiene con `demo\detener_demo.ps1`.
 
-2. En Chrome, abre `chrome://extensions`, activa el **Modo de desarrollador**, pulsa **Cargar descomprimida** y elige la carpeta `02-extension-frontend\dist`.
+2. En Chrome, abre `chrome://extensions`, activa el **Modo de desarrollador**, pulsa **Cargar descomprimida** y elige la carpeta `02-extension-frontend\dist-demo`. Si ya tienes cargada la extensión del piloto, desactívala antes: las dos tienen el mismo ID y Chrome solo admite una a la vez.
 
-3. Abre http://localhost:8000/demo-classroom/ (la maqueta de Classroom) o tu Classroom real. Pulsa **Mi ruta** en la esquina inferior derecha.
+3. Abre http://localhost:8000/demo-classroom/ (la maqueta de Classroom). Pulsa **Mi ruta** en la esquina inferior derecha. El demo no pide inicio de sesión con Google: usa el correo de la maqueta.
 
 ## Guion sugerido para la presentación
 

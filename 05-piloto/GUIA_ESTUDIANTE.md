@@ -18,7 +18,7 @@ Chrome puede mostrar un aviso sobre extensiones en modo de desarrollador al abri
 
 ## 3. Empezar
 
-1. Entra a https://classroom.google.com con tu cuenta institucional.
+1. Entra a https://classroom.google.com con tu cuenta institucional. Si ya tenías Classroom abierto al cargar la extensión, recarga la página (F5): de lo contrario el panel puede no responder.
 2. Pulsa **Mi ruta** (esquina inferior derecha).
 3. Lee el consentimiento. Si aceptas participar, marca la casilla y pulsa «Aceptar y continuar».
 4. Pulsa **Continuar con Google** y elige tu cuenta institucional (la misma de Classroom). Solo sirve para identificarte; la extensión no accede a tu correo ni a tus cursos. La primera conexión del día puede tardar hasta un minuto.

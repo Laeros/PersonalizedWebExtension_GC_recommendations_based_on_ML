@@ -8,8 +8,10 @@ con lo ya generado guardado, y se continúa con otra clave (por ejemplo, la prop
 """
 from __future__ import annotations
 
+import asyncio
 import json
 import logging
+import os
 from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Optional
@@ -29,6 +31,12 @@ logger = logging.getLogger(__name__)
 VERSION_PIPELINE = "2"
 # Sílabos con una generación activa en este proceso (evita dos generaciones simultáneas del mismo sílabo).
 _EN_CURSO: set[int] = set()
+
+
+# Referencias a las tareas lanzadas al arrancar: asyncio solo guarda referencias débiles.
+_TAREAS: set[asyncio.Task] = set()
+# Render (plan gratuito) suspende el servicio tras 15 minutos sin peticiones y eso detendría la generación.
+INTERVALO_DESPIERTO_S = 600
 
 
 class GeneracionEnCurso(RuntimeError):
@@ -208,6 +216,42 @@ async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] =
         await _actualizar(silabo_id, estado="error", motivo="error")
     finally:
         _EN_CURSO.discard(silabo_id)
+
+
+async def reanudar_pendientes() -> list[int]:
+    """Al arrancar el servidor, retoma los sílabos que quedaron en 'generando'.
+
+    La generación corre dentro del proceso: un reinicio (despliegue, suspensión del plan gratuito) la corta y el
+    sílabo quedaría en 'generando' para siempre. Se retoma con las claves del proyecto desde lo ya guardado.
+    """
+    async with SessionLocal() as s:
+        ids = list((await s.execute(select(Silabo.id).where(Silabo.estado == "generando"))).scalars())
+    for silabo_id in ids:
+        logger.info("Se retoma la generación del sílabo %s tras el reinicio.", silabo_id)
+        tarea = asyncio.create_task(generar_en_segundo_plano(silabo_id))
+        _TAREAS.add(tarea)
+        tarea.add_done_callback(_TAREAS.discard)
+    return ids
+
+
+async def mantener_despierto(url_publica: Optional[str] = None, intervalo: float = INTERVALO_DESPIERTO_S) -> None:
+    """Mientras haya una generación activa, se pide /vivo a la URL pública para que Render no suspenda el servicio.
+
+    Render define RENDER_EXTERNAL_URL; fuera de Render no hace nada. Una petición fallida no detiene el ciclo.
+    """
+    import httpx
+
+    url = url_publica or os.environ.get("RENDER_EXTERNAL_URL")
+    if not url:
+        return
+    async with httpx.AsyncClient(timeout=30) as cliente:
+        while True:
+            await asyncio.sleep(intervalo)
+            if _EN_CURSO:
+                try:
+                    await cliente.get(f"{url.rstrip('/')}/vivo")
+                except httpx.HTTPError:
+                    logger.warning("No se pudo mantener despierto el servicio.")
 
 
 async def estado_silabo(session: AsyncSession, silabo_id: int) -> dict:

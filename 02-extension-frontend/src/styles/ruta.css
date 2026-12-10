@@ -28,7 +28,7 @@
 .r-head .r-t { font-weight: 700; font-size: .95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .r-head .r-sub { font-size: .74rem; opacity: .88; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .r-grow { flex: 1; min-width: 0; }
-.r-body { flex: 1; overflow-y: auto; padding: 16px; display: grid; gap: 14px; align-content: start; font-size: .9rem; }
+.r-body { flex: 1; overflow-y: auto; overflow-x: hidden; padding: 16px; display: grid; gap: 14px; align-content: start; font-size: .9rem; }
 
 .r-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--faint); font-weight: 700; }
 .r-muted { color: var(--muted); }
@@ -41,7 +41,7 @@
 .r-box.hero { background: var(--accent-soft); border-color: #d6defc; }
 .r-row { display: flex; gap: 10px; align-items: center; }
 .r-check { width: 18px; height: 18px; accent-color: var(--head-bg); flex: none; }
-.r-status { font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.r-status { flex: none; font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
 .r-status.ok { background: var(--ok-soft); color: var(--ok); }
 .r-status.wait { background: var(--sunken); color: var(--muted); }
 .r-status.warn { background: var(--warn-soft); color: var(--warn); }
@@ -95,3 +95,5 @@ details.r-more[open] summary { margin-bottom: 6px; }
 .r-tag.w { background: var(--warn-soft); color: var(--warn); }
 .r-error { font-size: .84rem; padding: 10px; border-radius: 10px; background: var(--warn-soft); color: var(--warn); }
 .r-input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; font: inherit; background: var(--surface); color: var(--fg); }
+/* El selector de archivo nativo tiene un ancho fijo grande: sin esto desborda la tarjeta en Classroom real. */
+.r-root input[type="file"] { display: block; width: 100%; max-width: 100%; margin-top: 6px; font: inherit; font-size: .8rem; }

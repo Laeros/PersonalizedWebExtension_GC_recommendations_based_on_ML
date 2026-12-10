@@ -43,7 +43,8 @@ export default defineConfig(({ mode }) => {
   const target: Target = mode.startsWith('background') ? 'background' : 'content';
   const debug = mode.endsWith('-debug');
   const { entry, name, file } = ENTRIES[target];
-  const outDir = 'dist';
+  // HCAI_OUT_DIR permite compilar el demo local (dist-demo) sin sobrescribir la compilación del piloto (dist).
+  const outDir = process.env.HCAI_OUT_DIR ?? 'dist';
   const env = { ...loadEnv(mode, root, 'VITE_'), ...process.env };
 
   return {

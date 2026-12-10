@@ -44,6 +44,7 @@ class Malla:
         # "Cálculo I" con "Cálculo II".
         self._vectorizador = TfidfVectorizer(token_pattern=r"[a-zñ0-9]+")
         self._matriz = self._vectorizador.fit_transform([_forma_nombre(self.cursos[c]["nombre"]) for c in self._codigos])
+        self._vocabulario = set(self._vectorizador.vocabulary_)
 
     @classmethod
     def cargar(cls, ruta: str | Path) -> "Malla":
@@ -88,7 +89,12 @@ class Malla:
         c = self.cursos[self._codigos[mejor]]
         # Cobertura: las palabras distintivas del nombre de Classroom deben estar en el curso de la malla.
         # Evita, por ejemplo, que "Programación Web I" se tome por "Lenguaje de Programación I" (similitud 0,58).
-        palabras = [p for p in _forma_nombre(nombre_classroom).split() if len(p) >= 3 and p not in _VACIAS]
+        # Solo cuentan las palabras que existen en algún curso de la malla: los añadidos de Classroom como
+        # "ING-X" (carrera y semestre) no son distintivos y harían fallar a los cursos de una sola palabra.
+        palabras = [
+            p for p in _forma_nombre(nombre_classroom).split()
+            if len(p) >= 3 and p not in _VACIAS and p in self._vocabulario
+        ]
         en_malla = set(_forma_nombre(c["nombre"]).split())
         if palabras and sum(p in en_malla for p in palabras) / len(palabras) < COBERTURA_MINIMA:
             return None

@@ -3,7 +3,7 @@
 # 1. Crea (solo la primera vez) un servidor PostgreSQL propio del demo en demo\pgdata, puerto 5433,
 #    que solo escucha en localhost. No toca tu PostgreSQL ni pide credenciales.
 # 2. Carga el contenido generado (demo\semilla) y arranca el backend en http://localhost:8000.
-# 3. Después: carga 02-extension-frontend\dist en chrome://extensions (modo desarrollador, "Cargar descomprimida")
+# 3. Después: carga 02-extension-frontend\dist-demo en chrome://extensions (modo desarrollador, "Cargar descomprimida")
 #    y abre http://localhost:8000/demo-classroom/
 #
 # Uso (desde 01-backend):  powershell -ExecutionPolicy Bypass -File demo\iniciar_demo.ps1
@@ -49,5 +49,5 @@ $python = Join-Path $backend '.venv\Scripts\python.exe'
 Write-Host ''
 Write-Host 'Backend en http://localhost:8000  (Ctrl+C para detenerlo)'
 Write-Host 'Maqueta de Classroom: http://localhost:8000/demo-classroom/'
-Write-Host 'Extension: chrome://extensions -> Modo desarrollador -> Cargar descomprimida -> 02-extension-frontend\dist'
+Write-Host 'Extension: chrome://extensions -> Modo desarrollador -> Cargar descomprimida -> 02-extension-frontend\dist-demo'
 & $python -m uvicorn app.main:app --host 127.0.0.1 --port 8000

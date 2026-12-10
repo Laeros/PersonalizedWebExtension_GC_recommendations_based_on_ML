@@ -12,7 +12,8 @@
   ],
   "host_permissions": [
     "https://classroom.google.com/*",
-    "http://localhost:8000/*"
+    "http://localhost:8000/*",
+    "https://ruta-hcai-backend.onrender.com/*"
   ],
   "background": {
     "service_worker": "serviceWorker.js"

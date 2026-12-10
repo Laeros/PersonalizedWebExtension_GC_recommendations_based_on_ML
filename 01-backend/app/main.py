@@ -1,4 +1,5 @@
 """Punto de entrada FastAPI del Módulo 1 (Ingesta, Anonimización y Persistencia)."""
+import asyncio
 import logging
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -15,6 +16,7 @@ from app.api.v1.router import api_router
 from app.core.config import settings
 from app.core.database import dispose_engine, get_db_session, init_db
 from app.services.risk_classifier_service import get_risk_classifier
+from app.services.silabo_service import mantener_despierto, reanudar_pendientes
 
 logging.basicConfig(
     level=getattr(logging, settings.LOG_LEVEL.upper(), logging.INFO),
@@ -30,8 +32,15 @@ async def lifespan(_: FastAPI) -> AsyncIterator[None]:
     # Entrena el clasificador de riesgo antes de aceptar tráfico: la primera recomendación no
     # debe pagar el coste de entrenamiento (la UI aplica un tiempo límite de 200 ms).
     get_risk_classifier()
+    # Generaciones de sílabos cortadas por un reinicio: se retoman, y el servicio se mantiene despierto mientras duren.
+    try:
+        await reanudar_pendientes()
+    except Exception:  # noqa: BLE001 - el servidor debe arrancar aunque no se pueda retomar
+        logger.exception("No se pudieron retomar las generaciones pendientes.")
+    despierto = asyncio.create_task(mantener_despierto())
     logger.info("Módulo 1 iniciado (entorno: %s).", settings.ENVIRONMENT)
     yield
+    despierto.cancel()
     await dispose_engine()
     logger.info("Pool de conexiones liberado.")
 

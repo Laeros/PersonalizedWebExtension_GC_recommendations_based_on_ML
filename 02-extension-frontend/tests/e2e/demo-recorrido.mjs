@@ -14,7 +14,7 @@ const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const salida = process.argv[2] ?? path.join(os.tmpdir(), 'demo-recorrido');
 fs.mkdirSync(salida, { recursive: true });
 const perfil = fs.mkdtempSync(path.join(os.tmpdir(), 'ruta-demo-'));
-const dist = path.join(raiz, 'dist');
+const dist = path.join(raiz, process.env.HCAI_OUT_DIR ?? 'dist-demo');
 
 const contexto = await chromium.launchPersistentContext(perfil, {
   channel: 'chromium', // "nuevo headless": soporta extensiones

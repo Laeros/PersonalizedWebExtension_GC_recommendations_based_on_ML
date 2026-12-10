@@ -122,6 +122,10 @@ def test_malla_sin_errores_estructurales(malla):
     ("Seminario de Tesis 2", "3.10.4.21"),
     ("Base de Datos I", "3.5.3.21"),
     ("Curso 3.6.2.21 (grupo A)", "3.6.2.21"),
+    # Classroom real (2026-12-10): el sufijo "ING-X" hacía fallar a los cursos de una sola palabra.
+    ("Ciberseguridad ING-X", "3.10.1.21"),
+    ("Cloud Computing ING-X", "3.10.3.21"),
+    ("Seminario de Tesis II ING-X", "3.10.4.21"),
 ])
 def test_emparejar_cursos_de_classroom(malla, nombre_classroom, codigo):
     resultado = malla.emparejar(nombre_classroom)
