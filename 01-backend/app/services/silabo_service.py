@@ -244,10 +244,14 @@ async def reanudar_pendientes() -> list[int]:
         ids = list((await s.execute(select(Silabo.id).where(Silabo.estado == "generando"))).scalars())
     for silabo_id in ids:
         logger.info("Se retoma la generación del sílabo %s tras el reinicio.", silabo_id)
-        tarea = asyncio.create_task(generar_en_segundo_plano(silabo_id))
-        _TAREAS.add(tarea)
-        tarea.add_done_callback(_TAREAS.discard)
+        _lanzar(silabo_id)
     return ids
+
+
+def _lanzar(silabo_id: int) -> None:
+    tarea = asyncio.create_task(generar_en_segundo_plano(silabo_id))
+    _TAREAS.add(tarea)
+    tarea.add_done_callback(_TAREAS.discard)
 
 
 async def mantener_despierto(url_publica: Optional[str] = None, intervalo: float = INTERVALO_DESPIERTO_S) -> None:
@@ -274,6 +278,10 @@ async def estado_silabo(session: AsyncSession, silabo_id: int) -> dict:
     silabo = await session.get(Silabo, silabo_id)
     if silabo is None:
         raise LookupError("sílabo")
+    if silabo.estado == "generando" and silabo_id not in _EN_CURSO and "preparacion" in silabo.datos:
+        # Figura en curso pero ningún proceso lo está generando (el proceso se cortó): se retoma desde lo guardado.
+        logger.info("Se retoma la generación huérfana del sílabo %s.", silabo_id)
+        _lanzar(silabo_id)
     return {"silabo_id": silabo.id, "nombre": silabo.nombre, "codigo": silabo.codigo, "periodo": silabo.periodo,
             "estado": silabo.estado, "motivo": silabo.datos.get("motivo"), "avance": silabo.datos.get("avance"),
             "temas": sum(len(u["temas"]) for u in silabo.datos.get("unidades", [])),

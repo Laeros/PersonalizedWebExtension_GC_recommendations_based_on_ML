@@ -126,3 +126,33 @@ async def test_la_cuota_agotada_no_se_reintenta(monkeypatch):
     with pytest.raises(gemini.CuotaAgotada):
         await silabo_service._con_espera(1, llamada)
     assert len(intentos) == 1
+
+
+class _SilaboFalso:
+    def __init__(self, estado, datos):
+        self.id, self.nombre, self.codigo, self.periodo = 8, "Curso", "3.10.5.21", "2026-II"
+        self.estado, self.datos = estado, datos
+
+
+class _SesionConSilabo:
+    def __init__(self, silabo):
+        self._silabo = silabo
+
+    async def get(self, _modelo, _id):
+        return self._silabo
+
+
+@pytest.mark.parametrize("estado,en_curso,datos,retoma", [
+    ("generando", set(), {"preparacion": {}}, True),      # nadie lo genera: se retoma
+    ("generando", {8}, {"preparacion": {}}, False),       # ya está en marcha en este proceso
+    ("generando", set(), {}, False),                       # sin preparación guardada no se puede retomar
+    ("error", set(), {"preparacion": {}}, False),          # en pausa: lo retoma el estudiante
+])
+async def test_consultar_el_estado_retoma_una_generacion_huerfana(monkeypatch, estado, en_curso, datos, retoma):
+    lanzados = []
+    monkeypatch.setattr(silabo_service, "_EN_CURSO", set(en_curso))
+    monkeypatch.setattr(silabo_service, "_lanzar", lanzados.append)
+
+    r = await silabo_service.estado_silabo(_SesionConSilabo(_SilaboFalso(estado, datos)), 8)
+    assert r["estado"] == estado
+    assert lanzados == ([8] if retoma else [])
