@@ -37,6 +37,8 @@ _EN_CURSO: set[int] = set()
 _TAREAS: set[asyncio.Task] = set()
 # Render (plan gratuito) suspende el servicio tras 15 minutos sin peticiones y eso detendría la generación.
 INTERVALO_DESPIERTO_S = 600
+# Gemini se satura (HTTP 503) durante minutos: antes de dejar el sílabo en pausa se espera y se reintenta el elemento.
+ESPERAS_SATURACION_S = (60, 180, 600)
 
 
 class GeneracionEnCurso(RuntimeError):
@@ -158,6 +160,20 @@ async def _ya_generados(silabo_id: int) -> set[str]:
         return set((await s.execute(select(ContenidoRuta.clave).where(ContenidoRuta.silabo_id == silabo_id))).scalars())
 
 
+async def _con_espera(silabo_id: int, llamada):
+    """Reintenta un paso de la generación si Gemini está saturado. La cuota agotada o la clave rechazada no se reintentan."""
+    for espera in (*ESPERAS_SATURACION_S, None):
+        try:
+            return await llamada()
+        except (gemini.CuotaAgotada, gemini.ClaveInvalida):
+            raise
+        except gemini.ErrorGemini as e:
+            if espera is None:
+                raise
+            logger.warning("Sílabo %s: Gemini no respondió (%s); se reintenta en %s s.", silabo_id, e, espera)
+            await asyncio.sleep(espera)
+
+
 async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] = None) -> None:
     """Etapas 1 a 6 con Gemini, reanudables. Corre en el proceso del servidor; tarda varios minutos por sílabo.
 
@@ -180,7 +196,7 @@ async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] =
 
         unidades = datos.get("unidades") or []
         if not unidades:  # etapas 1, 2 y 5 sobre la estructura (solo si no se generó antes)
-            estructura, registro = await ia(generar_estructura, prep)
+            estructura, registro = await _con_espera(silabo_id, lambda: ia(generar_estructura, prep))
             unidades = estructura["unidades"]
             await _actualizar(silabo_id, unidades=unidades, autocorreccion=registro.__dict__)
 
@@ -198,7 +214,7 @@ async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] =
         for clave, tipo, (funcion, *args) in pendientes:
             if clave in hechos:
                 continue
-            resultado = await ia(funcion, *args)
+            resultado = await _con_espera(silabo_id, lambda: ia(funcion, *args))
             async with SessionLocal() as s:
                 await _guardar_contenido(s, silabo_id, clave, tipo, resultado)
                 await s.commit()

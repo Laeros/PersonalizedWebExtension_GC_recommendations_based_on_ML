@@ -83,3 +83,46 @@ async def test_sin_generaciones_deja_que_el_servicio_se_suspenda(monkeypatch):
 async def test_fuera_de_render_no_hace_nada(monkeypatch):
     monkeypatch.delenv("RENDER_EXTERNAL_URL", raising=False)
     await asyncio.wait_for(silabo_service.mantener_despierto(), timeout=1)
+
+
+async def test_si_gemini_esta_saturado_se_espera_y_se_reintenta(monkeypatch):
+    from app.services.silabo import gemini
+
+    monkeypatch.setattr(silabo_service, "ESPERAS_SATURACION_S", (0, 0))
+    intentos = []
+
+    async def llamada():
+        intentos.append(1)
+        if len(intentos) < 3:
+            raise gemini.ErrorGemini("Ningún modelo respondió (HTTP 503)")
+        return "ok"
+
+    assert await silabo_service._con_espera(1, llamada) == "ok"
+    assert len(intentos) == 3
+
+
+async def test_si_la_saturacion_persiste_se_deja_en_pausa(monkeypatch):
+    from app.services.silabo import gemini
+
+    monkeypatch.setattr(silabo_service, "ESPERAS_SATURACION_S", (0,))
+
+    async def llamada():
+        raise gemini.ErrorGemini("HTTP 503")
+
+    with pytest.raises(gemini.ErrorGemini):
+        await silabo_service._con_espera(1, llamada)
+
+
+async def test_la_cuota_agotada_no_se_reintenta(monkeypatch):
+    from app.services.silabo import gemini
+
+    monkeypatch.setattr(silabo_service, "ESPERAS_SATURACION_S", (0, 0))
+    intentos = []
+
+    async def llamada():
+        intentos.append(1)
+        raise gemini.CuotaAgotada("cuota")
+
+    with pytest.raises(gemini.CuotaAgotada):
+        await silabo_service._con_espera(1, llamada)
+    assert len(intentos) == 1
