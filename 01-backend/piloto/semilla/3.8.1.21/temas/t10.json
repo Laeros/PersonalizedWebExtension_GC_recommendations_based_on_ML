@@ -1,0 +1,225 @@
+{
+ "tema": "t10",
+ "explicacion": "En el desarrollo de videojuegos, la creación de objetos virtuales es fundamental para poblar el mundo interactivo. Este proceso inicia con el modelado de objetos, que consiste en definir la estructura geométrica en un espacio virtual, agrupando vértices, aristas y caras para formar figuras tanto simples como complejas. Una vez que la estructura tridimensional está lista, se aplican los materiales, los cuales determinan propiedades físicas visuales como el brillo, la opacidad y la reacción ante la luz del entorno. Finalmente, el proceso de texturizado permite envolver o mapear imágenes bidimensionales sobre la malla geométrica, aportando detalles superficiales realistas sin incrementar la complejidad de los polígonos. Al aplicar estos tres elementos en conjunto, los objetos adquieren identidad visual, permitiendo que el jugador reconozca elementos del escenario, personajes o ítems interactivos con claridad y eficiencia dentro del motor gráfico.",
+ "ejemplo": "Para crear una moneda coleccionable en un videojuego, primero se realiza el modelado de objetos generando un cilindro tridimensional achatado. Luego, se le asigna un material metálico que le otorga un brillo reflectante característico. Por último, se aplica una textura que dibuja el relieve de una estrella en sus caras planas, logrando el aspecto deseado de manera eficiente.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "Modelado de objetos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué acción debes realizar primero al iniciar la creación de un objeto simple para tu videojuego dentro del espacio tridimensional?",
+   "opciones": [
+    "Exportar el archivo final al motor de desarrollo.",
+    "Colocar la imagen 2D para la textura de la superficie.",
+    "Configurar los valores de brillo y reflejo del material.",
+    "Definir la estructura geométrica utilizando vértices y caras."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La exportación es el último paso del proceso, no el inicio de la creación del objeto.",
+    "Incorrecto. El texturizado se realiza después de que la estructura geométrica del objeto ha sido modelada.",
+    "Incorrecto. La aplicación de materiales se efectúa en etapas posteriores del diseño visual.",
+    "Correcto. El modelado de objetos requiere definir primero la estructura geométrica basada en vértices, aristas y caras."
+   ],
+   "pistas": [
+    "Piensa en lo que da forma física y tridimensional al objeto antes de pintarlo.",
+    "El proceso inicia generando la malla poligonal.",
+    "Se manipulan elementos básicos como vértices y caras."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "Materiales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si deseas que un objeto creado en el entorno 3D refleje la luz del escenario simulando ser un metal pulido, ¿qué concepto debes aplicar?",
+   "opciones": [
+    "Texturizado",
+    "Materiales",
+    "Coordenadas espaciales",
+    "Modelado de objetos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El texturizado añade detalles visuales de la superficie, pero el brillo y la respuesta a la luz corresponden al material.",
+    "Correcto. Los materiales definen las propiedades físicas y visuales, como el brillo y la forma en que reaccionan a la luz.",
+    "Incorrecto. Las coordenadas espaciales indican la posición, no las propiedades visuales del objeto.",
+    "Incorrecto. El modelado define la forma y geometría, no el comportamiento ante la iluminación."
+   ],
+   "pistas": [
+    "Busca el concepto que controla cómo reacciona el objeto ante la iluminación del entorno.",
+    "Se encarga de definir atributos como brillo y opacidad.",
+    "No cambia la forma del objeto, sino su aspecto físico superficial."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "Texturizado",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Tienes una caja de madera modelada y con su material asignado, pero se ve completamente lisa. ¿Qué proceso debes aplicar para que muestre las vetas de la madera?",
+   "opciones": [
+    "Materiales",
+    "Iluminación",
+    "Texturizado",
+    "Modelado de objetos"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El material define propiedades generales de la superficie, pero la imagen específica de las vetas proviene del texturizado.",
+    "Incorrecto. La iluminación afecta cómo se ve la escena, pero no añade la textura de las vetas.",
+    "Correcto. El texturizado envuelve una imagen bidimensional sobre la malla para plasmar detalles superficiales específicos como las vetas.",
+    "Incorrecto. El modelado crea la forma de la caja, no añade los detalles visuales de la superficie."
+   ],
+   "pistas": [
+    "Se relaciona con envolver una imagen 2D sobre la geometría.",
+    "Aporta detalles visuales complejos sin aumentar la cantidad de polígonos.",
+    "Permite simular madera, ladrillos o tela sobre una malla simple."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Modelado de objetos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para representar una espada simple compuesta por una hoja y una empuñadura, ¿qué técnica de desarrollo debes emplear inicialmente?",
+   "opciones": [
+    "Modelado de objetos",
+    "Skyboxes",
+    "Texturizado",
+    "Materiales"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La creación de la forma tridimensional de la espada se logra mediante el modelado de objetos.",
+    "Incorrecto. Los skyboxes se usan para el fondo del escenario, no para crear ítems de juego.",
+    "Incorrecto. El texturizado solo pintará la superficie, pero primero se necesita la geometría de la espada.",
+    "Incorrecto. Los materiales definirán el filo metálico, pero no crean la forma inicial."
+   ],
+   "pistas": [
+    "Necesitas construir la silueta tridimensional del elemento.",
+    "Consiste en ensamblar polígonos para dar volumen.",
+    "Es el primer paso antes de aplicar color o texturas."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "Materiales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al crear un objeto transparente como una ventana de vidrio en tu videojuego, ¿qué componente gráfico debes configurar?",
+   "opciones": [
+    "Texturizado",
+    "Materiales",
+    "Modelado de objetos",
+    "Animación de caracteres"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El texturizado dibuja patrones, pero la propiedad de ver a través del objeto se gestiona en el material.",
+    "Correcto. Los materiales permiten configurar la transparencia u opacidad de un objeto.",
+    "Incorrecto. El modelado define la forma de la ventana, no su transparencia.",
+    "Incorrecto. La animación se usa para movimiento de personajes, no para propiedades visuales estáticas."
+   ],
+   "pistas": [
+    "Controla atributos como la opacidad y el paso de la luz.",
+    "Se asocia directamente a la apariencia física general del objeto.",
+    "Define si la superficie es sólida, brillante o translúcida."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "Texturizado",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Deseas añadir ladrillos detallados a una pared construida con un plano simple sin agregar más polígonos. ¿Qué debes hacer?",
+   "opciones": [
+    "Ajustar la iluminación global de la escena.",
+    "Modelar cada ladrillo de forma individual con vértices.",
+    "Aplicar una textura de ladrillos sobre el plano.",
+    "Configurar un material metálico brillante."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La iluminación resalta volúmenes, pero no dibuja los ladrillos por sí misma.",
+    "Incorrecto. Modelar cada ladrillo individualmente consumiría demasiados recursos innecesariamente.",
+    "Correcto. El texturizado permite proyectar imágenes detalladas sobre geometrías simples para simular complejidad.",
+    "Incorrecto. Un material metálico no generará el patrón visual de los ladrillos."
+   ],
+   "pistas": [
+    "Utiliza una imagen bidimensional para engañar visualmente al espectador con detalles.",
+    "Evita saturar el sistema con geometría excesiva.",
+    "Envuelve una imagen sobre la malla base."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Modelado de objetos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si en tu videojuego requieres crear un obstáculo complejo combinando múltiples figuras geométricas básicas, ¿qué proceso debes aplicar?",
+   "opciones": [
+    "Modelado de objetos",
+    "Texturizado",
+    "Materiales",
+    "Teoría de juegos"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El modelado de objetos abarca la construcción y combinación de formas simples y complejas.",
+    "Incorrecto. El texturizado aplica colores e imágenes, pero no une formas geométricas.",
+    "Incorrecto. Los materiales definen el aspecto visual, no la estructura de las formas.",
+    "Incorrecto. La teoría de juegos estudia la jugabilidad y reglas, no la creación visual 3D."
+   ],
+   "pistas": [
+    "Es la disciplina encargada de dar forma tridimensional a los elementos.",
+    "Agrupa mallas y polígonos para formar estructuras.",
+    "Es esencial para estructurar los escenarios del videojuego."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

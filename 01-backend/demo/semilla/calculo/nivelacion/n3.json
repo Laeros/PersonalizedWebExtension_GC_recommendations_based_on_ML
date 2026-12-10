@@ -1,0 +1,221 @@
+{
+ "id": "n3",
+ "titulo": "Resuelve ecuaciones e inecuaciones para hallar conjunto solución.",
+ "origen": "competencia_previa",
+ "explicacion": "Para hallar el conjunto solución de una ecuación o inecuación es necesario aplicar propiedades algebraicas que mantengan la equivalencia de la expresión. En las ecuaciones lineales y cuadráticas, despejamos la variable o factorizamos para encontrar los valores exactos que satisfacen la igualdad. En el caso de las inecuaciones, operamos de manera similar, teniendo especial cuidado al multiplicar o dividir por un número negativo, ya que esto invierte el sentido de la desigualdad. Para representar el conjunto solución de una inecuación se utilizan intervalos (abiertos o cerrados) o la notación de conjuntos. Identificar si los puntos críticos están incluidos dependerá del tipo de desigualdad (estricta como menor que, o no estricta como menor o igual que). Mantener un orden procedimental al despejar, factorizar e interpretar los intervalos es clave para evitar errores comunes de signos e inclusión de valores.",
+ "ejemplo": "Resuelva la inecuación 2x - 3 ≤ 5. Paso 1: Sumamos 3 a ambos lados para despejar el término con la variable: 2x ≤ 8. Paso 2: Dividimos entre 2 a ambos lados: x ≤ 4. El conjunto solución en notación de intervalo es C.S. = (-∞, 4].",
+ "comprobar": [
+  {
+   "id": "n3-q1",
+   "concepto": "Ecuaciones lineales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Resuelva la ecuación lineal 3x - 12 = 0 para determinar el valor de x.",
+   "opciones": [
+    "x = 4",
+    "x = -4",
+    "x = -12",
+    "x = 12"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! Sumando 12 a ambos lados se obtiene 3x = 12, y al dividir entre 3 resulta x = 4.",
+    "Incorrecto. Al pasar -12 al otro lado de la igualdad, su signo cambia a positivo (+12), por lo que x no es negativo.",
+    "Incorrecto. Confundió el signo al despejar y omitió dividir entre el coeficiente 3.",
+    "Incorrecto. Olvidó dividir entre el coeficiente 3 que multiplica a x."
+   ],
+   "pistas": [
+    "Aísla el término con la variable x pasándolo al lado opuesto del signo igual.",
+    "Recuerda que al trasladar -12 al otro miembro pasa como +12.",
+    "Divide 12 entre el coeficiente 3 para hallar el valor final de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "3*x - 12",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "-4",
+    "-12",
+    "12"
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{4}"
+   }
+  },
+  {
+   "id": "n3-q2",
+   "concepto": "Ecuaciones cuadráticas por factorización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine las soluciones de la ecuación cuadrática x² - 5x + 6 = 0.",
+   "opciones": [
+    "x = 1, x = 6",
+    "x = -2, x = -3",
+    "x = -1, x = -6",
+    "x = 2, x = 3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La suma de 1 y 6 da 7, no 5.",
+    "Incorrecto. Confundió los signos al igualar cada factor a cero; (x - 2) = 0 implica x = 2, no -2.",
+    "Incorrecto. Los números que multiplicados dan 6 y sumados dan -5 son -2 y -3, no -1 y -6.",
+    "¡Correcto! Factorizando se tiene (x - 2)(x - 3) = 0, de donde x = 2 y x = 3."
+   ],
+   "pistas": [
+    "Busca dos números que multiplicados den +6 y sumados den -5.",
+    "Expresa el trinomio como el producto de dos binomios: (x - a)(x - b) = 0.",
+    "Iguala cada factor a cero: x - 2 = 0 y x - 3 = 0."
+   ],
+   "operacion": "resolver",
+   "expresion": "x**2 - 5*x + 6",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1, 6",
+    "-2, -3",
+    "-1, -6",
+    "2, 3"
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{2, 3}"
+   }
+  },
+  {
+   "id": "n3-q3",
+   "concepto": "Diferencia de cuadrados en ecuaciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halle el conjunto solución de la ecuación cuadrática x² - 9 = 0.",
+   "opciones": [
+    "x = 3",
+    "x = -3, x = 3",
+    "x = -9, x = 9",
+    "x = 9"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Olvidó considerar la raíz cuadrada negativa de 9.",
+    "¡Correcto! Por diferencia de cuadrados (x - 3)(x + 3) = 0, lo que da como soluciones x = 3 y x = -3.",
+    "Incorrecto. Tomó el valor 9 directamente en lugar de extraer su raíz cuadrada.",
+    "Incorrecto. No extrajo la raíz cuadrada de 9 al despejar x² = 9."
+   ],
+   "pistas": [
+    "Puedes despejar x² = 9 o aplicar diferencia de cuadrados (a² - b²).",
+    "Al aplicar raíz cuadrada a ambos lados de x² = 9, recuerda considerar el signo positivo y el negativo.",
+    "Las raíces cuadradas de 9 son +3 y -3."
+   ],
+   "operacion": "resolver",
+   "expresion": "x**2 - 9",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "-3, 3",
+    "-9, 9",
+    "9"
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-3, 3}"
+   }
+  },
+  {
+   "id": "n3-q5",
+   "concepto": "Ecuaciones racionales simples",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Resuelva la ecuación 2/(x - 1) = 4 para encontrar el valor de x.",
+   "opciones": [
+    "x = 3/2",
+    "x = -3/2",
+    "x = 5/2",
+    "x = 1/2"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! Multiplicando por (x - 1) se tiene 2 = 4(x - 1), luego 2 = 4x - 4, de donde 4x = 6 y x = 6/4 = 3/2.",
+    "Incorrecto. Error de signos al pasar las constantes de un miembro a otro.",
+    "Incorrecto. Sumó incorrectamente las constantes al despejar.",
+    "Incorrecto. Cometió un error al despejar la resta en 4x - 4 = 2."
+   ],
+   "pistas": [
+    "Multiplica ambos miembros por el denominador (x - 1) para eliminar la fracción.",
+    "Aplica la propiedad distributiva: 2 = 4x - 4.",
+    "Suma 4 a 2 para obtener 6 = 4x y simplifica la fracción 6/4."
+   ],
+   "operacion": "resolver",
+   "expresion": "2/(x - 1) - 4",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3/2",
+    "-3/2",
+    "5/2",
+    "1/2"
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3/2}"
+   }
+  },
+  {
+   "id": "n3-q4",
+   "concepto": "Inecuaciones lineales y sentido de la desigualdad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al resolver la inecuación -3x + 6 ≤ 0, ¿cuál es el conjunto solución correcto?",
+   "opciones": [
+    "(-∞, 2]",
+    "[-2, ∞)",
+    "[2, ∞)",
+    "(-∞, -2]"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Olvidó invertir el sentido de la desigualdad al dividir entre el número negativo -3.",
+    "Incorrecto. Cometió un error de signo al dividir -6 entre -3.",
+    "¡Correcto! Restando 6 se obtiene -3x ≤ -6. Al dividir por -3, la desigualdad se invierte a x ≥ 2, es decir [2, ∞).",
+    "Incorrecto. Cometió error de signo y no invirtió el sentido de la desigualdad."
+   ],
+   "pistas": [
+    "Despeja la variable restando 6 a ambos lados.",
+    "Recuerda la regla clave: dividir por un número negativo invierte el sentido de la desigualdad.",
+    "Obtendrás x ≥ 2, lo que corresponde a un intervalo cerrado en 2 que se extiende hacia el infinito positivo."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 87
+}

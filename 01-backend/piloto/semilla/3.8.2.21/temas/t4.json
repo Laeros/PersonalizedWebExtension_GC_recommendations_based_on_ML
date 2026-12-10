@@ -1,0 +1,225 @@
+{
+ "tema": "t4",
+ "explicacion": "El estándar IEEE Std 830 proporciona una guía recomendada para la redacción de especificaciones de requerimientos de software (SRS). Su objetivo principal es establecer una estructura clara y unificada para documentar qué debe hacer el sistema, facilitando la comprensión entre clientes y desarrolladores. Por otro lado, la trazabilidad dentro de este contexto asegura que cada requerimiento pueda ser vinculado de forma bidireccional con su origen, diseño y pruebas asociadas, permitiendo el control de cambios y la verificación del cumplimiento del producto. Al aplicar el estándar IEEE Std 830, los equipos de desarrollo logran reducir ambigüedades, minimizar costos por retrabajo y mantener una documentación estandarizada y coherente a lo largo del ciclo de vida del software, asegurando que las necesidades del usuario final queden reflejadas fielmente en cada documento técnico y artefacto generado.",
+ "ejemplo": "Al aplicar el estándar IEEE Std 830 para redactar la sección de requerimientos específicos de un sistema de ventas, se describe un requisito funcional claro: 'El sistema debe permitir al cajero registrar una venta mediante el escaneo del código de barras'. Posteriormente, se establece la trazabilidad asignándole un identificador único (RF-01), el cual se vincula directamente con el caso de prueba CP-01 y con la historia de usuario correspondiente, garantizando su seguimiento durante todo el desarrollo.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "IEEE.Std 830",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es el propósito principal de aplicar el estándar IEEE Std 830 en un proyecto de software?",
+   "opciones": [
+    "Establecer métricas estrictas de velocidad y rendimiento para los servidores de producción.",
+    "Definar los casos de prueba unitaria y de integración para automatizar el código fuente.",
+    "Controlar el presupuesto financiero y los tiempos de entrega del contrato con el cliente.",
+    "Proporcionar una estructura recomendada para la especificación de requerimientos de software de manera clara y estandarizada."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las métricas de rendimiento y servidores forman parte de requerimientos no funcionales avanzados o modelos de calidad, pero no son la función del estándar 830.",
+    "Incorrecto. Las pruebas unitarias e integración corresponden a fases posteriores de verificación y pruebas, no al propósito de este estándar de requerimientos.",
+    "Incorrecto. El control de presupuesto y contratos pertenece a la gestión de proyectos y no al alcance técnico del estándar IEEE Std 830.",
+    "Correcto. El estándar IEEE Std 830 se enfoca específicamente en guiar la redacción y estructura de la Especificación de Requerimientos de Software (SRS)."
+   ],
+   "pistas": [
+    "Piensa en qué tipo de artefacto se crea antes de empezar a programar.",
+    "El estándar se relaciona directamente con la documentación del 'qué' y no del 'cómo'.",
+    "Busca la opción que menciona la especificación de requerimientos."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "Especificación de requerimientos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar un requerimiento funcional utilizando el estándar IEEE Std 830, ¿cuál de las siguientes características se debe aplicar obligatoriamente para evitar ambigüedades?",
+   "opciones": [
+    "Detallar los componentes de hardware específicos y marcas de servidores requeridas.",
+    "Describir detalladamente el algoritmo y lenguaje de programación que el desarrollador debe usar.",
+    "Incluir la estimación exacta en horas de esfuerzo que tomará implementar dicha función.",
+    "Redactarlo de manera clara, unívoca y verificable para que pueda ser probado posteriormente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las especificaciones de hardware detalladas van en secciones de restricciones del entorno, pero no definen la funcionalidad requerida.",
+    "Incorrecto. La especificación de requerimientos define el 'qué' y no el diseño interno o lenguaje de programación.",
+    "Incorrecto. La estimación de esfuerzo corresponde a la planificación y gestión del proyecto, no a la redacción del requerimiento.",
+    "Correcto. Un buen requerimiento debe ser claro, unívoca y verificable para asegurar que se pueda comprobar su cumplimiento."
+   ],
+   "pistas": [
+    "Recuerda que la especificación define el comportamiento externo del sistema.",
+    "Un requerimiento debe poder comprobarse mediante pruebas.",
+    "Busca la opción que enfatiza la claridad y la capacidad de ser probado."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q3",
+   "concepto": "Trazabilidad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo se aplica la trazabilidad de requerimientos en un proyecto basado en IEEE Std 830?",
+   "opciones": [
+    "Calculando el costo total del proyecto basándose únicamente en el número de líneas de código escritas.",
+    "Vinculando cada identificador de requerimiento de la SRS con su diseño, casos de prueba y código asociado.",
+    "Midiendo el tiempo que tarda un usuario en iniciar sesión en la interfaz gráfica del sistema.",
+    "Realizando una reunión diaria para reportar el avance general del equipo de desarrollo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las líneas de código miden el tamaño o productividad, pero no establecen relaciones de trazabilidad.",
+    "Correcto. La trazabilidad conecta los requerimientos con los artefactos correspondientes (diseño, pruebas, código) para su seguimiento.",
+    "Incorrecto. Medir el tiempo de inicio de sesión es una métrica de rendimiento, no trazabilidad.",
+    "Incorrecto. Las reuniones diarias forman parte de metodologías ágiles de gestión, no del concepto de trazabilidad de requerimientos."
+   ],
+   "pistas": [
+    "Piensa en cómo conectar un documento con otro a través del ciclo de vida.",
+    "Involucra rastrear el origen y destino de cada requerimiento.",
+    "Busca la opción que relaciona requerimientos con diseño y pruebas."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "IEEE.Std 830",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si un analista de calidad necesita organizar una Especificación de Requerimientos de Software (SRS) siguiendo las recomendaciones del estándar IEEE Std 830, ¿qué debe considerar fundamentalmente?",
+   "opciones": [
+    "Redactar únicamente diagramas de clases orientados a objetos sin texto descriptivo.",
+    "Incluir los resultados de las pruebas de aceptación ejecutadas por el cliente al final del proyecto.",
+    "Establecer la jerarquía de la base de datos relacional y las tablas de respaldo.",
+    "Organizar el documento en secciones estandarizadas que incluyan la introducción, descripción general y requerimientos específicos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los diagramas de clases forman parte del diseño y no reemplazan la estructura textual de la SRS.",
+    "Incorrecto. Los resultados de pruebas de aceptación ocurren al final del ciclo, mientras que la SRS se crea al inicio.",
+    "Incorrecto. La estructura de la base de datos pertenece a la fase de diseño del sistema, no al estándar de requerimientos.",
+    "Correcto. El estándar IEEE Std 830 propone una estructura organizada con secciones específicas como introducción, descripción general y requerimientos detallados."
+   ],
+   "pistas": [
+    "El estándar provee una plantilla o esqueleto para el documento.",
+    "Piensa en las secciones principales que estructuran la especificación.",
+    "Busca la opción que menciona la organización en secciones como introducción y requerimientos específicos."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Especificación de requerimientos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al aplicar el estándar IEEE Std 830 para clasificar los requerimientos de un sistema, ¿cómo se deben agrupar aquellos que describen funciones, cálculos y operaciones que el sistema debe realizar?",
+   "opciones": [
+    "Como métricas de calidad de procesos y productos de software.",
+    "Como requerimientos funcionales dentro de la sección de requerimientos específicos.",
+    "Como requerimientos no funcionales de rendimiento y seguridad.",
+    "Como casos de prueba estáticos de código fuente."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las métricas evalúan la calidad, pero no son la clasificación de los requerimientos del sistema.",
+    "Correcto. Las funciones, cálculos y operaciones corresponden estrictamente a los requerimientos funcionales.",
+    "Incorrecto. Los requerimientos no funcionales abordan atributos de calidad, rendimiento o restricciones, no las funciones operativas.",
+    "Incorrecto. Los casos de prueba estáticos son herramientas de verificación, no la clasificación de requerimientos."
+   ],
+   "pistas": [
+    "Distingue entre lo que el sistema 'hace' y 'cómo' lo hace o sus restricciones.",
+    "Las operaciones y cálculos son acciones directas del software.",
+    "Busca la opción que menciona los requerimientos funcionales."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q6",
+   "concepto": "Trazabilidad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante una auditoría de calidad basada en el estándar IEEE Std 830, se detecta que un requerimiento modificado no fue actualizado en los casos de prueba. ¿Qué principio de calidad se ha afectado principalmente?",
+   "opciones": [
+    "La métrica de puntos de función orientada al tamaño del producto.",
+    "El modelo de madurez CMMI en su nivel más alto de optimización.",
+    "El costo de la no calidad, ya que aumentaron los errores en la codificación inicial.",
+    "La trazabilidad bidireccional, ya que se ha roto el vínculo entre el requerimiento y su verificación."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los puntos de función miden el tamaño funcional, no la relación de actualización entre artefactos.",
+    "Incorrecto. Los modelos de madurez son un marco general de procesos y no la causa directa de este desajuste.",
+    "Incorrecto. Aunque puede generar costos futuros, el problema directo y específico es la pérdida de trazabilidad.",
+    "Correcto. Al no actualizar los casos de prueba ante un cambio de requerimiento, se rompe la trazabilidad."
+   ],
+   "pistas": [
+    "Piensa en la conexión perdida entre lo que se pide y lo que se prueba.",
+    "El problema surge porque un cambio en un documento no se reflejó en otro relacionado.",
+    "Busca la opción relacionada con la trazabilidad."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "IEEE.Std 830",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo está elaborando la sección de 'Restricciones' y 'Suposiciones' para un sistema médico bajo el estándar IEEE Std 830. ¿Qué deben documentar en esta sección?",
+   "opciones": [
+    "La cantidad de errores encontrados durante la ejecución de las pruebas unitarias.",
+    "El cronograma detallado con las fechas exactas de entrega de cada sprint.",
+    "Los perfiles salariales y contratos de los ingenieros de software asignados.",
+    "Factores externos, limitaciones de hardware o normativas legales que limitan el diseño del sistema."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los errores de pruebas unitarias se registran en la fase de control de calidad y pruebas.",
+    "Incorrecto. El cronograma pertenece a la gestión del proyecto, no al estándar de especificación de requerimientos.",
+    "Incorrecto. Los contratos y salarios forman parte de la administración de recursos humanos.",
+    "Correcto. Las restricciones y suposiciones en la SRS definen limitaciones externas, normativas o de plataforma que condicionan el desarrollo."
+   ],
+   "pistas": [
+    "Esta sección describe límites o condiciones dadas por el entorno o leyes.",
+    "No se refiere al equipo de trabajo ni al cronograma, sino al contexto del sistema.",
+    "Busca la opción que habla de limitaciones de diseño, hardware o normativas."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 28
+}

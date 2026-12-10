@@ -1,0 +1,167 @@
+{
+ "id": "n2",
+ "titulo": "Fundamentos en bases de datos y modelado de datos relacionales.",
+ "origen": "competencia_previa",
+ "explicacion": "Los fundamentos en bases de datos y el modelado de datos relacionales son conocimientos previos esenciales para comprender cómo se estructuran, organizan y relacionan los datos antes de estudiar tecnologías avanzadas como la Web Semántica y las ontologías. En el modelo relacional, la información se organiza en tablas compuestas por filas y columnas, donde cada tabla representa una entidad del mundo real y las columnas representan sus atributos. Para conectar distintas entidades, se utilizan claves primarias que identifican de manera única a cada registro y claves foráneas que establecen relaciones entre las tablas. Este enfoque tabular estructurado permite garantizar la integridad de los datos mediante restricciones y reglas predefinidas. Comprender estos conceptos permite visualizar cómo los datos estructurados pueden posteriormente transformarse y representarse en esquemas más flexibles basados en grafos, como los que se utilizan en los modelos RDF y las ontologías de la Web Semántica.",
+ "ejemplo": "Ejemplo resuelto: Para modelar una biblioteca, creamos dos tablas relacionadas. La tabla 'Autor' tiene las columnas (ID_Autor [Clave Primaria], Nombre). La tabla 'Libro' tiene las columnas (ID_Libro [Clave Primaria], Titulo, ID_Autor [Clave Foránea]). La clave foránea 'ID_Autor' en la tabla 'Libro' permite relacionar cada libro exactamente con su respectivo autor, aplicando el modelado relacional básico.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "Tablas y Entidades",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo se representa típicamente una entidad del mundo real en el modelo de datos relacional?",
+   "opciones": [
+    "Como una tabla compuesta por filas y columnas",
+    "Como un archivo de texto plano sin estructura",
+    "Como una línea de código JavaScript en el cliente",
+    "Como una consulta SPARQL directa"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: En el modelo relacional, cada entidad del mundo real se representa como una tabla donde las filas son registros y las columnas son atributos.",
+    "Incorrecto: Los archivos de texto plano no forman parte intrínseca de la estructura formal del modelo relacional de bases de datos.",
+    "Incorrecto: JavaScript es un lenguaje de programación web y no la estructura base del almacenamiento relacional.",
+    "Incorrecto: Las consultas SPARQL pertenecen al modelo de grafos de la Web Semántica, no al modelado relacional básico."
+   ],
+   "pistas": [
+    "Piensa en la estructura bidimensional clásica de una hoja de cálculo.",
+    "Recuerda los componentes principales que forman una base de datos relacional.",
+    "La respuesta involucra filas y columnas organizadas."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "Clave Primaria",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la función principal de una clave primaria (Primary Key) en una tabla relacional?",
+   "opciones": [
+    "Conectar dos tablas diferentes mediante un enlace lógico",
+    "Almacenar imágenes y archivos multimedia pesados",
+    "Ejecutar consultas automáticas en la interfaz web",
+    "Identificar de manera única cada registro dentro de la tabla"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Conectar tablas es la función característica de las claves foráneas, no de las primarias.",
+    "Incorrecto: Las claves primarias almacenan identificadores únicos y no están diseñadas para archivos multimedia.",
+    "Incorrecto: La ejecución de consultas depende del motor de base de datos y del lenguaje SQL, no de definir una clave primaria.",
+    "Correcto: La clave primaria garantiza que cada fila de la tabla sea única y pueda ser identificada sin ambigüedades."
+   ],
+   "pistas": [
+    "Su nombre indica que es el identificador principal.",
+    "Evita que existan registros duplicados idénticos en la misma tabla.",
+    "Asegura la unicidad de cada fila."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q3",
+   "concepto": "Clave Foránea",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué elemento se utiliza en el modelo relacional para establecer una relación entre dos tablas distintas?",
+   "opciones": [
+    "Una propiedad transitiva en OWL",
+    "Una etiqueta HTML semántica",
+    "Una clase abstracta en programación",
+    "Una clave foránea (Foreign Key)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Las propiedades transitivas pertenecen al lenguaje OWL y al razonamiento semántico avanzado.",
+    "Incorrecto: Las etiquetas HTML sirven para estructurar páginas web, no para relacionar bases de datos.",
+    "Incorrecto: Las clases abstractas pertenecen al paradigma de la programación orientada a objetos.",
+    "Correcto: La clave foránea es el campo en una tabla que hace referencia a la clave primaria de otra, estableciendo la relación."
+   ],
+   "pistas": [
+    "Hace referencia a una clave que está ubicada 'fuera' de la tabla actual.",
+    "Permite conectar lógicamente dos entidades diferentes.",
+    "Su nombre en inglés incluye la palabra 'Foreign'."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q4",
+   "concepto": "Atributos y Columnas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En una tabla relacional de base de datos, ¿a qué corresponden las columnas?",
+   "opciones": [
+    "A los registros individuales de información",
+    "A las conexiones externas con la web semántica",
+    "A las funciones de razonamiento automático",
+    "A los atributos o características de la entidad"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Los registros individuales corresponden a las filas de la tabla, no a las columnas.",
+    "Incorrecto: Las conexiones con la web semántica se realizan mediante grafos RDF y ontologías posteriores.",
+    "Incorrecto: El razonamiento automático es propio de los sistemas basados en conocimiento y lógicas descriptivas.",
+    "Correcto: Las columnas representan las propiedades o atributos específicos que describen a la entidad."
+   ],
+   "pistas": [
+    "Representan las características o propiedades de cada objeto.",
+    "Si la tabla es 'Persona', las columnas pueden ser nombre, edad y correo.",
+    "Se despliegan de manera vertical en la tabla."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "Integridad de Datos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Por qué es importante el modelado de datos relacional antes de estudiar sistemas de bases de conocimiento y ontologías?",
+   "opciones": [
+    "Porque proporciona los fundamentos sobre cómo estructurar, restringir y relacionar información formalmente",
+    "Porque permite diseñar páginas web utilizando exclusivamente CSS y JavaScript",
+    "Porque elimina por completo la existencia de errores lógicos en los datos",
+    "Porque reemplaza completamente la necesidad de usar lenguajes como SPARQL"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: El modelado relacional enseña principios formales de estructuración y restricciones que facilitan la transición a modelos semánticos.",
+    "Incorrecto: HTML, CSS y JavaScript pertenecen al desarrollo web y front-end, no al modelado relacional de datos.",
+    "Incorrecto: Ningún modelo de datos elimina por completo los errores lógicos, los cuales se gestionan mediante validaciones y restricciones.",
+    "Incorrecto: SPARQL se utiliza para consultar grafos RDF y no es reemplazado por bases de datos relacionales."
+   ],
+   "pistas": [
+    "Ayuda a entender cómo organizar lógicamente la información.",
+    "Establece las bases para comprender esquemas y restricciones de datos.",
+    "Conecta los datos estructurados tradicionales con los modelos avanzados."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

@@ -1,0 +1,167 @@
+{
+ "id": "n3",
+ "titulo": "Conocimiento en lógica matemática y algoritmos básicos.",
+ "origen": "competencia_previa",
+ "explicacion": "La lógica matemática y los algoritmos básicos son pilares fundamentales para el procesamiento formal de la información y la representación del conocimiento en la Web Semántica. La lógica matemática nos permite estructurar proposiciones y evaluar su veracidad mediante operadores lógicos como la conjunción, la disyunción y la implicación, sirviendo de base para la inferencia automática. Por otro lado, un algoritmo básico es una secuencia finita y ordenada de pasos bien definidos que resuelve un problema computacional específico, permitiendo automatizar tareas repetitivas o evaluar condiciones de manera eficiente. En el contexto de los sistemas basados en conocimiento, la combinación de estructuras lógicas y procedimientos algorítmicos permite que las máquinas procesen datos de forma inteligente, validen la consistencia de ontologías y ejecuten consultas complejas sobre grafos de datos enlazados con total precisión.",
+ "ejemplo": "Dado el algoritmo básico para verificar si un número es par, se evalúa la condición lógica 'n % 2 == 0'. Si 'n = 4', al aplicar la operación módulo obtenemos 4 % 2 = 0, lo cual es verdadero, concluyendo que el número es par.",
+ "comprobar": [
+  {
+   "id": "n3-q1",
+   "concepto": "proposicion_logica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la proposición P: 'El sistema usa RDF' y Q: 'El sistema es semántico', evalúa la expresión lógica P AND Q sabiendo que P es Verdadero y Q es Falso.",
+   "opciones": [
+    "Verdadero",
+    "Indeterminado",
+    "Falso",
+    "Nulo"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Esto ocurriría solo si tanto P como Q fueran verdaderos.",
+    "Incorrecto. Con valores de verdad definidos para P y Q, el resultado no es indeterminado.",
+    "Correcto. La conjunción (AND) requiere que ambas proposiciones sean verdaderas para que el resultado sea verdadero. Al ser Q falso, el resultado es falso.",
+    "Incorrecto. En lógica proposicional clásica el resultado es un valor de verdad binario."
+   ],
+   "pistas": [
+    "Recuerda las tablas de verdad de los operadores lógicos básicos.",
+    "Identifica el comportamiento del operador de conjunción (AND).",
+    "Si una de las proposiciones en una conjunción es falsa, el resultado total queda determinado inmediatamente."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q2",
+   "concepto": "implicacion_logica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En un motor de inferencia, se evalúa la regla P -> Q (Si P entonces Q). Si se cumple que P es Verdadero y Q es Falso, ¿cuál es el valor de verdad de la implicación?",
+   "opciones": [
+    "Contradicción",
+    "Tautología",
+    "Falso",
+    "Verdadero"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Una contradicción es una fórmula que resulta falsa para todas sus interpretaciones, no solo para este caso específico.",
+    "Incorrecto. Una tautología es siempre verdadera, lo cual no ocurre aquí.",
+    "Correcto. Una implicación material solo es falsa cuando el antecedente (P) es verdadero y el consecuente (Q) es falso.",
+    "Incorrecto. Sería verdadero si P fuera falso o si Q fuera verdadero."
+   ],
+   "pistas": [
+    "Analiza la definición formal de la implicación material en lógica proposicional.",
+    "Revisa el único caso en que una regla 'si-entonces' se considera violada o falsa.",
+    "El antecedente ocurre pero la consecuencia no se cumple."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q3",
+   "concepto": "algoritmo_secuencial",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dado el siguiente algoritmo básico: 1. Leer x; 2. y = x + 3; 3. z = y * 2; ¿Cuál es el valor final de z si la entrada inicial es x = 4?",
+   "opciones": [
+    "14",
+    "11",
+    "10",
+    "7"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Si x = 4, entonces y = 4 + 3 = 7. Luego, z = 7 * 2 = 14.",
+    "Incorrecto. Este valor surge de un error en el orden de las operaciones aritméticas.",
+    "Incorrecto. Este resultado no coincide con la secuencia correcta de asignaciones.",
+    "Incorrecto. Este valor corresponde únicamente a y, olvidando multiplicar por 2 en el último paso."
+   ],
+   "pistas": [
+    "Sigue el orden de ejecución paso a paso del algoritmo.",
+    "Calcula primero el valor de y sumando 3 a la entrada x.",
+    "Toma el valor obtenido de y y multiplícalo por 2 para hallar z."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q4",
+   "concepto": "algoritmo_condicional",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa el siguiente fragmento algorítmico: Si a > 5 entonces b = 10, sino b = 5. Si el valor de entrada es a = 3, ¿qué valor toma b?",
+   "opciones": [
+    "10",
+    "3",
+    "0",
+    "5"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Este valor se asignaría únicamente si la condición a > 5 fuera verdadera.",
+    "Incorrecto. Este es el valor de la variable a, no de b.",
+    "Incorrecto. El algoritmo asigna explícitamente el valor 5 en la rama alternativa.",
+    "Correcto. Como a = 3, la condición a > 5 es falsa, por lo que se ejecuta la rama 'sino' asignando b = 5."
+   ],
+   "pistas": [
+    "Identifica si la condición inicial se cumple o no con el dato provisto.",
+    "Compara el valor de a con el umbral indicado en la condición.",
+    "Selecciona la rama de la estructura condicional que corresponde a un resultado falso."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q5",
+   "concepto": "equivalencia_logica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En la simplificación de expresiones lógicas para validación de ontologías, ¿cuál de las siguientes expresiones es lógicamente equivalente a NOT (P AND Q)?",
+   "opciones": [
+    "(NOT P) OR (NOT Q)",
+    "(NOT P) AND (NOT Q)",
+    "P OR Q",
+    "NOT (P OR Q)"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Aplicando las leyes de De Morgan, la negación de una conjunción es la disyunción de las negaciones.",
+    "Incorrecto. Esta expresión corresponde a la negación de una disyunción, según las leyes de De Morgan.",
+    "Incorrecto. Se han omitido las negaciones de las proposiciones individuales.",
+    "Incorrecto. Esta opción niega una disyunción en lugar de una conjunción."
+   ],
+   "pistas": [
+    "Piensa en las leyes formales de la lógica proposicional para negar conjunciones.",
+    "Recuerda el nombre de las leyes formuladas por Augustus De Morgan.",
+    "Al negar un operador AND, este se transforma en OR y ambos operandos quedan negados."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

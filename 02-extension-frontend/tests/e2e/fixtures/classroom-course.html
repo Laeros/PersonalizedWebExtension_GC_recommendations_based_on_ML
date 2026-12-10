@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Curso de prueba · Google Classroom (maqueta)</title>
+  <!-- Maqueta mínima del DOM de Classroom + CSS HOSTIL para probar el aislamiento de estilos. -->
+  <style>
+    * { font-family: "Comic Sans MS", cursive !important; color: rgb(255, 0, 0) !important; }
+    button, a { background: rgb(255, 0, 0) !important; border-radius: 0 !important; }
+    .bg-indigo-600, .w-12, .rounded-2xl, .fixed { background: rgb(255, 0, 0) !important; width: 3px !important; position: static !important; }
+    h1 { font-size: 32px; }
+  </style>
+</head>
+<body data-expected-children="3">
+  <header id="native-header">
+    <a id="account" href="https://accounts.google.com/SignOutOptions?hl=es" aria-label="Cuenta de Google: Estudiante E2E ({{USER_EMAIL}})">E</a>
+    <nav>
+      <a data-spa href="/u/0/c/Mjc4OTU2NzQ5MDEy" id="nav-stream">Tablón</a>
+      <a data-spa href="/u/0/w/Mjc4OTU2NzQ5MDEy/t/all" id="nav-classwork">Trabajo de clase</a>
+    </nav>
+  </header>
+  <main id="view">
+    <h1 id="native-title">Tablón del curso</h1>
+    <ul role="list" id="work-list">
+      <li role="listitem"><a data-spa data-material-id="MAT-001" id="assignment-1" href="/u/0/c/Mjc4OTU2NzQ5MDEy/a/ASSIGN0001/details">Tarea 1: Variables</a></li>
+      <li role="listitem"><a data-spa data-material-id="MAT-002" id="assignment-2" href="/u/0/c/Mjc4OTU2NzQ5MDEy/a/ASSIGN0002/details">Tarea 2: Bucles</a></li>
+      <li role="listitem"><a data-spa data-material-id="MAT-003" id="assignment-3" href="/u/0/c/Mjc4OTU2NzQ5MDEy/a/ASSIGN0003/details">Tarea 3: Funciones</a></li>
+    </ul>
+  </main>
+  <script>
+    // Navegación tipo SPA: pushState + cambio de DOM, sin recarga (como hace Classroom).
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('a[data-spa]');
+      if (!link) return;
+      event.preventDefault();
+      history.pushState({}, '', link.getAttribute('href'));
+      document.getElementById('native-title').textContent = link.textContent;
+    });
+  </script>
+</body>
+</html>

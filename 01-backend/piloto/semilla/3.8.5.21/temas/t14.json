@@ -1,0 +1,225 @@
+{
+ "tema": "t14",
+ "explicacion": "En el proceso de investigación científica, la etapa de tratamiento de datos es fundamental para transformar la información recolectada en conocimiento útil. Primero, se aplican técnicas e instrumentos de recopilación de datos, como encuestas, entrevistas o cuestionarios, que permiten obtener la información directamente de la fuente de estudio. Una vez reunidos los datos, se procede a su análisis mediante métodos estadísticos o cualitativos para identificar patrones, tendencias o resultados numéricos relevantes. Finalmente, se realiza la discusión de resultados, un espacio crítico donde el investigador compara sus hallazgos obtenidos con la teoría existente y con investigaciones previas, explicando qué significan estos datos en el contexto del problema planteado y respondiendo a los objetivos del trabajo de investigación. Este flujo garantiza la validez y la correcta interpretación de la información dentro del marco operativo de la tesis.",
+ "ejemplo": "Ejemplo práctico: Si un investigador estudia el rendimiento de un software educativo, aplica un cuestionario (instrumento) a 50 estudiantes (recopilación de datos). Luego, calcula el promedio de satisfacción (análisis de datos) y compara si este resultado coincide con la teoría de usabilidad propuesta en el marco teórico (discusión de resultados).",
+ "comprobar": [
+  {
+   "id": "t14-q1",
+   "concepto": "Instrumentos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes opciones describe mejor la función de un instrumento de recopilación de datos en una investigación?",
+   "opciones": [
+    "Es el marco teórico que fundamenta los antecedentes del problema.",
+    "Es la conclusión general obtenida tras la lectura de libros.",
+    "Es el análisis estadístico que se realiza al final de la investigación.",
+    "Es el medio material o dispositivo físico o digital que se utiliza para registrar la información de las variables."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El marco teórico es la revisión de literatura, no un instrumento de recolección.",
+    "Incorrecto. Las conclusiones se obtienen al final, no son herramientas de recolección.",
+    "Incorrecto. Eso corresponde a la fase de análisis de datos y no al instrumento en sí.",
+    "Correcto. El instrumento es el recurso concreto (como un cuestionario o ficha) para registrar los datos."
+   ],
+   "pistas": [
+    "Piensa en el objeto físico o formato digital con el que interactúa el sujeto de estudio.",
+    "No confundas el instrumento con la teoría ni con el análisis posterior.",
+    "Busca la opción que define al recurso material utilizado para capturar la información."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "Recopilación de datos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si un investigador necesita medir el nivel de satisfacción de los usuarios con un nuevo sistema informático mediante una encuesta digital, ¿qué proceso está llevando a cabo?",
+   "opciones": [
+    "Formulación de hipótesis",
+    "Definición de variables",
+    "Discusión de resultados",
+    "Recopilación de datos"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La hipótesis se formula antes de iniciar el trabajo de campo.",
+    "Incorrecto. Las variables se definen en el planteamiento teórico u operativo previo.",
+    "Incorrecto. La discusión se realiza después de analizar los datos obtenidos.",
+    "Correcto. Aplicar una encuesta para obtener respuestas de los usuarios forma parte de la recopilación de datos."
+   ],
+   "pistas": [
+    "Piensa en la acción de salir a buscar o capturar la información en el campo.",
+    "El estudiante está aplicando una encuesta para obtener información de primera mano.",
+    "Relaciona la acción de recolectar opiniones con la fase operativa correspondiente."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q3",
+   "concepto": "Análisis de datos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué propósito principal tiene la fase de análisis de datos en un estudio cuantitativo?",
+   "opciones": [
+    "Formular las preguntas iniciales del problema de investigación.",
+    "Seleccionar la bibliografía en las bases de datos indexadas.",
+    "Procesar y examinar los datos recolectados para hallar patrones, tendencias o estadísticos descriptivos.",
+    "Redactar las recomendaciones finales del informe de investigación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las preguntas del problema se plantean antes de recolectar y analizar datos.",
+    "Incorrecto. La selección de bibliografía pertenece a la revisión de literatura de la Unidad II.",
+    "Correcto. El análisis examina los datos para transformarlos en información comprensible y medible.",
+    "Incorrecto. Las recomendaciones van al final del informe, tras las conclusiones."
+   ],
+   "pistas": [
+    "Piensa en qué se hace con los números o respuestas una vez que ya se tienen guardados.",
+    "Involucra calcular estadísticos o examinar la información detalladamente.",
+    "Busca la opción que habla de procesar lo recolectado para entender su significado."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "Discusión de resultados",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Durante la redacción del informe, el investigador compara sus hallazgos estadísticos con los antecedentes teóricos revisados previamente. ¿A qué sección corresponde esta actividad?",
+   "opciones": [
+    "Planteamiento del problema",
+    "Diseño del marco operativo",
+    "Discusión de resultados",
+    "Definición de objetivos"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El planteamiento del problema se realiza al inicio de la investigación.",
+    "Incorrecto. El marco operativo define cómo se hará la investigación, no contrasta hallazgos.",
+    "Correcto. La discusión contrasta los resultados hallados con la literatura y la teoría previa.",
+    "Incorrecto. Los objetivos guían la investigación, pero no comparan resultados al final."
+   ],
+   "pistas": [
+    "Piensa en la acción de contraponer lo que tú encontraste con lo que dijeron otros autores.",
+    "Ocurre después de haber analizado los datos y antes de emitir las conclusiones.",
+    "Busca el concepto que implica debatir o argumentar el significado de tus hallazgos frente a la teoría."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "Instrumentos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para evaluar la usabilidad de una aplicación móvil en un trabajo de investigación, ¿qué acción relacionada con los instrumentos debe realizar el estudiante?",
+   "opciones": [
+    "Establecer la población y la muestra del estudio de campo.",
+    "Redactar las conclusiones generales del trabajo de investigación.",
+    "Realizar una búsqueda de artículos científicos en bases de datos indexadas.",
+    "Diseñar un cuestionario estructurado con preguntas específicas orientadas a medir la usabilidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Definir población y muestra es parte del marco operativo, pero no el diseño del instrumento en sí.",
+    "Incorrecto. Las conclusiones se elaboran al final del proceso, no al diseñar instrumentos.",
+    "Incorrecto. La búsqueda de artículos pertenece a la revisión de literatura.",
+    "Correcto. Diseñar un cuestionario implica crear el instrumento de recolección adecuado al problema."
+   ],
+   "pistas": [
+    "Piensa en la creación o elaboración de la herramienta para medir tus variables.",
+    "El estudiante necesita construir algo para que los usuarios respondan.",
+    "Selecciona la opción que implica la creación del medio de recolección de datos."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "Análisis de datos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Un investigador ha recopilado los tiempos de respuesta de un servidor en segundos. Para estructurar la sección de resultados, ¿cómo debe proceder en el análisis de datos?",
+   "opciones": [
+    "Organizar, procesar y representar gráficamente los tiempos obtenidos para interpretar su comportamiento.",
+    "Escribir las recomendaciones y la propuesta de responsabilidad social universitaria.",
+    "Plantear los objetivos específicos y la justificación teórica del estudio.",
+    "Formular las preguntas de investigación iniciales del protocolo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Organizar y graficar datos numéricos es parte de construir el análisis de datos.",
+    "Incorrecto. Las recomendaciones son posteriores al análisis y discusión.",
+    "Incorrecto. Los objetivos y la justificación pertenecen a etapas iniciales de la tesis.",
+    "Incorrecto. Las preguntas de investigación se definen antes de iniciar el trabajo operativo."
+   ],
+   "pistas": [
+    "Piensa en cómo transformar una lista de números en gráficos y tablas comprensibles.",
+    "Involucra procesar los registros numéricos para darles sentido analítico.",
+    "Busca la alternativa que muestra la estructuración de la información cuantitativa."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "Discusión de resultados",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al redactar el capítulo final de su informe, el estudiante debe redactar la discusión de resultados. ¿Qué componente fundamental debe construir en esta sección?",
+   "opciones": [
+    "La descripción detallada de la población y la muestra seleccionada.",
+    "La tabulación matemática inicial de todas las encuestas aplicadas.",
+    "Una lista de todas las fuentes bibliográficas empleadas en formato APA.",
+    "Un argumento crítico que relacione sus hallazgos con la teoría y demuestre si se cumplieron o no los objetivos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La población y muestra se detallan en el marco operativo.",
+    "Incorrecto. La tabulación matemática forma parte del análisis de datos, no de la discusión argumentativa.",
+    "Incorrecto. Las fuentes bibliográficas van en la sección de referencias o bibliografía.",
+    "Correcto. La discusión construye el puente argumentativo entre los hallazgos y la teoría."
+   ],
+   "pistas": [
+    "Piensa en la argumentación crítica que sintetiza el significado del estudio.",
+    "Integra los datos hallados con el conocimiento teórico previo para explicar el porqué de los resultados.",
+    "Busca la opción que describe la construcción del argumento integrador final."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 26
+}

@@ -1,0 +1,167 @@
+{
+ "id": "n2",
+ "titulo": "El estudiante cuenta con conocimientos respecto al desarrollo de los principales procesos de análisis, diseño y construcción de desarrollo de software.",
+ "origen": "competencia_previa",
+ "explicacion": "Para iniciar con éxito el desarrollo de videojuegos, es fundamental comprender y aplicar los procesos esenciales de la ingeniería de software: análisis, diseño y construcción. El análisis permite identificar las necesidades del usuario y definir los requisitos del sistema para asegurar que la tecnología responda adecuadamente a sus expectativas. Durante el diseño, se estructuran la arquitectura del software, los diagramas y los componentes lógicos que guiarán la programación. Finalmente, en la fase de construcción, se traduce todo lo planificado en código ejecutable y eficiente. Al aplicar estos conocimientos previos, los estudiantes logran estructurar proyectos interactivos sólidos, garantizando calidad, orden y escalabilidad en el desarrollo de software de entretenimiento y sistemas interactivos.",
+ "ejemplo": "Ejemplo: Si un equipo desea desarrollar un videojuego de plataformas, la fase de análisis define que el jugador requiere un menú principal y controles fluidos. En el diseño se especifican las pantallas y diagramas de clases. En la construcción, se programa el movimiento usando un entorno de desarrollo.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo de software inicia un proyecto de un videojuego interactivo. ¿Cuál es la primera acción fundamental que deben realizar aplicando la fase de análisis?",
+   "opciones": [
+    "Diseñar la paleta de colores y los modelos tridimensionales.",
+    "Ejecutar pruebas unitarias de rendimiento del software.",
+    "Identificar y documentar los requisitos del usuario y del sistema.",
+    "Programar el código fuente utilizando un lenguaje orientado a objetos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: Diseñar los modelos gráficos corresponde a la fase de diseño estético y construcción visual.",
+    "Incorrecto: Las pruebas unitarias forman parte de la etapa de validación y control de calidad posterior.",
+    "Correcto: La fase de análisis se centra en comprender las necesidades del usuario y definir los requisitos.",
+    "Incorrecto: Programar pertenece a la fase de construcción del software."
+   ],
+   "pistas": [
+    "Piensa en la etapa inicial de cualquier proyecto de software.",
+    "Se relaciona con comprender qué necesita el cliente o usuario.",
+    "Consiste en recopilar y especificar los requisitos antes de programar."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la etapa de diseño de un software de entretenimiento, ¿cuál de las siguientes actividades se debe aplicar correctamente?",
+   "opciones": [
+    "Desplegar la aplicación en los servidores de producción.",
+    "Redactar el contrato comercial con el cliente final.",
+    "Corregir errores de sintaxis en el código ya programado.",
+    "Definir la arquitectura del software, diagramas y componentes lógicos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: El despliegue corresponde a fases avanzadas de entrega y mantenimiento.",
+    "Incorrecto: El contrato comercial es una actividad de gestión administrativa, no de diseño técnico.",
+    "Incorrecto: La corrección de errores de sintaxis ocurre durante la construcción y depuración.",
+    "Correcto: El diseño establece la estructura lógica, diagramas y arquitectura antes de construir el código."
+   ],
+   "pistas": [
+    "Ubícate en la fase intermedia entre entender el problema y escribir código.",
+    "Involucra crear esquemas y planos de la estructura del sistema.",
+    "Se enfoca en planificar la arquitectura y los componentes lógicos."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q3",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si te encuentras en la fase de construcción de un software interactivo, ¿qué acción corresponde aplicar en este punto?",
+   "opciones": [
+    "Definir el alcance general y los objetivos del proyecto.",
+    "Elaborar los diagramas de casos de uso y requerimientos.",
+    "Entrevistar al usuario para conocer sus expectativas iniciales.",
+    "Traducir los diseños previos en código ejecutable y eficiente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Definir el alcance es una tarea de gestión y planificación inicial.",
+    "Incorrecto: Elaborar diagramas de casos de uso pertenece estrictamente al análisis y diseño.",
+    "Incorrecto: Entrevistar al usuario forma parte del proceso de análisis.",
+    "Correcto: La construcción implica la programación y codificación basada en los diseños previos."
+   ],
+   "pistas": [
+    "Piensa en la etapa donde los programadores escriben líneas de código.",
+    "Es el momento de materializar los planos y diseños en software funcional.",
+    "Consiste en transformar el diseño en código ejecutable."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q4",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo se aplica correctamente el proceso de ingeniería de software para garantizar la calidad en un sistema interactivo?",
+   "opciones": [
+    "Realizando únicamente pruebas estéticas al finalizar todo el proyecto.",
+    "Evitando el uso de documentación técnica durante el desarrollo.",
+    "Saltándose el análisis para programar directamente y ahorrar tiempo.",
+    "Secuenciando adecuadamente las fases de análisis, diseño y construcción."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Las pruebas estéticas al final no sustituyen un proceso integral de desarrollo.",
+    "Incorrecto: La documentación es clave para mantener la claridad y eficiencia en ingeniería de software.",
+    "Incorrecto: Omitir el análisis genera soluciones que no cumplen con las necesidades reales.",
+    "Correcto: Seguir un proceso estructurado de análisis, diseño y construcción garantiza calidad y orden."
+   ],
+   "pistas": [
+    "Considera la importancia de seguir un método ordenado en ingeniería.",
+    "Involucra no omitir las etapas fundamentales del desarrollo.",
+    "Se basa en aplicar metodológicamente análisis, diseño y construcción."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un estudiante de ingeniería de software necesita verificar que la tecnología desarrollada se adapte a las personas. ¿Qué proceso debe aplicar principalmente?",
+   "opciones": [
+    "Reducir los tiempos de carga del sistema sin consultar al usuario.",
+    "Analizar las necesidades del usuario y especificar los requisitos funcionales.",
+    "Incrementar la complejidad de los algoritmos de ordenamiento internos.",
+    "Actualizar el hardware del servidor de manera arbitraria."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto: Reducir tiempos de carga ayuda, pero debe partir de conocer las necesidades del usuario.",
+    "Correcto: Valorar las necesidades del usuario y especificar requisitos asegura que la tecnología se adapte a las personas.",
+    "Incorrecto: Incrementar la complejidad algorítmica no garantiza la adaptabilidad humana.",
+    "Incorrecto: Actualizar servidores es una acción técnica de infraestructura sin enfoque directo en el usuario."
+   ],
+   "pistas": [
+    "Relaciona la pregunta con la competencia orientada a valorar al usuario.",
+    "Piensa en la fase donde se estudian las expectativas de las personas.",
+    "Consiste en conectar los requisitos del software con las necesidades reales del cliente."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

@@ -1,0 +1,167 @@
+{
+ "id": "n1",
+ "titulo": "Repaso de Inglés Aplicado",
+ "origen": "curso_prerrequisito",
+ "explicacion": "En el contexto de la carrera de ingeniería de software y el curso de Metodología de la Investigación Científica, el conocimiento previo de inglés aplicado es fundamental porque la gran mayoría de la literatura científica, artículos indexados, bases de datos especializadas y manuales técnicos se encuentran redactados en inglés. Como prerequisito del curso, el dominio básico o técnico del idioma permite al estudiante comprender conceptos técnicos, buscar antecedentes bibliográficos en fuentes internacionales y traducir correctamente los términos clave necesarios para formular un trabajo de investigación en ingeniería. Asimismo, facilita la redacción técnica y el uso de estilos bibliográficos estandarizados que provienen de estándares globales. Al aplicar el inglés en la investigación, el estudiante amplía su capacidad analítica para interpretar resultados y comparar soluciones informáticas propuestas en la literatura internacional, garantizando la rigurosidad y el rigor científico en su formación profesional.",
+ "ejemplo": "Ejemplo: Para buscar antecedentes sobre algoritmos de inteligencia artificial en una base de datos indexada como IEEE Xplore, el estudiante traduce 'desarrollo de software ágil' a 'agile software development', lo que permite recuperar artículos científicos relevantes en inglés para su revisión de literatura.",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "Requisito de Inglés Aplicado",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Por qué es fundamental haber aprobado el curso de Inglés Aplicado como prerrequisito para la Metodología de la Investigación Científica en Ingeniería de Software?",
+   "opciones": [
+    "Reemplaza por completo la necesidad de utilizar bases de datos científicas en español.",
+    "Sirve únicamente para traducir la carátula del trabajo de investigación final.",
+    "Evita que el estudiante deba leer libros de metodología de la investigación.",
+    "Permite buscar y comprender literatura científica y artículos indexados en fuentes internacionales."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No reemplaza a las fuentes en español, sino que las complementa con literatura global.",
+    "Incorrecto. Su utilidad va mucho más allá de traducir una carátula; es vital para toda la revisión bibliográfica.",
+    "Incorrecto. Los libros de metodología siguen siendo obligatorios independientemente del idioma.",
+    "Correcto. El inglés aplicado es clave para acceder a bases de datos indexadas y literatura técnica internacional."
+   ],
+   "pistas": [
+    "Piensa en dónde se publica la mayor cantidad de conocimiento científico en el área de ingeniería.",
+    "Relaciona el idioma inglés con la búsqueda de información y antecedentes bibliográficos.",
+    "La opción correcta menciona la importancia de acceder a fuentes internacionales e indexadas."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "Búsqueda de información técnica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si necesitas buscar información sobre 'seguridad en aplicaciones web' en una base de datos internacional, ¿cuál sería la estrategia de términos en inglés más adecuada?",
+   "opciones": [
+    "computer security web sites",
+    "safe internet pages design",
+    "web application security",
+    "software security web house"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 'Computer security web sites' se refiere a sitios web de seguridad informática de forma genérica.",
+    "Incorrecto. 'Safe internet pages design' es un término coloquial y poco preciso en la investigación.",
+    "Correcto. 'Web application security' es el término técnico preciso y formal utilizado en la literatura científica.",
+    "Incorrecto. 'Software security web house' utiliza términos combinados sin sustento en la literatura técnica."
+   ],
+   "pistas": [
+    "Busca el término más técnico y formal en inglés para aplicaciones web y seguridad.",
+    "Evita traducciones literales o coloquiales que no aparecen en artículos indexados.",
+    "La opción correcta utiliza exactamente 'web application security'."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "Traducción de variables de investigación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al definir las variables de un estudio sobre rendimiento de bases de datos, ¿cómo se traduce correctamente 'tiempo de respuesta' al inglés para el marco operativo?",
+   "opciones": [
+    "reply hour length",
+    "answer duration",
+    "reaction clock",
+    "response time"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 'Reply hour length' es una construcción incorrecta en el ámbito técnico.",
+    "Incorrecto. 'Answer duration' utiliza una palabra ('answer') más asociada a preguntas y respuestas de texto.",
+    "Incorrecto. 'Reaction clock' carece de sentido en el contexto de bases de datos.",
+    "Correcto. 'Response time' es el concepto técnico estándar en ingeniería para medir el rendimiento."
+   ],
+   "pistas": [
+    "Identifica el término técnico estándar utilizado en métricas de sistemas informáticos.",
+    "Piensa en cómo se miden las solicitudes y las respuestas en la red o en bases de datos.",
+    "La expresión correcta combina la palabra para respuesta y la palabra para tiempo."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "Estilos bibliográficos y redacción",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar la discusión de resultados utilizando fuentes en inglés, ¿qué aspecto del idioma aplicado debe cuidar principalmente el investigador?",
+   "opciones": [
+    "Modificar las citas originales para que no se note que fueron escritas en otro idioma.",
+    "Traducir todo el texto usando diccionarios informales de internet sin revisar el contexto.",
+    "Utilizar la redacción técnica formal y evitar traducciones literales incorrectas.",
+    "Cambiar los resultados numéricos para adaptarlos al idioma español."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las citas originales no deben modificarse arbitrariamente.",
+    "Incorrecto. Usar traductores informales sin contexto genera errores graves en la investigación.",
+    "Correcto. La redacción científica requiere rigor formal y precisión al trasladar conceptos del inglés.",
+    "Incorrecto. Los datos numéricos son universales y no deben alterarse."
+   ],
+   "pistas": [
+    "Considera la formalidad que exige un artículo científico de ingeniería.",
+    "Evita errores comunes derivados de traducir palabra por palabra sin criterio técnico.",
+    "La respuesta correcta enfatiza la redacción formal y el evitar traducciones literales erróneas."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "Planteamiento del problema y términos técnicos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si el planteamiento de tu investigación aborda la 'minería de datos', ¿cuál es el término equivalente en inglés que debes buscar en la literatura internacional?",
+   "opciones": [
+    "database shovel",
+    "information digging",
+    "data mining",
+    "facts excavation"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 'Database shovel' utiliza una metáfora absurda ('pala') en lugar del concepto técnico.",
+    "Incorrecto. 'Information digging' es una traducción literal incorrecta para el área académica.",
+    "Correcto. 'Data mining' es el término consagrado en la ciencia de la computación y la ingeniería de software.",
+    "Incorrecto. 'Facts excavation' no corresponde a la terminología formal de la disciplina."
+   ],
+   "pistas": [
+    "Piensa en el nombre oficial del área que extrae patrones de grandes volúmenes de datos.",
+    "No traduzcas de forma literal usando sinónimos comunes de excavación.",
+    "El término correcto está compuesto por 'data' y un verbo en gerundio relacionado con explotación."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

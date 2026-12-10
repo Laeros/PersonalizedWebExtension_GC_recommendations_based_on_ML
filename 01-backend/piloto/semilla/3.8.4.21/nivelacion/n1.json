@@ -1,0 +1,167 @@
+{
+ "id": "n1",
+ "titulo": "Concebir, diseñar, desarrollar y operar soluciones informáticas basándose en principios de ingeniería y estándares de calidad.",
+ "origen": "competencia_previa",
+ "explicacion": "El ciclo de vida de una solución informática implica cuatro fases fundamentales: concebir, diseñar, desarrollar y operar. Concebir consiste en comprender la necesidad de la organización o usuario para definir una solución factible. Diseñar requiere transformar los requerimientos en arquitecturas y estructuras lógicas fundamentadas en principios de ingeniería. Desarrollar involucra la construcción efectiva del software aplicando estándares de calidad para asegurar que el sistema sea confiable y sostenible. Finalmente, operar abarca la puesta en marcha, mantenimiento y supervisión continua del producto en un entorno real de producción. Como competencia previa para la gestión de la configuración y el cambio, la aplicación de estos principios de ingeniería garantiza que cada artefacto producido mantenga la coherencia, la trazabilidad y la calidad a lo largo del desarrollo. Esto facilita un control adecuado ante posibles modificaciones, permitiendo construir sistemas complejos y seguros que satisfagan los estándares requeridos en las organizaciones.",
+ "ejemplo": "Un equipo evalúa una solicitud de software para controlar inventarios. Primero concibe la idea identificando el problema de la empresa. Luego diseña los diagramas de estructura y base de datos basándose en patrones de diseño. Después desarrolla el software escribiendo código limpio bajo estándares de calidad. Por último, opera el sistema instalándolo en producción y realizando el seguimiento de su rendimiento diario.",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "Concebir soluciones informáticas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de ingeniería necesita iniciar la creación de un nuevo software para la gestión de solicitudes. ¿Qué acción corresponde a la etapa de concebir la solución informática basándose en principios de ingeniería?",
+   "opciones": [
+    "Identificar y definir la necesidad del usuario y la factibilidad del problema a resolver.",
+    "Escribir el código fuente del sistema utilizando lenguajes de programación estructurados.",
+    "Elaborar los diagramas detallados de arquitectura interna y modelo de datos.",
+    "Desplegar la aplicación en los servidores finales de producción y monitorear su uso."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Concebir implica comprender la necesidad inicial del usuario u organización y fundamentar la factibilidad de la solución.",
+    "Incorrecto. La escritura de código fuente corresponde a la etapa de desarrollo, no a la de concepción.",
+    "Incorrecto. El modelado de arquitecturas y estructuras corresponde a la etapa de diseño.",
+    "Incorrecto. La puesta en marcha y el monitoreo corresponden a la etapa de operación."
+   ],
+   "pistas": [
+    "Piensa en la etapa inicial del ciclo de vida donde se entiende el problema antes de construir.",
+    "La acción debe enfocarse en definir qué se necesita resolver y si es factible.",
+    "Busca la opción que trata sobre comprender la necesidad del usuario."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "Diseñar soluciones informáticas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la atención de un proyecto, un ingeniero debe estructurar los componentes de software de forma limpia antes de programar. ¿Qué actividad representa la aplicación del diseño de una solución informática?",
+   "opciones": [
+    "Compilar los módulos de software en el entorno final para su entrega.",
+    "Realizar el monitoreo diario del sistema en ejecución.",
+    "Crear el modelo de la arquitectura y definir la estructura del sistema aplicando principios de ingeniería.",
+    "Recopilar únicamente la firma de aprobación final del cliente al terminar el proyecto."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La compilación y entrega forman parte de las actividades de desarrollo u operación.",
+    "Incorrecto. El monitoreo continuo es una actividad del ámbito de operación.",
+    "Correcto. El diseño consiste en definir la estructura y arquitectura de la solución a partir de principios de ingeniería.",
+    "Incorrecto. La aprobación final no define la estructura técnica o arquitectura de la solución."
+   ],
+   "pistas": [
+    "El diseño ocurre de forma previa a la codificación y define la estructura del sistema.",
+    "Identifica la opción que menciona el modelado de la arquitectura y la estructura del software.",
+    "Elige la opción centrada en definir modelos y estructuras de ingeniería."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "Desarrollar soluciones informáticas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un desarrollador recibe la especificación técnica de un componente del sistema. ¿Cómo aplica adecuadamente la fase de desarrollo basándose en estándares de calidad?",
+   "opciones": [
+    "Analizar si el problema planteado requiere realmente una solución de software.",
+    "Redactar la visión general y el alcance del negocio sin tocar código.",
+    "Instalar los servidores físicos en el centro de datos del cliente.",
+    "Codificar y construir el módulo siguiendo estándares de programación y buenas prácticas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Analizar el problema y su justificación pertenece a la fase de concepción.",
+    "Incorrecto. Redactar el alcance del negocio es parte de la concepción.",
+    "Incorrecto. La instalación de la infraestructura física pertenece al despliegue u operación.",
+    "Correcto. El desarrollo implica la construcción y codificación del software respetando estándares de calidad y buenas prácticas."
+   ],
+   "pistas": [
+    "La fase de desarrollo involucra la construcción real de los módulos de software.",
+    "Busca la opción que mencione la codificación guiada por estándares de calidad.",
+    "La respuesta correcta se refiere a programar el módulo siguiendo buenas prácticas."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "Operar soluciones informáticas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una vez que el sistema ha sido validado y entregado, ¿qué acción aplica directamente al concepto de operar soluciones informáticas en un entorno real?",
+   "opciones": [
+    "Ejecutar, supervisar y mantener el sistema en producción garantizando su correcto funcionamiento.",
+    "Escribir los algoritmos principales en el entorno de desarrollo local.",
+    "Entrevistar al cliente para concebir la idea inicial del producto.",
+    "Definir el diagrama de clases y componentes del software."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Operar consiste en la puesta en marcha, supervisión y mantenimiento del sistema en producción.",
+    "Incorrecto. Escribir algoritmos locales corresponde al desarrollo del software.",
+    "Incorrecto. Entrevistar para entender la idea inicial es parte de la concepción.",
+    "Incorrecto. Definir diagramas pertenece a la fase de diseño."
+   ],
+   "pistas": [
+    "Operar se relaciona con el software en estado activo dentro del entorno real del cliente.",
+    "Enfócate en la actividad de mantenimiento y ejecución en producción.",
+    "Selecciona la alternativa sobre supervisar y mantener la solución puesta en marcha."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "Estándares de calidad y principios de ingeniería",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al construir un sistema de software, el equipo decide aplicar principios de ingeniería y estándares de calidad durante todas las etapas. ¿Qué acción demuestra la aplicación directa de este principio?",
+   "opciones": [
+    "Desestimar la fase de diseño para comenzar directamente con el despliegue del sistema.",
+    "Ignorar las buenas prácticas de programación para entregar el producto más rápido.",
+    "Establecer reglas de codificación, documentación clara y pruebas de calidad en cada artefacto generado.",
+    "Modificar la base de datos de producción directamente sin realizar pruebas ni seguimiento."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Desestimar etapas de diseño viola los principios fundamentales de la ingeniería de software.",
+    "Incorrecto. Omitir buenas prácticas contraviene los estándares de calidad y los principios de ingeniería.",
+    "Correcto. La aplicación de estándares de calidad e ingeniería implica usar convenciones de código, documentación y pruebas continuas.",
+    "Incorrecto. Modificar producción sin pruebas ni control atenta contra la calidad y la estabilidad."
+   ],
+   "pistas": [
+    "Los estándares de calidad buscan la sostenibilidad, rigor y verificación del trabajo de software.",
+    "Busca la opción que incluye prácticas como pruebas, buenas convenciones y documentación.",
+    "La respuesta correcta promueve reglas de codificación y control de calidad."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 31
+}

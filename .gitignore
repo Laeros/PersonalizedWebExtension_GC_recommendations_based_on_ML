@@ -1,0 +1,38 @@
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+!.env.test.example
+**/.env
+**/.env.produccion
+
+# Entornos y dependencias
+.venv/
+**/.venv/
+node_modules/
+**/node_modules/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+
+# Documentos con datos personales de docentes o del autor (no van al repositorio)
+00-especificaciones/Silabos/
+*.pdf
+Claude outputs/
+
+# Demo local
+01-backend/demo/pgdata/
+01-backend/demo/.sal_demo
+01-backend/demo/postgres.log
+01-backend/demo/servidor.log
+*.log
+
+# Resultados del piloto exportados (datos de participantes)
+05-piloto/exportaciones/
+
+# Compilados y reportes temporales
+02-extension-frontend/test-results/
+02-extension-frontend/playwright-report/
+
+# Clave privada de la extensión (fija su ID; necesaria para publicarla en la Chrome Web Store)
+05-piloto/secretos/

@@ -1,0 +1,225 @@
+{
+ "tema": "t11",
+ "explicacion": "Las métricas de gestión de proyectos permiten medir, evaluar y controlar el avance y la estabilidad del desarrollo de software dentro de la gestión de la configuración. Para tomar decisiones oportunas, el equipo supervisa indicadores fundamentales. La frecuencia de cambios cuantifica cuántas modificaciones se solicitan o aplican sobre los elementos de configuración en un periodo determinado, revelando el grado de estabilidad del producto. Los indicadores de esfuerzo miden los recursos consumidos, habitualmente representados en horas de trabajo invertidas por el equipo para analizar, implementar y verificar dichos ajustes. Por su parte, la volatilidad de requisitos evalúa el porcentaje de variación o fluctuación en las especificaciones funcionales acordadas respecto a la línea base inicial. Diseñar y formular un esquema equilibrado con estas métricas facilita anticipar retrasos, prevenir la sobrecarga del equipo y resguardar el cronograma y presupuesto del proyecto ante continuas modificaciones.",
+ "ejemplo": "Un proyecto inicia con una línea base de 50 requisitos aprobados. Durante el primer mes de desarrollo, se registran 10 modificaciones o incorporaciones a estos requisitos, lo que representa una volatilidad de requisitos del 20%. Al tramitar estas variaciones mediante el control de cambios, se registra una frecuencia de cambios de 2.5 solicitudes por semana. Finalmente, el equipo documenta en sus indicadores de esfuerzo un total de 60 horas-hombre invertidas en aplicar y probar dichos cambios. Con estos valores, el líder formula un plan de contingencia para mitigar el desvío en las entregas.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Frecuencia de cambios",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si un proyecto de software recibe 12 solicitudes de cambio aprobadas a lo largo de un ciclo de trabajo de 4 semanas, ¿cómo se calcula y formula la frecuencia de cambios semanal promedio?",
+   "opciones": [
+    "Restando el número de semanas del total de cambios, calculando una tasa fija de 8 cambios por semana.",
+    "Dividiendo las semanas transcurridas entre las solicitudes recibidas, obteniendo 0.33 cambios por semana.",
+    "Dividiendo el total de cambios aprobados entre el número de semanas, obteniendo 3 cambios por semana.",
+    "Multiplicando el total de cambios por la cantidad de semanas, resultando en 48 cambios por semana."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La sustracción no define una tasa o frecuencia; se requiere una división entre la cantidad de eventos y el tiempo.",
+    "Incorrecta. Esta operación calcula el tiempo promedio transcurrido por cada cambio (semanas/cambio), no la frecuencia de cambios por semana.",
+    "Correcta. La frecuencia mide la ocurrencia de eventos en una unidad de tiempo: 12 cambios divididos entre 4 semanas equivalen a 3 cambios por semana.",
+    "Incorrecta. Multiplicar las magnitudes distorsiona la razón de cambio y genera un número irreal que no representa un promedio temporal."
+   ],
+   "pistas": [
+    "Recuerda que una frecuencia expresa cuántas veces ocurre un suceso dentro de un intervalo temporal específico.",
+    "Identifica cuál es la variable que representa el total de sucesos y cuál representa el periodo de tiempo analizado.",
+    "Divide el número total de solicitudes entre la cantidad de semanas para hallar la tasa promedio semanal."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q2",
+   "concepto": "Indicadores de esfuerzo",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para estimar el impacto operativo de implementar una modificación aprobada, el equipo registra: 10 horas de análisis, 25 horas de codificación y 15 horas de pruebas de configuración. ¿Qué valor debe registrarse como indicador de esfuerzo total directo?",
+   "opciones": [
+    "16.6 horas-hombre, correspondiente al promedio aritmético simple de las tres fases.",
+    "50 horas-hombre dedicadas íntegramente a las tareas asociadas al cambio.",
+    "15 horas-hombre, asumiendo solo las actividades de verificación y pruebas.",
+    "25 horas-hombre, tomando de manera aislada únicamente la etapa de codificación."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. El esfuerzo total mide la acumulación de trabajo, no el promedio de dedicación por fase.",
+    "Correcta. El esfuerzo total directo asociado a un cambio comprende la suma de todas las horas invertidas en su ciclo de vida (10 + 25 + 15 = 50 horas-hombre).",
+    "Incorrecta. Solo considerar las pruebas ignora el trabajo previo indispensable de diseño, análisis e implementación.",
+    "Incorrecta. Excluir las fases de análisis y pruebas subestima el esfuerzo real invertido en la gestión de la configuración."
+   ],
+   "pistas": [
+    "Considera todas las actividades técnicas necesarias para que el cambio quede totalmente integrado.",
+    "El esfuerzo acumulado no descarta fases del ciclo de vida ni calcula medias entre ellas.",
+    "Suma las horas invertidas en análisis, programación y verificación para obtener el valor global."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q3",
+   "concepto": "Volatilidad de requisitos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un sistema cuenta con una línea base establecida de 80 requisitos funcionales. Tras una revisión con los usuarios, se incorporan 12 nuevos requisitos y se modifican 4 existentes. ¿Cuál es el porcentaje de volatilidad de requisitos resultante?",
+   "opciones": [
+    "80%, al restar los 16 requisitos afectados del total original de la especificación.",
+    "15%, al considerar únicamente los 12 requisitos nuevos añadidos a la línea base.",
+    "20%, calculado a partir de la relación entre los 16 requisitos alterados y los 80 de la línea base.",
+    "5%, al considerar exclusivamente los 4 requisitos modificados respecto al total."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Este porcentaje refleja los requisitos que se mantuvieron estables, no el índice de volatilidad o cambio.",
+    "Incorrecta. Este cálculo ignora las modificaciones sobre requisitos preexistentes, las cuales también representan inestabilidad en el alcance.",
+    "Correcta. La volatilidad abarca el total de cambios (12 agregados + 4 modificados = 16). Al relacionarlos con la línea base: (16 / 80) * 100 = 20%.",
+    "Incorrecta. No contempla los requisitos nuevos que fueron agregados a la especificación acordada."
+   ],
+   "pistas": [
+    "Determina primero la cantidad total de requisitos que sufrieron alteraciones (tanto nuevos como modificados).",
+    "Relaciona la cantidad total de cambios observados con la cantidad de requisitos fijados en la línea base inicial.",
+    "Calcula la proporción de 16 requisitos alterados frente a la base de 80 y conviértela en porcentaje."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q4",
+   "concepto": "Frecuencia de cambios",
+   "nivel_bloom": "Crear",
+   "enunciado": "Estás formulando una política de control para mitigar riesgos en la fase final del desarrollo. ¿Qué regla basada en la frecuencia de cambios constituye un indicador adecuado de alerta por inestabilidad?",
+   "opciones": [
+    "Suspender el proyecto si la frecuencia de cambios se mantiene en 0 durante dos semanas consecutivas.",
+    "Calcular la frecuencia de cambios multiplicando los defectos encontrados por las horas de reunión técnica.",
+    "Activar una alerta roja si la frecuencia supera un umbral fijado de 5 cambios semanales sobre componentes ya validados.",
+    "Aprobar automáticamente cualquier cambio si el número de solicitudes por día se mantiene constante."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Una frecuencia de cero en fases avanzadas denota estabilidad en la configuración, no un riesgo que justifique suspender el trabajo.",
+    "Incorrecta. Esta fórmula mezcla conceptos inconexos y no mide la ocurrencia de solicitudes de cambio en el tiempo.",
+    "Correcta. Diseñar un umbral máximo admisible sobre elementos de configuración ya validados permite detectar tempranamente la inestabilidad del producto.",
+    "Incorrecta. Aprobar solicitudes sin evaluación técnica según el ritmo diario vulnera los procedimientos de control de cambios."
+   ],
+   "pistas": [
+    "Piensa en cómo definir un criterio de control que avise cuando las solicitudes sobre la línea base se disparan.",
+    "El objetivo es identificar un límite numérico en el tiempo que señale que el producto no está alcanzando la madurez esperada.",
+    "Elige la opción que establece un umbral cuantitativo periódico para detectar desviaciones sobre módulos aprobados."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q5",
+   "concepto": "Indicadores de esfuerzo",
+   "nivel_bloom": "Crear",
+   "enunciado": "Deseas diseñar un indicador que permita evaluar la precisión de la estimación del trabajo dedicado al control de la configuración. ¿Qué diseño metodológico formula adecuadamente esta métrica?",
+   "opciones": [
+    "Multiplicar las horas trabajadas por el número de requisitos que no sufrieron ninguna modificación.",
+    "Restar los integrantes del equipo del total de horas consumidas en las pruebas de regresión.",
+    "Sumar las horas de desarrollo con el número total de solicitudes de cambio recibidas en el repositorio.",
+    "Calcular la desviación de esfuerzo dividiendo el esfuerzo real incurrido en el cambio entre el esfuerzo inicialmente planificado."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Multiplicar horas trabajadas por requisitos estables no genera un indicador coherente sobre el consumo de esfuerzo.",
+    "Incorrecta. Restar personas de horas es una incoherencia dimensional que no aporta valor a la gestión del proyecto.",
+    "Incorrecta. Sumar magnitudes heterogéneas (horas con cantidad de solicitudes) carece de validez matemática y métrica.",
+    "Correcta. Comparar el esfuerzo real ejecutado frente al estimado o planificado permite evaluar la exactitud y eficacia en las estimaciones del proyecto."
+   ],
+   "pistas": [
+    "Para juzgar la precisión de una previsión de trabajo, debes contrastar lo proyectado con lo que ocurrió en la realidad.",
+    "La métrica debe relacionar dos valores que compartan la misma unidad de medida (tiempo o esfuerzo de trabajo).",
+    "Considera el cociente entre el esfuerzo efectivamente consumido y el esfuerzo estimado para la tarea."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-q6",
+   "concepto": "Volatilidad de requisitos",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Al emitir el informe de estado de la configuración, el equipo reporta una volatilidad de requisitos del 65% a pocas semanas del despliegue final. ¿Cuál es el juicio más acertado respecto a este resultado?",
+   "opciones": [
+    "Demuestra que el esfuerzo de desarrollo se reducirá progresivamente gracias a la claridad lograda.",
+    "Evidencia un riesgo crítico de incumplimiento y desborde de alcance que exige congelar requisitos o replantear entregas.",
+    "Indica que el software se encuentra listo para liberación inmediata al contar con múltiples funciones añadidas.",
+    "Confirma que el proceso de control de la configuración ha alcanzado su máximo nivel de madurez y estabilidad."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Modificar el 65% de las especificaciones aumenta la demanda de trabajo técnico y pruebas, nunca la reduce.",
+    "Correcta. Una tasa de volatilidad tan alta cerca de la entrega demuestra que el alcance sigue fluctuando, amenazando seriamente el cronograma, costo y calidad.",
+    "Incorrecta. No es prudente liberar software con requisitos no consolidados, pues se introducen fallos e inconsistencias funcionales.",
+    "Incorrecta. Una elevada volatilidad denota inestabilidad en el alcance, contraria a la madurez de una línea base controlada."
+   ],
+   "pistas": [
+    "Evalúa si una variación superior a la mitad de los requisitos acordados representa seguridad o turbulencia.",
+    "Considera el impacto que genera rediseñar y reprogramar componentes cuando la fecha límite está próxima.",
+    "Identifica la opción que reconoce el peligro inminente sobre el alcance y la necesidad de aplicar restricciones de cambio."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q7",
+   "concepto": "Frecuencia de cambios",
+   "nivel_bloom": "Crear",
+   "enunciado": "Se te encomienda diseñar el tablero de control de métricas de gestión de proyectos para la GCS. ¿Qué combinación de variables debes estructurar para medir simultáneamente la estabilidad del alcance, el dinamismo de las modificaciones y el costo operativo del cambio?",
+   "opciones": [
+    "Total de módulos compilados, número de reuniones de coordinación y memoria RAM utilizada por los puestos de trabajo.",
+    "Cantidad de líneas de código, número de licencias de software y horas acumuladas de conexión al servidor.",
+    "Porcentaje de volatilidad de requisitos, frecuencia semanal de solicitudes de cambio e indicadores de esfuerzo invertido.",
+    "Porcentaje de pruebas unitarias exitosas, costo financiero de equipos y cantidad de manuales impresos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Mide aspectos administrativos y de hardware que no informan sobre la dinámica de cambios ni la evolución de la línea base.",
+    "Incorrecta. Estas variables describen aspectos de infraestructura o tamaño de código, pero no miden la gestión del cambio ni la estabilidad de requisitos.",
+    "Correcta. Esta combinación cubre de manera exacta los tres aspectos: volatilidad (estabilidad del alcance), frecuencia (dinamismo temporal del cambio) y esfuerzo (costo operativo en recursos).",
+    "Incorrecta. Corresponde principalmente a métricas de ejecución de pruebas y gastos logísticos, omitiendo las métricas de gestión de la configuración."
+   ],
+   "pistas": [
+    "Revisa los tres conceptos principales estudiados a lo largo de este tema de gestión de proyectos.",
+    "Busca el conjunto de métricas que contemple tanto la mutación de las especificaciones como el ritmo y trabajo invertido.",
+    "Elige la alternativa que agrupa la volatilidad, la tasa temporal de solicitudes y el esfuerzo de los recursos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 78
+}

@@ -1,0 +1,106 @@
+{
+ "unidad": "I",
+ "caso": "Un equipo de estudiantes de Ingeniería de Software investiga las demoras en el sistema de citas de un hospital público. Para abordar este problema, siguen rigurosamente el método científico planteando un objetivo claro y aplicando principios éticos al manipular datos sensibles de pacientes. Durante este proceso, identifican que se trata de una investigación aplicada de nivel correlacional. Además, reflexionan sobre cómo su solución informática generará un impacto positivo en la comunidad, cumpliendo así con su responsabilidad social.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Método científico",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según el caso, ¿cuál es la serie de pasos ordenada y rigurosa que el equipo de Ingeniería de Software sigue para abordar las demoras en el sistema de citas?",
+   "opciones": [
+    "La programación orientada a objetos",
+    "El método científico",
+    "El ciclo de vida del software",
+    "La depuración de código"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La programación orientada a objetos es un paradigma de programación, no un procedimiento de investigación.",
+    "Correcto. El método científico es el conjunto de pasos sistemáticos y rigurosos utilizados para investigar un problema.",
+    "Incorrecto. El ciclo de vida del software modela el desarrollo de sistemas, pero el caso enfatiza el rigor investigativo del problema.",
+    "Incorrecto. La depuración es una tarea técnica de corrección de errores en código, no la estructura general de investigación."
+   ],
+   "pistas": [
+    "Piensa en el concepto central asociado al rigor y orden en la investigación.",
+    "Es un procedimiento sistemático aplicable a cualquier ciencia para hallar explicaciones y soluciones.",
+    "Su nombre incluye la palabra científico e involucra etapas como la observación y el planteamiento."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "Ética",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Al manipular datos sensibles de los pacientes del hospital público en la investigación, ¿qué principio fundamental deben respetar los estudiantes?",
+   "opciones": [
+    "La arquitectura de microservicios",
+    "La ética en la investigación",
+    "La optimización de bases de datos",
+    "La velocidad de red"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los microservicios son un estilo arquitectónico de software, no un principio de conducta investigativa.",
+    "Correcto. La ética regula el manejo responsable y correcto de la información y de los sujetos involucrados en un estudio.",
+    "Incorrecto. La optimización es un proceso técnico de rendimiento, no un principio normativo de manejo de datos de personas.",
+    "Incorrecto. La velocidad de red es una métrica de conectividad técnica ajena al concepto ético."
+   ],
+   "pistas": [
+    "Se relaciona con el correcto proceder y la moral al tratar con información confidencial de personas.",
+    "Es indispensable para evitar el perjuicio y garantizar la privacidad en el estudio.",
+    "Incluye normas y valores aplicados al momento de recolectar datos de seres humanos."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Responsabilidad social",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se denomina al compromiso de los estudiantes de generar un impacto positivo y proponer soluciones a un problema de la comunidad mediante su investigación?",
+   "opciones": [
+    "Auditoría de sistemas",
+    "Responsabilidad social",
+    "Control de versiones",
+    "Pruebas de aceptación"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La auditoría de sistemas evalúa controles internos, pero no es el concepto que define el impacto comunitario del estudio.",
+    "Correcto. La responsabilidad social implica que los proyectos e investigaciones busquen el bienestar y la solución de problemas en la comunidad.",
+    "Incorrecto. El control de versiones gestiona cambios en el código fuente, no el compromiso con la sociedad.",
+    "Incorrecto. Las pruebas de aceptación validan requerimientos del cliente de software, no el beneficio social."
+   ],
+   "pistas": [
+    "Hace referencia al deber de la universidad y la ciencia con el entorno y la sociedad.",
+    "Integra la palabra social y alude a la retribución positiva hacia la comunidad.",
+    "Es el principio que motiva a resolver problemáticas reales de la población afectada."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 22
+}

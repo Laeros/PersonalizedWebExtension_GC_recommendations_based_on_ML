@@ -1,0 +1,225 @@
+{
+ "tema": "t10",
+ "explicacion": "El Lenguaje de Consultas SPARQL es el estándar oficial de la W3C para buscar y manipular datos almacenados en formato RDF sobre la Web Semántica. Permite consultar grafos de conocimiento mediante patrones de triples estructurados en sujeto, predicado y objeto. Entre sus formas principales se encuentran SELECT, que extrae tablas con los valores que coinciden con el patrón; ASK, que devuelve un valor booleano indicando si existe o no coincidencia; y CONSTRUCT, que genera un nuevo grafo RDF a partir de los resultados obtenidos. Asimismo, es posible refinar la búsqueda utilizando cláusulas de filtrado (Filtros) para establecer condiciones numéricas o de texto, y conectar múltiples fuentes de datos distribuidas en la web mediante consultas federadas utilizando la instrucción SERVICE. Estas herramientas facilitan la recuperación precisa de información en aplicaciones inteligentes.",
+ "ejemplo": "Ejemplo de consulta SELECT básica:\nSELECT ?nombre WHERE {\n  ?persona <http://xmlns.com/foaf/0.1/name> ?nombre .\n}\nEsta consulta busca en el grafo RDF todos los recursos que posean la propiedad 'name' y devuelve una lista con sus respectivos nombres.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "SELECT",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué tipo de resultado devuelve por defecto una consulta SPARQL que utiliza la cláusula SELECT?",
+   "opciones": [
+    "Un archivo XML completo que describe el esquema de la ontología.",
+    "Una tabla con variables y los valores que cumplen el patrón de tripleta.",
+    "Un valor booleano verdadero o falso indicando existencia.",
+    "Un nuevo grafo RDF con los datos transformados."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. SELECT no genera esquemas completos de ontologías, sino proyecciones tabulares de datos.",
+    "Correcto. SELECT proyecta las variables especificadas en forma de filas y columnas tabulares.",
+    "Incorrecto. Quien devuelve un valor booleano (verdadero/falso) es la cláusula ASK.",
+    "Incorrecto. La creación de nuevos grafos RDF corresponde a la cláusula CONSTRUCT."
+   ],
+   "pistas": [
+    "Piensa en cómo se visualizan comúnmente los resultados de una base de datos relacional.",
+    "La instrucción busca tabular la información encontrada en columnas con nombres de variables.",
+    "Esta forma es la más utilizada para extraer listas de valores del grafo."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "ASK",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si necesitas verificar rápidamente si existe al menos una coincidencia para un patrón en un grafo RDF sin importar los valores exactos, ¿qué forma de consulta SPARQL debes emplear?",
+   "opciones": [
+    "SELECT",
+    "DESCRIBE",
+    "CONSTRUCT",
+    "ASK"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "SELECT devuelve una tabla de datos, lo cual es innecesario si solo se requiere un estado de existencia.",
+    "DESCRIBE devuelve un grafo que describe un recurso, no un resultado booleano de existencia.",
+    "CONSTRUCT genera un nuevo grafo RDF y no una respuesta de verificación booleana.",
+    "Correcto. ASK se utiliza exclusivamente para comprobar la existencia de datos, respondiendo con 'true' o 'false'."
+   ],
+   "pistas": [
+    "El nombre de la instrucción en inglés significa una pregunta de sí o no.",
+    "Su salida no contiene listas de datos ni tablas complejas.",
+    "Busca la instrucción cuyo único propósito es retornar un valor booleano."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "CONSTRUCT",
+   "nivel_bloom": "Crear",
+   "enunciado": "Estás diseñando una consulta SPARQL cuyo objetivo final es transformar la información actual generando un nuevo grafo RDF basado en plantillas. ¿Qué palabra clave debes usar?",
+   "opciones": [
+    "SELECT",
+    "CONSTRUCT",
+    "FILTER",
+    "ASK"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "SELECT solo genera tablas de variables y no construye nuevos grafos RDF.",
+    "Correcto. CONSTRUCT permite construir y retornar un grafo RDF nuevo a partir de una plantilla de tripletas.",
+    "FILTER es una cláusula para añadir condiciones, no para estructurar nuevos grafos.",
+    "ASK solo devuelve un resultado booleano de verificación."
+   ],
+   "pistas": [
+    "Su nombre proviene de la acción de edificar o fabricar algo nuevo.",
+    "Es la única opción diseñada para estructurar tripletas RDF como resultado.",
+    "Permite reestructurar los datos consultados en un formato de grafo diferente."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Filtros",
+   "nivel_bloom": "Crear",
+   "enunciado": "Deseas crear una consulta SPARQL que recupere únicamente los productos cuyo precio sea menor a 50. ¿Qué elemento debes incorporar para aplicar esta condición?",
+   "opciones": [
+    "Una cláusula FILTER con la condición numérica correspondiente.",
+    "Una consulta ASK anidada al final del archivo.",
+    "Una sentencia SERVICE para consultar un servidor externo.",
+    "Una directiva CONSTRUCT con el valor fijo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. FILTER permite restringir los resultados de la consulta mediante expresiones lógicas o aritméticas.",
+    "ASK evalúa existencia general, pero no filtra rangos de valores dentro de un SELECT.",
+    "SERVICE se utiliza para consultas federadas en puntos de acceso externos, no para condiciones de valor.",
+    "CONSTRUCT sirve para crear grafos, no para limitar o filtrar valores según condiciones."
+   ],
+   "pistas": [
+    "Sirve para depurar o restringir los resultados en función de condiciones específicas.",
+    "Se suele combinar con operadores lógicos y de comparación como '<' o '='.",
+    "Su nombre en español significa filtro o filtrado."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "Consultas federadas",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué palabra clave en SPARQL permite integrar y consultar datos distribuidos en puntos de acceso (SPARQL endpoints) externos diferentes al servidor principal?",
+   "opciones": [
+    "UNION",
+    "SERVICE",
+    "BIND",
+    "FILTER"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "UNION combina patrones dentro del mismo grafo o servidor, pero no está diseñada específicamente para federación.",
+    "Correcto. La cláusula SERVICE permite realizar consultas federadas conectándose a otros puntos de acceso SPARQL.",
+    "BIND asigna un valor a una nueva variable, pero no federación de datos remotos.",
+    "FILTER restringe los resultados de una consulta local, no conecta puntos de acceso externos."
+   ],
+   "pistas": [
+    "Hace referencia a un servicio web externo al que se le delega una parte de la consulta.",
+    "Permite conectar múltiples fuentes de datos heterogéneas en la red.",
+    "Se escribe seguido de la URI del punto de acceso remoto entre llaves."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "SELECT",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al estructurar una consulta SELECT en SPARQL, ¿cómo se identifican comúnmente las variables que actuarán como comodines para capturar los datos?",
+   "opciones": [
+    "Utilizando corchetes angulares (<>) alrededor de la palabra.",
+    "Envolviendo el término entre comillas dobles (\"\").",
+    "Anteponiendo el signo de interrogación (?) al nombre de la variable.",
+    "Colocando un punto y coma (;) al inicio de cada término."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Los corchetes angulares (<>) se emplean para denotar URIs absolutas, no variables.",
+    "Las comillas dobles (\"\") se utilizan para denotar literales de texto.",
+    "Correcto. En SPARQL, las variables se denotan siempre anteponiendo un signo de interrogación (?) o un signo de dólar ($).",
+    "El punto y coma (;) se usa para abreviar tripletas con el mismo sujeto, no para variables."
+   ],
+   "pistas": [
+    "Es un símbolo de puntuación muy común utilizado para formular preguntas.",
+    "Aparece justo antes del identificador al declarar columnas en el SELECT.",
+    "Ejemplo visual: ?variable."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Filtros",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes opciones representa un uso correcto de una función dentro de una cláusula FILTER en SPARQL para evaluar cadenas de texto?",
+   "opciones": [
+    "FILTER (ASK (?nombre = \"Ana\"))",
+    "FILTER (SELECT ?nombre WHERE ...)",
+    "FILTER (SERVICE <uri> { ?nombre })",
+    "FILTER (regex(?nombre, \"Ana\", \"i\"))"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. ASK es una forma de consulta completa, no una función interna válida para evaluar en un filtro.",
+    "Incorrecto. No se puede anidar una consulta SELECT completa directamente como expresión dentro de un FILTER de esta manera.",
+    "Incorrecto. SERVICE se usa para federación de puntos de acceso, no como función lógica dentro de un filtro.",
+    "Correcto. La función regex dentro de FILTER permite buscar patrones de texto con modificadores como 'i' para ignorar mayúsculas."
+   ],
+   "pistas": [
+    "Permite buscar expresiones regulares dentro del texto de los literales.",
+    "Utiliza operadores o funciones de manipulación de cadenas soportadas por SPARQL.",
+    "La opción correcta incluye la función 'regex'."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

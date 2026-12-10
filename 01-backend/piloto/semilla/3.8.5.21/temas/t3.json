@@ -1,0 +1,225 @@
+{
+ "tema": "t3",
+ "explicacion": "El método científico es un conjunto de pasos ordenados que la ciencia utiliza para hallar nuevos conocimientos de manera confiable. En la investigación científica, este proceso comienza con el método científico como la ruta general de trabajo. Las etapas son los momentos específicos en los que se divide esta ruta, comenzando por la observación de un fenómeno o problema, siguiendo con la formulación de una posible respuesta o hipótesis, la experimentación para ponerla a prueba, y finalmente el análisis de los resultados para llegar a una conclusión. El proceso representa el avance dinámico y continuo a través de estas etapas. Conocer estas fases permite al estudiante estructurar correctamente su pensamiento investigativo, asegurando que cada paso se desarrolle de forma lógica, ordenada y fundamentada, tal como se requiere en el estudio de la metodología de la investigación científica.",
+ "ejemplo": "Un estudiante observa que su aplicación web carga muy lento (observación), plantea que la causa es una consulta ineficiente a la base de datos (hipótesis), realiza pruebas midiendo el tiempo de respuesta (experimentación), analiza los datos obtenidos (análisis) y concluye que debe optimizar el código SQL (conclusión).",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "Método científico",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué representa principalmente el método científico dentro de la investigación?",
+   "opciones": [
+    "Una opinión personal sin necesidad de pruebas",
+    "Un estilo exclusivo para redactar tesis en informática",
+    "Un resumen bibliográfico de autores antiguos",
+    "Un conjunto ordenado de pasos para obtener conocimiento confiable"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La ciencia requiere evidencias y no se basa en meras opiniones.",
+    "Incorrecto. No es un estilo de redacción, sino una ruta metodológica general.",
+    "Incorrecto. Eso corresponde a la revisión de literatura, no al método general.",
+    "Correcto. Es el procedimiento estructurado que guía la investigación científica."
+   ],
+   "pistas": [
+    "Piensa en la forma en que trabaja la ciencia de manera sistemática.",
+    "Involucra un orden para llegar a la verdad.",
+    "Es la ruta principal que se sigue para investigar."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Etapas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Dentro del método científico, ¿cuál suele considerarse el punto de partida de sus etapas?",
+   "opciones": [
+    "La observación del fenómeno o problema",
+    "La formulación de conclusiones definitivas",
+    "La redacción final del informe",
+    "La publicación de un libro comercial"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Todo comienza detectando un problema u observando la realidad.",
+    "Incorrecto. Las conclusiones se obtienen al final del proceso.",
+    "Incorrecto. Eso ocurre en las últimas fases del trabajo.",
+    "Incorrecto. Publicar no es una etapa inicial del método científico."
+   ],
+   "pistas": [
+    "Imagina que ves algo extraño en un sistema informático y te preguntas por qué pasa.",
+    "Es el acto de percibir una situación que requiere explicación.",
+    "Empieza detectando la situación problemática."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Proceso",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se caracteriza el proceso dentro de las etapas del método científico?",
+   "opciones": [
+    "Como un evento aislado que ocurre por casualidad",
+    "Como un conjunto dinámico y continuo de acciones relacionadas",
+    "Como un avance estático que nunca cambia",
+    "Como un documento administrativo de la universidad"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No ocurre por azar, sigue un orden metodológico.",
+    "Correcto. El proceso implica la secuencia activa y continua de las fases.",
+    "Incorrecto. La ciencia es dinámica y evoluciona con las pruebas.",
+    "Incorrecto. No es un trámite burocrático."
+   ],
+   "pistas": [
+    "Piensa en algo que tiene movimiento y continuidad.",
+    "Relaciona el término con la progresión de las fases.",
+    "No es estático; avanza paso a paso."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "Etapas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Después de plantear una hipótesis en el método científico, ¿qué etapa sigue típicamente?",
+   "opciones": [
+    "El pago de derechos de matrícula",
+    "La compra de hardware avanzado",
+    "La graduación del estudiante",
+    "La experimentación o contrastación"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Es un trámite administrativo.",
+    "Incorrecto. No siempre se requiere comprar hardware.",
+    "Incorrecto. La graduación es un hito académico ajeno al método científico.",
+    "Correcto. Tras proponer la hipótesis, se debe poner a prueba mediante la experimentación."
+   ],
+   "pistas": [
+    "Busca la acción donde se pone a prueba lo que se supuso.",
+    "Es la fase donde se ejecutan pruebas o mediciones.",
+    "Se realiza para verificar si la hipótesis es válida."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Método científico",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el propósito fundamental de aplicar el método científico en la investigación?",
+   "opciones": [
+    "Ocultar información a la comunidad académica",
+    "Generar conocimientos válidos y confiables",
+    "Cumplir con un requisito sin importar el resultado",
+    "Complicar innecesariamente los proyectos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La ciencia busca difundir el conocimiento, no ocultarlo.",
+    "Correcto. Busca obtener conocimiento respaldado y riguroso.",
+    "Incorrecto. Busca rigor, no un simple cumplimiento formal.",
+    "Incorrecto. Su fin es ordenar, no complicar."
+   ],
+   "pistas": [
+    "Piensa en qué gana la ciencia al usar este método.",
+    "Se busca la certeza y la veracidad.",
+    "Apunta a lograr resultados confiables."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Proceso",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto de la investigación, ¿qué implica que el proceso sea sistemático?",
+   "opciones": [
+    "Que solo utiliza computadoras modernas",
+    "Que no requiere planificación previa",
+    "Que se realiza siguiendo reglas y un orden lógico",
+    "Que se hace al azar según el humor del investigador"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las computadoras son herramientas, pero la sistematización es mental y metodológica.",
+    "Incorrecto. Exige una planificación cuidadosa.",
+    "Correcto. Lo sistemático denota método, orden y rigor lógico.",
+    "Incorrecto. El azar contradice la esencia sistemática."
+   ],
+   "pistas": [
+    "La palabra sistemático se relaciona con sistema y orden.",
+    "Implica seguir un plan preestablecido.",
+    "Significa proceder con método y lógica."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "Etapas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué etapa del método científico corresponde a la emisión de un juicio final basado en los datos analizados?",
+   "opciones": [
+    "La observación inicial",
+    "La formulación del problema",
+    "La búsqueda en la literatura",
+    "La conclusión"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La observación es el inicio, no el cierre.",
+    "Incorrecto. Se formula al principio de la investigación.",
+    "Incorrecto. Corresponde a la revisión de literatura previa.",
+    "Correcto. La conclusión cierra el ciclo evaluando los hallazgos."
+   ],
+   "pistas": [
+    "Es el paso con el que se cierran las etapas principales.",
+    "Resume lo que se descubrió tras analizar los datos.",
+    "Es el resultado final del estudio."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 24
+}

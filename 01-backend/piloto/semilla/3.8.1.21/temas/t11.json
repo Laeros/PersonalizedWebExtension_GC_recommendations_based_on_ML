@@ -1,0 +1,224 @@
+{
+ "tema": "t11",
+ "explicacion": "En el desarrollo de videojuegos, los patrones de diseño son soluciones reutilizables a problemas comunes de programación y estructuración. Nos ayudan a organizar nuestro código de manera limpia y eficiente. Por otro lado, la arquitectura de software para juegos define cómo se comunican y organizan los diferentes sistemas, como la interfaz, el motor gráfico, la lógica de juego y el manejo de entradas. Al utilizar estos patrones y una arquitectura sólida, podemos evitar que nuestro código se vuelva confuso a medida que el proyecto crece. Por ejemplo, en un juego sencillo, es muy útil asegurar que solo exista un objeto encargado de administrar el puntaje o el estado general de la partida en todo momento. Esto facilita la colaboración en equipo, reduce errores y permite que nuestro videojuego funcione de manera fluida, manteniendo una estructura ordenada que facilita añadir nuevas características o solucionar fallas futuras sin romper otras partes ya programadas.",
+ "ejemplo": "Para implementar el manejo del sonido en un videojuego sin repetir código en cada escena, aplicamos un patrón que centraliza la reproducción de efectos musicales y sonidos de impacto, permitiendo que cualquier objeto del juego invoque el servicio de audio de forma directa y ordenada.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué patrón de diseño utilizarías si necesitas asegurarte de que en todo tu videojuego exista una única instancia que controle la gestión de los datos de la partida o puntaje del jugador?",
+   "opciones": [
+    "Singleton",
+    "Herencia múltiple",
+    "Bucle principal",
+    "Arreglo estático"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El patrón Singleton garantiza que una clase tenga una única instancia y proporciona un punto de acceso global a ella, ideal para administradores de juego.",
+    "Incorrecto. La herencia múltiple es un concepto de programación orientada a objetos, no un patrón de diseño para controlar instancias únicas.",
+    "Incorrecto. El bucle principal gestiona los fotogramas del juego, pero no controla por sí mismo la restricción de instancias únicas.",
+    "Incorrecto. Un arreglo estático es una estructura de datos básica para almacenar elementos, no un patrón para controlar la creación de objetos únicos."
+   ],
+   "pistas": [
+    "Piensa en un patrón que restrinja la creación de objetos a uno solo.",
+    "Su nombre en inglés hace referencia a que existe un único ejemplar o 'solitario'.",
+    "Comienza con la letra S y se usa comúnmente para administradores globales."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q3",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si estás desarrollando un juego donde diferentes tipos de enemigos deben ser creados dinámicamente según el nivel sin especificar sus clases exactas en el código principal, ¿qué tipo de patrón aplicarías?",
+   "opciones": [
+    "Patrón de Resolución de Pantalla",
+    "Patrón de Ordenamiento de Arreglos",
+    "Patrón de Formato de Audio",
+    "Patrón de Creación (como Factory Method)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La resolución de pantalla es un parámetro gráfico, no un patrón de diseño creacional.",
+    "Incorrecto. El ordenamiento de arreglos es una operación matemática o algorítmica, no un patrón de diseño.",
+    "Incorrecto. El formato de audio se refiere a recursos multimedia, no a la creación lógica de objetos.",
+    "Correcto. Los patrones de creación ayudan a encapsular la instanciación de objetos como los enemigos."
+   ],
+   "pistas": [
+    "Busca patrones enfocados en la construcción o fabricación de objetos.",
+    "Se relaciona con delegar la creación de clases derivadas.",
+    "Su nombre en inglés incluye la palabra 'Factory'."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q5",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si deseas que múltiples elementos gráficos o de interfaz de tu juego se enteren automáticamente cuando el jugador pierde una vida, ¿qué patrón de diseño deberías aplicar?",
+   "opciones": [
+    "Secuenciador lineal",
+    "Observer (Observador)",
+    "Herencia simple",
+    "Burbuja numérica"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Un secuenciador lineal solo ejecuta tareas una tras otra de forma rígida.",
+    "Correcto. El patrón Observer permite que un objeto notifique a otros cambios en su estado sin estar acoplados rígidamente.",
+    "Incorrecto. La herencia simple es un concepto básico de POO, no un patrón de comunicación entre eventos.",
+    "Incorrecto. La burbuja numérica no es un patrón de diseño de software."
+   ],
+   "pistas": [
+    "Piensa en un mecanismo de suscripción y notificación de eventos.",
+    "Un objeto emite un aviso y varios se enteran.",
+    "Su nombre hace referencia a alguien que observa cambios."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q7",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si necesitas cambiar el comportamiento de movimiento de un personaje en tiempo de ejecución (por ejemplo, pasar de caminar a nadar o volar), ¿qué patrón de diseño ayuda a encapsular estos algoritmos intercambiables?",
+   "opciones": [
+    "Matriz dispersa",
+    "Puntero nulo",
+    "Vector constante",
+    "Strategy (Estrategia)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Una matriz dispersa es una estructura de datos para optimizar espacio, no un patrón de comportamiento.",
+    "Incorrecto. El puntero nulo es una referencia vacía que suele causar errores, no un patrón de diseño útil para esto.",
+    "Incorrecto. Un vector constante es una estructura de almacenamiento inmutable.",
+    "Correcto. El patrón Strategy permite definir una familia de algoritmos, encapsular cada uno y hacerlos intercambiables."
+   ],
+   "pistas": [
+    "Permite elegir diferentes maneras o 'estrategias' de resolver una tarea.",
+    "Facilita cambiar algoritmos sin modificar la clase principal del personaje.",
+    "Su nombre en inglés es Strategy."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-r1q1",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si necesitas estructurar el código de tu videojuego para garantizar que exista una sola instancia de un componente que controle las configuraciones generales del sistema, ¿qué enfoque arquitectónico debes aplicar?",
+   "opciones": [
+    "Utilizar un patrón de diseño estructural o creacional adecuado para limitar y controlar el acceso a dicha instancia única.",
+    "Escribir todo el código de configuración directamente dentro del bucle principal del motor sin usar clases.",
+    "Eliminar la necesidad de configuraciones centralizadas para que cada objeto gestione sus propios datos al azar.",
+    "Crear múltiples copias independientes de la clase de configuración en cada escena del juego para asegurar redundancia."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Aplicar patrones de diseño como el Singleton permite asegurar una única instancia y un punto de acceso global controlado.",
+    "Incorrecto. Poner todo en el bucle principal genera un código acoplado, difícil de mantener y sin estructura de patrones.",
+    "Incorrecto. Dejar que cada objeto gestione sus datos al azar causa inconsistencias graves en el estado global del videojuego.",
+    "Incorrecto. Crear múltiples copias genera conflictos de datos y rompe el principio de unicidad en la gestión de configuraciones."
+   ],
+   "pistas": [
+    "Piensa en soluciones reutilizables para problemas estructurales comunes.",
+    "Busca un patrón que restrinja la creación de objetos a una sola instancia.",
+    "El concepto clave se relaciona con soluciones estandarizadas en la arquitectura de software."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-r1q3",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si tu videojuego requiere instanciar diferentes tipos de obstáculos o elementos de escenario de manera flexible sin acoplar el código cliente a sus clases concretas, ¿qué solución basada en patrones de diseño deberías aplicar?",
+   "opciones": [
+    "Eliminar la creación dinámica y colocar todos los objetos estáticos en el mismo punto exacto del mapa.",
+    "Usar variables globales para instanciar manualmente cada clase sin seguir ninguna estructura reutilizable.",
+    "Un patrón de diseño creacional que delegue la responsabilidad de la creación de objetos a métodos especializados.",
+    "Hardcodear todas las condiciones posibles mediante estructuras condicionales gigantescas dentro del controlador principal."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Colocar todo estático elimina la flexibilidad y la jugabilidad dinámica requerida en los niveles.",
+    "Incorrecto. Las variables globales sin estructura generan código propenso a errores y difícil de mantener.",
+    "Correcto. Los patrones creacionales permiten gestionar la creación de objetos desacoplando el código cliente de las clases concretas.",
+    "Incorrecto. Usar estructuras condicionales gigantescas viola los principios de diseño y dificulta la escalabilidad del juego."
+   ],
+   "pistas": [
+    "Enfócate en cómo se crean y gestionan los objetos dentro del programa.",
+    "Piensa en patrones que resuelvan la instanciación flexible de clases.",
+    "El objetivo es evitar que el cliente conozca los detalles exactos de las clases concretas a crear."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t11-q2",
+   "etapa": 4,
+   "motivo": "La pregunta evalúa arquitectura de software en general en lugar de centrarse específicamente en el uso de patrones de diseño, alejándose de la rúbrica del tema."
+  },
+  {
+   "id": "t11-q4",
+   "etapa": 4,
+   "motivo": "La pregunta se enfoca en componentes generales de motores o arquitecturas de juegos en lugar de patrones de diseño específicos."
+  },
+  {
+   "id": "t11-q6",
+   "etapa": 4,
+   "motivo": "Evalúa conceptos básicos de bucles de juegos y no sobre patrones de diseño."
+  },
+  {
+   "id": "t11-r1q2",
+   "etapa": 3,
+   "motivo": "la resolución a ciegas no coincide con la clave"
+  },
+  {
+   "id": "t11-r2q1",
+   "etapa": 4,
+   "motivo": "La pregunta no menciona un patrón de diseño específico, sino que utiliza una descripción genérica en la opción correcta ('patrón de diseño orientado a...'), lo cual es demasiado vago para evaluar el conocimiento real de patrones específicos."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 11,
+  "aceptadas_primera_ronda": 4,
+  "aceptadas": 6,
+  "rechazadas": 5,
+  "rondas_reparacion": 2,
+  "modelos": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 30
+}

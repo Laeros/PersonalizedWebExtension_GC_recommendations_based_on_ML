@@ -1,0 +1,225 @@
+{
+ "tema": "t4",
+ "explicacion": "En el desarrollo de videojuegos, las mecánicas de juego son las reglas, verbos y sistemas formales que definen cómo interactúa el jugador con el mundo virtual. Incluyen acciones básicas como saltar, disparar, recolectar objetos o gestionar recursos, especificando exactamente qué sucede cuando el usuario presiona un botón. Por otro lado, la jugabilidad (o gameplay) se refiere a la experiencia global de uso y al grado de satisfacción, fluidez y diversión que percibe el jugador al interactuar con dichas mecánicas. Mientras que una mecánica es una regla o función técnica programada (el 'cómo funciona' el juego), la jugabilidad es el resultado de la combinación armónica de todas las mecánicas, permitiendo evaluar qué tan fácil, retador o disfrutable resulta jugar. Comprender la diferencia entre ambos conceptos es fundamental en el diseño de software de entretenimiento, ya que tener reglas bien programadas no garantiza automáticamente una experiencia divertida si la jugabilidad carece de equilibrio o ritmo.",
+ "ejemplo": "Un ejemplo en un juego de plataformas: La mecánica de juego es la regla que indica que al pulsar el botón de salto, el personaje aplica una fuerza vertical constante durante 0.5 segundos y pierde una vida si cae en un foso. La jugabilidad se observa al evaluar cómo responde el personaje al control, si el salto se siente fluido, intuitivo y desafiante, y si genera satisfacción en el usuario al superar el obstáculo.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "Mecánicas de juego",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes afirmaciones describe mejor lo que es una mecánica de juego?",
+   "opciones": [
+    "La configuración del hardware y los requisitos mínimos del sistema operativo.",
+    "El nivel de satisfacción emocional y estética que siente el jugador al concluir una partida.",
+    "Las reglas y sistemas de interacción que definen las acciones posibles del jugador y sus consecuencias.",
+    "La historia narrativa y la calidad de los gráficos tridimensionales del juego."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los requisitos del hardware corresponden a la infraestructura técnica y no al diseño de mecánicas.",
+    "Incorrecto. La satisfacción emocional se relaciona más con la experiencia global del jugador o jugabilidad.",
+    "Correcto. Las mecánicas son las reglas, acciones y sistemas formales con los que el jugador interactúa.",
+    "Incorrecto. La narrativa y los gráficos son aspectos estéticos y narrativos, no mecánicas de juego."
+   ],
+   "pistas": [
+    "Piensa en las reglas concretas del juego y en las acciones directas del usuario.",
+    "Distingue entre las reglas internas programadas y la experiencia emocional que derivan de ellas.",
+    "Busca la opción que menciona explícitamente reglas, acciones posibles y sus consecuencias."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "Jugabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué se entiende por 'jugabilidad' en el contexto del desarrollo de videojuegos?",
+   "opciones": [
+    "La duración total en horas del guión narrativo del videojuego.",
+    "El código fuente específico utilizado para programar la inteligencia artificial de los enemigos.",
+    "La calidad gráfica de las texturas y mallas 3D del entorno del videojuego.",
+    "La experiencia global del jugador resultante del conjunto de mecánicas, ritmo y facilidad de uso."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La duración del guión pertenece al ámbito narrativo y de contenido, no a la jugabilidad.",
+    "Incorrecto. El código de la IA es una implementación técnica, no la jugabilidad percibida por el usuario.",
+    "Incorrecto. La calidad de texturas y mallas pertenece al apartado visual y artístico del juego.",
+    "Correcto. La jugabilidad evalúa la experiencia integral del jugador basada en la interacción con los sistemas del juego."
+   ],
+   "pistas": [
+    "Recuerda que la jugabilidad tiene que ver con la experiencia que percibe el jugador al interactuar.",
+    "No se limita a un aspecto técnico aislado como el código o los gráficos, sino al conjunto de la experiencia.",
+    "Elige la opción que define la jugabilidad como una experiencia global fruto de la interacción armónica."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q3",
+   "concepto": "Mecánicas de juego",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes acciones representa un ejemplo claro de una mecánica de juego?",
+   "opciones": [
+    "Leer la biografía de un personaje en el menú principal.",
+    "Presionar una tecla para ejecutar un esquive con tiempo de enfriamiento de dos segundos.",
+    "Observar los créditos finales de los desarrolladores del juego.",
+    "Escuchar la banda sonora de fondo mientras el personaje camina."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Leer la biografía es consumo de texto narrativo, no una mecánica interactiva de juego.",
+    "Correcto. Ejecutar un esquive con un tiempo de enfriamiento es una regla de acción interactiva directa.",
+    "Incorrecto. Los créditos finales son información estática y no una regla interactiva del juego.",
+    "Incorrecto. La música de fondo es un recurso auditivo que complementa la ambientación."
+   ],
+   "pistas": [
+    "Busca una acción interactiva regida por una regla clara de entrada y respuesta del sistema.",
+    "Identifica qué opción involucra la entrada del usuario y una regla cuantitativa de juego.",
+    "La opción correcta describe una acción vinculada a un botón y una regla de tiempo de enfriamiento."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "Jugabilidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un desarrollador nota que su juego tiene controles precisos y mecánicas sin errores, pero los usuarios se aburren rápidamente. ¿Cómo se explica este fenómeno desde el análisis de la jugabilidad?",
+   "opciones": [
+    "El aburrimiento indica necesariamente que hay un error sintáctico grave en la programación del motor.",
+    "El juego carece de mecánicas, ya que si tuviera mecánicas el jugador nunca se aburriría.",
+    "Las mecánicas bien programadas no garantizan por sí solas una buena jugabilidad si falta balance, desafío o fluidez.",
+    "La jugabilidad únicamente depende de la resolución gráfica y el uso de shaders avanzados."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Un error sintáctico causaría un fallo del programa, no aburrimiento con controles precisos.",
+    "Incorrecto. El juego sí tiene mecánicas, pero su combinación no genera una experiencia entretenida.",
+    "Correcto. La jugabilidad va más allá del funcionamiento sin errores; requiere un diseño dinámico equilibrado y estimulante.",
+    "Incorrecto. Los gráficos y shaders mejoran la estética, pero no determinan la jugabilidad por sí solos."
+   ],
+   "pistas": [
+    "Considera la diferencia entre que un sistema funcione técnicamente y que sea divertido o retador.",
+    "Analiza cómo las mecánicas influyen en la experiencia general pero no aseguran diversión por sí mismas.",
+    "Selecciona la opción que reconoce que la jugabilidad depende del balance, el ritmo y el reto además de la técnica."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Mecánicas de juego",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un diseñador de videojuegos quiere implementar un sistema donde el jugador pierda puntos de energía progresivamente al correr. ¿A qué concepto del diseño corresponde esta decisión?",
+   "opciones": [
+    "A la arquitectura de hardware, porque regula la frecuencia del procesador al presionar el botón.",
+    "A la narrativa pasiva, porque cuenta el origen histórico del personaje principal.",
+    "A una mecánica de juego, pues establece una regla que regula la acción de correr mediante un recurso.",
+    "A la jugabilidad estética, porque determina los colores con los que se pinta la barra de energía."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La arquitectura del hardware se refiere a los componentes físicos de la plataforma.",
+    "Incorrecto. El consumo de energía mediante una acción es una regla interactiva, no un texto narrativo.",
+    "Correcto. Es una mecánica de juego porque define una regla que afecta el estado del personaje según sus acciones.",
+    "Incorrecto. La apariencia gráfica de la barra es un elemento visual, mientras que el desgaste de energía es la regla."
+   ],
+   "pistas": [
+    "Identifica la naturaleza de la decisión: define cómo funciona una acción dentro del sistema del juego.",
+    "Relaciona la regla de 'correr gasta energía' con la definición de sistemas y reglas de acción.",
+    "La respuesta correcta clasifica esta regla funcional dentro de las mecánicas de juego."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q6",
+   "concepto": "Jugabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué se afirma que la jugabilidad es un concepto centrado en el usuario/jugador?",
+   "opciones": [
+    "Porque se refiere exclusivamente a la cantidad de ventas que el videojuego obtiene en el mercado.",
+    "Porque determina automáticamente la marca de la tarjeta de vídeo que debe comprar el usuario.",
+    "Porque depende de la experiencia, percepción y nivel de satisfacción del usuario al interactuar con el juego.",
+    "Porque es la lista de comentarios que los usuarios escriben en el código fuente del proyecto."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las ventas de mercado son un indicador comercial, no la jugabilidad del videojuego.",
+    "Incorrecto. Los requisitos de la tarjeta de vídeo pertenecen a las especificaciones técnicas del sistema.",
+    "Correcto. La jugabilidad evalúa la experiencia interactiva directa desde la perspectiva del usuario.",
+    "Incorrecto. Los comentarios en el código son documentación del programador, no la experiencia del usuario."
+   ],
+   "pistas": [
+    "Reflexiona sobre quién experimenta el gameplay y de qué manera lo percibe.",
+    "Diferencia los factores comerciales o de hardware de la experiencia subjetiva e interactiva del jugador.",
+    "Elige la opción que vincula la jugabilidad con la percepción y satisfacción directa del jugador."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "Mecánicas de juego",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la relación básica entre las mecánicas de juego y las acciones del jugador?",
+   "opciones": [
+    "Las acciones del jugador cambian el código fuente en tiempo real para eliminar las mecánicas.",
+    "Las mecánicas sustituyen completamente la necesidad de tener controles o periféricos de entrada.",
+    "Las mecánicas definen qué acciones puede realizar el jugador y cómo responde el sistema ante ellas.",
+    "Las mecánicas le impiden al jugador realizar cualquier tipo de acción en el juego."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El jugador interactúa dentro de las reglas, no modifica el código fuente mientras juega.",
+    "Incorrecto. Las mecánicas requieren controles de entrada para que el jugador pueda ejecutar las acciones.",
+    "Correcto. Las mecánicas dictan el rango de acciones permitidas y sus consecuencias en el sistema de juego.",
+    "Incorrecto. Las mecánicas no impiden la acción, sino que la estructuran y le dan reglas y sentido."
+   ],
+   "pistas": [
+    "Piensa en el rol que cumplen las reglas respecto a lo que se le permite hacer al usuario.",
+    "Considera cómo las reglas traducen los botones que presiona el usuario en consecuencias dentro del juego.",
+    "La opción correcta señala que las mecánicas definen las acciones posibles y la respuesta del sistema."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 31
+}

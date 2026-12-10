@@ -1,0 +1,225 @@
+{
+ "tema": "t18",
+ "explicacion": "El análisis de código fuente es una técnica empleada en la evaluación de la calidad del diseño de software para inspeccionar el texto del programa sin descuidar sus estándares. Permite examinar la estructura interna de las instrucciones desarrolladas para identificar fallos de sintaxis, vulnerabilidades de seguridad, duplicación o violaciones de reglas de programación. Mediante este proceso, los ingenieros recopilan datos objetivos sobre la mantenibilidad y legibilidad del sistema. Dentro de esta actividad, la revisión de calidad examina formal o informalmente los archivos de código para garantizar que cumplan con los criterios establecidos por el equipo de desarrollo. Asimismo, el cálculo de métricas de código proporciona mediciones cuantitativas directas, tales como la complejidad ciclomática o la densidad de líneas de código, lo que facilita detectar áreas críticas antes del despliegue. En conjunto, el análisis de código ayuda a mantener un diseño organizado y a prevenir la acumulación de deuda técnica a lo largo del ciclo de vida del software.",
+ "ejemplo": "Ejemplo resuelto: Un equipo analiza un módulo de software mediante métricas de código y detecta una función con alta complejidad ciclomática debido a múltiples anidamientos. Solución: Se identifica que la función requiere ser refactorizada dividiéndola en submódulos para simplificar su análisis y mejorar su legibilidad y mantenibilidad.",
+ "comprobar": [
+  {
+   "id": "t18-q1",
+   "concepto": "Análisis de código",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué se define fundamentalmente como el análisis de código fuente en la evaluación de software?",
+   "opciones": [
+    "La verificación de los requisitos funcionales del usuario mediante pruebas de sistema en ejecución.",
+    "El proceso de inspeccionar el código fuente del programa para evaluar su calidad interna y detectar fallos sin requerir su ejecución.",
+    "El modelado de diagramas UML para representar las vistas de los componentes del sistema.",
+    "La configuración de la infraestructura de servidores donde se desplegará la aplicación."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esto describe las pruebas funcionales dinámicas, no la inspección del código fuente.",
+    "Correcto. El análisis de código fuente inspecciona la estructura y calidad del texto del programa.",
+    "Incorrecto. El modelado UML corresponde al diseño y documentación arquitectónica, no al análisis del código.",
+    "Incorrecto. La configuración de servidores es una tarea de despliegue u operaciones."
+   ],
+   "pistas": [
+    "Recuerda qué elemento del software se inspecciona directamente en esta actividad.",
+    "Piensa si este tipo de examen requiere poner en marcha la aplicación o si revisa el texto ejecutable.",
+    "La opción correcta menciona explícitamente la inspección de la estructura interna del texto del programa para evaluar la calidad."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q2",
+   "concepto": "Revisión de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿En qué consiste la revisión de calidad en el contexto del código fuente?",
+   "opciones": [
+    "En el examen sistemático del código para verificar el cumplimiento de reglas, estándares y buenas prácticas.",
+    "En la creación de casos de uso para entender las necesidades del usuario final.",
+    "En la compra e integración de componentes comerciales COTS.",
+    "En la ejecución de la aplicación para medir el tiempo de respuesta bajo carga."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La revisión de calidad examina el código para validar que cumpla los estándares de programación preestablecidos.",
+    "Incorrecto. Los casos de uso corresponden a la especificación de requisitos.",
+    "Incorrecto. COTS corresponde a la reutilización de componentes comerciales.",
+    "Incorrecto. Esto se refiere a pruebas de rendimiento, no a la revisión del código."
+   ],
+   "pistas": [
+    "Considera cuál es el objetivo principal al revisar la calidad del código.",
+    "Se enfoca en comparar el escrito del programa contra normas y buenas prácticas fijadas.",
+    "Busca la alternativa que habla sobre el examen para verificar el cumplimiento de reglas y estándares."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q3",
+   "concepto": "Métricas de código",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué representan las métricas de código en el análisis de software?",
+   "opciones": [
+    "Valores numéricos cuantitativos que miden propiedades del código como la complejidad o el tamaño.",
+    "Planes de prueba de aceptación operacional para el cliente.",
+    "Diagramas gráficos que ilustran el flujo de datos entre microservicios.",
+    "Historias de usuario utilizadas para estimar la duración del proyecto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las métricas de código son mediciones cuantitativas directas sobre atributos del texto del código fuente.",
+    "Incorrecto. Los planes de prueba pertenecen a la fase de verificación y validación con el cliente.",
+    "Incorrecto. Los diagramas de flujo representan la interacción o estructura, no una métrica del código.",
+    "Incorrecto. Las historias de usuario son herramientas de requisitos y gestión de proyectos."
+   ],
+   "pistas": [
+    "Piensa en el significado de la palabra 'métrica' en la medición de programas.",
+    "Las métricas implican datos numéricos u objetivamente medibles sobre el texto del programa.",
+    "La respuesta correcta identifica las métricas como valores cuantitativos sobre complejidad o tamaño."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q4",
+   "concepto": "Análisis de código",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es un beneficio directo de realizar análisis de código fuente durante el desarrollo de software?",
+   "opciones": [
+    "Generar automáticamente los contratos de licencias de software para el usuario.",
+    "Garantizar que el hardware del servidor no falle durante las horas pico de tráfico.",
+    "Identificar tempranamente inconsistencias, errores de sintaxis y patrones no recomendados en el programa.",
+    "Eliminar la necesidad de realizar pruebas de software en el ciclo de vida."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La generación de licencias es una gestión legal o comercial.",
+    "Incorrecto. La estabilidad del hardware no depende del análisis del código fuente.",
+    "Correcto. Ayuda a encontrar de forma temprana defectos estructurales y malas prácticas en el código fuente.",
+    "Incorrecto. El análisis de código complementa las pruebas, no las sustituye."
+   ],
+   "pistas": [
+    "Reflexiona sobre lo que se descubre al examinar minuciosamente el escrito de un programa.",
+    "Se enfoca en la detección temprana de anomalías o fallos en las instrucciones escritas.",
+    "La alternativa correcta destaca la identificación de inconsistencias y errores de sintaxis en el programa."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q5",
+   "concepto": "Revisión de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué aspecto es examinado principalmente durante una revisión de calidad del código fuente?",
+   "opciones": [
+    "La velocidad de conexión de la red de área local.",
+    "El costo monetario total de la infraestructura en la nube.",
+    "La adhesión a las convenciones de estilo, nombres y legibilidad del código.",
+    "La satisfacción directa del usuario final con la interfaz gráfica."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La velocidad de red es un parámetro de infraestructura de comunicaciones.",
+    "Incorrecto. El costo de infraestructura es un factor operativo/financiero.",
+    "Correcto. La revisión de calidad verifica el cumplimiento de convenciones de nombrado, estilo y estructuración legible.",
+    "Incorrecto. La satisfacción del usuario mide la experiencia de usuario (UX/UI), no la calidad interna del código."
+   ],
+   "pistas": [
+    "Piensa en los aspectos internos del código que facilitan su lectura a otros programadores.",
+    "Tiene que ver con seguir estándares de nombrado y reglas de estilo predefinidas.",
+    "La opción correcta se refiere a las convenciones de estilo y legibilidad del código."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t18-q6",
+   "concepto": "Métricas de código",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes opciones constituye un ejemplo de métrica de código?",
+   "opciones": [
+    "El número de historias de usuario completadas en la iteración.",
+    "La complejidad ciclomática o la cantidad de líneas de código fuente.",
+    "El porcentaje de presupuesto consumido durante el trimestre.",
+    "El número de reuniones de arquitectura realizadas al mes."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Es una métrica de gestión o rendimiento del equipo (agile).",
+    "Correcto. La complejidad ciclomática y las líneas de código (LOC) son métricas cuantitativas estándar de código fuente.",
+    "Incorrecto. Es un indicador de gestión financiera del proyecto.",
+    "Incorrecto. Es un registro de actividades o reuniones de gestión."
+   ],
+   "pistas": [
+    "Identifica la opción que menciona una medida directa calculada sobre la estructura o volumen del código.",
+    "Busca términos asociados a rutas independientes o líneas escritas dentro del archivo de código.",
+    "La respuesta correcta nombra explícitamente la complejidad ciclomática y la cantidad de líneas de código."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q7",
+   "concepto": "Análisis de código",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿En qué momento del ciclo de vida del software se suele aplicar el análisis de código fuente?",
+   "opciones": [
+    "Durante las fases de desarrollo e integración antes de liberar el software a producción.",
+    "Únicamente después de la retirada definitiva del sistema.",
+    "Exclusivamente durante la negociación del contrato inicial con el cliente.",
+    "Solo cuando la aplicación carece por completo de interfaz gráfica."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Se aplica continuamente durante la construcción e integración para detectar errores antes de producción.",
+    "Incorrecto. En la retirada del sistema no se analiza código para mejorar su calidad activa.",
+    "Incorrecto. En la negociación inicial no existe código escrito para analizar.",
+    "Incorrecto. El análisis de código se aplica independientemente de si el sistema tiene interfaz gráfica o no."
+   ],
+   "pistas": [
+    "Considera cuándo se está produciendo y modificando el código del programa.",
+    "Se realiza mientras los desarrolladores construyen e integran los módulos.",
+    "Elige la opción que señala la fase de desarrollo e integración previa a la liberación a producción."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 71
+}

@@ -1,0 +1,106 @@
+{
+ "unidad": "II",
+ "caso": "Un equipo desarrolla una plataforma bancaria. Para documentar la arquitectura, emplean puntos de vista (viewpoints) que guían el diseño. La estructura modular describe la organización del código mediante vistas de módulos y estilos de módulos. En tiempo de ejecución, se analizan los componentes ejecutables y sus conectores de comunicación usando vistas de componente-conector y estilos de componente-conector. Finalmente, para planificar el despliegue en servidores en la nube y la distribución física, el equipo documenta la infraestructura utilizando vistas de asignación y sus correspondientes estilos de asignación. El mapeo de arquitectura permite relacionar adecuadamente los módulos fuente con los elementos ejecutables y la infraestructura asignada.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "Vistas de asignación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la documentación descrita en el caso, ¿cuál es la razón principal para utilizar vistas de asignación y sus estilos de asignación durante el diseño del sistema?",
+   "opciones": [
+    "Especificar los protocolos de comunicación e interacciones en tiempo de ejecución entre servicios.",
+    "Definir las plantillas de vistas arquitectónicas sin considerar la infraestructura final.",
+    "Mapear los elementos de software hacia el entorno físico y de hardware donde se ejecutarán.",
+    "Modelar la jerarquía de paquetes de código fuente y las clases de la solución."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los protocolos e interacciones en tiempo de ejecución corresponden a las vistas y estilos de componente-conector.",
+    "Incorrecto. Las vistas de asignación se centran justamente en la infraestructura y asignación ambiental, no en plantillas genéricas abstractas.",
+    "Correcto. Las vistas de asignación permiten representar la relación entre las unidades de software y los recursos del entorno físico o de despliegue.",
+    "Incorrecto. Modelar paquetes y clases pertenece a la vista de módulos y sus estilos, no a las vistas de asignación."
+   ],
+   "pistas": [
+    "Considera qué tipo de relación se establece entre el software y el hardware o la nube en la etapa de despliegue.",
+    "Revisa qué vista se encarga de conectar las unidades de software con la infraestructura física descrita en el caso.",
+    "La vista que relaciona el software con servidores y entornos de ejecución es la de asignación."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q2",
+   "concepto": "Vistas de componente-conector",
+   "nivel_bloom": "Analizar",
+   "enunciado": "El equipo de arquitectura necesita verificar el comportamiento dinámico del sistema en tiempo de ejecución. ¿Qué elementos de las vistas de componente-conector deben analizarse para evaluar este aspecto?",
+   "opciones": [
+    "Los componentes ejecutables en tiempo de ejecución y los conectores que gestionan sus interacciones.",
+    "Los paquetes de código, sus subcomponentes y dependencias de compilación.",
+    "Los servidores de despliegue, la topología de red y los esquemas de bases de datos físicas.",
+    "La asignación del trabajo entre los equipos de desarrollo del proyecto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las vistas de componente-conector representan unidades con comportamiento en tiempo de ejecución (componentes) y sus rutas de interacción (conectores).",
+    "Incorrecto. Los paquetes y dependencias de compilación son analizados en las vistas de módulos.",
+    "Incorrecto. Los servidores y la red corresponden al análisis de las vistas de asignación.",
+    "Incorrecto. La distribución de tareas del equipo pertenece a aspectos organizacionales o vistas de asignación de trabajo, no a las vistas de componente-conector."
+   ],
+   "pistas": [
+    "Piensa en las estructuras que están activas y transmiten datos durante la ejecución del sistema.",
+    "Identifica la opción que menciona los elementos que interactúan dinámicamente en tiempo de ejecución.",
+    "Busca los términos explícitos que definen unidades dinámicas de procesamiento y sus vías de comunicación en tiempo de ejecución."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Mapeo de arquitectura",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un analista debe rastrear cómo una unidad definida en la vista de módulos se transforma en una entidad de la vista de componente-conector e infraestructura de asignación, ¿qué concepto arquitectónico permite sostener esta correspondencia?",
+   "opciones": [
+    "Puntos de vista",
+    "Estilos de módulos",
+    "Mapeo de arquitectura",
+    "Estilos de asignación"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los puntos de vista o viewpoints establecen las reglas y plantillas para construir las vistas, pero no el mapeo directo entre sus elementos.",
+    "Incorrecto. Los estilos de módulos definen patrones de organización del código fuente dentro de la vista modular.",
+    "Correcto. El mapeo de arquitectura es la técnica que relaciona elementos de una vista (como módulos) con elementos de otra vista (como componentes o nodos).",
+    "Incorrecto. Los estilos de asignación categorizan formas de distribuir software sobre hardware, no la correspondencia entre distintas vistas."
+   ],
+   "pistas": [
+    "Piensa en el mecanismo que conecta y alinea los elementos representados en diferentes vistas arquitectónicas.",
+    "Busca el proceso que permite asociar un módulo de código con un componente ejecutable o recurso de despliegue.",
+    "La correspondencia o trazabilidad directa entre los elementos de distintas vistas se logra mediante el mapeo de arquitectura."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 80
+}

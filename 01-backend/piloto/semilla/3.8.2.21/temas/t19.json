@@ -1,0 +1,225 @@
+{
+ "tema": "t19",
+ "explicacion": "La calidad de las personas en el desarrollo de software es un pilar fundamental para el éxito de los proyectos, enfocándose en potenciar las habilidades, la gestión del talento humano y la mejora continua del personal. Dentro de este ámbito, existen modelos y metodologías clave orientadas a estructurar las capacidades individuales y de equipo. El modelo People CMM (P-CMM) ayuda a las organizaciones a caracterizar la madurez de sus prácticas de gestión y desarrollo de la fuerza laboral, guiándoles en la evolución del talento. Por otro lado, el PSP (Personal Software Process) se enfoca en el nivel individual, enseñando a los ingenieros a controlar, gestionar y mejorar la calidad de su propio trabajo mediante la planificación y el registro de defectos personales. Finalmente, el TSP (Team Software Process) toma estos principios individuales y los escala a nivel de equipo, permitiendo que los grupos de trabajo organicen proyectos autogestionados y alcancen altos estándares de calidad y productividad de manera coordinada.",
+ "ejemplo": "Un desarrollador utiliza PSP para planificar el tiempo de sus tareas y registrar cada defecto encontrado antes de entregar su código. Al unirse con sus colegas, aplican TSP para organizarse como un equipo de alto rendimiento y, a nivel organizacional, la empresa usa P-CMM para evaluar y mejorar las prácticas de recursos humanos.",
+ "comprobar": [
+  {
+   "id": "t19-q1",
+   "concepto": "People CMM",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál de los siguientes escenarios describe mejor la aplicación de People CMM (P-CMM) en una organización de desarrollo de software?",
+   "opciones": [
+    "Una empresa evalúa y mejora sus prácticas de gestión de recursos humanos para potenciar la madurez y habilidades de su personal.",
+    "Un grupo de ingenieros se organiza para estimar conjuntamente las tareas de un proyecto ágil.",
+    "Un equipo de pruebas automatiza la verificación de requisitos utilizando una herramienta estática.",
+    "Un programador mide individualmente el tiempo que le toma corregir un defecto en su propio código."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. P-CMM se centra específicamente en guiar a las organizaciones para mejorar los procesos de gestión y desarrollo de su fuerza laboral.",
+    "Incorrecto. La estimación conjunta de equipos corresponde a dinámicas de TSP o metodologías ágiles, no directamente al enfoque organizacional de P-CMM.",
+    "Incorrecto. La automatización de pruebas pertenece a la categoría de herramientas y prácticas técnicas de pruebas, no a la gestión de personas de P-CMM.",
+    "Incorrecto. Medir el tiempo propio de corrección de defectos corresponde al ámbito del modelo individual PSP."
+   ],
+   "pistas": [
+    "Piensa en qué modelo se enfoca en la organización completa y la gestión del talento humano.",
+    "Relaciona el modelo con la madurez de la fuerza laboral.",
+    "Busca la opción que hable sobre la mejora de prácticas de recursos humanos a nivel organizacional."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q2",
+   "concepto": "PSP",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un ingeniero de software desea mejorar su productividad personal y reducir la cantidad de errores que introduce en sus códigos. ¿Cómo debería aplicar el Personal Software Process (PSP)?",
+   "opciones": [
+    "Definiendo los roles de liderazgo, planificación y calidad para todo el equipo de proyecto en conjunto.",
+    "Registrando y midiendo el tiempo empleado y los defectos encontrados en sus propias actividades de desarrollo de forma estructurada.",
+    "Estableciendo políticas de contratación y retención de talento humano para toda la empresa de desarrollo.",
+    "Implementando un estándar de gestión de calidad organizacional a nivel de toda la corporación."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Definir roles para todo el equipo de proyecto es propio de TSP (Team Software Process).",
+    "Correcto. PSP es un marco de trabajo personal donde el propio ingeniero controla, mide y mejora su rendimiento y calidad individual.",
+    "Incorrecto. Las políticas de contratación y retención corresponden a un nivel organizacional como People CMM.",
+    "Incorrecto. Los estándares de gestión corporativa escapan al enfoque estrictamente individual del PSP."
+   ],
+   "pistas": [
+    "Recuerda que PSP significa Personal Software Process.",
+    "El enfoque principal está en el ingeniero de manera individual, no en el equipo ni en la organización.",
+    "Analiza cuál opción describe el registro y control del trabajo hecho por una sola persona."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q3",
+   "concepto": "TSP",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué característica define principalmente la aplicación del Team Software Process (TSP) en un proyecto de software?",
+   "opciones": [
+    "La evaluación individual del rendimiento de un solo desarrollador frente a sus métricas personales de errores.",
+    "La formación de equipos autogestionados que planifican, miden y ejecutan proyectos con altos estándares de calidad colectiva.",
+    "La creación de un marco global de recursos humanos para mejorar las competencias de toda la corporación.",
+    "La ejecución exclusiva de pruebas unitarias automáticas mediante una herramienta de software estático."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Evaluar a un solo desarrollador individualmente pertenece a PSP.",
+    "Correcto. TSP guía a los equipos de trabajo a autogestionarse, planificar y producir software de calidad de forma integrada.",
+    "Incorrecto. Crear un marco global corporativo de competencias corresponde a People CMM.",
+    "Incorrecto. Ejecutar pruebas unitarias es una actividad técnica de prueba y no la definición del modelo TSP."
+   ],
+   "pistas": [
+    "Fíjate en la palabra 'Team' dentro del acrónimo TSP.",
+    "El modelo busca que los ingenieros trabajen coordinados como un grupo estructurado.",
+    "Busca la opción centrada en la autogestión y calidad a nivel de equipo."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q4",
+   "concepto": "People CMM",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si una empresa de desarrollo de software busca alinear la gestión de su personal con los objetivos de negocio mediante niveles de madurez enfocados en el talento, ¿qué modelo debe utilizar?",
+   "opciones": [
+    "PSP (Personal Software Process)",
+    "TSP (Team Software Process)",
+    "IEEE Std 830",
+    "People CMM (P-CMM)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. PSP se enfoca en el proceso individual del ingeniero, no en la estrategia de toda la empresa.",
+    "Incorrecto. TSP se enfoca en el nivel de equipo de trabajo, no en la gestión integral de recursos humanos de la organización.",
+    "Incorrecto. IEEE Std 830 es un estándar para la especificación de requerimientos de software, no un modelo de gestión de personas.",
+    "Correcto. People CMM está diseñado específicamente para estructurar la madurez en la gestión y desarrollo del talento humano organizacional."
+   ],
+   "pistas": [
+    "El modelo evalúa la madurez organizacional respecto a las personas.",
+    "Es el modelo de gestión del talento humano mencionado en el tema.",
+    "Se relaciona con los niveles de madurez orientados a la fuerza laboral."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q5",
+   "concepto": "PSP",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un estudiante de ingeniería de software quiere analizar su propia eficiencia registrando las líneas de código producidas y el tiempo invertido en depuración. ¿Qué concepto está aplicando?",
+   "opciones": [
+    "Team Software Process (TSP)",
+    "Pruebas de aceptación",
+    "Personal Software Process (PSP)",
+    "People CMM"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. TSP involucra la coordinación y trabajo de todo un equipo, no de una sola persona.",
+    "Incorrecto. Las pruebas de aceptación validan los requisitos del cliente al final del desarrollo.",
+    "Correcto. El registro de métricas personales como líneas de código y tiempo de depuración es la base del PSP.",
+    "Incorrecto. People CMM evalúa procesos de recursos humanos a nivel de organización, no de un estudiante individual."
+   ],
+   "pistas": [
+    "El análisis se realiza de forma estrictamente individual.",
+    "Involucra el control de métricas de desarrollo propias.",
+    "Es el proceso de software enfocado en la persona."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t19-q6",
+   "concepto": "TSP",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿En qué se diferencia principalmente el Team Software Process (TSP) del Personal Software Process (PSP)?",
+   "opciones": [
+    "No existe diferencia, ya que ambos términos describen exactamente el mismo proceso de desarrollo a nivel corporativo.",
+    "TSP aplica los conceptos de calidad y planificación a nivel de un grupo coordinado de ingenieros, mientras que PSP lo hace de forma individual.",
+    "PSP se utiliza para la automatización de pruebas en equipos ágiles, mientras que TSP se usa para escribir código.",
+    "TSP evalúa la madurez de los recursos humanos a nivel de toda la empresa, mientras que PSP evalúa solo los costos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Son modelos distintos con alcances diferentes (individual vs. equipo).",
+    "Correcto. La diferencia clave radica en la escala: PSP es para el trabajo individual del ingeniero y TSP lleva esos métodos al nivel de equipo.",
+    "Incorrecto. Ninguno de los dos modelos se enfoca en la automatización de pruebas ni en la redacción directa de código como función principal.",
+    "Incorrecto. La evaluación de recursos humanos a nivel empresarial corresponde a People CMM, no a TSP."
+   ],
+   "pistas": [
+    "Observa los nombres de ambos modelos: Personal versus Team.",
+    "Piensa en cuántas personas participan en cada uno de estos procesos.",
+    "Uno es para un solo desarrollador y el otro para un grupo organizado."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q7",
+   "concepto": "People CMM",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar las opciones de mejora continua orientadas al personal en el desarrollo de software, ¿cuál de los siguientes elementos es un objetivo central de People CMM?",
+   "opciones": [
+    "Medir el tamaño del software mediante puntos de función y líneas de código (LOC) para estimar costos.",
+    "Garantizar que un único programador reduzca sus defectos mediante el uso de registros de tiempo personales.",
+    "Mejorar continuamente la capacidad de la fuerza laboral y asegurar su desarrollo profesional alineado con los procesos de la organización.",
+    "Establecer roles de equipo para la ejecución rápida de pruebas funcionales y no funcionales en entornos DevOps."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Medir el tamaño del software con puntos de función o LOC corresponde a métricas de producto, ajenas a People CMM.",
+    "Incorrecto. Reducir defectos mediante registros personales es el objetivo de PSP.",
+    "Correcto. People CMM busca transformar la cultura organizacional mejorando la capacidad y competencia de la fuerza laboral.",
+    "Incorrecto. Establecer roles de equipo para proyectos pertenece al ámbito de TSP."
+   ],
+   "pistas": [
+    "Relaciona el modelo con la madurez y competencia de la fuerza laboral.",
+    "Busca el objetivo que involucre a toda la organización y su talento humano.",
+    "Descartar las opciones que hablen de métricas de código o trabajo individual."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 26
+}

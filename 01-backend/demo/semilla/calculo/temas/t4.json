@@ -1,0 +1,300 @@
+{
+ "tema": "t4",
+ "explicacion": "Una función real f(x) presenta simetrías en su gráfica según cómo responde al evaluar f(-x). Decimos que f es una función par si satisface la igualdad f(-x) = f(x) para todo x en su dominio. Geométricamente, la gráfica de una función par tiene simetría axial respecto al eje Y, lo que significa que el eje vertical actúa como un espejo reflejando exactamente una mitad de la curva sobre la otra. Por otro lado, decimos que f es una función impar si cumple la condición f(-x) = -f(x). En este caso, la gráfica presenta simetría central con respecto al origen de coordenadas (0,0), equivalente a una rotación de 180 grados alrededor del punto central. Para determinar la paridad de una función algebraicamente, se reemplaza x por -x en la expresión original y se simplifica: si se obtiene la misma función f(x), es par; si se obtiene el negativo de f(x), es impar; si no ocurre ninguno de estos casos, la función no es par ni impar.",
+ "ejemplo": "Dada la función f(x) = x⁴ - 3x², determine si es par o impar. Evaluamos f(-x) = (-x)⁴ - 3(-x)² = x⁴ - 3x². Dado que f(-x) = f(x), la función es par y su gráfica presenta simetría axial respecto al eje Y.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "Función par",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúe la función f(x) = 3x² - 5 en x = -2 y determine el valor de f(-2).",
+   "opciones": [
+    "17",
+    "7",
+    "-7",
+    "-17"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se cometió un error de signo al elevar al cuadrado; (-2)² es 4 positivo, no algo que al restar dé 17.",
+    "Correcto. Al evaluar f(-2) se obtiene 3(-2)² - 5 = 3(4) - 5 = 7, el cual coincide con f(2) = 7.",
+    "Incorrecto. Revisa las operaciones aritméticas: 3 por 4 menos 5 resulta en 7 positivo.",
+    "Incorrecto. Olvidaste que el cuadrado de -2 es positivo, obteniendo un valor negativo erróneo."
+   ],
+   "pistas": [
+    "Sustituye x por -2 en la expresión 3x² - 5.",
+    "Recuerda que (-2)² = 4, así que calcula 3(4) - 5.",
+    "El resultado exacto de 12 - 5 es 7."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3*x**2 - 5",
+   "punto": "-2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "17",
+    "7",
+    "-7",
+    "-17"
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "7"
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "Función impar",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función f(x) = 2x³ - 4x, evalúe f(-3) para verificar la condición de función impar f(-x) = -f(x).",
+   "opciones": [
+    "66",
+    "-66",
+    "42",
+    "-42"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se aplicaron mal los signos en la potencia impar y en la multiplicación.",
+    "Incorrecto. Revisa el signo del término -4(-3), el cual se convierte en +12, no en -12.",
+    "Incorrecto. 42 corresponde a f(3). La función evaluada en -3 resulta en el opuesto, es decir, -42.",
+    "Correcto. f(-3) = 2(-3)³ - 4(-3) = -54 + 12 = -42, que cumple f(-3) = -f(3) puesto que f(3) = 42."
+   ],
+   "pistas": [
+    "Eleva -3 al cubo y multiplica por 2, luego resta 4 por -3.",
+    "Calcula 2(-27) + 12, poniendo atención a los signos.",
+    "Obtienes -54 + 12, lo cual da -42."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*x**3 - 4*x",
+   "punto": "-3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "66",
+    "-66",
+    "42",
+    "-42"
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-42"
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "Función par",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúe f(-4) para la función f(x) = x² + 2|x|.",
+   "opciones": [
+    "16",
+    "24",
+    "8",
+    "-24"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Faltó sumar el término 2|-4| = 8 al valor de (-4)² = 16.",
+    "Correcto. f(-4) = (-4)² + 2|-4| = 16 + 8 = 24, confirmando que f(-4) = f(4) = 24.",
+    "Incorrecto. Recuerda elevar -4 al cuadrado resultando en 16 positivo, no simplificando a 8.",
+    "Incorrecto. El valor absoluto |-4| es 4 positivo y (-4)² es 16 positivo, por lo que el resultado debe ser positivo."
+   ],
+   "pistas": [
+    "Reemplaza x por -4 en ambos términos: x² y 2|x|.",
+    "Recuerda que (-4)² = 16 y |-4| = 4, por lo que sumas 16 + 2(4).",
+    "Realiza la suma 16 + 8 para obtener la respuesta final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "x**2 + 2*Abs(x)",
+   "punto": "-4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "16",
+    "24",
+    "8",
+    "-24"
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "24"
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Función impar",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función impar f(x) = 5x³ - x, evalúe la función en x = -2.",
+   "opciones": [
+    "38",
+    "-42",
+    "42",
+    "-38"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 38 es el valor de f(2). Debido a que f es impar, f(-2) debe ser igual a -38.",
+    "Incorrecto. Se restó 2 en lugar de sumar 2 al calcular -40 - (-2).",
+    "Incorrecto. Cuidado con las potencias y los signos: (-2)³ es -8 y -(-2) es +2.",
+    "Correcto. f(-2) = 5(-2)³ - (-2) = 5(-8) + 2 = -38, lo cual satisface f(-2) = -f(2) pues f(2) = 38."
+   ],
+   "pistas": [
+    "Sustituye x por -2 en 5x³ - x.",
+    "Calcula 5(-8) y súmale 2 por el cambio de signo de -(-2).",
+    "Suma -40 + 2 para obtener el valor final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "5*x**3 - x",
+   "punto": "-2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "38",
+    "-42",
+    "42",
+    "-38"
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-38"
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "Función par",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función par f(x) = x⁴ - 4x², determine el valor de f(-1).",
+   "opciones": [
+    "3",
+    "5",
+    "-5",
+    "-3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se asumió erróneamente que las potencias pares de -1 dan resultados negativos.",
+    "Incorrecto. Cuidado con el signo al restar 4 de 1.",
+    "Incorrecto. Revisa la resta: 1 menos 4 resulta en -3, no en -5.",
+    "Correcto. f(-1) = (-1)⁴ - 4(-1)² = 1 - 4(1) = -3, lo que coincide con f(1) = -3 por ser una función par."
+   ],
+   "pistas": [
+    "Eleva -1 a la cuarta potencia y al cuadrado en (-1)⁴ - 4(-1)².",
+    "Como las potencias son pares, (-1)⁴ = 1 y (-1)² = 1, por lo que queda 1 - 4(1).",
+    "Resta 1 - 4 para obtener el resultado exacto."
+   ],
+   "operacion": "evaluar",
+   "expresion": "x**4 - 4*x**2",
+   "punto": "-1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "5",
+    "-5",
+    "-3"
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-3"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q3",
+   "concepto": "Simetría axial",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué tipo de simetría presenta la gráfica de una función f que satisface f(-x) = f(x) para todo x de su dominio?",
+   "opciones": [
+    "Simetría axial respecto al eje Y",
+    "Simetría axial respecto al eje X",
+    "Simetría traslacional respecto a la recta y = x",
+    "Simetría central respecto al origen de coordenadas"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una función par satisface f(-x) = f(x), lo cual representa geométricamente una simetría axial respecto al eje Y.",
+    "Incorrecto. La simetría respecto al eje X no corresponde a una función ordinaria f(x), pues no pasaría la prueba de la recta vertical.",
+    "Incorrecto. La recta y = x se vincula con la simetría de funciones inversas, no con funciones pares.",
+    "Incorrecto. La simetría central respecto al origen caracteriza a las funciones impares f(-x) = -f(x)."
+   ],
+   "pistas": [
+    "Piensa en qué eje actúa como un espejo reflejando los valores positivos hacia los negativos en f(x) = x².",
+    "Observa que f(x) y f(-x) tienen la misma altura vertical y para cada punto (x, y) existe (-x, y).",
+    "Esa relación de espejo respecto a la recta vertical x = 0 es la simetría axial respecto al eje Y."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q6",
+   "concepto": "Simetría axial",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si el punto P(3, 7) pertenece a la gráfica de una función con simetría axial respecto al eje Y, ¿qué punto pertenece también a dicha gráfica?",
+   "opciones": [
+    "(7, 3)",
+    "(-3, -7)",
+    "(-3, 7)",
+    "(3, -7)"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El punto (7, 3) se relaciona con la función inversa (reflexión respecto a la recta y = x).",
+    "Incorrecto. El punto (-3, -7) representa una simetría central respecto al origen de coordenadas (función impar).",
+    "Correcto. La simetría axial respecto al eje Y implica que si (x, y) pertenece a la gráfica, entonces (-x, y) también, resultando (-3, 7).",
+    "Incorrecto. El punto (3, -7) correspondería a una reflexión sobre el eje X, no sobre el eje Y."
+   ],
+   "pistas": [
+    "Recuerda que la simetría axial respecto al eje Y refleja horizontalmente los puntos de la gráfica.",
+    "El valor de la coordenada y se mantiene igual, mientras que el signo de la coordenada x cambia.",
+    "Cambia el signo de la primera coordenada de (3, 7) manteniendo la segunda."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 95
+}

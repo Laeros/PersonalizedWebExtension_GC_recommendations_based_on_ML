@@ -1,0 +1,302 @@
+{
+ "tema": "t7",
+ "explicacion": "Las funciones inversas y trascendentes son fundamentales en el cálculo de variables reales. Una función f posee inversa f⁻¹ si es inyectiva, de modo que f⁻¹(y) = x si y solo si f(x) = y. Geométricamente, la gráfica de una función inversa es simétrica a la función original respecto a la recta y = x, lo que permite intercambiar el dominio y el rango entre ambas funciones. Por otro lado, las funciones trascendentes no pueden expresarse mediante un número finito de operaciones algebraicas elementales. Entre ellas destacan las funciones exponenciales f(x) = a^x, donde la variable se encuentra en el exponente; las funciones logarítmicas f(x) = log_a(x), que corresponden a las funciones inversas de las exponenciales; y las funciones trigonométricas como sin(x), cos(x) y tan(x), que describen comportamientos periódicos. Comprender sus propiedades algebraicas y gráficas es esencial para evaluar expresiones, despejar ecuaciones y analizar modelos matemáticos en ingeniería.",
+ "ejemplo": "Para hallar la inversa de f(x) = 2x - 4, igualamos y = 2x - 4. Despejamos x: y + 4 = 2x, por lo tanto x = (y + 4)/2. Intercambiando variables obtenemos f⁻¹(x) = (x + 4)/2. Si deseamos evaluar f⁻¹(6), reemplazamos x = 6: f⁻¹(6) = (6 + 4)/2 = 5.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "Función inversa",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función f(x) = 3x - 5, determina el valor de f⁻¹(4).",
+   "opciones": [
+    "1/7",
+    "1",
+    "3",
+    "7"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No debes tomar el recíproco del resultado.",
+    "Incorrecto. No se obtiene restando 4 menos 3; debes resolver 3x - 5 = 4.",
+    "¡Correcto! Si f(x) = y, entonces 3x - 5 = 4, de donde 3x = 9 y x = 3, por lo que f⁻¹(4) = 3.",
+    "Incorrecto. Este resultado se obtiene si erróneamente multiplicas 4 por 3 y restas 5."
+   ],
+   "pistas": [
+    "Recuerda que hallar f⁻¹(4) equivale a encontrar el valor de x tal que f(x) = 4.",
+    "Plantea la ecuación 3x - 5 = 4 y despeja la variable x.",
+    "Suma 5 a 4 para obtener 9 y luego divide entre 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(x + 5)/3",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1/7",
+    "1",
+    "3",
+    "7"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "Función inversa",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halla el valor de x que satisface la ecuación f(x) = 11 para la función f(x) = 2x + 1.",
+   "opciones": [
+    "23",
+    "6",
+    "5",
+    "1/5"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de evaluar f(11) en lugar de hallar x para f(x) = 11.",
+    "Incorrecto. No se suma 1 al 11 para luego dividir entre 2; el 1 debe restarse.",
+    "¡Correcto! Si 2x + 1 = 11, entonces 2x = 10 y x = 5.",
+    "Incorrecto. El valor de x no es una fracción recíproca de 5."
+   ],
+   "pistas": [
+    "La pregunta te pide encontrar la entrada x que produce la salida 11 en la función f.",
+    "Iguala la expresión 2x + 1 a 11 y despeja x.",
+    "Resta 1 a 11 para obtener 10 y luego divide 10 entre 2."
+   ],
+   "operacion": "resolver",
+   "expresion": "2*x + 1 - 11",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "23",
+    "6",
+    "5",
+    "1/5"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{5}"
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "Función exponencial",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Resuelve la ecuación exponencial 2^(x - 1) = 16.",
+   "opciones": [
+    "4",
+    "9",
+    "5",
+    "3"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El valor 4 es el exponente necesario para obtener 16, pero falta sumar 1 para hallar x.",
+    "Incorrecto. Este valor no satisface la ecuación exponencial dada.",
+    "¡Correcto! Dado que 16 = 2^4, se igualan los exponentes: x - 1 = 4, por lo tanto x = 5.",
+    "Incorrecto. Restar en vez de sumar al despejar da 3, lo cual es incorrecto."
+   ],
+   "pistas": [
+    "Expresa el número 16 como una potencia de base 2.",
+    "Iguala los exponentes de ambas bases: x - 1 = 4.",
+    "Suma 1 a 4 para encontrar el valor final de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "2**(x - 1) - 16",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "9",
+    "5",
+    "3"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{5}"
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Función exponencial",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la función exponencial f(x) = 3^(x + 1) para x = 2.",
+   "opciones": [
+    "8",
+    "9",
+    "81",
+    "27"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No se multiplica la base por el exponente (3 * 3 != 8).",
+    "Incorrecto. No debes calcular 3^2; el exponente es (2 + 1) = 3.",
+    "Incorrecto. 81 corresponde a 3^4, lo cual es de grado mayor al solicitado.",
+    "¡Correcto! Sustituyendo x = 2 se obtiene f(2) = 3^(2 + 1) = 3^3 = 27."
+   ],
+   "pistas": [
+    "Sustituye directamente x = 2 en el exponente de la función.",
+    "Calcula la suma en el exponente para obtener 3^3.",
+    "Eleva 3 al cubo: 3 * 3 * 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3**(x + 1)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "8",
+    "9",
+    "81",
+    "27"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "27"
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "Función logarítmica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Resuelve la ecuación logarítmica log₂(x - 3) = 3.",
+   "opciones": [
+    "11",
+    "12",
+    "6",
+    "9"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! Reescribiendo en forma exponencial: x - 3 = 2^3 = 8, por lo que x = 8 + 3 = 11.",
+    "Incorrecto. Se obtiene al cometer un error aritmético al despejar x.",
+    "Incorrecto. Corresponde a 3 + 3, olvidando que la base del logaritmo es 2.",
+    "Incorrecto. Este valor proviene de asumir que 2^3 = 6 y luego sumar 3."
+   ],
+   "pistas": [
+    "Aplica la definición de logaritmo para convertir la ecuación a su forma exponencial.",
+    "Calcula 2^3 para despejar la expresión (x - 3).",
+    "Suma 3 a 8 para encontrar el valor final de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "log(x - 3, 2) - 3",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "11",
+    "12",
+    "6",
+    "9"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{11}"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "Función logarítmica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la función f(x) = log₃(x + 2) para x = 7.",
+   "opciones": [
+    "3",
+    "9",
+    "1",
+    "2"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El número 3 es la base del logaritmo, no el exponente que da 9.",
+    "Incorrecto. El resultado del logaritmo es el exponente (2), no el argumento (9).",
+    "Incorrecto. log₃(3) = 1, pero aquí evaluamos log₃(9).",
+    "¡Correcto! Al sustituir x = 7 se obtiene f(7) = log₃(7 + 2) = log₃(9) = 2, ya que 3² = 9."
+   ],
+   "pistas": [
+    "Reemplaza x por 7 dentro del argumento del logaritmo.",
+    "Simplifica la suma dentro del argumento para obtener log₃(9).",
+    "Determina a qué exponente se debe elevar 3 para obtener 9."
+   ],
+   "operacion": "evaluar",
+   "expresion": "log(x + 2, 3)",
+   "punto": "7",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "9",
+    "1",
+    "2"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "Funciones trigonométricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la función f(x) = cos(x) para x = 0.",
+   "opciones": [
+    "0",
+    "-1",
+    "1/2",
+    "1"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 0 es el valor de sen(0), no de cos(0).",
+    "Incorrecto. -1 es el valor del coseno en π radianes (180°).",
+    "Incorrecto. 1/2 es el valor de cos(π/3) o sen(π/6).",
+    "¡Correcto! El coseno del ángulo de 0 radianes es igual a 1."
+   ],
+   "pistas": [
+    "Recuerda el valor del coseno en el origen del círculo unitario.",
+    "En el punto (1, 0) del círculo unitario, la coordenada horizontal x corresponde al coseno.",
+    "Evalúa la coordenada horizontal para el ángulo de 0 radianes."
+   ],
+   "operacion": "evaluar",
+   "expresion": "cos(x)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "-1",
+    "1/2",
+    "1"
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 78
+}

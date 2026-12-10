@@ -1,0 +1,225 @@
+{
+ "tema": "t8",
+ "explicacion": "Las Normas ISO/IEC 25000, conocidas como SQuaRE (System and Software Quality Requirements and Evaluation), constituyen un conjunto internacional de estándares diseñado para guiar la evaluación y los requisitos de calidad de los productos de software. Este marco unifica y reemplaza a los antiguos estándares ISO/IEC 9126 e ISO/IEC 14598. La familia ISO/IEC 25000 se divide en varias subseries temáticas que permiten abordar de forma integral diferentes aspectos de la calidad del software. Entre estas subseries encontramos la gestión de la calidad, el modelo de calidad, la medición de la calidad, los requisitos de calidad y la evaluación de la calidad. Para un nivel básico, es fundamental entender que SQuaRE funciona como una guía estructurada para asegurar que un sistema informático cumpla con las expectativas del usuario y los estándares técnicos internacionales mediante la medición de atributos específicos como la fiabilidad, la usabilidad y la mantenibilidad a lo largo de todo el ciclo de vida del desarrollo.",
+ "ejemplo": "Una empresa de desarrollo de software desea evaluar la facilidad de uso de su nueva aplicación móvil antes de lanzarla al mercado. Para lograrlo, los ingenieros recurren a la familia de normas ISO/IEC 25000 (SQuaRE), específicamente utilizando la subserie de modelo de calidad y evaluación. Aplican las métricas de la norma para medir la satisfacción del usuario final y la eficiencia de la interfaz. Tras analizar los resultados obtenidos frente a los criterios establecidos en el estándar, identifican áreas de mejora en el menú de navegación, logrando optimizar el producto antes de su entrega definitiva.",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "ISO/IEC 25000",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál es el propósito fundamental de la aplicación de la norma ISO/IEC 25000 en el desarrollo de software?",
+   "opciones": [
+    "Establecer un marco integral para especificar y evaluar la calidad de los productos de software.",
+    "Gestionar los contratos legales entre el cliente y los proveedores de servicios.",
+    "Definir los procesos de gestión financiera y presupuestaria para proyectos de tecnología.",
+    "Controlar exclusivamente la velocidad del hardware donde se instalará el sistema."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La norma ISO/IEC 25000 está diseñada específicamente para guiar la especificación y evaluación de la calidad de los productos software.",
+    "Incorrecto. Aunque puede usarse en contratos, su propósito principal es técnico y de evaluación de calidad del software.",
+    "Incorrecto. La gestión financiera no es el objetivo de este estándar enfocado en el producto de software.",
+    "Incorrecto. La norma se centra en el producto de software y sus características, no en las especificaciones físicas del hardware."
+   ],
+   "pistas": [
+    "Piensa en el enfoque principal del curso y del estándar analizado.",
+    "Relaciona la norma con la evaluación de atributos del producto.",
+    "Busca la opción que mencione la calidad del software."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "SQuaRE",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si una organización decide adoptar el acrónimo SQuaRE para su modelo de calidad, ¿a qué familia de normas se está haciendo referencia explícita?",
+   "opciones": [
+    "Al modelo de madurez de capacidades CMMI.",
+    "A las directrices de pruebas de la IEEE 830.",
+    "A la norma de gestión de calidad de procesos ISO 9001.",
+    "A la serie de estándares internacionales ISO/IEC 25000."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. CMMI es un modelo de madurez de procesos, no la familia SQuaRE.",
+    "Incorrecto. IEEE 830 es un estándar para la especificación de requerimientos, no SQuaRE.",
+    "Incorrecto. ISO 9001 es un estándar general para sistemas de gestión de calidad en organizaciones, no SQuaRE.",
+    "Correcto. SQuaRE corresponde al nombre comercial y conjunto de normas de la familia ISO/IEC 25000."
+   ],
+   "pistas": [
+    "Recuerda el tema central estudiado en esta sección.",
+    "El acrónimo se relaciona con los requisitos y evaluación de sistemas y software.",
+    "Identifica el número de la norma asociado al nombre SQuaRE."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Subseries",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cómo está estructurada principalmente la familia de normas ISO/IEC 25000 para facilitar su aplicación práctica?",
+   "opciones": [
+    "En manuales enfocados únicamente en la programación orientada a objetos en Java.",
+    "En subseries temáticas que abordan áreas como gestión, modelo, medición, requisitos y evaluación.",
+    "En guías de marketing y ventas para productos tecnológicos.",
+    "En un único documento indivisible que abarca todos los procesos de la empresa sin divisiones."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No está ligada a lenguajes de programación específicos como Java.",
+    "Correcto. La norma se organiza en subseries que dividen dominios como modelo de calidad, medición y evaluación.",
+    "Incorrecto. El enfoque es estrictamente técnico y de calidad de software, no comercial.",
+    "Incorrecto. La norma no es un documento único e indivisible, sino que está dividida en múltiples partes y subseries."
+   ],
+   "pistas": [
+    "Piensa en la organización modular del estándar.",
+    "El estándar se divide para cubrir distintas fases de la calidad.",
+    "Busca la opción que menciona subseries temáticas."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "ISO/IEC 25000",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué estándares anteriores fueron reemplazados y unificados por la familia de normas ISO/IEC 25000?",
+   "opciones": [
+    "Los estándares de gestión ágil Scrum.",
+    "Las guías de pruebas ISTQB.",
+    "Las normas ISO/IEC 9126 e ISO/IEC 14598.",
+    "Las normas CMMI y SPICE."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Scrum es un marco de trabajo ágil, no un estándar ISO reemplazado.",
+    "Incorrecto. ISTQB es una certificación de pruebas, no un estándar reemplazado por este marco.",
+    "Correcto. ISO/IEC 25000 unificó y reemplazó a las normas clásicas ISO/IEC 9126 e ISO/IEC 14598.",
+    "Incorrecto. CMMI y SPICE son modelos de madurez de procesos y no fueron reemplazados por SQuaRE."
+   ],
+   "pistas": [
+    "Investiga los antecedentes históricos de los modelos de calidad de producto.",
+    "La evolución provino de estándares de evaluación y modelos de calidad previos de ISO.",
+    "Los números de los estándares anteriores comenzaban con 9 y 14."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "SQuaRE",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar el nombre completo de SQuaRE (System and Software Quality Requirements and Evaluation), se deduce que su enfoque principal recae sobre:",
+   "opciones": [
+    "La auditoría financiera de empresas desarrolladoras.",
+    "Los requisitos de calidad y la evaluación tanto de sistemas como de productos de software.",
+    "La creación de hardware de alta velocidad para centros de datos.",
+    "La optimización exclusiva de redes de telecomunicaciones y enrutadores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La auditoría financiera no forma parte de los objetivos de calidad de sistemas y software.",
+    "Correcto. El significado del acrónimo indica claramente que se enfoca en requisitos y evaluación de calidad de sistemas y software.",
+    "Incorrecto. El hardware no es el objetivo de evaluación de SQuaRE.",
+    "Incorrecto. Las redes y enrutadores escapan del alcance principal del desarrollo de software de este estándar."
+   ],
+   "pistas": [
+    "Traduce mentalmente las palabras del significado en inglés.",
+    "El enfoque combina requerimientos y evaluación.",
+    "La respuesta está ligada a sistemas y software."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "Subseries",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Dentro de la estructura de subseries de la norma ISO/IEC 25000, ¿qué aborda específicamente la subserie relacionada con el 'Modelo de Calidad' (ISO/IEC 250n)?",
+   "opciones": [
+    "Define las características y subcaracterísticas de calidad del producto software.",
+    "Regula la compra de equipos de oficina para los desarrolladores.",
+    "Establece los salarios y beneficios del personal de ingeniería.",
+    "Controla la publicidad digital del software en redes sociales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La subserie de modelo de calidad define el conjunto de características que determinan la calidad del producto.",
+    "Incorrecto. La compra de suministros administrativos es ajena al modelo de calidad del software.",
+    "Incorrecto. Los aspectos laborales y salariales no son competencia de la norma de calidad.",
+    "Incorrecto. La publicidad y marketing no forman parte del modelo de calidad del producto."
+   ],
+   "pistas": [
+    "Piensa en qué define un modelo de calidad técnico.",
+    "Se relaciona con las propiedades internas y externas del software.",
+    "Busca la opción que habla de características del producto."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "ISO/IEC 25000",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un equipo de calidad de software desea evaluar cuantitativamente las métricas de un producto utilizando ISO/IEC 25000, ¿cuál subserie deberían consultar principalmente?",
+   "opciones": [
+    "La subserie de Medición de la Calidad (ISO/IEC 2502n).",
+    "La subserie de gestión de recursos humanos.",
+    "La subserie de diseño gráfico de interfaces.",
+    "La subserie de mantenimiento de redes locales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La subserie ISO/IEC 2502n proporciona guías y modelos de referencia para la medición de la calidad del software.",
+    "Incorrecto. Los recursos humanos se gestionan mediante otros marcos administrativos.",
+    "Incorrecto. El diseño gráfico detallado no es el foco de la subserie de medición cuantitativa de calidad.",
+    "Incorrecto. El mantenimiento de redes pertenece a la infraestructura de redes, no a la medición de software."
+   ],
+   "pistas": [
+    "Busca el término relacionado con evaluar cuantitativamente o medir.",
+    "La subserie numérica correspondiente incluye la palabra medición.",
+    "Selecciona la opción que aborda métricas y cuantificación de calidad."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

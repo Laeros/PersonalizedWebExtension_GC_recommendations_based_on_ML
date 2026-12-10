@@ -1,0 +1,225 @@
+{
+ "tema": "t6",
+ "explicacion": "La selección y análisis de estudios dentro de la revisión de la literatura es una etapa fundamental para el desarrollo de un trabajo de investigación en ingeniería de software. Una vez que se obtienen los resultados de la búsqueda en bases de datos indexadas, el investigador debe aplicar criterios claros para elegir qué estudios previos son realmente útiles y descartar aquellos que no aportan valor o no están directamente relacionados con el problema de investigación. La selección implica filtrar los documentos según su relevancia, año de publicación y calidad metodológica. Por otro lado, el análisis consiste en descomponer la información clave de dichos estudios previos para comprender los hallazgos, las limitaciones y las metodologías empleadas. De esta manera, el estudiante logra fundamentar teóricamente su propuesta, identificando vacíos de conocimiento que su propia investigación informática buscará resolver, asegurando así un sustento riguroso y formal para las soluciones técnicas que planteará a lo largo del curso.",
+ "ejemplo": "Ejemplo resuelto: Imagina que estás investigando sobre algoritmos de machine learning para predecir fallas en software. Tras una búsqueda bibliográfica, encuentras 50 artículos. Para la 'Selección', defines el criterio de incluir solo artículos de los últimos 5 años y centrados en ingeniería de software, reduciendo la lista a 12 artículos. Para el 'Análisis', lees detalladamente esos 12 estudios previos y extraes en una tabla los algoritmos usados (por ejemplo, Random Forest o Redes Neuronales) y sus porcentajes de acierto. Así, concluyes que pocos estudios han aplicado Redes Neuronales profundas, identificando el vacío que tu investigación abordará.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "Selección",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Estás realizando la revisión de literatura para un trabajo sobre bases de datos distribuidas y encuentras 40 artículos. ¿Cuál es la acción correcta que debes aplicar primero para gestionar estos documentos?",
+   "opciones": [
+    "Modificar los resultados de los artículos para que coincidan con tu hipótesis.",
+    "Copiar el texto completo de los 40 artículos en tu informe final.",
+    "Definir criterios de inclusión y exclusión para filtrar los artículos pertinentes.",
+    "Ignorar todos los documentos y redactar el marco teórico sin referencias."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los datos y resultados de los estudios previos jamás deben ser alterados ni inventados.",
+    "Incorrecto. Copiar textos masivamente sin filtrar genera plagio y no constituye un proceso metódico de selección.",
+    "Correcto. Aplicar criterios de inclusión y exclusión permite seleccionar los estudios verdaderamente relevantes para el problema de investigación.",
+    "Incorrecto. La investigación científica exige respaldar el trabajo con literatura previa seleccionada adecuadamente."
+   ],
+   "pistas": [
+    "Piensa en cómo reducir la gran cantidad de resultados obtenidos a un grupo manejable.",
+    "Necesitas establecer reglas claras sobre qué artículos se quedan y cuáles se van.",
+    "El proceso busca filtrar los documentos según su pertinencia antes de leerlos a fondo."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "Análisis",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al revisar un artículo seleccionado sobre seguridad informática, necesitas examinar cómo los autores midieron las variables de su estudio. ¿Cómo aplicas el análisis en este caso?",
+   "opciones": [
+    "Evaluando de forma superficial el color de la portada de la revista donde se publicó.",
+    "Descomponiendo la metodología, las métricas y los resultados clave del artículo para entender sus aportes.",
+    "Reescribiendo el resumen cambiando solo los sinónimos sin comprender el texto.",
+    "Cerrando el documento y memorizando únicamente el título del autor."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Elementos estéticos como el color de la portada son irrelevantes para el rigor científico del estudio.",
+    "Correcto. Analizar implica examinar detalladamente los componentes de la investigación previa, como su metodología y métricas.",
+    "Incorrecto. Cambiar sinónimos sin comprender la metodología refleja una mala práctica académica.",
+    "Incorrecto. Memorizar el título no aporta ningún entendimiento sobre el contenido ni sobre las variables estudiadas."
+   ],
+   "pistas": [
+    "El análisis va más allá de una lectura rápida; implica examinar las partes del estudio.",
+    "Concéntrate en la metodología y en cómo se obtuvieron los datos en ese artículo.",
+    "Debes desglosar la información para comprender qué hicieron los autores y qué resultados obtuvieron."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "Estudios previos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Necesitas integrar los hallazgos de investigaciones pasadas en tu borrador de tesis sobre ingeniería de software. ¿Cómo debes utilizar correctamente los estudios previos?",
+   "opciones": [
+    "Contrastando sus resultados con tu perspectiva para fundamentar el vacío de conocimiento.",
+    "Presentándolos como invención propia para impresionar al docente del curso.",
+    "Ocultando su existencia para que parezca que tu idea es completamente inédita en el mundo.",
+    "Utilizándolos exclusivamente para rellenar espacio sin citar a los autores originales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los estudios previos sirven para contrastar información y demostrar la existencia de un vacío que justifica tu investigación.",
+    "Incorrecto. Presentar la literatura de otros como propia constituye una falta grave a la ética de la investigación.",
+    "Incorrecto. Ocultar fuentes impide sustentar formalmente la fundamentación científica del trabajo.",
+    "Incorrecto. Todo estudio previo utilizado debe ser debidamente citado para evitar el plagio académico."
+   ],
+   "pistas": [
+    "Los antecedentes sirven para respaldar y dar contexto a tu propio problema.",
+    "Debes relacionar lo que otros ya investigaron con lo que tú planeas resolver.",
+    "Busca mostrar qué falta por estudiar comparando los trabajos ya realizados."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Selección",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Encuentras un artículo del año 1990 sobre desarrollo web clásico para un trabajo actual sobre arquitecturas de microservicios en la nube. Desde el punto de vista de la selección, ¿qué acción debes tomar?",
+   "opciones": [
+    "Descartarlo si no cumple con el criterio de actualidad o pertinencia tecnológica para tu tema.",
+    "Asumir que la tecnología web no ha cambiado y copiar todo su contenido textualmente.",
+    "Incluirlo obligatoriamente como la única fuente principal de tu investigación.",
+    "Modificar la fecha de publicación del artículo para que parezca reciente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La selección exige evaluar la vigencia y pertinencia temporal y temática de los estudios.",
+    "Incorrecto. Asumir que la tecnología no evoluciona contradice la realidad de la ingeniería de software.",
+    "Incorrecto. Un artículo de 1990 sobre tecnología web clásica no es adecuado como fuente principal para microservicios actuales.",
+    "Incorrecto. Alterar los datos bibliográficos de un documento altera la veracidad de la investigación."
+   ],
+   "pistas": [
+    "Observa la antigüedad del documento frente a las tecnologías actuales del sílabo.",
+    "Piensa en si una tecnología de hace décadas sirve para un problema moderno de software.",
+    "Los criterios de selección también consideran el factor temporal y la vigencia del conocimiento."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q5",
+   "concepto": "Análisis",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Estás analizando la sección de resultados de un estudio empírico sobre metodologías ágiles. ¿Qué debes identificar específicamente en este análisis?",
+   "opciones": [
+    "La biografía personal y los pasatiempos de los autores del artículo.",
+    "La marca del procesador de la computadora que usaron para escribir el documento.",
+    "Los datos estadísticos o hallazgos concretos que responden al objetivo del estudio analizado.",
+    "El listado de los restaurantes favoritos donde comían los investigadores."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La vida personal de los autores carece de valor metodológico para la revisión de literatura.",
+    "Incorrecto. Los detalles del hardware utilizado para redactar son irrelevantes para el análisis de los resultados.",
+    "Correcto. El análisis de resultados se enfoca en extraer los hallazgos y datos que responden directamente a la investigación.",
+    "Incorrecto. Datos anecdóticos o personales no forman parte del análisis científico del estudio."
+   ],
+   "pistas": [
+    "El análisis debe centrarse en la contribución científica del documento.",
+    "Busca los datos y evidencias que los autores descubrieron tras su aplicación práctica.",
+    "Concéntrate en qué descubrieron sobre las metodologías ágiles."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q6",
+   "concepto": "Estudios previos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la redacción de tu marco operativo, necesitas demostrar que el problema de investigación en ingeniería de software ya ha sido estudiado parcialmente. ¿Cómo aplicas los estudios previos para este fin?",
+   "opciones": [
+    "Afirmando que nadie en la historia de la humanidad ha tocado jamás el tema sin revisar la literatura.",
+    "Inventando autores ficticios para dar la impresión de que existe un gran respaldo bibliográfico.",
+    "Utilizando exclusivamente memes y opiniones de redes sociales como sustento técnico.",
+    "Citando antecedentes que muestren qué aspectos se han investigado y qué limitaciones persisten."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Decir que nadie ha investigado el tema sin verificarlo demuestra falta de rigor en la revisión de literatura.",
+    "Incorrecto. Inventar autores viola los principios éticos fundamentales de la investigación científica.",
+    "Incorrecto. Las redes sociales y memes no constituyen literatura científica indexada ni estudios previos válidos.",
+    "Correcto. Los antecedentes permiten mapear el estado del arte y evidenciar las limitaciones que justifican el nuevo estudio."
+   ],
+   "pistas": [
+    "Los antecedentes ayudan a construir el estado del arte de tu propuesta.",
+    "Muestran tanto los avances logrados como lo que aún falta por resolver.",
+    "Debes apoyarte en literatura real y formalmente publicada."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Selección",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Te asignan revisar 15 artículos científicos sobre optimización de código. ¿Cómo aplicas un filtro eficiente basado en los títulos y resúmenes de estos documentos?",
+   "opciones": [
+    "Leyendo los resúmenes para descartar rápidamente aquellos que no traten sobre optimización de código.",
+    "Seleccionando únicamente los artículos cuyo título tenga la mayor cantidad de palabras sin importar el tema.",
+    "Descartando todos los artículos que tengan gráficos o tablas en su interior.",
+    "Eligiendo al azar 3 artículos cerrando los ojos para ahorrar tiempo de lectura."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Leer el resumen y el título es la técnica estándar y eficiente para la selección preliminar de estudios.",
+    "Incorrecto. La longitud del título no es un indicador de la calidad ni de la pertinencia temática del estudio.",
+    "Incorrecto. Los gráficos y tablas suelen contener información analítica muy valiosa para la investigación.",
+    "Incorrecto. La selección aleatoria carece de rigor metodológico y puede dejar fuera literatura vital."
+   ],
+   "pistas": [
+    "El resumen (abstract) es la ventana principal para saber de qué trata un artículo.",
+    "Usa una lectura exploratoria inicial para identificar la pertinencia del texto.",
+    "Filtra los documentos antes de pasar a un análisis profundo de su contenido."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 28
+}

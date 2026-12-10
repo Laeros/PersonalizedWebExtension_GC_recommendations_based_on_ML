@@ -1,0 +1,167 @@
+{
+ "id": "n1",
+ "titulo": "Conocimientos básicos de programación y desarrollo web (HTML, CSS, JavaScript).",
+ "origen": "competencia_previa",
+ "explicacion": "El desarrollo web se sustenta en tres tecnologías fundamentales que operan de manera conjunta en el navegador. En primer lugar, HTML (HyperText Markup Language) constituye la estructura básica y el esqueleto de cualquier página web mediante el uso de etiquetas. En segundo lugar, CSS (Cascading Style Sheets) se encarga del diseño visual, permitiendo aplicar estilos, colores, tipografías y adaptabilidad a diferentes tamaños de pantalla. Finalmente, JavaScript es un lenguaje de programación que aporta dinamismo, interactividad y la capacidad de procesar lógica en el lado del cliente. En el contexto de la Web Semántica, comprender cómo interactúan estas tecnologías resulta indispensable para consumir datos enlazados y desarrollar interfaces capaces de interpretar información estructurada. El conocimiento previo de programación facilita entender cómo los lenguajes basados en marcado y lógica procesan la información para mostrarla de forma útil al usuario final en entornos digitales modernos.",
+ "ejemplo": "Para crear un botón interactivo básico, se utiliza HTML para definir el elemento (<button id=\"miBoton\">Haz clic</button>), CSS para darle color y bordes (#miBoton { background-color: blue; color: white; }), y JavaScript para programar una acción cuando el usuario haga clic sobre él (document.getElementById('miBoton').addEventListener('click', () => alert('¡Hola!'))).",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "HTML",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué etiqueta de HTML se debe utilizar para definir un párrafo de texto en la estructura básica de una página web?",
+   "opciones": [
+    "<p>",
+    "<h1>",
+    "<div>",
+    "<a>"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La etiqueta <p> se utiliza específicamente para definir un párrafo de texto en HTML.",
+    "Incorrecto. La etiqueta <h1> se utiliza para definir un encabezado principal, no un párrafo.",
+    "Incorrecto. La etiqueta <div> se utiliza como un contenedor genérico, no específicamente para texto de párrafo.",
+    "Incorrecto. La etiqueta <a> se utiliza para crear hipervínculos o enlaces, no párrafos."
+   ],
+   "pistas": [
+    "Piensa en la inicial de la palabra 'párrafo' en inglés.",
+    "La etiqueta busca agrupar texto común de lectura en bloques.",
+    "Es una etiqueta de una sola letra muy común en textos básicos."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "CSS",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la propiedad de CSS correcta para cambiar el color del texto de un elemento?",
+   "opciones": [
+    "color",
+    "font-style",
+    "text-color",
+    "background-color"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La propiedad 'color' en CSS define el color del texto de un elemento.",
+    "Incorrecto. 'font-style' se utiliza para aplicar estilos como cursiva, no para cambiar el color.",
+    "Incorrecto. 'text-color' no es una propiedad estándar válida en CSS para este propósito.",
+    "Incorrecto. 'background-color' cambia el color del fondo del elemento, no el texto."
+   ],
+   "pistas": [
+    "Es una palabra corta relacionada directamente con la apariencia visual del texto.",
+    "No requiere prefijos compuestos como text.",
+    "Se usa igual que en inglés para decir color."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "JavaScript",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo se declara correctamente una variable en JavaScript utilizando una sintaxis moderna?",
+   "opciones": [
+    "int variable = 10;",
+    "variable = 10;",
+    "let variable = 10;",
+    "define variable = 10;"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. JavaScript es un lenguaje de tipado dinámico, por lo que 'int' no se utiliza como palabra clave.",
+    "Incorrecto. Declarar sin una palabra reservada puede generar errores o malas prácticas de ámbito global implícito.",
+    "Correcto. La palabra reservada 'let' se utiliza en JavaScript moderno para declarar variables con ámbito de bloque.",
+    "Incorrecto. 'define' no es una palabra reservada para declarar variables en JavaScript estándar."
+   ],
+   "pistas": [
+    "Es una palabra reservada de tres letras en inglés.",
+    "Se introdujo fuertemente en el estándar ES6 para mejorar la declaración frente a 'var'.",
+    "Empieza con la letra l."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "Desarrollo Web",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la función principal del navegador web al procesar archivos HTML, CSS y JavaScript?",
+   "opciones": [
+    "Almacenar datos estructurados en bases de datos relacionales locales.",
+    "Interpretar y renderizar los archivos para mostrarlos visualmente al usuario.",
+    "Compilar código fuente a lenguaje de máquina para microprocesadores.",
+    "Diseñar ontologías y esquemas de la Web Semántica automáticamente."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El almacenamiento relacional no es la función principal del renderizado visual de una página web.",
+    "Correcto. El navegador interpreta el marcado, los estilos y los scripts para construir la interfaz visual que interactúa con el usuario.",
+    "Incorrecto. Los navegadores interpretan lenguajes de script y marcado en tiempo de ejecución, no compilan código de máquina para hardware.",
+    "Incorrecto. Los navegadores visualizan la web, pero no diseñan ontologías por sí mismos sin herramientas o lógica externa."
+   ],
+   "pistas": [
+    "Piensa en lo que hace programas como Chrome o Firefox cuando abres una página.",
+    "Procesa el código para que sea visible y usable.",
+    "Traduce etiquetas y estilos en una interfaz gráfica."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "DOM",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué mecanismo utiliza JavaScript para interactuar y modificar los elementos de una página HTML?",
+   "opciones": [
+    "Lógicas descriptivas de primer orden.",
+    "Consultas SPARQL en grafos RDF.",
+    "Protocolos de red de la Web Semántica.",
+    "El DOM (Document Object Model)."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las lógicas descriptivas pertenecen al razonamiento ontológico, no a la manipulación web básica.",
+    "Incorrecto. SPARQL se utiliza para consultar datos en grafos RDF, no para manipular el documento HTML en el navegador.",
+    "Incorrecto. Los protocolos de red comunican sistemas, pero no son la interfaz interna del documento.",
+    "Correcto. El DOM representa la estructura de la página como un árbol de objetos que JavaScript puede modificar dinámicamente."
+   ],
+   "pistas": [
+    "Es un modelo basado en objetos que representa el documento.",
+    "Sus siglas en inglés comienzan con D y terminan con M.",
+    "Convierte la estructura HTML en un árbol manipulable."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

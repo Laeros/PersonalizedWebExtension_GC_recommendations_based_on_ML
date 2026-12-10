@@ -1,0 +1,225 @@
+{
+ "tema": "t6",
+ "explicacion": "Las líneas de productos de software representan un enfoque de reutilización planificada que permite desarrollar un conjunto de sistemas que comparten características comunes administradas para un dominio específico. En este ámbito, una familia de software está conformada por sistemas estrechamente emparentados que comparten una arquitectura central común y activos reutilizables, diferenciándose únicamente en funciones específicas según el producto. Para gestionar estas diferencias entre los miembros de la familia, se utiliza el concepto de variabilidad de software. La variabilidad define los mecanismos y puntos precisos donde los sistemas pueden configurarse o adaptarse según los requerimientos de un cliente o entorno particular. Al adoptar este enfoque, las organizaciones optimizan los tiempos de entrega, disminuyen los costos de desarrollo y mejoran la calidad global del producto, evitando construir cada aplicación desde cero y sustentando todo el portafolio sobre una arquitectura base compartida y previamente verificada.",
+ "ejemplo": "Una empresa fabrica software para tableros de automóviles. En lugar de codificar un sistema independiente para cada vehículo, define una línea de productos compartiendo la arquitectura central (lectura de velocidad y alertas de motor). La familia de software incluye la versión básica y la versión de lujo. La variabilidad se implementa activando o desactivando módulos según el modelo: la versión de lujo incorpora soporte para navegación GPS y control de crucero adaptativo, mientras que la versión básica omite dichos componentes pero conserva la misma base arquitectónica.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "Líneas de productos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es una línea de productos de software?",
+   "opciones": [
+    "Un paquete de software diseñado exclusivamente para la venta minorista sin posibilidad de configuración.",
+    "Un catálogo comercial de programas independientes desarrollados por diferentes empresas competidoras.",
+    "Una secuencia secuencial de fases en el ciclo de vida de desarrollo de un sistema informático único.",
+    "Un conjunto de sistemas de software que comparten un conjunto común de características y activos base para satisfacer las necesidades de un dominio particular."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las líneas de productos destacan por su capacidad de variación y adaptación, no son productos comerciales cerrados e inmutables.",
+    "Incorrecto. No se trata de un catálogo de productos de competidores, sino de sistemas relacionados de una misma organización o desarrollo.",
+    "Incorrecto. Esta opción describe las etapas de un ciclo de vida de desarrollo (como cascada o espiral), no una línea de productos.",
+    "Correcto. Una línea de productos de software se define como un conjunto de sistemas que comparten una base común de características y activos para un segmento de mercado o misión."
+   ],
+   "pistas": [
+    "Piensa en la definición general que agrupa varios sistemas bajo un dominio y activos comunes.",
+    "Recuerda que el concepto implica el desarrollo sistemático de múltiples sistemas con una base compartida.",
+    "Busca la alternativa que menciona un conjunto de sistemas que comparten características y activos base."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "Familias de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿A qué se refiere el término 'familia de software'?",
+   "opciones": [
+    "A un conjunto de programas que comparten una arquitectura común y componentes base, diferenciándose en aspectos específicos.",
+    "A una colección de bibliotecas de código abierto sin relación arquitectónica entre sí.",
+    "A las diferentes versiones históricas de un único software creadas por motivos de soporte técnico.",
+    "Al grupo de desarrolladores que participan en un mismo proyecto colaborativo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una familia de software está formada por aplicaciones emparentadas que derivan de una arquitectura común y presentan diferencias puntuales entre miembros.",
+    "Incorrecto. Los miembros de una familia deben compartir una arquitectura y objetivos comunes, no ser bibliotecas aisladas.",
+    "Incorrecto. No se refiere simplemente al historial de versiones de un solo sistema, sino a distintas aplicaciones variantes que coexisten.",
+    "Incorrecto. El término refiere a los artefactos de software construidos, no al equipo humano de desarrollo."
+   ],
+   "pistas": [
+    "Relaciona la palabra con programas que comparten una 'herencia' o estructura compartida.",
+    "Considera qué elemento arquitectónico une a las diferentes aplicaciones que forman este grupo.",
+    "Identifica la opción que señala programas con una arquitectura común pero con diferencias específicas."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "Variabilidad de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto de líneas de productos, ¿cómo se define la 'variabilidad de software'?",
+   "opciones": [
+    "La variación en la velocidad de procesamiento de una aplicación debido a la carga del hardware.",
+    "El cambio constante e incontrolado de los requisitos funcionales a lo largo del proyecto.",
+    "La frecuencia con la que ocurren fallos imprevistos durante la ejecución del sistema.",
+    "La capacidad de un activo o sistema para ser adaptado, configurado o extendido para un contexto o producto específico."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las fluctuaciones de rendimiento dependen del entorno de ejecución, no de la variabilidad del software.",
+    "Incorrecto. El cambio incontrolado de requisitos se conoce como 'scope creep', no como variabilidad planificada.",
+    "Incorrecto. Eso corresponde a la tasa de fallos o métricas de confiabilidad, no a la variabilidad arquitectónica.",
+    "Correcto. La variabilidad es la propiedad deliberada que permite adaptar o configurar componentes para generar los distintos miembros de la familia."
+   ],
+   "pistas": [
+    "Considera el mecanismo que permite que dos miembros de una misma familia sean diferentes entre sí.",
+    "Enfócate en la capacidad técnica planificada para adaptar o configurar partes del sistema.",
+    "Elige la opción que define la adaptación y configuración de un activo para satisfacer requerimientos específicos."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Líneas de productos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la principal ventaja técnica y organizativa que persiguen las líneas de productos de software?",
+   "opciones": [
+    "Permitir que el software funcione sin requerir una arquitectura previamente diseñada.",
+    "Aumentar la reutilización sistemática de arquitectura y componentes para reducir tiempo y costos de desarrollo.",
+    "Garantizar que todo el código fuente se escriba siempre en un único lenguaje de programación.",
+    "Eliminar por completo la necesidad de realizar pruebas de software en los nuevos productos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las líneas de productos dependen estrictamente de una arquitectura bien estructurada y compartida.",
+    "Correcto. El objetivo fundamental es la reutilización sistemática y planificada de activos comunes para mejorar la eficiencia y consistencia.",
+    "Incorrecto. Una línea de productos no impone necesariamente un único lenguaje de programación como meta principal.",
+    "Incorrecto. Las pruebas siguen siendo indispensables para verificar la correcta integración y configuración de los componentes."
+   ],
+   "pistas": [
+    "Recuerda cuál es el eje de la Unidad I del sílabo donde se ubica este tema.",
+    "Tiene que ver con aprovechar activos existentes en lugar de reprogramar desde cero.",
+    "Busca la alternativa que destaca la reutilización sistemática de componentes y arquitectura."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q5",
+   "concepto": "Variabilidad de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se denominan los lugares específicos en una arquitectura o activo donde se implementa o permite la variación?",
+   "opciones": [
+    "Puntos de variación.",
+    "Puntos de interrupción.",
+    "Puntos de fallo.",
+    "Puntos de control."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los puntos de variación son las ubicaciones explícitas en el diseño donde se puede seleccionar entre diferentes opciones o comportamientos.",
+    "Incorrecto. Un punto de interrupción (breakpoint) es una herramienta de depuración en entornos de desarrollo.",
+    "Incorrecto. Un punto de fallo es un elemento vulnerable que puede provocar la detención del sistema.",
+    "Incorrecto. Un punto de control suele referirse a mecanismos de seguridad o gestión de procesos de negocio."
+   ],
+   "pistas": [
+    "El nombre técnico está directamente ligado a la palabra 'variabilidad'.",
+    "Es el lugar formalmente diseñado para introducir alternativas de comportamiento o funcionalidad.",
+    "La denominación exacta contiene el término 'variación'."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q6",
+   "concepto": "Familias de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué componente esencial deben compartir obligatoriamente los sistemas que pertenecen a una misma familia de software?",
+   "opciones": [
+    "La misma interfaz gráfica de usuario en todos sus detalles visuales.",
+    "El mismo equipo de operadores finales que interactúa con la aplicación.",
+    "Una arquitectura central base y un conjunto de activos comunes reutilizables.",
+    "La misma base de datos física de producción en tiempo real."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La interfaz gráfica puede variar significativamente según el dispositivo o versión del producto.",
+    "Incorrecto. Los usuarios u operadores finales difieren ampliamente según el segmento de mercado al que va dirigido cada producto.",
+    "Correcto. La base indispensable de una familia de software es contar con una arquitectura central común y activos reutilizables compartidos.",
+    "Incorrecto. Cada producto de la familia puede desplegarse con su propia base de datos o almacenamiento independiente."
+   ],
+   "pistas": [
+    "Piensa en el elemento de diseño estructural más importante que guía el curso.",
+    "No se trata de un aspecto superficial de la interfaz ni de los usuarios finales.",
+    "Busca la opción que menciona la arquitectura central y los activos comunes reutilizables."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Líneas de productos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se caracteriza el enfoque de reutilización aplicado en las líneas de productos de software?",
+   "opciones": [
+    "Reutilización sistemática y planificada desde el diseño arquitectónico inicial.",
+    "Reutilización accidental, originada únicamente cuando dos proyectos coinciden en fechas de entrega.",
+    "Reutilización oportunista y no planificada, donde los programadores copian y pegan código según lo necesiten.",
+    "Reutilización restrictiva, limitada exclusivamente a controladores de dispositivos de hardware."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las líneas de productos se distinguen formalmente por una reutilización planificada, sistemática y guiada por la arquitectura.",
+    "Incorrecto. La reutilización no ocurre por casualidad ni accidente; se diseña deliberadamente como estrategia corporativa.",
+    "Incorrecto. La técnica de 'copiar y pegar' es oportunista e informal, opuesta al rigor de las líneas de productos.",
+    "Incorrecto. La reutilización abarca requerimientos, diseño, componentes y pruebas, no únicamente controladores de hardware."
+   ],
+   "pistas": [
+    "Observa si la estrategia se basa en la casualidad o en un método formal estructurado.",
+    "Distingue entre la reutilización ad-hoc (copiar código) y la reutilización formal de activos de software.",
+    "Selecciona la opción que describe una reutilización planificada y sistemática."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 40
+}

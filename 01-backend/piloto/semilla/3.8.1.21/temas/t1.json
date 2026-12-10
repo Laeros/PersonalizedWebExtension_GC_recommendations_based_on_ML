@@ -1,0 +1,225 @@
+{
+ "tema": "t1",
+ "explicacion": "El software de entretenimiento constituye un área de la ingeniería de software orientada a la creación de aplicaciones interactivas para el ocio, donde la experiencia del usuario y la interacción resultan fundamentales. A diferencia de los sistemas de información tradicionales, este tipo de software demanda la integración de gráficos, sonido, interactividad y respuesta en tiempo real. Las técnicas de desarrollo de juegos abarcan métodos y enfoques estructurados para planificar, diseñar y construir estos programas interactivos. Incluyen desde la especificación de requisitos orientados al usuario y la definición de mecánicas, hasta el uso de patrones de diseño, gestión de recursos multimedia y pipelines de activos. Al comprender el software de entretenimiento y sus técnicas, el estudiante reconoce cómo la tecnología debe adaptarse a las personas para ofrecer experiencias eficientes y de calidad, sentando las bases para construir tanto componentes 2D como 3D a lo largo de la ingeniería de software.",
+ "ejemplo": "Un equipo analiza un videojuego interactivo antes de su programación. En lugar de estructurarlo como un sistema contable clásico, aplican técnicas de desarrollo definiendo los componentes de interacción de entrada del usuario, la gestión de recursos multimedia (gráficos y audio) y el ciclo de respuesta interactivo adaptado a las necesidades de entretenimiento.",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Software de entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la característica principal que diferencia al software de entretenimiento del software empresarial tradicional?",
+   "opciones": [
+    "La falta total de requisitos funcionales o de calidad en su construcción.",
+    "Que no requiere código de programación para ser ejecutado por el usuario.",
+    "Su enfoque en la interacción directa, la experiencia del usuario y el ocio interactivo.",
+    "El uso exclusivo de bases de datos relacionales masivas para transacciones financieras."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El software de entretenimiento sí exige requisitos de calidad, eficiencia y diseño funcional.",
+    "Incorrecto. Todo software de entretenimiento requiere programación y lógica subyacente para su funcionamiento.",
+    "Correcto. El software de entretenimiento prioriza el ocio, la interactividad constante y la adaptación de la tecnología a la experiencia del usuario.",
+    "Incorrecto. El uso masivo de bases de datos relacionales para finanzas es propio del software empresarial administrativo."
+   ],
+   "pistas": [
+    "Piensa en la finalidad principal y el público objetivo de este tipo de programas.",
+    "Considera la importancia de la experiencia interactiva frente al procesamiento administrativo de datos.",
+    "La respuesta resalta la orientación hacia el ocio y la experiencia de usuario interactiva."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Técnicas de desarrollo de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué abarca el estudio de las técnicas de desarrollo de juegos en una etapa introductoria del curso?",
+   "opciones": [
+    "La eliminación de la fase de análisis de requisitos en el desarrollo de software.",
+    "La sustitución de la programación por pruebas de usuario sin código previo.",
+    "El uso exclusivo de herramientas de edición de texto sin capacidad gráfica o de audio.",
+    "El estudio de enfoques, documentación y fundamentos para estructurar aplicaciones interactivas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El análisis de requisitos es indispensable para satisfacer las necesidades del usuario.",
+    "Incorrecto. Las técnicas de desarrollo estructuran el proceso de análisis y código necesario antes y durante las pruebas.",
+    "Incorrecto. El desarrollo de juegos requiere gestionar recursos multimedia como gráficos, interacción y sonido.",
+    "Correcto. Las técnicas iniciales comprenden los fundamentos, la planificación, la documentación y los enfoques para diseñar aplicaciones de entretenimiento."
+   ],
+   "pistas": [
+    "Reflexiona sobre cómo se organiza el diseño y la construcción inicial de un programa interactivo.",
+    "Busca la opción que incluye la planificación, enfoques y fundamentos teóricos/prácticos.",
+    "La alternativa correcta aborda los fundamentos y enfoques estructurados para crear software interactivo."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q3",
+   "concepto": "Software de entretenimiento",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según el perfil de egreso y las competencias del curso, ¿qué aspecto es clave al desarrollar software de entretenimiento?",
+   "opciones": [
+    "Desarrollar únicamente software de gestión contable para grandes empresas.",
+    "Ignorar las preferencias del usuario para imponer reglas estrictas de hardware.",
+    "Evitar la inclusión de recursos multimedia como audio o componentes interactivos.",
+    "Valorar las necesidades del cliente/usuario y adaptar la tecnología a las personas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El curso se centra en software de entretenimiento y videojuegos, no en gestión contable.",
+    "Incorrecto. La tecnología debe adaptarse al usuario, no ignorar sus preferencias.",
+    "Incorrecto. Los recursos multimedia y la interacción son parte esencial del software de entretenimiento.",
+    "Correcto. La competencia del perfil especifica adaptar la tecnología a las personas y responder a las necesidades del usuario."
+   ],
+   "pistas": [
+    "Revisa la competencia expresada en el perfil de egreso del curso.",
+    "Identifica la relación entre la tecnología y el usuario final.",
+    "La respuesta enfatiza la adaptación tecnológica a las necesidades de las personas."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Técnicas de desarrollo de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es necesario aplicar patrones de diseño y metodologías específicas en el desarrollo de videojuegos?",
+   "opciones": [
+    "Para garantizar la calidad, eficiencia y buena estructuración de la lógica interactiva.",
+    "Para convertir el videojuego en una base de datos estática sin interacción gráfica.",
+    "Para evitar la fase de diseño y pasar directamente a la comercialización del producto.",
+    "Para impedir que los usuarios interactúen con los elementos de entrada del sistema."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los patrones y técnicas aseguran un software interactivo bien estructurado, eficiente y de calidad.",
+    "Incorrecto. El objetivo es crear experiencias interactivas y dinámicas, no bases de datos estáticas.",
+    "Incorrecto. Las técnicas justamente norman y guían el proceso de diseño y construcción.",
+    "Incorrecto. El software de entretenimiento busca potenciar la interacción del usuario, no impedirla."
+   ],
+   "pistas": [
+    "Considera los objetivos de calidad y eficiencia exigidos en la ingeniería de software.",
+    "Piensa en los beneficios de organizar el código y la arquitectura de un programa interactivo.",
+    "La respuesta correcta señala el aseguramiento de la eficiencia, calidad y estructura del sistema."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Software de entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué elementos interactúan de manera integrada dentro del software de entretenimiento?",
+   "opciones": [
+    "Exclusivamente compiladores de bajo nivel sin interfaz visual para el usuario.",
+    "Recursos multimedia (gráficos, audio), lógica interactiva y control de entrada del usuario.",
+    "Archivos de documentación sin ejecución de código ni representación en pantalla.",
+    "Únicamente tablas de texto plano sin procesamiento de eventos en tiempo real."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se requiere una interfaz interactiva y visual para la experiencia de entretenimiento.",
+    "Correcto. El software de entretenimiento combina componentes multimedia, lógica interactiva y periféricos de entrada.",
+    "Incorrecto. Los documentos apoyan el desarrollo, pero el software en sí es ejecutable e interactivo.",
+    "Incorrecto. El texto plano sin eventos no constituye la riqueza interactiva del software de entretenimiento."
+   ],
+   "pistas": [
+    "Identifica qué componentes hacen que un programa sea entretenido e interactivo.",
+    "Piensa en lo que ve, escucha y controla el usuario durante el juego.",
+    "La respuesta incluye gráficos, audio e interacción mediante dispositivos de entrada."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q6",
+   "concepto": "Técnicas de desarrollo de juegos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué fase previa del proceso de desarrollo de software es fundamental antes de la construcción completa de un juego?",
+   "opciones": [
+    "La eliminación de cualquier documento de concepto o propuesta inicial.",
+    "La publicación inmediata del ejecutable sin realizar pruebas ni diseño previo.",
+    "El análisis, la especificación de requisitos y el diseño de la arquitectura interactiva.",
+    "La sustitución de la lógica de programación por animaciones precalculadas no interactivas."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La documentación de concepto y propuesta es parte clave del diseño de juegos.",
+    "Incorrecto. Publicar sin pruebas ni diseño contradice las buenas prácticas de ingeniería.",
+    "Correcto. El análisis y la especificación de requisitos forman parte de las competencias previas y procesos fundamentales del desarrollo.",
+    "Incorrecto. La interactividad requiere lógica activa de programación, no solo video precalculado."
+   ],
+   "pistas": [
+    "Recuerda los conocimientos previos de ingeniería de software requeridos en el sílabo.",
+    "Piensa en el paso inicial necesario antes de escribir el código definitivo.",
+    "La opción correcta menciona el análisis de requisitos y el diseño."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Software de entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cómo contribuye el estudio del software de entretenimiento a la formación del ingeniero de software?",
+   "opciones": [
+    "Reemplaza los principios de ingeniería de software por técnicas de arte tradicional no informático.",
+    "Restringe su conocimiento únicamente al mantenimiento de redes de computadoras locales.",
+    "Evita el uso de matemáticas, patrones de diseño y algoritmos en la programación.",
+    "Amplía su capacidad para diseñar sistemas interactivos complejos enfocados en la calidad de la experiencia del usuario."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No reemplaza los principios de ingeniería, sino que los aplica al ámbito interactivo.",
+    "Incorrecto. El software de entretenimiento no se limita al mantenimiento de redes físicas.",
+    "Incorrecto. El desarrollo de este software requiere matemáticas, patrones y algoritmos de programación.",
+    "Correcto. Permite integrar diseño, patrones y calidad para construir programas interactivos eficientes orientados al usuario."
+   ],
+   "pistas": [
+    "Considera el perfil profesional del estudiante de Ingeniería de Software.",
+    "Analiza cómo la interactividad y la calidad enriquecen la formación técnica.",
+    "La opción adecuada resalta la capacidad de crear sistemas interactivos complejos orientados al usuario."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 24
+}

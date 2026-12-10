@@ -1,0 +1,225 @@
+{
+ "tema": "t2",
+ "explicacion": "La lógica matemática aplicada es el cimiento fundamental para representar el conocimiento de manera formal en la Web Semántica. Permite estructurar la información para que las máquinas puedan interpretarla y procesarla con precisión. El cálculo proposicional se enfoca en el estudio de las proposiciones y sus valores de verdad, combinándolas mediante operadores lógicos como la conjunción, disyunción e implicación. Por otro lado, el cálculo de predicados amplía esta visión al permitir el uso de variables, cuantificadores (universal y existencial) y relaciones, lo cual modela de forma más realista los objetos del mundo real y sus propiedades. Finalmente, los sistemas de inferencia aplican reglas lógicas para deducir nueva información a partir de hechos ya conocidos. Estas herramientas formales son indispensables para estructurar ontologías y asegurar que los datos enlazados sean coherentes, permitiendo razonamientos automatizados complejos que potencian la interoperabilidad semántica en aplicaciones modernas.",
+ "ejemplo": "Consideremos una proposición simple: P representa la afirmación 'El recurso es una ontología' y Q representa 'El recurso contiene datos semánticos'. Si tenemos la regla lógica P -> Q (si el recurso es una ontología, entonces contiene datos semánticos) y sabemos que P es verdadera, mediante el sistema de inferencia (Modus Ponens) podemos concluir con total certeza que Q es verdadera.",
+ "comprobar": [
+  {
+   "id": "t2-q1",
+   "concepto": "Cálculo proposicional",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué representa una proposición dentro del cálculo proposicional aplicado a la Web Semántica?",
+   "opciones": [
+    "Una afirmación que puede ser verdadera o falsa.",
+    "Un enlace web que apunta a un recurso RDF.",
+    "Una consulta ejecutada directamente en un grafo.",
+    "Una variable numérica sin restricciones de valor."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. En lógica proposicional, una proposición es un enunciado declarativo que posee un valor de verdad definido (verdadero o falso).",
+    "Incorrecto. Un enlace web o URI identifica recursos, pero no constituye por sí mismo una proposición lógica.",
+    "Incorrecto. Las consultas pertenecen a lenguajes específicos como SPARQL, no a la definición básica de proposición.",
+    "Incorrecto. Las variables numéricas pertenecen al ámbito de la aritmética o álgebra tradicional, no al cálculo proposicional."
+   ],
+   "pistas": [
+    "Piensa en la naturaleza básica de cualquier enunciado que afirme algo.",
+    "El concepto clave gira en torno al valor de verdad (binario).",
+    "Se trata de una sentencia declarativa que puede ser evaluada como cierta o falsa."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q2",
+   "concepto": "Cálculo proposicional",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si tenemos dos proposiciones P y Q, ¿cuál es el significado principal de la conjunción (P ^ Q)?",
+   "opciones": [
+    "Ambas proposiciones son excluyentes entre sí.",
+    "Ambas proposiciones deben ser verdaderas para que la conjunción sea verdadera.",
+    "Basta con que una de las dos sea verdadera para que toda la expresión sea verdadera.",
+    "La primera proposición implica obligatoriamente la veracidad de la segunda."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La exclusividad se asocia a la disyunción exclusiva, no a la conjunción.",
+    "Correcto. La conjunción lógica exige que todos sus componentes sean verdaderos simultáneamente.",
+    "Incorrecto. Esa definición corresponde a la disyunción (O), no a la conjunción (Y).",
+    "Incorrecto. La implicación modela condicionales, no la conjunción."
+   ],
+   "pistas": [
+    "Recuerda el operador lógico de la intersección o el 'Y'.",
+    "Analiza el comportamiento estricto de este operador con los valores de verdad.",
+    "Requiere que todos los elementos involucrados se cumplan al mismo tiempo."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q3",
+   "concepto": "Cálculo de predicados",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la principal ventaja del cálculo de predicados frente al cálculo proposicional simple?",
+   "opciones": [
+    "Permite ejecutar consultas de bases de datos relacionales sin SQL.",
+    "Permite utilizar variables, relaciones y cuantificadores para describir objetos.",
+    "Traduce automáticamente cualquier texto natural a código fuente.",
+    "Elimina por completo la necesidad de usar valores de verdad."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Su propósito es la representación del conocimiento formal, no reemplazar directamente a SQL.",
+    "Correcto. El cálculo de predicados introduce la estructura interna de las proposiciones mediante predicados, objetos y cuantificadores.",
+    "Incorrecto. Ningún sistema lógico traduce texto natural de forma mágica y automática sin modelado previo.",
+    "Incorrecto. El cálculo de predicados sigue basándose en la lógica de verdad."
+   ],
+   "pistas": [
+    "Piensa en la necesidad de referirse a elementos específicos y sus propiedades.",
+    "Involucra términos como 'para todo' o 'existe'.",
+    "Permite modelar relaciones entre entidades con mayor detalle."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q4",
+   "concepto": "Cálculo de predicados",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el cálculo de predicados, ¿qué denota el cuantificador existencial (∃)?",
+   "opciones": [
+    "Que el predicado es una constante numérica fija.",
+    "Que la propiedad nunca se cumple para ningún objeto.",
+    "Que al menos un elemento del dominio cumple con la propiedad indicada.",
+    "Que todos los elementos del dominio cumplen obligatoriamente la propiedad."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No tiene relación con constantes numéricas.",
+    "Incorrecto. Si no se cumple para ninguno, la afirmación existencial es falsa.",
+    "Correcto. El cuantificador existencial afirma que existe al menos una instancia que satisface la condición.",
+    "Incorrecto. Esa descripción corresponde al cuantificador universal (∀)."
+   ],
+   "pistas": [
+    "Se asocia con palabras como 'alguno' o 'hay'.",
+    "Indica que con un solo caso favorable es suficiente.",
+    "Su símbolo se lee como 'existe al menos uno'."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q5",
+   "concepto": "Inferencia",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué propósito cumple un sistema de inferencia en el contexto de la representación del conocimiento?",
+   "opciones": [
+    "Derivar lógicamente nuevo conocimiento implícito a partir de hechos explícitos.",
+    "Almacenar archivos de gran tamaño en la memoria secundaria.",
+    "Diseñar la interfaz gráfica de usuario de una aplicación web.",
+    "Comprimir grafos RDF para reducir el tráfico de red."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La inferencia permite deducir información nueva utilizando reglas lógicas y datos existentes.",
+    "Incorrecto. El almacenamiento es función de bases de datos o sistemas de archivos.",
+    "Incorrecto. Las interfaces de usuario pertenecen al desarrollo frontend.",
+    "Incorrecto. La compresión es una tarea técnica de optimización de redes o almacenamiento."
+   ],
+   "pistas": [
+    "Piensa en cómo deducir conclusiones a partir de premisas.",
+    "Permite que el sistema 'piense' o descubra hechos no escritos explícitamente.",
+    "Relaciona reglas y hechos para obtener nuevas deducciones."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t2-q6",
+   "concepto": "Inferencia",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué caracteriza a una regla de inferencia válida?",
+   "opciones": [
+    "Depende exclusivamente de la opinión subjetiva del usuario.",
+    "Funciona únicamente cuando no existen variables en el sistema.",
+    "Permite obtener conclusiones falsas a partir de premisas verdaderas.",
+    "Garantiza que si las premisas son verdaderas, la conclusión también lo es."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La lógica es un sistema formal objetivo, no subjetivo.",
+    "Incorrecto. Las reglas de inferencia operan perfectamente con variables y cuantificadores.",
+    "Incorrecto. Una regla válida nunca genera una conclusión falsa partiendo de premisas verdaderas.",
+    "Correcto. La validez lógica asegura la transmisión de la verdad desde las premisas hacia la conclusión."
+   ],
+   "pistas": [
+    "Analiza la relación de preservación de la verdad.",
+    "Una buena regla nunca falla si sus puntos de partida son correctos.",
+    "Asegura la coherencia lógica de la deducción."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q7",
+   "concepto": "Inferencia",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En los sistemas de razonamiento semántico, ¿cómo se relaciona la inferencia con la lógica matemática aplicada?",
+   "opciones": [
+    "La lógica matemática solo sirve para hacer cálculos aritméticos sin inferencia.",
+    "La inferencia implementa los mecanismos lógicos para automatizar el descubrimiento de conocimiento en ontologías.",
+    "La inferencia reemplaza por completo el uso de cálculos lógicos en la web.",
+    "La inferencia es un concepto exclusivo de la programación orientada a objetos clásica."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La lógica matemática aplicada abarca mucho más que la simple aritmética.",
+    "Correcto. Los motores de inferencia aplican la lógica matemática para razonar sobre ontologías y datos semánticos.",
+    "Incorrecto. La inferencia se fundamenta directamente en la lógica matemática.",
+    "Incorrecto. No pertenece a la programación orientada a objetos tradicional."
+   ],
+   "pistas": [
+    "Conecta los conceptos de reglas, lógica y automatización.",
+    "Los motores de razonamiento utilizan bases lógicas para inferir.",
+    "Es el puente entre la teoría lógica y las herramientas semánticas."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

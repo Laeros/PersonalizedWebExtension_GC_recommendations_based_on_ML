@@ -1,0 +1,225 @@
+{
+ "tema": "t9",
+ "explicacion": "En la ingeniería de software, la medición es el proceso mediante el cual se asignan números o símbolos a atributos de las entidades del software de acuerdo con reglas específicas, permitiendo cuantificar aspectos del proceso y del producto. Las métricas de producto se enfocan en evaluar las características intrínsecas del software resultante, tales como su tamaño, complejidad o número de defectos encontrados, analizando artefactos tangibles como código fuente, diagramas de diseño o la documentación generada. Por otro lado, las métricas de proceso evalúan la eficacia y eficiencia de las actividades, metodologías y fases empleadas durante el ciclo de vida del desarrollo del software, midiendo por ejemplo el tiempo de entrega, la productividad del equipo de trabajo o la tasa de resolución de incidencias. La aplicación adecuada de estos métodos permite a los ingenieros y gestores tomar decisiones informadas, identificar cuellos de botella operativos y asegurar que tanto el proceso de construcción como el producto final cumplan con los estándares de calidad establecidos.",
+ "ejemplo": "Si un equipo de desarrollo desea evaluar su rendimiento y el resultado de su trabajo, puede aplicar una métrica de proceso calculando la densidad promedio de defectos corregidos por semana para verificar la eficiencia del equipo, y una métrica de producto contando las líneas de código fuente (LOC) o los puntos de función para determinar el tamaño total del software entregado.",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Medición",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de control de calidad necesita cuantificar el tamaño del software desarrollado para estimar el esfuerzo requerido. ¿Qué acción corresponde estrictamente a un proceso de medición?",
+   "opciones": [
+    "Asignar un valor numérico a las líneas de código fuente siguiendo una regla predefinida.",
+    "Cambiar el lenguaje de programación del sistema para mejorar el rendimiento general.",
+    "Aprobar la liberación del software al cliente sin realizar revisiones técnicas.",
+    "Reunir al equipo de desarrollo para debatir sobre los problemas de comunicación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La medición implica asignar números o símbolos a atributos del software bajo reglas específicas.",
+    "Incorrecto. Cambiar el lenguaje es una acción de desarrollo o refactorización, no el acto de medir un atributo.",
+    "Incorrecto. Aprobar la liberación es una decisión administrativa y de entrega, no una asignación numérica basada en atributos.",
+    "Incorrecto. Las reuniones de debate corresponden a dinámicas de gestión de equipos y no a la medición directa de atributos."
+   ],
+   "pistas": [
+    "Piensa en la definición fundamental de cuantificar atributos.",
+    "Busca la opción que involucre asignar valores numéricos bajo reglas.",
+    "La medición se relaciona con obtener un número o símbolo representativo."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q2",
+   "concepto": "Métricas de producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para evaluar la complejidad interna de un módulo de software recién programado, ¿cuál de las siguientes opciones representa una aplicación correcta de una métrica de producto?",
+   "opciones": [
+    "Calcular la complejidad ciclomaticana del código fuente del módulo.",
+    "Contar cuántas reuniones de planificación se realizaron durante la semana.",
+    "Evaluar el costo total en la contratación del nuevo personal técnico.",
+    "Medir el tiempo en horas que tardó el programador en escribir el código."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La complejidad ciclomatica evalúa directamente las características internas del código fuente, siendo una métrica de producto.",
+    "Incorrecto. Las reuniones de planificación forman parte de las actividades del proceso de desarrollo.",
+    "Incorrecto. El costo de contratación es una métrica económica o administrativa, no una métrica del producto software.",
+    "Incorrecto. El tiempo que tardó el programador mide el esfuerzo temporal del proceso, clasificándose como métrica de proceso."
+   ],
+   "pistas": [
+    "Recuerda que el producto se refiere al software y sus artefactos tangibles.",
+    "Busca aquella opción que analice directamente el código o la estructura del programa.",
+    "Descartar las opciones relacionadas con tiempo de trabajo o costos administrativos."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "Métricas de proceso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un jefe de proyecto desea medir la eficiencia y el ritmo con el que su equipo de ingenieros resuelve los errores reportados. ¿Qué métrica debe aplicar?",
+   "opciones": [
+    "El tamaño del archivo ejecutable generado tras la compilación.",
+    "El tiempo medio de resolución (MTTR) de los defectos reportados durante el ciclo de desarrollo.",
+    "La cantidad de funciones implementadas en la interfaz de usuario.",
+    "El número total de líneas de código (LOC) escritas al finalizar el proyecto."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El tamaño del archivo ejecutable pertenece a las métricas físicas del producto software.",
+    "Correcto. El tiempo medio de resolución evalúa la eficiencia de las actividades del equipo durante el proceso.",
+    "Incorrecto. La cantidad de funciones de usuario es una métrica característica del producto.",
+    "Incorrecto. Las líneas de código miden el tamaño del producto final, no la eficiencia del proceso."
+   ],
+   "pistas": [
+    "Piensa en qué distingue la actividad del equipo frente al software final.",
+    "Las métricas de proceso evalúan la eficacia de las actividades de desarrollo y gestión.",
+    "El tiempo que toma resolver algo refleja el desempeño del proceso."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q4",
+   "concepto": "Métricas de producto",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes alternativas describe mejor el propósito principal de una métrica de producto en la ingeniería de software?",
+   "opciones": [
+    "Determinar el salario mensual que debe recibir cada desarrollador senior.",
+    "Monitorear la cantidad de café consumida por el equipo de desarrollo durante las horas de trabajo.",
+    "Medir la satisfacción de los clientes con respecto al soporte técnico brindado por la empresa.",
+    "Evaluar la calidad y los atributos tangibles del software resultante como el código y los diseños."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El salario corresponde a la gestión financiera y de recursos humanos.",
+    "Incorrecto. El consumo de café es un factor anecdótico y ajeno a la ingeniería de software.",
+    "Incorrecto. La satisfacción del soporte técnico evalúa un servicio postventa, no el producto de software en sí.",
+    "Correcto. Las métricas de producto se centran en evaluar las propiedades del software y sus documentos asociados."
+   ],
+   "pistas": [
+    "Enfócate en qué se considera el 'producto' dentro de un proyecto de software.",
+    "Busca la opción que mencione artefactos como código o diseños.",
+    "El producto es el resultado tangible entregado al usuario."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Métricas de proceso",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Identifique la afirmación correcta que define la utilidad de las métricas de proceso en un proyecto informático:",
+   "opciones": [
+    "Sirven para determinar el color exacto que tendrá la interfaz gráfica de usuario.",
+    "Ayudan exclusivamente a calcular la cantidad de bytes que ocupará la base de datos final.",
+    "Permiten mejorar las actividades, metodologías y fases empleadas para construir el software.",
+    "Miden la cantidad de errores lógicos incrustados permanentemente en el código fuente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El color de la interfaz es una decisión de diseño de producto, no una métrica de proceso.",
+    "Incorrecto. Los bytes de la base de datos corresponden a una métrica de producto.",
+    "Correcto. Las métricas de proceso evalúan y ayudan a mejorar las actividades y metodologías del ciclo de vida.",
+    "Incorrecto. Los errores en el código representan defectos del producto, no del proceso."
+   ],
+   "pistas": [
+    "Recuerda que el proceso involucra el 'cómo' se hace el software.",
+    "Busca la opción relacionada con metodologías y actividades de desarrollo.",
+    "Las métricas de proceso buscan optimizar la forma de trabajar del equipo."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q6",
+   "concepto": "Medición",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el contexto de la calidad del software, ¿por qué es fundamental realizar una adecuada medición de los atributos?",
+   "opciones": [
+    "Porque garantiza que el costo del desarrollo sea siempre exactamente cero.",
+    "Porque sustituye la documentación formal exigida por los estándares internacionales.",
+    "Porque elimina por completo la necesidad de realizar pruebas de software en el proyecto.",
+    "Porque proporciona datos objetivos para la toma de decisiones informadas y el control de calidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ninguna medición reduce el costo del desarrollo a cero.",
+    "Incorrecto. La medición complementa, pero no sustituye, la documentación formal.",
+    "Incorrecto. Medir no elimina la necesidad de ejecutar pruebas de software.",
+    "Correcto. La medición ofrece datos cuantitativos y objetivos esenciales para tomar decisiones basadas en evidencias."
+   ],
+   "pistas": [
+    "Piensa en la utilidad de los números y datos en la gestión.",
+    "La medición ayuda a basar las decisiones en hechos reales y cuantificables.",
+    "Busca la relación entre datos objetivos y la gestión de calidad."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Métricas de producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se requiere evaluar el tamaño del software utilizando una métrica orientada al tamaño muy conocida que cuantifica las instrucciones ejecutables. ¿Cuál de las siguientes opciones se debe aplicar?",
+   "opciones": [
+    "Calcular la velocidad promedio de los sprints en la metodología ágil.",
+    "Medir el número de horas dedicadas por los analistas en las reuniones.",
+    "Contar el número de líneas de código fuente (LOC).",
+    "Registrar el número de capacitaciones impartidas al personal técnico."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La velocidad de los sprints es una métrica de proceso en marcos ágiles.",
+    "Incorrecto. Las horas de reunión miden aspectos temporales del proceso.",
+    "Correcto. Las líneas de código (LOC) son una métrica de producto orientada al tamaño basada en el código fuente.",
+    "Incorrecto. El registro de capacitaciones evalúa la gestión de recursos humanos y formación."
+   ],
+   "pistas": [
+    "Recuerda que el enunciado menciona una métrica orientada al tamaño del producto.",
+    "Busca la opción que cuantifique directamente el código escrito.",
+    "LOC son las siglas utilizadas para las líneas de código."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

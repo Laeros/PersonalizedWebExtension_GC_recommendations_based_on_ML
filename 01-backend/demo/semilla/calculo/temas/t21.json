@@ -1,0 +1,314 @@
+{
+ "tema": "t21",
+ "explicacion": "Las aplicaciones de la derivada permiten modelar y resolver problemas reales donde se busca optimizar una cantidad, es decir, encontrar valores máximos o mínimos de una función. En la modelación de problemas reales, representamos una situación física, económica o geométrica mediante una función matemática de una variable. Por ejemplo, se puede buscar minimizar el costo de producción o maximizar el área de un terreno delimitado. Para optimizar una función derivable, primero hallamos su primera derivada e igualamos a cero para encontrar los puntos críticos. Luego, utilizamos el criterio de la primera o segunda derivada para determinar si dicho punto corresponde a un máximo o un mínimo local. Finalmente, interpretamos el resultado en el contexto del problema original. Este proceso convierte problemas prácticos verbales en modelos matemáticos concretos resueltos eficientemente mediante el cálculo diferencial.",
+ "ejemplo": "Se desea maximizar el área de un rectángulo con perímetro fijo de 20 metros. El área en función del ancho x es A(x) = x(10 - x) = 10x - x². Derivando e igualando a cero: A'(x) = 10 - 2x = 0, lo que da x = 5. Como A''(5) = -2 < 0, se obtiene un área máxima de A(5) = 25 m² cuando el rectángulo es un cuadrado de 5 m de lado.",
+ "comprobar": [
+  {
+   "id": "t21-q1",
+   "concepto": "Problemas de optimización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor crítico de x que maximiza la función de ganancia G(x) = -x² + 12x - 20.",
+   "opciones": [
+    "x = 20",
+    "x = 0",
+    "x = 12",
+    "x = 6"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se tomó el término independiente de la función en lugar de derivar e igualar a cero.",
+    "Incorrecto. Corresponde a evaluar la función en el origen, no al punto crítico.",
+    "Incorrecto. Se tomó el coeficiente del término lineal en lugar de resolver la derivada igualada a cero.",
+    "Correcto. Derivando G'(x) = -2x + 12 = 0, resolvemos -2x = -12, de donde x = 6."
+   ],
+   "pistas": [
+    "Identifica la función a optimizar y recuerda la condición para encontrar puntos críticos.",
+    "Deriva la función G(x) respecto a x e iguala el resultado a cero.",
+    "La derivada es -2x + 12. Despeja x en la ecuación -2x + 12 = 0."
+   ],
+   "operacion": "resolver",
+   "expresion": "-2*x + 12",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "20",
+    "0",
+    "12",
+    "6"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{6}"
+   }
+  },
+  {
+   "id": "t21-q2",
+   "concepto": "Modelación de problemas reales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un objeto se mueve según la función de posición s(t) = t³ - 6t² + 9t. ¿En qué valores de t > 0 la velocidad instantánea del objeto es igual a cero?",
+   "opciones": [
+    "Solo t = 3",
+    "t = 1 y t = 3",
+    "Solo t = 1",
+    "t = 0 y t = 2"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se omitió la primera raíz positiva t = 1 al resolver la ecuación.",
+    "Correcto. La velocidad es v(t) = s'(t) = 3t² - 12t + 9 = 3(t - 1)(t - 3) = 0, cuyas raíces son t = 1 y t = 3.",
+    "Incorrecto. Solo consideró una de las raíces de la ecuación cuadrática resultante.",
+    "Incorrecto. Se cometió un error al factorizar o resolver la derivada cuadrática."
+   ],
+   "pistas": [
+    "Recuerda que la velocidad instantánea es la primera derivada de la función de posición.",
+    "Calcula s'(t) e iguala el polinomio cuadrático resultante a cero.",
+    "Factoriza 3t² - 12t + 9 como 3(t - 1)(t - 3) = 0 para obtener los dos valores de t."
+   ],
+   "operacion": "resolver",
+   "expresion": "3*x**2 - 12*x + 9",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "1, 3",
+    "1",
+    "0, 2"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{1, 3}"
+   }
+  },
+  {
+   "id": "t21-q4",
+   "concepto": "Modelación de problemas reales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La temperatura de un cuerpo en un experimento varía según T(t) = 100 - 10t + t² (en °C). ¿En qué instante t se alcanza la temperatura mínima?",
+   "opciones": [
+    "t = 100",
+    "t = 0",
+    "t = 10",
+    "t = 5"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se tomó el valor de la temperatura inicial cuando t = 0.",
+    "Incorrecto. Corresponde al instante inicial y no al punto crítico de la función.",
+    "Incorrecto. Se tomó el coeficiente del término lineal sin dividir entre 2 al resolver la ecuación.",
+    "Correcto. T'(t) = -10 + 2t = 0, despejando se obtiene 2t = 10, es decir t = 5."
+   ],
+   "pistas": [
+    "Aplica el criterio de la primera derivada para hallar el instante de temperatura mínima.",
+    "Calcula T'(t) e iguala a cero para encontrar el punto crítico.",
+    "Resuelve la ecuación lineal -10 + 2t = 0."
+   ],
+   "operacion": "resolver",
+   "expresion": "-10 + 2*x",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "100",
+    "0",
+    "10",
+    "5"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{5}"
+   }
+  },
+  {
+   "id": "t21-q6",
+   "concepto": "Modelación de problemas reales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El ingreso total por la venta de x unidades de un producto es I(x) = 50x - 0.5x². Calcule el ingreso marginal I'(x) cuando se venden x = 20 unidades.",
+   "opciones": [
+    "30",
+    "20",
+    "50",
+    "800"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El ingreso marginal es la derivada I'(x) = 50 - x. Evaluando en x = 20 se obtiene I'(20) = 50 - 20 = 30.",
+    "Incorrecto. Se tomó el valor de la cantidad producida x = 20 sin sustituirlo en la función derivada.",
+    "Incorrecto. Corresponde a la derivada evaluada en x = 0.",
+    "Incorrecto. Se evaluó la función de ingreso total I(20) en lugar de la función derivada I'(20)."
+   ],
+   "pistas": [
+    "El ingreso marginal se define como la primera derivada de la función de ingreso I(x).",
+    "Deriva I(x) = 50x - 0.5x² para hallar I'(x).",
+    "Sustituye x = 20 en la expresión obtenida I'(x) = 50 - x."
+   ],
+   "operacion": "evaluar",
+   "expresion": "50 - x",
+   "punto": "20",
+   "lado": "+-",
+   "opciones_sympy": [
+    "30",
+    "20",
+    "50",
+    "800"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "30"
+   }
+  },
+  {
+   "id": "t21-q7",
+   "concepto": "Problemas de optimización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se quiere fabricar un recipiente de base cuadrada sin tapa cuyo área total de material en función del lado de la base x es A(x) = x² + 16/x para x > 0. Halle el valor de x que minimiza la cantidad de material.",
+   "opciones": [
+    "x = 8",
+    "x = 1",
+    "x = 4",
+    "x = 2"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se tomó la constante del numerador sin realizar el despeje algebraico completo.",
+    "Incorrecto. Se evaluó x = 1 sin resolver la ecuación de la derivada nula.",
+    "Incorrecto. Se confundió el resultado de x³ = 8 con x = 4.",
+    "Correcto. A'(x) = 2x - 16/x² = 0 implica 2x³ = 16, luego x³ = 8 y la raíz cúbica es x = 2."
+   ],
+   "pistas": [
+    "Obtén la primera derivada A'(x) con respecto a la variable x.",
+    "Iguala 2x - 16/x² a cero y despeja la potencia x³.",
+    "De la ecuación 2x³ = 16 se deduce x³ = 8, cuya raíz cúbica es x = 2."
+   ],
+   "operacion": "resolver",
+   "expresion": "2*x - 16/x**2",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "8",
+    "1",
+    "4",
+    "2"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{2}"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t21-r1q1",
+   "concepto": "Problemas de optimización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El costo C(x) en dólares para fabricar x unidades de un producto se modela por C(x) = 2x² - 80x + 1500. Halle la cantidad x de unidades que minimiza dicho costo.",
+   "opciones": [
+    "40",
+    "10",
+    "80",
+    "20"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de olvidar dividir por 4 al despejar 4x = 80, o de calcular mal la derivada.",
+    "Incorrecto. Este valor se obtiene dividiendo erróneamente 80 entre 8 en lugar de 4.",
+    "Incorrecto. Corresponde al coeficiente del término lineal sin realizar el despeje con el coeficiente de x.",
+    "Correcto. La derivada es C'(x) = 4x - 80. Al igualar a cero (4x - 80 = 0), se despeja x = 20 unidades."
+   ],
+   "pistas": [
+    "Deriva la función de costo C(x) e iguala el resultado a cero para hallar el valor crítico.",
+    "La derivada de C(x) = 2x² - 80x + 1500 es C'(x) = 4x - 80.",
+    "Resuelve la ecuación de primer grado 4x - 80 = 0 para determinar el valor de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "4*x - 80",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "40",
+    "10",
+    "80",
+    "20"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{20}"
+   }
+  },
+  {
+   "id": "t21-r1q2",
+   "concepto": "Modelación de problemas reales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La concentración C(x) de un medicamento en la sangre (en mg/L) a las x horas de ser administrado es C(x) = 12x - 3x². Halle la razón de cambio instantánea de la concentración a las x = 1 hora.",
+   "opciones": [
+    "12 mg/(L·h)",
+    "6 mg/(L·h)",
+    "3 mg/(L·h)",
+    "9 mg/(L·h)"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Corresponde al término lineal de la función C(x) omitiendo derivar el término cuadrático.",
+    "Correcto. La derivada es C'(x) = 12 - 6x. Evaluando en x = 1 se obtiene C'(1) = 12 - 6(1) = 6 mg/(L·h).",
+    "Incorrecto. Este valor resulta de restar erróneamente los coeficientes o derivar de forma incorrecta.",
+    "Incorrecto. Este valor se obtiene al evaluar directamente la función C(1) = 12(1) - 3(1)² = 9, no su derivada."
+   ],
+   "pistas": [
+    "Recuerda que la razón de cambio instantánea corresponde a la primera derivada de la función.",
+    "Calcula la derivada C'(x) a partir de C(x) = 12x - 3x².",
+    "La derivada es C'(x) = 12 - 6x. Ahora sustituye x = 1 en esta expresión."
+   ],
+   "operacion": "evaluar",
+   "expresion": "12 - 6*x",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "12",
+    "6",
+    "3",
+    "9"
+   ],
+   "tema": "t21",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6"
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t21-q3",
+   "etapa": 3,
+   "motivo": "SymPy: la respuesta no coincide"
+  },
+  {
+   "id": "t21-q5",
+   "etapa": 3,
+   "motivo": "SymPy: la respuesta no coincide"
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 9,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 7,
+  "rechazadas": 2,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.6-flash",
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 171
+}

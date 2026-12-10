@@ -1,0 +1,225 @@
+{
+ "tema": "t19",
+ "explicacion": "La inteligencia artificial y su aplicación en el desarrollo de videojuegos permiten dotar a los personajes no jugables (NPCs) de capacidad de reacción y toma de decisiones automatizadas. A través de algoritmos y reglas lógicas, la IA transforma entornos estáticos en mundos dinámicos donde los personajes pueden patrullar, perseguir al jugador o reaccionar ante obstáculos. En un nivel básico, aplicar inteligencia artificial significa programar comportamientos autónomos que respondan a estímulos del entorno o del usuario sin intervención manual constante. Esto enriquece la experiencia de juego, ofreciendo desafíos crecientes y simulando interacciones realistas dentro del software de entretenimiento.",
+ "ejemplo": "En un videojuego en 2D, se programa un enemigo para que vigile una zona específica. Si el personaje del jugador entra en su radio de visión, el enemigo activa un comportamiento autónomo de persecución hasta alcanzar al jugador o perderlo de vista.",
+ "comprobar": [
+  {
+   "id": "t19-q1",
+   "concepto": "Inteligencia artificial en juegos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo se aplica la inteligencia artificial en un videojuego básico para mejorar la interacción con el usuario?",
+   "opciones": [
+    "Programando comportamientos autónomos y reacciones en los personajes no jugables.",
+    "Diseñando la interfaz de menús principales del sistema.",
+    "Aumentando la resolución gráfica de las texturas en 3D.",
+    "Configurando la teoría del audio y los efectos de sonido ambiental."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La IA en juegos se aplica para dar autonomía y capacidad de reacción a los NPCs.",
+    "Incorrecto. El diseño de menús forma parte de las interfaces de usuario, no de la IA.",
+    "Incorrecto. La resolución gráfica corresponde al renderizado, no a la inteligencia artificial.",
+    "Incorrecto. El audio pertenece al diseño sonoro y no a la lógica de inteligencia artificial."
+   ],
+   "pistas": [
+    "Piensa en qué elementos del juego necesitan tomar decisiones por sí mismos.",
+    "Relaciona la inteligencia artificial con los personajes que no son controlados por el jugador.",
+    "Busca la opción que mencione reacciones y autonomía en el software."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q2",
+   "concepto": "Comportamientos autónomos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si deseas que un enemigo patrulle un pasillo sin intervención del jugador, ¿qué concepto debes aplicar?",
+   "opciones": [
+    "Una modificación de coordenadas espaciales en 3D.",
+    "Un comportamiento autónomo basado en rutinas predefinidas.",
+    "Un ajuste manual constante de la posición del personaje.",
+    "Un patrón de diseño de interfaces gráficas estáticas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las coordenadas espaciales indican dónde está el objeto, pero no su lógica de movimiento autónomo.",
+    "Correcto. El patrullaje automático es un comportamiento autónomo típico gestionado por IA.",
+    "Incorrecto. La intervención manual contradice el principio de autonomía del personaje.",
+    "Incorrecto. Las interfaces gráficas no controlan las acciones de los enemigos en el mundo de juego."
+   ],
+   "pistas": [
+    "El personaje debe actuar por sí mismo según reglas programadas.",
+    "Piensa en la independencia de acción del personaje no jugable.",
+    "La autonomía permite que el software ejecute acciones sin que el usuario las controle directamente."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q3",
+   "concepto": "Inteligencia artificial en juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de integrar inteligencia artificial en los videojuegos según el contexto del desarrollo de software?",
+   "opciones": [
+    "Eliminar la necesidad de crear documentos de diseño de juego.",
+    "Reemplazar por completo la necesidad de programar la física de colisiones.",
+    "Optimizar únicamente el rendimiento del procesador gráfico en 3D.",
+    "Simular respuestas lógicas y dinámicas en los elementos del entorno de entretenimiento."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los documentos de diseño siguen siendo indispensables para planificar el juego.",
+    "Incorrecto. La física de colisiones es un sistema independiente de la inteligencia artificial.",
+    "Incorrecto. La IA se encarga de la lógica y decisiones, no directamente del rendimiento gráfico.",
+    "Correcto. La IA busca aportar lógica y dinamismo a los elementos del juego."
+   ],
+   "pistas": [
+    "Analiza qué función cumple la IA en la experiencia interactiva.",
+    "Piensa en el dinamismo y la lógica dentro del software de entretenimiento.",
+    "La IA aporta comportamiento inteligente al mundo virtual."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q4",
+   "concepto": "Comportamientos autónomos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué caracteriza a un comportamiento autónomo en un personaje no jugable (NPC)?",
+   "opciones": [
+    "Que su única función sea mostrar texto estático en la interfaz.",
+    "Que el usuario deba presionar teclas específicas para moverlo en cada fotograma.",
+    "Que su diseño gráfico esté modelado con mallas tridimensionales complejas.",
+    "Su capacidad para tomar decisiones y reaccionar ante estímulos del entorno sin control directo del jugador."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Mostrar texto estático no requiere procesamiento de inteligencia artificial.",
+    "Incorrecto. Si requiere control directo del usuario, dejaría de ser autónomo.",
+    "Incorrecto. Las mallas 3D corresponden al modelado visual y no a la autonomía de comportamiento.",
+    "Correcto. La autonomía implica actuar de forma independiente ante los estímulos."
+   ],
+   "pistas": [
+    "La palabra 'autónomo' se refiere a la independencia de acción.",
+    "Observa quién controla las decisiones del personaje en este escenario.",
+    "El NPC actúa por iniciativa propia basada en reglas del juego."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q5",
+   "concepto": "Inteligencia artificial en juegos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al desarrollar un juego en 2D, necesitas que un monstruo persiga al jugador al entrar en su rango. ¿Cómo implementas esto?",
+   "opciones": [
+    "Aplicando lógica de IA para detectar la proximidad del jugador y cambiar el estado del monstruo a persecución.",
+    "Añadiendo un menú de opciones al inicio del software.",
+    "Modificando la resolución de la pantalla principal del juego.",
+    "Cambiando el color del sprite del monstruo mediante una textura estática."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La detección y el cambio de estado por proximidad son aplicaciones básicas de IA.",
+    "Incorrecto. Los menús de inicio no controlan la lógica de los enemigos.",
+    "Incorrecto. La resolución afecta la calidad visual, no el comportamiento del enemigo.",
+    "Incorrecto. Modificar el color no genera una reacción de persecución."
+   ],
+   "pistas": [
+    "Piensa en cómo el monstruo sabrá que el jugador está cerca.",
+    "Se requiere evaluar una condición de distancia y cambiar el comportamiento.",
+    "La lógica condicional permite activar la persecución."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t19-q6",
+   "concepto": "Comportamientos autónomos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un programador desea que un NPC salte cada vez que el jugador se acerque a un obstáculo. ¿Qué enfoque debe utilizar?",
+   "opciones": [
+    "Programar una rutina autónoma que detecte la posición del jugador y ejecute la acción de salto.",
+    "Diseñar una animación de salto que se reproduzca únicamente al hacer clic en el menú.",
+    "Configurar una skybox para cambiar el fondo del escenario.",
+    "Establecer coordenadas fijas en 3D que nunca cambien durante la partida."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Combina la detección de posición con un comportamiento autónomo de reacción.",
+    "Incorrecto. El menú no controla las acciones del juego en tiempo real.",
+    "Incorrecto. Las skyboxes solo representan el fondo o cielo del entorno virtual.",
+    "Incorrecto. Unas coordenadas fijas impedirían cualquier movimiento o reacción."
+   ],
+   "pistas": [
+    "El NPC debe reaccionar automáticamente ante una situación del juego.",
+    "Relaciona la acción de saltar con la detección de proximidad.",
+    "El comportamiento autónomo integra detección y respuesta."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q7",
+   "concepto": "Inteligencia artificial en juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante considerar la inteligencia artificial dentro de los fundamentos del software de entretenimiento?",
+   "opciones": [
+    "Porque otorga dinamismo, reto y realismo a la interacción entre el usuario y los elementos virtuales.",
+    "Porque sustituye por completo la necesidad de escribir código de programación en el software.",
+    "Porque regula exclusivamente el volumen del audio por computadora.",
+    "Porque es el único método existente para crear gráficos y texturas en tres dimensiones."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La IA aporta el desafío y la simulación de vida en los mundos interactivos.",
+    "Incorrecto. La IA requiere programación y código para funcionar.",
+    "Incorrecto. El volumen y el audio se gestionan mediante sistemas de sonido.",
+    "Incorrecto. Los gráficos y texturas se manejan mediante motores de renderizado."
+   ],
+   "pistas": [
+    "Piensa en qué hace que un juego sea desafiante y entretenido más allá de los gráficos.",
+    "La IA influye directamente en cómo responde el mundo virtual al jugador.",
+    "Sin IA, los personajes del juego serían totalmente inertes."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

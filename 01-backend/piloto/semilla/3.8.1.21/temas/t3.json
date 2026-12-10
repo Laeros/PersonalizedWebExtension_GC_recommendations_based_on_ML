@@ -1,0 +1,225 @@
+{
+ "tema": "t3",
+ "explicacion": "La teoría de juegos en el desarrollo de videojuegos proporciona un marco conceptual para entender cómo interactúan los sistemas, las reglas y los jugadores dentro de una experiencia interactiva. En el ámbito del diseño de software de entretenimiento, este tema abarca el estudio de elementos fundamentales como la mecánica, la dinámica, el ritmo, el equilibrio y el flujo de una partida. Las mecánicas definen las acciones posibles y los procedimientos formalizados dentro del sistema, mientras que la estructura de reglas establece los límites y las condiciones que condicionan la toma de decisiones del jugador. Al comprender estos principios, los desarrolladores pueden modelar comportamientos interactivos, prever las estrategias de los usuarios y ajustar el balance entre la dificultad y la habilidad. En consecuencia, la teoría de juegos permite estructurar la experiencia interactiva de forma coherente, asegurando que los retos presentados mantengan la motivación y el interés del jugador sin generar frustración ni aburrimiento durante la ejecución de la aplicación.",
+ "ejemplo": "Ejemplo: En un juego de estrategia interactivo donde dos jugadores deciden entre cooperar o competir por un recurso, si ambos cooperan obtienen 2 puntos cada uno, si ambos compiten pierden 1 punto, y si uno compite mientras el otro coopera, el competidor obtiene 3 puntos y el cooperador 0. Al analizar esta estructura de reglas, los diseñadores identifican el dilema y ajustan las recompensas para equilibrar el incentivo de cada opción, garantizando que el ritmo y la dinámica del juego se mantengan interesantes sin generar una estrategia única o dominante.",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "Teoría de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el contexto del diseño de software de entretenimiento, ¿cuál es el propósito principal de aplicar la teoría de juegos?",
+   "opciones": [
+    "Programar los controladores de renderizado gráfico en 2D y 3D para optimizar el rendimiento del hardware.",
+    "Comprender la interacción del sistema, sus mecánicas y las decisiones de los jugadores para lograr un diseño equilibrado.",
+    "Generar automáticamente el guion literario y los diálogos de los personajes principales del videojuego.",
+    "Definir la arquitectura de red para el almacenamiento distribuido de recursos de audio y video."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque la teoría de juegos abarca el análisis conceptual de decisiones e interacción, no el renderizado gráfico de 2D/3D.",
+    "Es correcta porque la teoría de juegos estudia las interacciones del sistema, las mecánicas y las estrategias de decisión de los jugadores para estructurar partidas equilibradas.",
+    "Es incorrecta porque la teoría de juegos no se encarga de la redacción de guiones o diálogos narrativos.",
+    "Es incorrecta porque el almacenamiento de recursos multimedia es un aspecto de infraestructura de software, no de teoría de juegos."
+   ],
+   "pistas": [
+    "Piensa en cómo interactúan los jugadores con las reglas y la toma de decisiones.",
+    "La teoría de juegos se enfoca en el análisis formal de la interacción y el comportamiento de los participantes.",
+    "Busca la opción que mencione la relación entre el sistema, las decisiones del jugador y el diseño equilibrado."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Estructura de reglas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué función cumple la estructura de reglas dentro de la arquitectura conceptual de un videojuego?",
+   "opciones": [
+    "Compilar el código fuente a lenguaje ensamblador para asegurar la colisión física de los objetos.",
+    "Asignar texturas y materiales iluminación a las mallas de los entornos tridimensionales.",
+    "Establecer los límites, condiciones de victoria/derrota y acciones permitidas que rigen el comportamiento del juego.",
+    "Determinar la velocidad de refresco de pantalla según la tasa de cuadros por segundo del monitor."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta porque la compilación de código es un proceso técnico de desarrollo de software, no la definición conceptual de reglas.",
+    "Es incorrecta porque la aplicación de texturas e iluminación corresponde al apartado de estética y gráficos 3D.",
+    "Es correcta porque las reglas definen los límites del espacio de juego, las restricciones y las condiciones bajo las cuales se gana o se pierde.",
+    "Es incorrecta porque la tasa de refresco es un parámetro del hardware y motor gráfico, no de las reglas del juego."
+   ],
+   "pistas": [
+    "Considera qué elemento le indica al jugador qué puede hacer y cómo gana o pierde.",
+    "Las reglas definen las restricciones formales del sistema.",
+    "La opción correcta menciona límites, condiciones de victoria o derrota y acciones permitidas."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Teoría de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿De qué manera se relaciona el equilibrio (balance) con la teoría de juegos según los fundamentos del diseño?",
+   "opciones": [
+    "Fuerza a que todos los juegos compartan la misma dificultad independientemente de la habilidad del usuario.",
+    "Permite ajustar las variables y recompensas para que ninguna estrategia invalide a las demás o rompa el interés.",
+    "Asegura que las texturas en 2D no superen el límite de memoria del procesador gráfico.",
+    "Garantiza que la simulación de físicas mantenga constantes las fuerzas de gravedad e inercia."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque el equilibrio busca adaptar la experiencia o mantener alternativas justas, no imponer una única dificultad rígida.",
+    "Es correcta porque el equilibrio o balance evalúa las opciones de juego para evitar estrategias dominantes y mantener el interés competitivo o cooperativo.",
+    "Es incorrecta porque el manejo de texturas es una restricción técnica de memoria gráfica.",
+    "Es incorrecta porque el equilibrio en la teoría de juegos se refiere al balance del sistema de juego, no a las leyes de física simulada."
+   ],
+   "pistas": [
+    "Piensa en lo que sucede cuando una sola estrategia en un juego siempre gana sin esfuerzo.",
+    "El balance analiza las ventajas de las distintas opciones de los jugadores.",
+    "Selecciona la opción que habla sobre ajustar variables para evitar que una estrategia dominada o dominante rompa el juego."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "Estructura de reglas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un diseñador modifica la cantidad de vidas iniciales y el tiempo límite para completar un nivel, ¿sobre qué aspecto del juego está actuando?",
+   "opciones": [
+    "Sobre los algoritmos de detección de colisiones de mallas 3D.",
+    "Sobre el pipeline de assets encargado de importar modelos tridimensionales.",
+    "Sobre la estructura de reglas que define los parámetros de estado y condición de fin de juego.",
+    "Sobre la semiótica de la interfaz de usuario en el menú principal."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta porque las colisiones detectan contacto físico entre objetos, no la lógica del temporizador o contadores.",
+    "Es incorrecta porque el asset pipeline gestiona la importación de recursos artísticos, no la lógica de vidas o tiempo.",
+    "Es correcta porque las vidas e intervalos de tiempo forman parte de la estructura de reglas que delimitan el intento del jugador.",
+    "Es incorrecta porque la semiótica visual analiza la interpretación de iconos, no los parámetros lógicos de reglas."
+   ],
+   "pistas": [
+    "Analiza si las vidas y el tiempo son gráficos, código de colisión o parámetros lógicos de juego.",
+    "Estos valores imponen limitaciones concretas al jugador.",
+    "Elige la alternativa referente a los parámetros de estado y las condiciones que determinan el fin de la partida."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Teoría de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En la teoría de juegos aplicada al entretenimiento, ¿cómo se entiende el estado de 'flujo' en el jugador?",
+   "opciones": [
+    "El estado mental de máxima concentración donde la dificultad percibida se equipara con la habilidad del jugador.",
+    "El flujo continuo de datos de entrada enviados por el controlador de primera persona al motor de física.",
+    "La tasa de transferencia de datos de audio digital a través del canal envolvente 3D.",
+    "La secuencia ininterrumpida de fotogramas renderizados por segundo durante la partida."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque en el contexto del diseño y teoría de juegos, el flujo representa el equilibrio óptimo entre el reto y las destrezas del usuario.",
+    "Es incorrecta porque esa descripción corresponde a la lectura de periféricos de entrada (input buffering).",
+    "Es incorrecta porque el procesamiento de audio 3D es una técnica de sonido y no el concepto psicológico de flujo de juego.",
+    "Es incorrecta porque la tasa de fotogramas es un indicador de rendimiento de renderizado (FPS)."
+   ],
+   "pistas": [
+    "Relaciona la experiencia del jugador cuando el reto no es ni demasiado fácil ni demasiado difícil.",
+    "El flujo en teoría de juegos implica mantener la inmersión mediante un correcto balance entre reto y habilidad.",
+    "Marca la opción que menciona el estado mental de concentración derivado del equilibrio entre dificultad y destreza."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Estructura de reglas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la diferencia fundamental entre una regla de la estructura del juego y la estrategia de un jugador?",
+   "opciones": [
+    "La regla define las condiciones obligatorias del sistema, mientras que la estrategia es el plan de acción elegido por el jugador dentro de esas reglas.",
+    "La regla es de carácter estético, mientras que la estrategia es un componente de la arquitectura de red.",
+    "La regla solo aplica a los enemigos controlados por IA, mientras que la estrategia solo la ejecuta el usuario humano.",
+    "La regla se escribe en lenguaje de programación C++, mientras que la estrategia se diseña exclusivamente en papel."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque la regla establece la norma inviolable del sistema, mientras que la estrategia es la decisión razonada del participante dentro de los márgenes permitidos.",
+    "Es incorrecta porque ni las reglas son mero arte visual ni la estrategia es un protocolo de red.",
+    "Es incorrecta porque las reglas aplican a todos los agentes del juego, no solo a la inteligencia artificial.",
+    "Es incorrecta porque la forma o medio de representación (código o papel) no define la distinción conceptual entre regla y estrategia."
+   ],
+   "pistas": [
+    "Distingue entre lo que el juego exige obligatoriamente y lo que el jugador decide voluntariamente.",
+    "Una regla limita el espacio de acciones; la estrategia explora las opciones permitidas.",
+    "Identifica la opción que enfrenta las condiciones obligatorias del sistema contra el plan elegido por el jugador."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "Teoría de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Dentro del estudio de la teoría de juegos, ¿qué distingue a la 'mecánica' de la 'dinámica' de un videojuego?",
+   "opciones": [
+    "La mecánica es fija e inmutable durante todo el desarrollo del software, mientras que la dinámica sólo existe en el documento de concepto.",
+    "La mecánica regula el uso de memoria RAM, mientras que la dinámica gestiona la tarjeta de video.",
+    "La mecánica se refiere a los efectos de sonido, mientras que la dinámica es el modelo tridimensional de los personajes.",
+    "La mecánica es la regla o procedimiento formal del sistema, mientras que la dinámica es el comportamiento que surge al ejecutar esas mecánicas con los jugadores."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque la dinámica se manifiesta durante la ejecución del juego real, no solo en la documentación inicial.",
+    "Es incorrecta porque RAM y GPU son aspectos de hardware, ajenos a la definición de mecánicas y dinámicas en teoría de juegos.",
+    "Es incorrecta porque sonido y modelos 3D pertenecen a recursos multimedia y gráfica, no a mecánicas y dinámicas del juego.",
+    "Es correcta porque las mecánicas son las reglas y mecanismos básicos definidos por el sistema, mientras que las dinámicas son los patrones emergentes durante el juego real."
+   ],
+   "pistas": [
+    "Piensa en la diferencia entre las reglas escritas del sistema y el comportamiento resultante cuando la gente juega.",
+    "Las mecánicas son los bloques de construcción; las dinámicas emergen del uso activo de esos bloques.",
+    "La respuesta correcta contrasta las reglas o procedimientos formales con los comportamientos emergentes del juego."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 32
+}

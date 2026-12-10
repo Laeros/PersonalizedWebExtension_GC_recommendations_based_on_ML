@@ -1,0 +1,225 @@
+{
+ "tema": "t15",
+ "explicacion": "La documentación para la liberación del software es el conjunto de artefactos que acompañan a un producto informático al ser desplegado o entregado a producción. Esta documentación asegura que los usuarios, administradores y equipos de operaciones comprendan los cambios realizados y los pasos necesarios para desplegar el sistema de manera segura. Entre sus componentes clave destacan las Notas de versión (Release Notes), que detallan los cambios, nuevas funciones, correcciones de errores y problemas conocidos de la entrega actual. Asimismo, el Manual de instalación proporciona las instrucciones paso a paso para configurar el entorno y desplegar la aplicación correctamente. Por último, la Guía de migración y reversión establece el procedimiento para estructurar o trasladar la información existente hacia la nueva versión, así como el plan de contingencia para restaurar el estado anterior en caso de fallas imprevistas durante la puesta en producción. Construir adecuadamente estos documentos garantiza la continuidad operativa y minimiza los riesgos en la administración de la liberación del software.",
+ "ejemplo": "Ejemplo de estructura de documento de liberación v2.0: 1. Notas de versión: inclusión del módulo de facturación y corrección del error #402. 2. Manual de instalación: ejecución del script deploy.sh en el servidor de aplicaciones. 3. Guía de migración y reversión: comando de actualización del esquema de base de datos y script rollback.sh en caso de fallo.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "Notas de versión (Release Notes)",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la función principal de las Notas de versión (Release Notes) dentro de la documentación de liberación de software?",
+   "opciones": [
+    "Informar los cambios, correcciones de errores y características incluidas en la versión entregada.",
+    "Definir los pasos para restaurar la base de datos a un estado anterior.",
+    "Presentar el informe presupuestal de la gestión de la configuración.",
+    "Describir paso a paso la instalación del sistema en un servidor de producción."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las notas de versión comunican las modificaciones, mejoras y errores corregidos de una versión específica.",
+    "Incorrecto. El procedimiento de restauración de base de datos corresponde a la guía de reversión.",
+    "Incorrecto. El aspecto presupuestal no forma parte de la documentación técnica de liberación.",
+    "Incorrecto. La descripción de la instalación corresponde al manual de instalación."
+   ],
+   "pistas": [
+    "Piensa en el documento que lee el usuario o cliente para saber qué hay de nuevo.",
+    "Enfócate en la descripción sintética del contenido de la entrega actual.",
+    "Este documento enumera los cambios, nuevas funciones y correcciones aplicadas a la versión."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "Manual de instalación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es crucial incluir las dependencias de software y requisitos de sistema en el Manual de instalación?",
+   "opciones": [
+    "Para permitir que los desarrolladores creen solicitudes de cambio.",
+    "Para registrar las métricas de pruebas del proyecto.",
+    "Para asegurar que el entorno destino cumpla los prerrequisitos antes de ejecutar los comandos de despliegue.",
+    "Para listar las incidencias resueltas durante la semana."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las solicitudes de cambio se realizan en el proceso de control de cambios, no en el manual de instalación.",
+    "Incorrecto. El registro de métricas de prueba pertenece al reporte del estado de configuración.",
+    "Correcto. Especificar dependencias y requisitos evita fallos al momento de instalar en el entorno de destino.",
+    "Incorrecto. Listar las incidencias resueltas es propio de las notas de versión."
+   ],
+   "pistas": [
+    "Considera qué necesita el entorno antes de iniciar la instalación.",
+    "Identifica la sección que evita errores de incompatibilidad en el servidor destino.",
+    "La opción correcta se refiere a garantizar la compatibilidad y prerrequisitos del entorno antes del despliegue."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Guía de migración y reversión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante un despliegue, la actualización del esquema de base de datos falla a mitad de camino. ¿Qué sección del artefacto de liberación debe ejecutarse inmediatamente?",
+   "opciones": [
+    "El registro de cambios de las Notas de versión.",
+    "El script de instalación inicial del Manual de instalación.",
+    "El procedimiento de reversión (rollback) de la Guía de migración y reversión.",
+    "El formulario de solicitud de cambio."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las notas de versión solo documentan cambios, no contienen los scripts de contingencia.",
+    "Incorrecto. Ejecutar la instalación inicial sobre un estado corrupto empeoraría el error.",
+    "Correcto. El plan o procedimiento de reversión especifica cómo retornar el sistema a un estado estable previo.",
+    "Incorrecto. La solicitud de cambio se gestiona antes de la implementación, no durante una falla crítica de despliegue."
+   ],
+   "pistas": [
+    "Reflexiona sobre la acción de volver atrás ante un fallo imprevisto.",
+    "Busca el plan de contingencia diseñado para devolver el sistema a su estado previo.",
+    "La respuesta correcta indica la ejecución del script o plan de rollback."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Notas de versión (Release Notes)",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al revisar el borrador de unas Notas de versión, observas que incluye detalles del código fuente interno y contraseñas de servidores de desarrollo. ¿Cuál es el problema de este enfoque?",
+   "opciones": [
+    "Invalida automáticamente la línea base aprobada de la versión.",
+    "Expone información sensible de seguridad y detalles técnicos innecesarios para las notas de versión.",
+    "Falta incluir los requerimientos funcionales aprobados por el comité.",
+    "Impide que el manual de instalación sea redactado correctamente."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La línea base no se invalida por un error de redacción en las notas de versión.",
+    "Correcto. Las notas de versión deben contener resúmenes de cambios para usuarios o administradores, protegiendo credenciales e información sensible de seguridad.",
+    "Incorrecto. Las notas de versión no son para documentar requerimientos aprobados.",
+    "Incorrecto. La redacción del manual de instalación es independiente del contenido de seguridad expuesto en las notas de versión."
+   ],
+   "pistas": [
+    "Analiza la audiencia a la que van dirigidas las notas de versión y los aspectos de seguridad.",
+    "Considera los riesgos de colocar claves y código privado en documentos de distribución.",
+    "La opción correcta señala el riesgo de exponer contraseñas y detalles internos innecesarios."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "Manual de instalación",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Un equipo de operaciones evalúa dos propuestas de Manual de instalación. La Propuesta A describe solo comandos genéricos sin validar prerrequisitos. La Propuesta B incluye prerrequisitos, variables de entorno y pasos de verificación post-instalación. ¿Por qué se debe elegir la Propuesta B?",
+   "opciones": [
+    "Porque la Propuesta B incluye las métricas de ejecución de pruebas.",
+    "Porque la Propuesta B reduce la ambigüedad y el riesgo de fallas durante el despliegue al cubrir todo el flujo de instalación.",
+    "Porque la Propuesta B es obligatoria para aprobar una solicitud de cambio.",
+    "Porque la Propuesta B elimina la necesidad de contar con una guía de migración y reversión."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las métricas de pruebas pertenecen a los reportes del estado de configuración, no al manual.",
+    "Correcto. Un manual completo reduce riesgos al especificar prerrequisitos, configuración y validaciones de éxito.",
+    "Incorrecto. El manual de instalación no sustituye la aprobación del comité de cambios.",
+    "Incorrecto. La guía de migración y reversión sigue siendo necesaria independientemente de la calidad del manual."
+   ],
+   "pistas": [
+    "Evalúa cuál propuesta ofrece mayor cobertura y seguridad al equipo de operaciones.",
+    "Identifica qué propuesta previene errores en el servidor mediante validaciones y variables de entorno.",
+    "La respuesta idónea destaca la reducción de riesgos y ambigüedad en el proceso de despliegue."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Guía de migración y reversión",
+   "nivel_bloom": "Crear",
+   "enunciado": "Debes diseñar la estructura del documento de Guía de migración y reversión para un sistema que actualiza su estructura de datos de la versión 1.0 a la 2.0. ¿Qué secciones principales debes considerar necesariamente para estructurar dicho documento de forma completa?",
+   "opciones": [
+    "Historias de usuario, estimación de costos y cronograma de pruebas.",
+    "Instrucciones de compilación de código fuente y manual de usuario.",
+    "Solicitud de cambio, lista de incidencias y métricas del proyecto.",
+    "Estrategia de transformación de datos (migración) y plan de retorno al estado anterior (reversión)."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las historias de usuario y costos pertenecen a la gestión del proyecto, no al documento de migración y reversión.",
+    "Incorrecto. Las instrucciones de compilación son parte de la guía de construcción o instalación, no de migración y reversión.",
+    "Incorrecto. Las solicitudes de cambio e incidencias pertenecen al control de la configuración.",
+    "Correcto. Diseñar este documento exige definir el proceso para transformar o trasladar los datos (migración) y el plan de retroceso si falla (reversión)."
+   ],
+   "pistas": [
+    "Piensa en los dos aspectos centrales expuestos en el propio nombre del concepto.",
+    "Debes considerar la transformación de datos hacia el nuevo esquema y el plan de contingencia.",
+    "Elige la opción que combina el traslado o transformación de datos con el procedimiento de retorno a la versión anterior."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Notas de versión (Release Notes)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar la sección de 'Problemas conocidos' en las Notas de versión para la entrega de un módulo de software, ¿cuál de los siguientes contenidos es adecuado incluir?",
+   "opciones": [
+    "Una falla secundaria detectada que no bloquea la liberación, junto a un trabajo alternativo (workaround).",
+    "Los scripts de restauración de la base de datos.",
+    "Las actas de aprobación del comité de control de cambios.",
+    "El código fuente completo de los componentes afectados."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los problemas conocidos alertan sobre limitaciones menores no bloqueantes y sugieren alternativas temporales a los usuarios.",
+    "Incorrecto. Los scripts de restauración corresponden a la guía de reversión.",
+    "Incorrecto. Las actas del comité pertenecen al proceso de control de la configuración.",
+    "Incorrecto. El código fuente no debe incluirse en las notas de versión."
+   ],
+   "pistas": [
+    "Considera la utilidad de informar sobre limitaciones conocidas sin detener el despliegue.",
+    "Busca la alternativa que ofrece una solución temporal a un fallo no crítico.",
+    "La opción correcta describe una falla menor identificada con su respectivo trabajo alternativo."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 36
+}

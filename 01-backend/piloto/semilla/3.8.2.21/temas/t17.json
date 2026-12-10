@@ -1,0 +1,225 @@
+{
+ "tema": "t17",
+ "explicacion": "La mejora continua es una filosofía esencial en la ingeniería de software que busca optimizar constantemente los procesos y productos. Para lograrlo, se utilizan principios fundamentales como el ciclo PDCA, que significa Planificar, Hacer, Verificar y Actuar, permitiendo estructurar los cambios de forma ordenada. Asimismo, la metodología Kaizen promueve la realización de pequeñas mejoras diarias con la participación de todo el equipo. Cuando ocurren fallas o defectos en el software, es indispensable realizar un análisis de causas raíz para identificar el origen real del problema y evitar que vuelva a suceder, en lugar de solo corregir el síntoma superficial. Al aplicar estos conceptos, los equipos de desarrollo pueden elevar la calidad del producto final y reducir costos de manera progresiva y sostenible.",
+ "ejemplo": "En un equipo de desarrollo se detectó un alto número de defectos en el módulo de pagos. Aplicando PDCA, primero se planificó revisar el código fuente (Plan), luego se aplicó una revisión estricta en el entorno de pruebas (Hacer), se midió la reducción de errores (Verificar) y finalmente se estandarizó la nueva revisión obligatoria para futuros despliegues (Actuar).",
+ "comprobar": [
+  {
+   "id": "t17-q1",
+   "concepto": "PDCA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la fase de desarrollo de un sistema, el equipo identifica que las pruebas unitarias fallan frecuentemente. Siguiendo el ciclo PDCA, ¿qué acción corresponde estrictamente a la fase de 'Verificar'?",
+   "opciones": [
+    "Diseñar un plan detallado sobre cómo se solucionarán los errores encontrados en el código.",
+    "Implementar el nuevo código corregido en el repositorio principal del proyecto.",
+    "Programar las nuevas líneas de código para resolver las fallas identificadas.",
+    "Comparar los resultados actuales de las pruebas con los objetivos de calidad esperados para medir el impacto."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Diseñar un plan corresponde a la fase de Planificar.",
+    "Incorrecto. Implementar código corresponde a la fase de Hacer.",
+    "Incorrecto. Programar el código pertenece a la fase de Hacer.",
+    "Correcto. La fase de Verificar implica comprobar, medir y comparar los resultados obtenidos contra lo planeado."
+   ],
+   "pistas": [
+    "Piensa en qué etapa se evalúan los resultados obtenidos.",
+    "Esta fase no ejecuta cambios ni planifica futuros trabajos, solo mide.",
+    "Busca la opción que habla de comparar o medir métricas."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q2",
+   "concepto": "Kaizen",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de ingenieros de software decide implementar la filosofía Kaizen para mejorar su productividad semanal. ¿Cuál de las siguientes acciones refleja mejor este principio?",
+   "opciones": [
+    "Reemplazar por completo el lenguaje de programación y la arquitectura del sistema en un solo fin de semana.",
+    "Esperar a que finalice todo el proyecto para realizar una única gran auditoría de calidad externa.",
+    "Realizar pequeños ajustes diarios en la revisión de código entre compañeros para optimizar el proceso de forma gradual.",
+    "Despedir al personal con menor rendimiento para contratar nuevos desarrolladores senior."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Cambiar toda la arquitectura de golpe va en contra de la filosofía de pequeños pasos de Kaizen.",
+    "Incorrecto. Esperar al final del proyecto es un enfoque tradicional sin mejora continua.",
+    "Correcto. Kaizen se enfoca en mejoras continuas, pequeñas y graduales con la participación constante del equipo.",
+    "Incorrecto. Kaizen no se basa en despidos, sino en optimizar procesos y capacitar."
+   ],
+   "pistas": [
+    "Recuerda que Kaizen significa cambio para mejor de manera gradual.",
+    "Busca la opción que evite cambios drásticos y repentinos.",
+    "Elige la alternativa que promueva la constancia y el trabajo en equipo."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q3",
+   "concepto": "Causas raíz",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Se presenta un fallo crítico de desbordamiento de memoria en producción. El equipo de calidad necesita realizar un análisis de causa raíz. ¿Cuál es el objetivo principal de este análisis?",
+   "opciones": [
+    "Modificar la interfaz de usuario para que el cliente no note el error de memoria.",
+    "Reiniciar el servidor web inmediatamente para que el sistema vuelva a estar operativo.",
+    "Asignar la culpa al desarrollador junior que escribió el código del módulo afectado.",
+    "Identificar el origen fundamental y subyacente del fallo para prevenir su recurrencia definitiva."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Cambiar la interfaz oculta el problema pero no resuelve la falla técnica.",
+    "Incorrecto. Reiniciar el servidor es una solución temporal que solo corrige el síntoma.",
+    "Incorrecto. Buscar culpables no es el propósito del análisis de procesos y calidad.",
+    "Correcto. El análisis de causa raíz busca la fuente original del problema para evitar que vuelva a ocurrir."
+   ],
+   "pistas": [
+    "El análisis busca ir más allá de los síntomas visibles.",
+    "Piensa en prevenir el problema a largo plazo.",
+    "Selecciona la opción que investiga el fondo del problema técnico."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q4",
+   "concepto": "PDCA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En la fase 'Actuar' del ciclo PDCA aplicado a un proceso de revisión de código, ¿cuál de las siguientes acciones es la más adecuada?",
+   "opciones": [
+    "Ejecutar pruebas manuales y automáticas sin registrar los resultados obtenidos.",
+    "Planificar los objetivos de la siguiente iteración del proyecto de software.",
+    "Estandarizar la nueva lista de verificación de código en toda la organización si los resultados fueron exitosos.",
+    "Identificar los defectos sin realizar ninguna modificación en el proceso actual."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Ejecutar pruebas corresponde a la fase de Hacer o Verificar.",
+    "Incorrecto. Planificar los objetivos pertenece a la fase de Planificar.",
+    "Correcto. En la fase de Actuar se estandarizan las mejoras si funcionaron o se ajustan si no dieron el resultado esperado.",
+    "Incorrecto. No hacer modificaciones anula el propósito de la fase Actuar."
+   ],
+   "pistas": [
+    "Esta es la última fase del ciclo PDCA.",
+    "Piensa en qué se hace cuando un cambio resulta ser exitoso para que perdure.",
+    "Busca la opción relacionada con la estandarización o institucionalización."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q5",
+   "concepto": "Kaizen",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la aplicación de la metodología Kaizen en el desarrollo de software, ¿cuál de los siguientes enunciados describe una mala interpretación de su aplicación?",
+   "opciones": [
+    "Revisar constantemente los estándares de codificación para hacerlos más eficientes.",
+    "Considerar que la calidad es un destino final alcanzado y que ya no se requieren más mejoras.",
+    "Fomentar la participación activa de los desarrolladores en la sugerencia de mejoras diarias.",
+    "Implementar pequeños cambios incrementales en las herramientas de integración continua."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Revisar estándares apoya la optimización constante.",
+    "Correcto. La mejora continua (Kaizen) nunca termina; asumir que se alcanzó un límite final contradice el principio.",
+    "Incorrecto. Fomentar la participación es una práctica correcta y deseada en Kaizen.",
+    "Incorrecto. Los cambios incrementales son la base de esta metodología."
+   ],
+   "pistas": [
+    "Busca la alternativa que contradiga el concepto de 'continuo'.",
+    "Kaizen asume que siempre hay espacio para mejorar.",
+    "Una mentalidad estática va en contra de esta filosofía."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t17-q6",
+   "concepto": "Causas raíz",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante una revisión de defectos, se descubre que un módulo de software falla porque se omitió la validación de nulos en los parámetros de entrada. ¿Cuál representa una correcta aplicación del análisis de causa raíz para este caso?",
+   "opciones": [
+    "Ignorar el error si ocurre con poca frecuencia en el sistema de producción.",
+    "Investigar por qué el estándar de codificación o la revisión previa permitió pasar código sin validación de nulos.",
+    "Añadir únicamente un parche rápido en esa línea de código y cerrar el ticket inmediatamente.",
+    "Culpar al cliente por no especificar los datos de entrada de manera correcta."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Ignorar errores va en contra de la gestión de calidad.",
+    "Correcto. Analizar la causa raíz implica revisar el proceso o estándar que permitió que el defecto fuera introducido.",
+    "Incorrecto. Añadir un parche solo corrige el síntoma inmediato.",
+    "Incorrecto. Culpar al cliente no resuelve las deficiencias internas del proceso de desarrollo."
+   ],
+   "pistas": [
+    "El análisis debe profundizar en el proceso de desarrollo.",
+    "Pregúntate qué falló en el proceso para que el error llegara al código.",
+    "Busca la opción que examine el estándar o la revisión previa."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q7",
+   "concepto": "PDCA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de desarrollo de software utiliza el ciclo PDCA. En la fase de 'Planificar', ¿cuál de las siguientes actividades deben realizar obligatoriamente?",
+   "opciones": [
+    "Definir los objetivos de calidad y establecer los métodos o procesos necesarios para alcanzarlos.",
+    "Desplegar la versión final del sistema de software en los servidores de producción de los usuarios.",
+    "Ajustar los estándares de la organización tras haber finalizado completamente el proyecto.",
+    "Verificar que las métricas de defectos coincidan exactamente con las expectativas del cliente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. En la fase de planificación se establecen metas, objetivos y los métodos para lograrlos.",
+    "Incorrecto. Desplegar software pertenece a la fase de Hacer.",
+    "Incorrecto. Ajustar estándares corresponde a la fase de Actuar.",
+    "Incorrecto. Verificar métricas corresponde a la fase de Verificar."
+   ],
+   "pistas": [
+    "Es la primera fase del ciclo.",
+    "Involucra la definición de metas y estrategias previas a la ejecución.",
+    "Selecciona la alternativa que habla de establecer objetivos y métodos."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

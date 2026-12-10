@@ -1,0 +1,1 @@
+arquitectura 744s modelo: gemini-3.6-flash temas: 19 problemas por ronda: [1, 0] descartados: []

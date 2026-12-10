@@ -1,0 +1,225 @@
+{
+ "tema": "t2",
+ "explicacion": "El software de entretenimiento abarca sistemas interactivos diseñados para brindar recreación y diversión a los usuarios. Dentro de este ámbito, la clasificación de juegos permite categorizar las experiencias según sus mecánicas, reglas y dinámicas principales, como la estrategia, la acción o los acertijos. Por otro lado, las plataformas de entretenimiento se refieren a los entornos tecnológicos o hardware en los cuales se ejecutan y distribuyen estos programas, incluyendo consolas, computadoras y dispositivos móviles. Comprender los tipos de software de entretenimiento ayuda a los desarrolladores de software a identificar adecuadamente el público objetivo, adaptar los controles y optimizar los recursos técnicos según el medio de ejecución elegido. Además, esta distinción es clave al momento de planificar el diseño interactivo y la interfaz, asegurando que la experiencia del usuario sea fluida y funcional dentro del ecosistema digital correspondiente.",
+ "ejemplo": "Un equipo de desarrollo crea un videojuego enfocado en la resolución de acertijos mediante interacción táctil. En este caso, la clasificación de juegos ubica al título dentro de la categoría de rompecabezas o lógica por sus mecánicas interactivas, mientras que los dispositivos móviles constituyen la plataforma de entretenimiento elegida para su ejecución.",
+ "comprobar": [
+  {
+   "id": "t2-q1",
+   "concepto": "Clasificación de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de establecer una clasificación de juegos dentro del software de entretenimiento?",
+   "opciones": [
+    "Agrupar las obras según sus mecánicas e interacciones para facilitar su análisis y diseño.",
+    "Limitar el número de jugadores que pueden acceder a un videojuego simultáneamente.",
+    "Reemplazar los documentos de diseño y la especificación funcional del proyecto.",
+    "Determinar el lenguaje de programación exclusivo en el que debe construirse el software."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La clasificación categoriza las experiencias según sus reglas y mecánicas, lo que orienta el diseño.",
+    "Incorrecto. La clasificación de juegos no tiene como fin restringir la cantidad de usuarios simultáneos.",
+    "Incorrecto. Clasificar un juego no sustituye la elaboración de los documentos de diseño requeridos.",
+    "Incorrecto. El lenguaje de programación no queda determinado por la categoría o clasificación del juego."
+   ],
+   "pistas": [
+    "Piensa en cómo las reglas e interacciones definen el tipo de experiencia para el usuario.",
+    "Identifica el beneficio organizativo y conceptual para el equipo de diseño de software.",
+    "Busca la opción que conecta las mecánicas del juego con la categorización del diseño."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q2",
+   "concepto": "Plataformas de entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué define a una plataforma de entretenimiento en el contexto del desarrollo de videojuegos?",
+   "opciones": [
+    "El entorno tecnológico o dispositivo de hardware donde se ejecuta el software.",
+    "El género narrativo utilizado en la historia del juego.",
+    "El conjunto de reglas matemáticas que rigen la dificultad dinámica.",
+    "El documento de propuesta inicial enviado al cliente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La plataforma se refiere al hardware y entorno donde se despliega y ejecuta el software.",
+    "Incorrecto. El género narrativo corresponde a la historia y no a la plataforma tecnológica.",
+    "Incorrecto. Las reglas de dificultad forman parte del equilibrio y la lógica del juego.",
+    "Incorrecto. El documento de propuesta es un artefacto de gestión, no la plataforma de ejecución."
+   ],
+   "pistas": [
+    "Considera el aspecto físico o de sistema operativo donde corre el programa.",
+    "Diferencia entre el contenido del juego y el medio físico o tecnológico de ejecución.",
+    "La respuesta correcta señala el dispositivo o hardware sobre el cual se ejecuta el software."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q3",
+   "concepto": "Clasificación de juegos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Si un software de entretenimiento basa su experiencia en la toma de decisiones estratégicas y planificación de recursos, ¿a qué tipo de clasificación pertenece prioritariamente?",
+   "opciones": [
+    "Motor de renderizado 2D",
+    "Plataforma de hardware",
+    "Juego de estrategia",
+    "Sistema operativo"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El motor de renderizado es una herramienta técnica de gráficos, no un género o tipo de juego.",
+    "Incorrecto. La plataforma de hardware es el dispositivo físico, no una categoría de juego.",
+    "Correcto. Los juegos centrados en planificación y toma de decisiones se clasifican como juegos de estrategia.",
+    "Incorrecto. Un sistema operativo administra recursos del sistema, no es una categoría de juego."
+   ],
+   "pistas": [
+    "Relaciona la mecánica de planificación con el tipo de experiencia que vive el jugador.",
+    "Distingue entre categorías de diseño de juego y herramientas puramente técnicas.",
+    "Elige la opción que nombra explícitamente el género enfocado en la táctica y la planificación."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q4",
+   "concepto": "Plataformas de entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es fundamental para un desarrollador comprender las características de la plataforma de entretenimiento elegida?",
+   "opciones": [
+    "Porque la plataforma elimina automáticamente la necesidad de realizar pruebas de rendimiento.",
+    "Porque la plataforma impone restricciones técnicas y define el esquema de entrada para el usuario.",
+    "Porque garantiza que el videojuego no requerirá interfaces gráficas ni menús.",
+    "Porque sustituye por completo el uso de patrones de diseño en el código."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de rendimiento siguen siendo indispensables independientemente de la plataforma.",
+    "Correcto. Cada plataforma exige adaptar controles, resolución y recursos a sus capacidades y límites.",
+    "Incorrecto. Todos los juegos interactivos requieren interfaces para comunicarse con el usuario.",
+    "Incorrecto. Los patrones de diseño siguen siendo necesarios para organizar la arquitectura del software."
+   ],
+   "pistas": [
+    "Piensa en las limitaciones físicas y de hardware de consolas, PC o móviles.",
+    "Analiza cómo la plataforma influye en la interacción del usuario y los recursos gráficos.",
+    "Selecciona la opción que menciona los límites técnicos y los sistemas de entrada de la plataforma."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q5",
+   "concepto": "Clasificación de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué diferencia existe entre clasificar un juego por sus mecánicas y categorizarlo por su plataforma de entretenimiento?",
+   "opciones": [
+    "Las mecánicas definen cómo interactúa el jugador, mientras que la plataforma define el medio tecnológico de ejecución.",
+    "Las mecánicas determinan el costo comercial, mientras que la plataforma define el idioma del guion.",
+    "No existe diferencia, ambos términos son sinónimos exactos en el desarrollo de software.",
+    "Las mecánicas dependen del hardware, mientras que la plataforma depende únicamente de la historia."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La clasificación por mecánicas describe las reglas y acciones; la plataforma describe el hardware o sistema.",
+    "Incorrecto. Ni las mecánicas definen el costo comercial ni la plataforma fija el idioma.",
+    "Incorrecto. Son conceptos distintos dentro de los fundamentos del software de entretenimiento.",
+    "Incorrecto. Las mecánicas responden a las reglas del diseño y la plataforma representa la infraestructura técnica."
+   ],
+   "pistas": [
+    "Diferencia el modo en que se juega (reglas) del soporte técnico donde se ejecuta (dispositivo).",
+    "Asocia las mecánicas con la interacción del usuario y la plataforma con el soporte tecnológico.",
+    "La respuesta correcta contrapone la interacción y reglas frente al medio tecnológico."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t2-q6",
+   "concepto": "Plataformas de entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Al adaptar un videojuego pensado para computadoras personales hacia dispositivos móviles, ¿cuál de los siguientes aspectos se ve directamente afectado por el cambio de plataforma?",
+   "opciones": [
+    "La competencia del perfil de egreso del ingeniero.",
+    "El título final que la empresa elija registrar legalmente.",
+    "La bibliografía obligatoria del curso de desarrollo.",
+    "El esquema de entrada y la interfaz de usuario."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La competencia del perfil de egreso es un logro institucional, no un componente técnico del juego.",
+    "Incorrecto. El registro legal del nombre no depende del hardware o plataforma donde corra el juego.",
+    "Incorrecto. La bibliografía del curso es un aspecto académico ajeno al software en desarrollo.",
+    "Correcto. Pasar de mouse y teclado a pantalla táctil exige rediseñar los controles y la interfaz."
+   ],
+   "pistas": [
+    "Piensa en la diferencia entre usar teclado con mouse y usar una pantalla táctil.",
+    "Enfócate en cómo el usuario envía comandos al sistema según el dispositivo.",
+    "Busca la opción que menciona los controles e interfaz gráfica de interacción."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q7",
+   "concepto": "Clasificación de juegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cómo influye la clasificación de juegos en la fase inicial de especificación de requisitos de software?",
+   "opciones": [
+    "Elimina la necesidad de definir el público objetivo del proyecto.",
+    "Permite programar el juego completo sin requerir algoritmos ni lógica de control.",
+    "Ayuda a definir qué tipo de interacciones, reglas y respuestas del sistema se deben implementar.",
+    "Garantiza que el juego no necesite ninguna documentación de diseño."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Conocer el tipo de juego ayuda a precisar el público objetivo, no a ignorarlo.",
+    "Incorrecto. Todo juego requiere código, lógica y algoritmos de control para funcionar.",
+    "Correcto. Entender el tipo de juego aclara los requisitos funcionales de mecánicas e interacción.",
+    "Incorrecto. La especificación de requisitos y los documentos de diseño son esenciales en todo proyecto."
+   ],
+   "pistas": [
+    "Considera cómo las reglas de una categoría orientan las funciones requeridas del software.",
+    "Relaciona la categorización del juego con la definición de los requisitos del usuario.",
+    "Elige la opción que destaca la definición de interacciones y reglas del sistema."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 27
+}

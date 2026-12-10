@@ -1,0 +1,106 @@
+{
+ "unidad": "IV",
+ "caso": "En la empresa CloudTech, el equipo de desarrollo finalizó el primer release de una plataforma bancaria. Durante la fase de cierre, el arquitecto líder convoca una sesión de evaluación de la calidad del diseño de software para revisar el cumplimiento de los requerimientos del sistema. Para ello, el equipo identifica atributos de calidad esenciales como el rendimiento y la modificabilidad. Asimismo, ejecutan un análisis de código fuente con herramientas automatizadas para detectar posibles fallas estructurales y malas prácticas. Finalmente, aplican técnicas de medición de calidad mediante indicadores cuantitativos para verificar si la solución soporta la carga esperada antes del despliegue en producción.",
+ "preguntas": [
+  {
+   "id": "uIV-q1",
+   "concepto": "Atributos de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según el caso de la plataforma bancaria, ¿cuáles son los atributos de calidad explícitamente identificados por el equipo para evaluar el diseño?",
+   "opciones": [
+    "Portabilidad y costo de licenciamiento.",
+    "Disponibilidad y concurrencia de base de datos.",
+    "Usabilidad y cobertura de pruebas unitarias.",
+    "Rendimiento y modificabilidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ni la portabilidad ni el costo de licenciamiento se mencionan como los atributos identificados en el caso.",
+    "Incorrecto. Aunque la concurrencia y disponibilidad son relevantes en banca, el caso cita expresamente rendimiento y modificabilidad.",
+    "Incorrecto. La cobertura de pruebas es una métrica de prueba y la usabilidad no figura entre los atributos señalados en el texto.",
+    "Correcto. El caso menciona de forma explícita que el equipo identifica atributos de calidad esenciales como el rendimiento y la modificabilidad."
+   ],
+   "pistas": [
+    "Revisa la sección del texto donde se listan las características de calidad evaluadas en el sistema bancario.",
+    "Ubica la oración que nombra directamente dos ejemplos concretos de atributos esenciales.",
+    "Identifica los dos términos exactos que acompañan a la frase 'atributos de calidad esenciales como'."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q2",
+   "concepto": "Análisis de código",
+   "nivel_bloom": "Recordar",
+   "enunciado": "De acuerdo con el caso expuesto, ¿con qué propósito ejecuta el equipo el análisis de código fuente mediante herramientas automatizadas?",
+   "opciones": [
+    "Para definir los requisitos funcionales de los clientes del banco.",
+    "Para redactar el manual de usuario final de la aplicación bancaria.",
+    "Para detectar posibles fallas estructurales y malas prácticas.",
+    "Para estimar el presupuesto comercial del despliegue en la nube."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los requisitos funcionales se definen al inicio del ciclo de vida y no mediante análisis automatizado de código.",
+    "Incorrecto. La elaboración de manuales de usuario no corresponde a los objetivos del análisis de código fuente descritos en el caso.",
+    "Correcto. El texto indica textualmente que ejecutan el análisis para detectar posibles fallas estructurales y malas prácticas.",
+    "Incorrecto. La estimación financiera de infraestructura no es el fin del análisis de código fuente planteado en la situación."
+   ],
+   "pistas": [
+    "Observa la justificación dada en el texto para el uso de herramientas automatizadas sobre los fuentes.",
+    "Enfócate en los defectos internos o problemas técnicos que el equipo busca evidenciar en la estructura del software.",
+    "Busca la frase que inicia con 'para detectar' inmediatamente después de la mención al análisis de código fuente."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "Medición de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto del caso presentado, ¿qué recurso o elemento utiliza el equipo al aplicar las técnicas de medición de calidad?",
+   "opciones": [
+    "Diagramas de casos de uso para validar flujos de negocio.",
+    "Encuestas subjetivas de satisfacción sobre la interfaz gráfica.",
+    "Indicadores cuantitativos para verificar el soporte de carga.",
+    "Entrevistas abiertas a los usuarios finales de la sucursal."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los diagramas de casos de uso representan funcionalidad del negocio y no mediciones cuantitativas de calidad.",
+    "Incorrecto. Las encuestas subjetivas evalúan la percepción visual, no la medición descrita para comprobar la carga del sistema.",
+    "Correcto. El caso indica expresamente que aplican técnicas de medición de calidad mediante indicadores cuantitativos.",
+    "Incorrecto. Las entrevistas cualitativas no corresponden a la técnica de medición descrita en el cierre del caso."
+   ],
+   "pistas": [
+    "Revisa la última oración del caso donde se describe la fase final de la evaluación técnica.",
+    "Identifica el tipo de datos numéricos o métricas que el equipo recolecta para verificar el comportamiento bajo carga.",
+    "El texto señala textualmente que la medición de calidad se realiza 'mediante...' ciertos indicadores objetivos."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 52
+}

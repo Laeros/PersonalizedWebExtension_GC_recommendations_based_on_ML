@@ -1,0 +1,225 @@
+{
+ "tema": "t5",
+ "explicacion": "El análisis de videojuegos consiste en descomponer un juego existente en sus elementos fundamentales, como mecánicas, dinámicas, estética y narrativa, para comprender cómo interactúan entre sí y qué experiencia generan en el jugador. Este examen crítico permite identificar los aciertos de diseño y las áreas de mejora en títulos comerciales o independientes. Por otro lado, las controversias en videojuegos emergen cuando ciertos elementos del contenido, como el uso explícito de violencia, microtransacciones agresivas, temas éticos sensibles o representación inadecuada de personajes, provocan debate público, regulaciones o rechazo social. Analizar un videojuego junto con sus controversias implica examinar no solo el código o el diseño técnico, sino también la recepción del público y el impacto cultural que genera la obra. Como diseñadores de software de entretenimiento, este estudio integral nos ayuda a prever el impacto ético y social de nuestras propias creaciones, garantizando productos de calidad que se adapten de forma responsable a los usuarios y sus comunidades.",
+ "ejemplo": "Ejemplo: Al analizar el título Grand Theft Auto, se desglosan sus mecánicas de mundo abierto y libertad de acción en el análisis de videojuegos. Sin embargo, su representación de la violencia y actividades ilícitas ha generado intensos debates públicos sobre su clasificación por edades y la influencia cultural, lo que corresponde al ámbito de controversias en videojuegos. Este análisis ayuda a comprender la delgada línea entre la libertad interactiva del jugador y la responsabilidad social del equipo de diseño.",
+ "comprobar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Análisis de videojuegos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál es el propósito principal de descomponer las mecánicas y la jugabilidad de un juego existente al realizar un análisis técnico?",
+   "opciones": [
+    "Determinar el costo exacto de producción de los activos de arte de la competencia.",
+    "Garantizar que el juego obtenga la máxima calificación comercial en tiendas virtuales.",
+    "Identificar cómo interactúan los sistemas del juego para generar una experiencia de usuario específica.",
+    "Copiar el código fuente exacto para reducir el tiempo de desarrollo de un juego nuevo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El análisis técnico se enfoca en el diseño y comportamiento del software, no en auditar costos financieros de activos.",
+    "Incorrecto. La calificación comercial depende de múltiples factores externos y de marketing, no solo del análisis técnico del juego.",
+    "Correcto. Analizar un juego permite comprender las relaciones entre mecánicas y dinámicas para entender la experiencia resultante.",
+    "Incorrecto. El análisis busca comprender los principios de diseño y arquitectura, no hacer plagio de código fuente."
+   ],
+   "pistas": [
+    "Piensa en la razón de descomponer un sistema para entender sus partes.",
+    "El objetivo es comprender la relación entre diseño, sistemas e interactividad.",
+    "Busca la opción centrada en entender cómo la interacción de sistemas afecta la experiencia del jugador."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q2",
+   "concepto": "Controversias en videojuegos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al evaluar un juego que incluye microtransacciones con cajas de botín (loot boxes) aleatorias, ¿cuál es la principal controversia ético-legal planteada?",
+   "opciones": [
+    "La imposibilidad técnica de implementar estas compras en dispositivos móviles.",
+    "La falta de variedad en el catálogo de géneros de software de entretenimiento.",
+    "El consumo excesivo de memoria RAM que generan las animaciones de recompensa.",
+    "Su posible equiparación con juegos de azar y su impacto en la protección del consumidor."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las microtransacciones son perfectamente viables en móviles y de hecho son muy comunes en ellos.",
+    "Incorrecto. Las cajas de botín afectan un modelo de negocio específico, no la variedad de géneros del mercado.",
+    "Incorrecto. La animación de las cajas no representa un problema ético o legal de relevancia crítica.",
+    "Correcto. Las cajas de botín aleatorias han sido reguladas o debatidas internacionalmente por asemejarse a los juegos de azar."
+   ],
+   "pistas": [
+    "Considera el impacto que tiene la aleatoriedad vinculada al pago de dinero real.",
+    "El debate legal se relaciona con regulaciones sobre apuestas y protección a menores.",
+    "Elige la alternativa que menciona la similitud con juegos de azar y temas de protección al consumidor."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Análisis de videojuegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué distingue al análisis de videojuegos respecto a una simple reseña de entretenimiento comercial?",
+   "opciones": [
+    "El análisis se limita a verificar los requisitos mínimos de hardware del sistema operativo.",
+    "La reseña comercial requiere revisar el código fuente completo, mientras que el análisis solo evalúa gráficos.",
+    "El análisis examina formalmente componentes como mecánicas, flujo y balance, en lugar de dar solo una opinión subjetiva.",
+    "La reseña comercial únicamente es realizada por programadores de software capacitados."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Verificar requisitos de hardware es una prueba técnica básica, no un análisis integral de diseño.",
+    "Incorrecto. Las reseñas de prensa no suelen revisar código fuente, ni el análisis se limita a aspectos visuales.",
+    "Correcto. El análisis desglosa formalmente las reglas, el ritmo y el equilibrio del sistema interactivo.",
+    "Incorrecto. Las reseñas comerciales suelen redactarse por periodistas o jugadores, no necesariamente por programadores."
+   ],
+   "pistas": [
+    "Reflexiona sobre la diferencia entre opinar como usuario y examinar como diseñador.",
+    "El análisis técnico usa conceptos de diseño como mecánicas, balance y flujo.",
+    "La opción correcta resalta el estudio formal de componentes estructurados frente a la simple opinión."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Controversias en videojuegos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué factor suele desencadenar una controversia sobre representación de contenido en un videojuego?",
+   "opciones": [
+    "El uso de temáticas sensibles, como violencia explícita o estereotipos, sin el contexto o clasificación adecuados.",
+    "La presencia de tiempos de carga prolongados entre niveles dentro de un juego 2D.",
+    "La decisión de publicar el videojuego únicamente en formato digital sin edición física.",
+    "La inclusión de opciones de configuración gráfica de baja calidad para PC antiguas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las controversias sobre contenido surgen ante temáticas sensibles que afectan a la sociedad o carecen de advertencias.",
+    "Incorrecto. Los tiempos de carga son un problema de rendimiento y experiencia de uso técnica, no una controversia ética.",
+    "Incorrecto. El formato de distribución es una decisión comercial, no una controversia social sobre contenido.",
+    "Incorrecto. La configuración gráfica atañe al rendimiento técnico y optimización, no al contenido ético o social."
+   ],
+   "pistas": [
+    "Piensa en aspectos éticos y sociales que impactan la percepción del público sobre el juego.",
+    "Las controversias sociales se centran en temas como violencia, ética o representación.",
+    "Busca la respuesta que menciona temas sensibles y la necesidad de clasificación de contenidos."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Análisis de videojuegos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo observa que los jugadores abandonan un juego en el nivel 3 por un pico repentino de dificultad. ¿Qué aspecto del análisis de videojuegos deben aplicar para solucionar este problema?",
+   "opciones": [
+    "La conversión inmediata del motor de renderizado de 2D a 3D.",
+    "El estudio del balance del juego y la curva de dificultad dinámica.",
+    "La sustitución del motor de física de colisiones por uno probabilístico.",
+    "El rediseño completo del pipeline de procesamiento de audio 3D."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Cambiar de 2D a 3D no corrige el diseño del nivel ni el desequilibrio de dificultad.",
+    "Correcto. Ajustar el balance y la curva de dificultad aborda directamente los picos excesivos de reto percibidos por el jugador.",
+    "Incorrecto. Reemplazar la física no resuelve la inconsistencia en el diseño de los desafíos del nivel.",
+    "Incorrecto. Cambiar el audio no soluciona un problema de frustración ligado a la dificultad del nivel."
+   ],
+   "pistas": [
+    "Identifica el concepto de análisis que estudia cómo se gradúa el reto presentado al jugador.",
+    "Revisa la relación entre la dificultad percibida y la retención del jugador en el flujo del juego.",
+    "La opción correcta menciona explícitamente el balance y el ajuste de la curva de dificultad."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q6",
+   "concepto": "Controversias en videojuegos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un estudio va a lanzar un videojuego con escenas de violencia gráfica intensa. ¿Qué medida previene controversias legales y de clasificación antes del lanzamiento?",
+   "opciones": [
+    "Aumentar el precio de venta final para disuadir a compradores jóvenes.",
+    "Ocultar las escenas violentas en un parche descargable el día del lanzamiento.",
+    "Eliminar el sistema de guardado en la nube para restringir el uso compartido de cuentas.",
+    "Someter el juego a evaluación de organismos oficiales de clasificación por edades y colocar etiquetas claras de advertencia."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Elevar el precio no sustituye el cumplimiento de regulaciones ni clasificaciones de contenido.",
+    "Incorrecto. Ocultar contenido para evadir la clasificación es una práctica engañosa que suele causar sanciones mayores.",
+    "Incorrecto. Restringir la nube no resuelve la responsabilidad del contenido mostrado en el juego.",
+    "Correcto. Las clasificaciones por edades informan adecuadamente al consumidor y cumplen los marcos legales."
+   ],
+   "pistas": [
+    "Considera las mejores prácticas de la industria para informar al público sobre contenido explícito.",
+    "Involucra a los sistemas éticos y legales de regulación por edades.",
+    "Elige la opción que menciona organismos formales de clasificación y etiquetas transparentes de advertencia."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Análisis de videojuegos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al comparar un juego de estrategia por turnos con uno de acción en tiempo real, ¿qué diferencia clave en las mecánicas de juego influye principalmente en el ritmo y flujo del jugador?",
+   "opciones": [
+    "La restricción temporal de toma de decisiones frente al tiempo ilimitado por turno para planificar.",
+    "El lenguaje de programación utilizado para implementar la interfaz de usuario.",
+    "El tipo de coordenadas espaciales utilizadas en el renderizado del terreno.",
+    "La cantidad de memoria VRAM requerida para procesar texturas complejas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El tiempo limitado en tiempo real impone presión inmediata, mientras que los turnos priorizan el análisis estratégico sereno.",
+    "Incorrecto. El lenguaje de desarrollo es transparente para el jugador y no altera el flujo mecánico del juego.",
+    "Incorrecto. El renderizado y coordenadas espaciales afectan lo gráfico, no la mecánica del ritmo de toma de decisiones.",
+    "Incorrecto. El uso de VRAM es una restricción técnica de hardware, no un componente del diseño mecánico de flujo."
+   ],
+   "pistas": [
+    "Analiza cómo el factor tiempo modifica la presión cognitiva durante la jugabilidad.",
+    "Compara la ejecución en tiempo real frente a la deliberación por turnos.",
+    "Selecciona la opción que contrapone la limitación temporal contra la planificación sin tiempo límite."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 31
+}

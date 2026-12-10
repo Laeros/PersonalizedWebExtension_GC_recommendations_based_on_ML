@@ -1,0 +1,225 @@
+{
+ "tema": "t15",
+ "explicacion": "El patrón Modelo-Vista-VistaModelo (MVVM) es una arquitectura utilizada para separar la interfaz de usuario de la lógica de negocio y los datos. En este patrón, el Modelo representa los datos y la lógica del dominio, incluyendo aspectos como la persistencia de datos. La Vista se encarga exclusivamente de la representación visual y de capturar las interacciones del usuario. Por su parte, el VistaModelo (ViewModel) actúa como un intermediario entre la Vista y el Modelo, transformando la información para que sea presentada correctamente y gestionando el estado de la interfaz. La conexión entre la Vista y el VistaModelo se realiza mediante el mecanismo de enlazado de datos o Data binding. Gracias al Data binding, los cambios en el VistaModelo se reflejan automáticamente en la Vista sin necesidad de manipular de forma directa los componentes gráficos. Esta separación facilita el mantenimiento, la prueba de componentes y la reutilización del código en el desarrollo de software modernizado.",
+ "ejemplo": "Un usuario ingresa su nombre en un campo de texto de un formulario (Vista). Mediante Data binding, la propiedad 'Nombre' en el VistaModelo se actualiza en tiempo real. Cuando el usuario presiona el botón 'Guardar', la Vista invoca una acción en el VistaModelo. El VistaModelo procesa la solicitud y la pasa al Modelo, el cual gestiona la persistencia de datos guardando la información en la base de datos.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "Patrón MVVM",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar una aplicación que requiere separar completamente la lógica de presentación visual de los datos subyacentes, ¿cuál es el beneficio principal de estructurar el sistema con el patrón Modelo-Vista-VistaModelo (MVVM)?",
+   "opciones": [
+    "Eliminar por completo la necesidad de contar con una capa de persistencia de datos.",
+    "Desacoplar la interfaz gráfica de la lógica de la UI, facilitando pruebas unitarias y mantenimiento.",
+    "Unificar la interfaz gráfica y la lógica de negocio en un solo archivo ejecutable para mayor velocidad.",
+    "Reemplazar el backend de la aplicación por componentes de interfaz de usuario."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. MVVM no elimina la persistencia de datos; el Modelo se encarga de gestionar la información y su almacenamiento.",
+    "Correcto. MVVM separa la Vista de la lógica de presentación presente en el VistaModelo, facilitando las pruebas y el mantenimiento.",
+    "Incorrecto. Unificar la interfaz y la lógica rompería el principio de separación de responsabilidades de MVVM.",
+    "Incorrecto. MVVM organiza el frontend/UI y su interacción con el Modelo, no reemplaza la lógica de backend."
+   ],
+   "pistas": [
+    "Piensa en cuál es el objetivo de separar la interfaz gráfica del estado de la aplicación.",
+    "Analiza cómo afecta la separación entre Vista y VistaModelo a la capacidad de realizar pruebas automáticas.",
+    "Busca la opción que destaca la reducción del acoplamiento entre la interfaz visual y la lógica de presentación."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "VistaModelo",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si en una aplicación se modifica el formato de presentación de una fecha de 'AAAA-MM-DD' a 'DD/MM/AAAA' para ser mostrada en pantalla, ¿en qué componente debe residir esta transformación según MVVM?",
+   "opciones": [
+    "En la base de datos, alterando el tipo de dato persistido permanentemente.",
+    "En el VistaModelo, ya que prepara y adapta los datos del Modelo para la presentación en la Vista.",
+    "En el controlador de red, para transformar la trama antes de llegar a la aplicación.",
+    "En el Modelo, porque maneja directamente las estructuras de la base de datos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Alterar la persistencia de datos en la base de datos no es adecuado para un cambio de formato puramente visual.",
+    "Correcto. El VistaModelo expone propiedades preparadas y formateadas específicamente para que la Vista las consuma.",
+    "Incorrecto. El controlador de red no debe ocuparse de la preparación de datos para elementos gráficos de UI.",
+    "Incorrecto. El Modelo debe almacenar los datos puros sin acoplarse a formatos específicos de visualización."
+   ],
+   "pistas": [
+    "Identifica qué componente actúa de puente preparando la información antes de mostrarla.",
+    "Evalúa cuál elemento adapta los datos del dominio a propiedades consumibles por la interfaz.",
+    "La respuesta es el componente intermediario que transforma datos para la Vista sin modificar el Modelo."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Data binding",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un desarrollador nota que al escribir en un campo de texto de la pantalla, la propiedad correspondiente en el objeto subyacente se actualiza automáticamente sin escribir manejadores de eventos explícitos. ¿Qué mecanismo del patrón MVVM permite este comportamiento?",
+   "opciones": [
+    "Inyección de dependencias en el Modelo.",
+    "Data binding bidireccional entre la Vista y el VistaModelo.",
+    "Persistencia de datos directa desde la Vista hacia el disco.",
+    "Compilación en tiempo de ejecución del controlador."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La inyección de dependencias gestiona la creación de objetos, no la sincronización de la UI.",
+    "Correcto. El Data binding (enlazado de datos) conecta de forma automática los cambios en la UI con las propiedades del VistaModelo y viceversa.",
+    "Incorrecto. La Vista no interactúa de forma directa con la persistencia de datos en disco.",
+    "Incorrecto. La compilación no es un mecanismo de sincronización entre vista y datos en MVVM."
+   ],
+   "pistas": [
+    "Reflexiona sobre la técnica que conecta automáticamente los controles visuales con las propiedades.",
+    "Observa cómo se sincronizan los valores entre la interfaz gráfica y el objeto que la respalda.",
+    "Elige la opción que menciona el enlazado automático bidireccional entre elementos."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Patrón MVVM",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la arquitectura de una aplicación con el patrón MVVM y persistencia de datos, se desea determinar qué componente es responsable de solicitar el guardado de la información en el almacenamiento persistente. ¿Cuál es el análisis correcto?",
+   "opciones": [
+    "El Data binding guarda directamente la interfaz en archivos de texto plano sin intermediarios.",
+    "El VistaModelo procesa el comando de la Vista y solicita al Modelo que ejecute la persistencia de datos.",
+    "La Vista envía consultas SQL directamente a la base de datos cuando el usuario da clic.",
+    "El Modelo ejecuta eventos de UI para avisar a la Vista que se guarde sola."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Data binding solo sincroniza datos entre Vista y VistaModelo, no maneja almacenamiento en archivos.",
+    "Correcto. El VistaModelo recibe la acción de la Vista y delega en el Modelo la responsabilidad de la persistencia de datos.",
+    "Incorrecto. La Vista no debe conocer detalles de la base de datos ni ejecutar SQL directamente.",
+    "Incorrecto. El Modelo no debe tener referencias a elementos de UI ni ordenar a la Vista guardarse."
+   ],
+   "pistas": [
+    "Analiza el flujo de comunicación cuando el usuario ejecuta una acción para guardar.",
+    "Considera el rol del VistaModelo al recibir mandatos de la UI y llamar al Modelo.",
+    "La opción correcta atribuye al VistaModelo la coordinación entre la acción de UI y la llamada al Modelo."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "VistaModelo",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Por qué es una mala práctica en MVVM incluir referencias directas a controles de la Vista (como un botón o cuadro de texto) dentro de la clase VistaModelo?",
+   "opciones": [
+    "Porque obliga a que el Modelo dependa directamente del sistema operativo.",
+    "Porque rompe la independencia del VistaModelo respecto a la tecnología de UI, impidiendo su reutilización y dificultando las pruebas unitarias.",
+    "Porque deshabilita automáticamente el uso de Data binding en toda la solución.",
+    "Porque hace que la persistencia de datos sea más lenta al guardar los datos en disco."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El aislamiento de la UI en el VistaModelo no genera dependencias del Modelo hacia el sistema operativo.",
+    "Correcto. El VistaModelo debe ser agnóstico a la tecnología visual específica para poder probarse sin instanciar componentes UI.",
+    "Incorrecto. No deshabilita Data binding, pero degrada la arquitectura y viola los principios del patrón MVVM.",
+    "Incorrecto. Las referencias a controles visuales no afectan directamente la velocidad de almacenamiento en disco."
+   ],
+   "pistas": [
+    "Piensa en el propósito de mantener el VistaModelo separado de las librerías visuales.",
+    "Analiza cómo afectaría probar el VistaModelo si necesita instanciar componentes gráficos.",
+    "Selecciona la respuesta que explica la pérdida de independencia visual y la dificultad para hacer pruebas unitarias."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Data binding",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un escenario donde un valor en el VistaModelo cambia debido a una respuesta asíncrona del servidor y la interfaz visual debe actualizarse al instante, ¿cuál es la función del Data binding?",
+   "opciones": [
+    "Recompilar todo el código de la Vista y reiniciar la aplicación.",
+    "Modificar directamente la tabla de la base de datos para almacenar la respuesta.",
+    "Reflejar automáticamente la modificación del valor del VistaModelo en la Vista mediante notificaciones de cambio de propiedad.",
+    "Interceptar las peticiones de red para bloquear la interfaz hasta terminar."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Data binding actualiza propiedades específicas en la UI, no recompila ni reinicia la aplicación.",
+    "Incorrecto. Data binding no gestiona la base de datos; la persistencia de datos es función del Modelo.",
+    "Correcto. Data binding escucha los eventos de cambio de propiedad expuestos por el VistaModelo y actualiza la Vista automáticamente.",
+    "Incorrecto. Data binding no bloquea el tráfico de red ni actúa como interceptor de peticiones HTTP."
+   ],
+   "pistas": [
+    "Observa cómo fluyen los datos desde la propiedad cambiada en el VistaModelo hacia la interfaz.",
+    "Recuerda la función de las notificaciones de cambio en el enlazado de datos.",
+    "Elige la opción que describe el reflejo automático del cambio en la Vista mediante notificaciones."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Patrón MVVM",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante una revisión de código de un proyecto basado en MVVM con persistencia de datos, se observa que la Vista realiza llamadas de lectura y escritura a una base de datos local. ¿Qué fallo arquitectónico se detecta y cómo debe corregirse?",
+   "opciones": [
+    "Correcta implementación; la Vista es la encargada de guardar y cargar datos según las mejores prácticas de MVVM.",
+    "Falta de Data binding; la Vista debería enlazarse directamente con la base de datos mediante un conector ODBC.",
+    "Error de sintaxis SQL; la Vista debe usar consultas encriptadas en lugar de texto plano.",
+    "Violación del patrón MVVM; la persistencia de datos debe ser gestionada por el Modelo y accedida mediante el VistaModelo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Asignar persistencia a la Vista contradice los principios de MVVM.",
+    "Incorrecto. Conectar la Vista directamente a la base de datos viola gravemente la separación de capas en MVVM.",
+    "Incorrecto. El problema no es el formato de SQL, sino que la Vista no debe realizar persistencia de datos.",
+    "Correcto. En MVVM la Vista solo maneja UI; la persistencia de datos es responsabilidad exclusiva del Modelo."
+   ],
+   "pistas": [
+    "Revisa las responsabilidades asignadas a la Vista en el patrón MVVM.",
+    "Determina a qué capa le corresponde la persistencia de datos.",
+    "Selecciona la opción que identifique la violación de MVVM y señale al Modelo como responsable de la persistencia."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 79
+}

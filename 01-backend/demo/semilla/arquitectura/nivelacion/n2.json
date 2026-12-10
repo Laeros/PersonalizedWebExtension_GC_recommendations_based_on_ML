@@ -1,0 +1,167 @@
+{
+ "id": "n2",
+ "titulo": "El estudiante debe conocer los mecanismos del enfoque orientado a objetos.",
+ "origen": "competencia_previa",
+ "explicacion": "El enfoque orientado a objetos organiza el software en entidades llamadas objetos, que combinan estado mediante atributos y comportamiento mediante metodos. Para aplicar este enfoque como base previa requerida en el diseno arquitectonico, es fundamental dominar cuatro mecanismos esenciales: la abstraccion, que permite aislar las caracteristicas esenciales de un elemento ignorando detalles secundarios de implementacion; el encapsulamiento, que protege el estado interno al restringir el acceso directo a los atributos y permitir su manipulacion exclusivamente a traves de una interfaz controlada de metodos; la herencia, que facilita la reutilizacion y la extension de codigo permitiendo que clases derivadas adopten atributos y metodos de clases base; y el polimorfismo, que posibilita tratar diferentes objetos especializados bajo una interfaz comun ejecutando comportamientos particulares en tiempo de ejecucion. Estos mecanismos proporcionan modularidad, cohesión y bajo acoplamiento, competencias indispensables para emprender el modelado arquitectonico de software.",
+ "ejemplo": "En un modulo bancario se define una clase abstracta CuentaBancaria con el atributo privado saldo y metodos publicos depositar() y retirar() que verifican montos validos (encapsulamiento). De ella se crean las clases derivadas CuentaAhorros y CuentaCorriente (herencia). Ambas clases redefinen el metodo calcularComision() de manera particular segun sus propias reglas financieras (polimorfismo). Al iterar sobre una lista de tipo generico CuentaBancaria, el sistema invoca dinamicamente el metodo de calculo correspondiente sin preocuparse por el tipo concreto de cada cuenta.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "Encapsulamiento",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En un modulo de facturacion, se requiere garantizar que la variable 'montoTotal' no sea modificada arbitrariamente con valores negativos desde otras clases del sistema. ¿Como se debe aplicar el encapsulamiento para implementar esta regla?",
+   "opciones": [
+    "Definir 'montoTotal' como una variable global dentro del paquete para controlar las modificaciones.",
+    "Definir 'montoTotal' con visibilidad protegida y delegar la responsabilidad de validacion a las subclases.",
+    "Declarar 'montoTotal' como publico y programar validaciones en cada modulo externo que asigne valores.",
+    "Declarar 'montoTotal' como privado y ofrecer un metodo publico setMontoTotal() que valide que el valor sea mayor o igual a cero."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Las variables globales no aplican encapsulamiento orientado a objetos y exponen el estado a modificaciones descontroladas.",
+    "Incorrecto: La visibilidad protegida aun permite acceso indebido a clases del mismo paquete o jerarquia sin centralizar la regla de negocio.",
+    "Incorrecto: Al dejar el atributo publico, cualquier clase puede modificarlo directamente violando la integridad de los datos.",
+    "Correcto: Ocultar el atributo con visibilidad privada y exponer un metodo publico permite interceptar la asignacion y aplicar la regla de validacion."
+   ],
+   "pistas": [
+    "Piensa en restringir el acceso directo a la variable interna desde el exterior.",
+    "Recuerda utilizar metodos de acceso que actuen como compuertas para aplicar validaciones.",
+    "El atributo debe ser privado y su metodo modificador publico debe validar que el valor no sea negativo."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "Herencia",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo desarrolla un sistema universitario donde los tipos 'Docente' y 'Estudiante' comparten campos como 'nombre', 'dni' y 'correo', pero incorporan funciones especificas de su rol. ¿Como se aplica la herencia para estructurar estas entidades sin duplicar atributos?",
+   "opciones": [
+    "Instanciar objetos de la clase 'Docente' dentro de los atributos de la clase 'Estudiante'.",
+    "Crear una superclase 'Persona' con los campos compartidos y hacer que 'Docente' y 'Estudiante' extiendan de ella.",
+    "Duplicar los campos en ambas clases independientes y vincularlas mediante una asociacion bidireccional.",
+    "Definir 'Estudiante' como clase base y derivar 'Docente' de ella anadiendo los metodos de ensenanza."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto: Eso representaria composicion o agregacion entre usuarios, no una jerarquia para compartir estructura comun.",
+    "Correcto: Centralizar las caracteristicas comunes en una clase base 'Persona' y especializarla mediante herencia elimina la duplicacion y promueve la reutilizacion.",
+    "Incorrecto: Duplicar atributos contradice el proposito de reutilizacion y mantenimiento que ofrece la herencia.",
+    "Incorrecto: Un docente no es conceptualmente un estudiante; usar esa jerarquia crea una relacion incorrecta y acoplamiento inadecuado."
+   ],
+   "pistas": [
+    "Identifica que abstraccion superior engloba las caracteristicas comunes de ambas entidades.",
+    "Busca una solucion donde las clases especificas deriven de una plantilla general compartida.",
+    "Crea la clase general 'Persona' y haz que las clases 'Docente' y 'Estudiante' hereden de ella."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q3",
+   "concepto": "Polimorfismo",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En una aplicacion de nominas, se debe ejecutar la accion 'calcularSalario()' sobre una coleccion generica de objetos 'Empleado', donde 'EmpleadoFijo' y 'EmpleadoPorHoras' tienen formulas distintas. ¿Como se aplica el polimorfismo para procesar la coleccion uniformemente?",
+   "opciones": [
+    "Crear metodos con nombres distintos como 'calcularFijo()' y 'calcularHoras()' en cada clase para invocarlos por separado.",
+    "Definir 'calcularSalario()' en la clase base 'Empleado' y sobrescribirlo en cada subclase, invocando el metodo desde la referencia comun.",
+    "Crear dos listas separadas en memoria para cada tipo de empleado y evitar procesarlos en una misma coleccion.",
+    "Usar sentencias if-else para verificar el tipo de objeto concreto antes de calcular manualmente cada sueldo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto: Al usar nombres diferentes se pierde la interfaz comun y se imposibilita el tratamiento homogeneo de los objetos.",
+    "Correcto: La sobrescritura de metodos permite que una misma llamada ejecute dinamicamente el comportamiento correspondiente al objeto real en tiempo de ejecucion.",
+    "Incorrecto: Separar listas duplica la logica de iteracion y no aprovecha la capacidad polimorfica de tratar a todos como 'Empleado'.",
+    "Incorrecto: Evaluar el tipo de clase rompe el polimorfismo e introduce acoplamiento y codigo rigido ante nuevos tipos de empleados."
+   ],
+   "pistas": [
+    "Considera tratar a todos los elementos bajo un mismo tipo sin comprobar su clase exacta en tiempo de ejecucion.",
+    "Recuerda que los metodos en las clases hijas pueden proveer implementaciones personalizadas de un metodo de la clase padre.",
+    "Declara el metodo en la clase base y redefínelo en cada subclase para que la coleccion lo invoque de forma transparente."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q4",
+   "concepto": "Abstraccion",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al disenar un conector para un procesador de pagos, se busca que el modulo de ventas procese transacciones sin depender de si la pasarela concreta es PayPal, Stripe o transferencia bancaria. ¿Como se aplica la abstraccion para lograr este desacoplamiento?",
+   "opciones": [
+    "Programar una clase monolitica que contenga sentencias condicionales con todas las conexiones de red de cada proveedor.",
+    "Almacenar las funciones de conexion en variables globales accesibles desde cualquier punto del sistema.",
+    "Permitir que el modulo de ventas acceda directamente a los sockets y parametros de bajo nivel de cada banco.",
+    "Definir una interfaz abstracta 'ProcesadorPago' con la operacion 'procesarPago()', delegando los detalles a implementaciones especificas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Unir todas las conexiones en una sola clase crea alto acoplamiento y expone los detalles internos al resto del sistema.",
+    "Incorrecto: Las variables globales no representan una solucion orientada a objetos y no proporcionan abstraccion conceptual.",
+    "Incorrecto: Gestionar detalles de bajo nivel en el cliente rompe la abstraccion e incrementa la dependencia de implementaciones especificas.",
+    "Correcto: La abstraccion captura la esencia de la operacion ('procesarPago') en una interfaz, aislando los detalles de conexion de cada pasarela."
+   ],
+   "pistas": [
+    "Separa el 'que hace' el servicio del 'como lo hace' tecnicamente cada proveedor.",
+    "Define un contrato generico que oculte los detalles particulares de comunicacion bancaria.",
+    "Crea una interfaz o clase abstracta con el metodo representativo de pago e implementala por separado para cada pasarela."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "Clases y Objetos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En un sistema de monitoreo ambiental, se requiere gestionar 50 sensores fisicos de humedad que poseen los mismos campos de datos y funciones de lectura, pero ubicaciones y valores independientes. ¿Como se aplica el concepto de clases y objetos para representar esta situacion?",
+   "opciones": [
+    "Crear una sola variable estatica que sobreescriba consecutivamente el dato de cada sensor en cada medicion.",
+    "Escribir 50 clases distintas numeradas secuencialmente, cada una con el codigo de lectura correspondiente.",
+    "Usar una funcion global sin clases que procese los sensores a traves de arreglos de identificadores numericos.",
+    "Definir una unica clase 'SensorHumedad' como modelo estructural y crear 50 instancias (objetos) de dicha clase con su propio estado."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Una variable estatica compartida no preserva la identidad ni el estado individual de cada uno de los sensores.",
+    "Incorrecto: Crear 50 clases identicas duplica codigo innecesariamente y atenta contra el principio basico de definicion de clases.",
+    "Incorrecto: No utilizar clases desaprovecha los mecanismos del enfoque orientado a objetos para encapsular datos y operaciones.",
+    "Correcto: Una clase funciona como la plantilla generica a partir de la cual se instancian multiples objetos, cada uno con estado e identidad propia."
+   ],
+   "pistas": [
+    "Diferencia entre el molde o plantilla comun y los elementos individuales creados a partir de el.",
+    "Evita la redundancia de declarar multiples clases con el mismo comportamiento.",
+    "Define una sola clase para la estructura y genera 50 objetos independientes a partir de ella."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 96
+}

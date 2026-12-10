@@ -1,0 +1,229 @@
+{
+ "id": "n4",
+ "titulo": "Aplica los conceptos de geometría y trigonometría en el desarrollo y resolución de problemas relacionados con su especialidad.",
+ "origen": "competencia_previa",
+ "explicacion": "La geometría y la trigonometría son pilares fundamentales para el estudio del cálculo diferencial e integral en ingeniería. En geometría, el Teorema de Pitágoras nos permite relacionar las longitudes de los lados de un triángulo rectángulo mediante la fórmula a² + b² = c², facilitando el cálculo de distancias y razones espaciales. Por otro lado, la trigonometría estudia las funciones circulares seno, coseno y tangente, así como sus relaciones identitarias fundamentales como sin²(x) + cos²(x) = 1 y tan²(x) + 1 = sec²(x). Estas funciones son indispensables para modelar fenómenos periódicos, realizar cambios de coordenadas y analizar comportamientos límite o razones de cambio en el análisis matemático. Dominar la evaluación de ángulos notables en radianes (como π/6, π/4 y π/3) y la simplificación de expresiones trigonométricas te permitirá abordar con éxito los conceptos de límites, derivadas e integrales de funciones trascendentes durante el desarrollo del curso.",
+ "ejemplo": "Determina el valor exacto de f(x) = sin(x) · cos(x) en x = π/4. Solución: Evaluamos f(π/4) = sin(π/4) · cos(π/4). Sabiendo que sin(π/4) = √2/2 y cos(π/4) = √2/2, sustituimos los valores: f(π/4) = (√2/2) · (√2/2) = 2/4 = 1/2. Por lo tanto, el resultado es 1/2.",
+ "comprobar": [
+  {
+   "id": "n4-q1",
+   "concepto": "Evaluación de funciones trigonométricas en ángulos notables",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la función f(x) = sin(x) + cos(x) en el punto x = π/4.",
+   "opciones": [
+    "1",
+    "√2/2",
+    "√2",
+    "2"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 1 resultaría de multiplicar sin(π/4) por √2, pero en este ejercicio debemos sumar ambos términos.",
+    "Incorrecto. Este es el valor individual de sin(π/4) o cos(π/4), falta sumar ambos términos.",
+    "¡Correcto! f(π/4) = sin(π/4) + cos(π/4) = √2/2 + √2/2 = 2√2/2 = √2.",
+    "Incorrecto. Este valor no corresponde a la suma de las funciones evaluadas en el ángulo π/4."
+   ],
+   "pistas": [
+    "Recuerda los valores de seno y coseno para el ángulo notable de 45° (π/4 radianes).",
+    "Sustituye sin(π/4) = √2/2 y cos(π/4) = √2/2 en la función dada.",
+    "Suma √2/2 + √2/2 y simplifica la fracción final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "sin(x) + cos(x)",
+   "punto": "pi/4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "sqrt(2)/2",
+    "sqrt(2)",
+    "2"
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "sqrt(2)"
+   }
+  },
+  {
+   "id": "n4-q3",
+   "concepto": "Uso de identidades trigonométricas fundamentales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la expresión trigonométrica tan²(x) + 1 para x = π/4.",
+   "opciones": [
+    "2",
+    "4",
+    "√2",
+    "1"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! En x = π/4, tan(π/4) = 1. Luego, tan²(π/4) + 1 = 1² + 1 = 2 (que coincide con sec²(π/4)).",
+    "Incorrecto. Revisa la potencia de tan(π/4) = 1 al elevar al cuadrado.",
+    "Incorrecto. √2 es el valor de sec(π/4), pero la identidad Pitagórica equivale a sec²(π/4).",
+    "Incorrecto. Este valor solo corresponde a tan²(π/4), olvidas sumar la constante 1."
+   ],
+   "pistas": [
+    "Recuerda cuánto vale tan(π/4) o utiliza la identidad pitagórica tan²(x) + 1 = sec²(x).",
+    "Sabiendo que tan(π/4) = 1, eleva este valor al cuadrado y súmale 1.",
+    "Calcula 1² + 1 para obtener el resultado numérico final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "tan(x)**2 + 1",
+   "punto": "pi/4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2",
+    "4",
+    "sqrt(2)",
+    "1"
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "n4-q4",
+   "concepto": "Evaluación de funciones trigonométricas de ángulo doble",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula el valor del coseno del ángulo doble dado por f(x) = cos(2x) cuando x = π/3.",
+   "opciones": [
+    "√3/2",
+    " -√3/2",
+    "-1/2",
+    "1/2"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. √3/2 es el valor de sin(2π/3), no de cos(2π/3).",
+    "Incorrecto. Este valor corresponde al seno en cuadrantes donde es negativo.",
+    "¡Correcto! f(π/3) = cos(2π/3). Como 2π/3 está en el segundo cuadrante, cos(2π/3) = -cos(π/3) = -1/2.",
+    "Incorrecto. Recuerda que 2π/3 pertenece al segundo cuadrante, donde la función coseno toma valor negativo."
+   ],
+   "pistas": [
+    "Multiplica el ángulo x = π/3 por 2 para determinar el argumento del coseno.",
+    "El argumento resulta ser 2π/3, un ángulo ubicado en el segundo cuadrante.",
+    "Calcula cos(2π/3), recordando que en el segundo cuadrante el coseno es negativo: -cos(π/3) = -1/2."
+   ],
+   "operacion": "evaluar",
+   "expresion": "cos(2*x)",
+   "punto": "pi/3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "sqrt(3)/2",
+    " -sqrt(3)/2",
+    "-1/2",
+    "1/2"
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1/2"
+   }
+  },
+  {
+   "id": "n4-q5",
+   "concepto": "Aplicación del teorema de Pitágoras en funciones trigonométricas y geométricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un triángulo rectángulo posee una hipotenusa de 5 unidades y un cateto de 3 unidades. Evalúa la longitud del cateto desconocido mediante f(x) = √(x² - 9) en x = 5.",
+   "opciones": [
+    "16",
+    "4",
+    "2",
+    "√34"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. 16 es el resultado de 25 - 9 antes de extraer la raíz cuadrada.",
+    "¡Correcto! Al evaluar f(5) = √(5² - 9) = √(25 - 9) = √16 = 4 unidades.",
+    "Incorrecto. Revisa el procedimiento aritmético al extraer la raíz cuadrada de 16.",
+    "Incorrecto. Este resultado proviene de sumar 25 + 9 en lugar de restar los catetos según el Teorema de Pitágoras."
+   ],
+   "pistas": [
+    "Aplica la relación geométrica del Teorema de Pitágoras expresada en la función dada.",
+    "Sustituye x por 5 dentro del radical para obtener √(5² - 9).",
+    "Resta 25 - 9 = 16 y calcula la raíz cuadrada de 16."
+   ],
+   "operacion": "evaluar",
+   "expresion": "sqrt(x**2 - 9)",
+   "punto": "5",
+   "lado": "+-",
+   "opciones_sympy": [
+    "16",
+    "4",
+    "2",
+    "sqrt(34)"
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4"
+   }
+  },
+  {
+   "id": "n4-r1q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En un sistema de renderizado para videojuegos, la coordenada vertical de un proyectil depende de su ángulo de elevación según la función f(x) = 6·sin(x). Evalúa el valor exacto de f(x) cuando el ángulo es x = π/6.",
+   "opciones": [
+    "3√2",
+    "3√3",
+    "6",
+    "3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Este valor corresponde a evaluar la función en el ángulo π/4 rad, donde sin(π/4) = √2/2, lo que daría 6 · (√2/2) = 3√2.",
+    "Incorrecto. Este resultado proviene de usar cos(π/6) = √3/2 en vez del seno, calculando erróneamente 6 · (√3/2) = 3√3.",
+    "Incorrecto. Se asumió de forma equivocada que sin(π/6) = 1, cuando en realidad sin(π/6) = 1/2.",
+    "Correcto. El seno del ángulo notable π/6 rad es 1/2. Al sustituir en la función se obtiene f(π/6) = 6 · sin(π/6) = 6 · (1/2) = 3."
+   ],
+   "pistas": [
+    "Identifica el valor de la razón trigonométrica seno para el ángulo notable de π/6 radianes.",
+    "En la circunferencia unitaria o triángulo notable de 30°-60°, sin(π/6) es exactamente 1/2.",
+    "Multiplica el coeficiente 6 por 1/2 para obtener el valor final evaluado."
+   ],
+   "operacion": "evaluar",
+   "expresion": "6*sin(x)",
+   "punto": "pi/6",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3*sqrt(2)",
+    "3*sqrt(3)",
+    "6",
+    "3"
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "n4-q2",
+   "etapa": 3,
+   "motivo": "SymPy: el conjunto solución no es finito"
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 6,
+  "aceptadas_primera_ronda": 4,
+  "aceptadas": 5,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.6-flash",
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 203
+}

@@ -1,0 +1,139 @@
+{
+ "unidad": "III",
+ "caso": "Un equipo de ingeniería de software analiza el rendimiento de un microservicio en la nube que procesa transacciones concurrentes. La latencia del sistema en milisegundos se modela según los hilos x mediante L(x) = (2x² + 3)/(x + 1). La tasa de rendimiento de la base de datos se describe como el producto P(x) = (x² + 1)(2x - 3), donde cada factor representa la concurrencia y la carga por conexión. Finalmente, el costo computacional ante ráfagas de peticiones se modela con la función compuesta C(x) = (3x² + 1)⁴. El equipo requiere calcular analíticamente las tasas de cambio instantáneo para automatizar el escalamiento de instancias en producción.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "Regla del cociente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "A partir del caso presentado, determine la tasa de cambio instantánea de la latencia L(x) = (2x² + 3)/(x + 1) respecto a los hilos x aplicando la regla del cociente.",
+   "opciones": [
+    "(6x² + 4x + 3)/(x + 1)²",
+    "(2x² + 4x - 3)/(x + 1)²",
+    "4x",
+    "(2x² + 4x + 3)/(x + 1)²"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta. Se sumaron los términos en el numerador en lugar de restarlos según la regla del cociente.",
+    "Es correcta. Al aplicar (u'v - uv')/v² con u = 2x² + 3 y v = x + 1, se tiene [4x(x + 1) - (2x² + 3)(1)]/(x + 1)² = (4x² + 4x - 2x² - 3)/(x + 1)² = (2x² + 4x - 3)/(x + 1)².",
+    "Es incorrecta. Derivar el numerador y el denominador por separado viola la regla del cociente.",
+    "Es incorrecta. Se cometió un error de signos al no distribuir el signo negativo al término +3 en el numerador."
+   ],
+   "pistas": [
+    "Recuerda que la fórmula para derivar un cociente es (u/v)' = (u'v - uv') / v².",
+    "Identifica u = 2x² + 3 con u' = 4x, y v = x + 1 con v' = 1, y sustitúyelos en la fórmula.",
+    "Desarrolla 4x(x + 1) - (2x² + 3) distribuyendo cuidadosamente el signo negativo antes de agrupar términos semejantes."
+   ],
+   "operacion": "derivada",
+   "expresion": "(2*x**2 + 3)/(x + 1)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "(6*x**2 + 4*x + 3)/(x + 1)**2",
+    "(2*x**2 + 4*x - 3)/(x + 1)**2",
+    "4*x",
+    "(2*x**2 + 4*x + 3)/(x + 1)**2"
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4*x/(x + 1) - (2*x**2 + 3)/(x + 1)**2"
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Regla del producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Utilizando la función de rendimiento P(x) = (x² + 1)(2x - 3) descrita en el caso, calcule la derivada P'(x) aplicando la regla del producto.",
+   "opciones": [
+    "4x",
+    "6x² - 6x - 2",
+    "6x² - 6x + 2",
+    "2x² - 6x - 2"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta. Se multiplicaron únicamente las derivadas individuales u' · v' = (2x)(2) = 4x, lo cual no es válido.",
+    "Es incorrecta. Ocurre al cometer un error de signo al multiplicar el término constante 2 por +1.",
+    "Es correcta. Siguiendo (uv)' = u'v + uv', se obtiene (2x)(2x - 3) + (x² + 1)(2) = 4x² - 6x + 2x² + 2 = 6x² - 6x + 2.",
+    "Es incorrecta. Proviene de restar erróneamente los dos términos del producto en lugar de sumarlos."
+   ],
+   "pistas": [
+    "Aplica la regla de derivación para productos: (u · v)' = u' · v + u · v'.",
+    "Calcula las derivadas de cada factor: u' = 2x para (x² + 1) y v' = 2 para (2x - 3).",
+    "Efectúa los productos 2x(2x - 3) y 2(x² + 1) y suma algebraicamente los términos semejantes."
+   ],
+   "operacion": "derivada",
+   "expresion": "(x**2 + 1)*(2*x - 3)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4*x",
+    "6*x**2 - 6*x - 2",
+    "6*x**2 - 6*x + 2",
+    "2*x**2 - 6*x - 2"
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2*x**2 + 2*x*(2*x - 3) + 2"
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "Regla de la cadena",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule la derivada de la función de costo computacional C(x) = (3x² + 1)⁴ presentada en el caso, empleando la regla de la cadena.",
+   "opciones": [
+    "4(3x² + 1)³",
+    "24x(3x² + 1)³",
+    "6x(3x² + 1)³",
+    "24x(6x)³"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta. Se derivó la potencia externa pero se omitió multiplicar por la derivada interna (6x).",
+    "Es correcta. Por la regla de la cadena, d/dx [u⁴] = 4u³ · u'. Con u = 3x² + 1 y u' = 6x, el resultado es 4(3x² + 1)³ · (6x) = 24x(3x² + 1)³.",
+    "Es incorrecta. Se multiplicó por la derivada interna pero se olvidó el factor multiplicador 4 del exponente.",
+    "Es incorrecta. Se derivó erróneamente el contenido dentro de la potencia en lugar de conservar la base original."
+   ],
+   "pistas": [
+    "Identifica la función externa [ ]⁴ y la función interna (3x² + 1).",
+    "Aplica la derivada a la potencia exterior manteniendo el argumento intacto y calcula la derivada de la expresión interna.",
+    "Multiplica la derivada externa 4(3x² + 1)³ por la derivada interna 6x para obtener la respuesta final."
+   ],
+   "operacion": "derivada",
+   "expresion": "(3*x**2 + 1)**4",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4*(3*x**2 + 1)**3",
+    "24*x*(3*x**2 + 1)**3",
+    "6*x*(3*x**2 + 1)**3",
+    "24*x*(6*x)**3"
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "24*x*(3*x**2 + 1)**3"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 116
+}

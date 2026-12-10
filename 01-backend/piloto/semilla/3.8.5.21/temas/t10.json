@@ -1,0 +1,225 @@
+{
+ "tema": "t10",
+ "explicacion": "En el contexto de la investigación científica, la definición de variables y su operacionalización son pasos fundamentales para transformar conceptos abstractos en elementos medibles y analizables. Una variable representa cualquier característica, propiedad o cualidad de un fenómeno que puede asumir diferentes valores y ser observada. Por otro lado, la operacionalización es el proceso analítico mediante el cual se desglosa una variable compleja en dimensiones e indicadores concretos que permiten su medición empírica. Para un estudiante en nivel básico, comprender estos conceptos implica reconocer cómo un enunciado teórico se convierte en un dato práctico dentro de la investigación. Al analizar un estudio, es vital identificar si las variables están correctamente definidas conceptualmente y si sus indicadores reflejan fielmente la realidad que se desea estudiar, garantizando así la validez y la consistencia metodológica del trabajo de investigación.",
+ "ejemplo": "Si la variable de estudio es el 'Rendimiento académico', su definición conceptual es la medida de las capacidades estimadas en un estudiante. Su operacionalización consistirá en definir los indicadores, como el 'Promedio ponderado de notas' y el 'Número de cursos aprobados', permitiendo medir la variable mediante una escala numérica.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "Variables",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un estudio sobre el impacto de un software educativo, se identifica que el tiempo de uso diario cambia según el estudiante. ¿Cómo se clasifica este elemento dentro de la investigación?",
+   "opciones": [
+    "Una variable",
+    "Una referencia bibliográfica",
+    "Un objetivo de investigación",
+    "Una conclusión teórica"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Es una variable porque es una característica que puede asumir diferentes valores en los estudiantes.",
+    "Incorrecto. Las referencias son fuentes de información externas y no propiedades del fenómeno estudiado.",
+    "Incorrecto. Los objetivos indican lo que se busca lograr, no miden características cambiantes.",
+    "Incorrecto. Las conclusiones son resultados finales, no elementos medibles del estudio."
+   ],
+   "pistas": [
+    "Piensa en un elemento que pueda variar o cambiar entre los sujetos de estudio.",
+    "Busca el término que designa a cualquier propiedad o característica medible.",
+    "El elemento representa algo que toma distintos valores, como el tiempo."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "Operacionalización",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un investigador necesita medir la variable 'Satisfacción del usuario' transformándola en preguntas específicas sobre la interfaz. ¿Qué proceso metodológico está aplicando?",
+   "opciones": [
+    "La formulación del problema",
+    "La operacionalización de variables",
+    "La revisión de la literatura",
+    "El diseño del marco operativo general"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La formulación del problema delimita la pregunta central, no desglosa variables.",
+    "Correcto. La operacionalización convierte un concepto abstracto en indicadores medibles.",
+    "Incorrecto. La revisión de la literatura implica buscar antecedentes teóricos.",
+    "Incorrecto. Aunque forma parte del marco operativo, el proceso específico de desglosar la variable tiene otro nombre."
+   ],
+   "pistas": [
+    "Relaciona el proceso con hacer operativo o medible un concepto.",
+    "Implica pasar de la teoría a indicadores concretos.",
+    "Es el proceso de descomponer una variable en dimensiones e indicadores."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "Variables",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si en una investigación se analiza la relación entre 'Horas de estudio' y 'Calificación final', ¿qué rol cumple la calificación final si depende del tiempo invertido?",
+   "opciones": [
+    "Variable extraña",
+    "Variable dependiente",
+    "Variable cualitativa nominal",
+    "Variable independiente"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las variables extrañas son factores no deseados que pueden alterar el estudio.",
+    "Correcto. Es la variable dependiente porque su valor depende de los cambios en las horas de estudio.",
+    "Incorrecto. Las calificaciones finales expresadas en números son cuantitativas.",
+    "Incorrecto. La variable independiente es la causa, en este caso las horas de estudio."
+   ],
+   "pistas": [
+    "Piensa en qué variable recibe el efecto de la otra.",
+    "Su valor es el resultado que se busca medir.",
+    "Depende directamente de la variable causa."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Operacionalización",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál de las siguientes opciones describe correctamente el propósito de establecer indicadores en la operacionalización?",
+   "opciones": [
+    "Reemplazar la bibliografía obligatoria del estudio",
+    "Redactar las conclusiones finales del informe",
+    "Permitir la medición empírica de variables abstractas",
+    "Establecer el presupuesto financiero de la investigación"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los indicadores no tienen relación con la bibliografía.",
+    "Incorrecto. Las conclusiones se redactan al final del proceso, no sirven para medir variables.",
+    "Correcto. Los indicadores permiten observar y medir directamente las variables abstractas.",
+    "Incorrecto. El presupuesto es un aspecto administrativo, no metodológico."
+   ],
+   "pistas": [
+    "Piensa en cómo se logra medir algo que no se puede ver a simple vista.",
+    "Los indicadores sirven como señales observables.",
+    "Permiten conectar la teoría con la medición práctica."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "Variables",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un estudio sobre el rendimiento de servidores informáticos, se manipula la 'Capacidad de memoria RAM' para observar su efecto en la 'Velocidad de respuesta'. ¿Qué tipo de variable es la memoria RAM?",
+   "opciones": [
+    "Variable dependiente",
+    "Variable constante pura",
+    "Variable independiente",
+    "Variable de control nula"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La variable dependiente es la velocidad de respuesta, que es el resultado medido.",
+    "Incorrecto. No es constante porque se manipula y cambia en el experimento.",
+    "Correcto. Es la variable independiente porque es manipulada para observar su efecto.",
+    "Incorrecto. Es un concepto metodológico distinto al rol principal de causa."
+   ],
+   "pistas": [
+    "Identifica cuál es la causa o el elemento que el investigador manipula.",
+    "Es el antecedente que provoca un cambio.",
+    "Se le conoce también como variable manipulada."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "Operacionalización",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al estructurar una matriz de operacionalización, ¿qué componentes se deben desglosar a partir de una variable compleja?",
+   "opciones": [
+    "Referencias y citas bibliográficas",
+    "Dimensiones e indicadores",
+    "Títulos y capítulos de la tesis",
+    "Objetivos generales y específicos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las referencias sustentan el marco teórico.",
+    "Correcto. Las variables complejas se descomponen en dimensiones y estas a su vez en indicadores.",
+    "Incorrecto. Los capítulos forman parte de la estructura del informe final.",
+    "Incorrecto. Los objetivos corresponden a otra sección del planteamiento del problema."
+   ],
+   "pistas": [
+    "Busca los subniveles en los que se divide una variable para poder medirla.",
+    "Uno de los términos empieza con la letra D y el otro con I.",
+    "Son los componentes clave de una matriz de operacionalización."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Variables",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un investigador categoriza el tipo de sistema operativo en una empresa como 'Windows', 'Linux' o 'macOS', ¿ante qué tipo de variable se encuentra?",
+   "opciones": [
+    "Variable cuantitativa discreta",
+    "Variable de razón numérica",
+    "Variable cualitativa",
+    "Variable cuantitativa continua"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No es discreta porque no representa conteos numéricos.",
+    "Incorrecto. No es de razón ya que no posee un cero absoluto numérico.",
+    "Correcto. Es una variable cualitativa porque expresa categorías o cualidades sin valor numérico intrínseco.",
+    "Incorrecto. No es continua porque no toma valores decimales infinitos."
+   ],
+   "pistas": [
+    "Observa si los valores son números o categorías de clasificación.",
+    "Representa cualidades o nombres de sistemas y no cantidades matemáticas.",
+    "Se clasifica dentro de las variables no numéricas."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

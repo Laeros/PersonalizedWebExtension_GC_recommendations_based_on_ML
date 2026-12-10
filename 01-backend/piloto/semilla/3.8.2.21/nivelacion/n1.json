@@ -1,0 +1,167 @@
+{
+ "id": "n1",
+ "titulo": "Repaso de Evaluación y Mejora de Procesos de Software",
+ "origen": "curso_prerrequisito",
+ "explicacion": "La evaluación y mejora de procesos de software constituye un conocimiento previo fundamental que nos permite entender cómo las organizaciones optimizan sus operaciones de desarrollo. Este repaso abarca la revisión de principios, modelos de madurez y prácticas previas sobre el ciclo de vida del software, considerando que estas bases son el cimiento para asegurar un producto final adecuado a las necesidades del cliente. Al evaluar los procesos actuales, es posible identificar cuellos de botella, medir la eficiencia y aplicar acciones correctivas o preventivas que eleven el desempeño organizacional. Asimismo, nos permite relacionar la gestión de procesos con la calidad del software entregado, garantizando que los estándares y requerimientos especificados se cumplan de manera sistemática y coherente en cada etapa del desarrollo.",
+ "ejemplo": "Una organización analiza su proceso de desarrollo actual y detecta que la fase de pruebas se realiza muy tarde, lo que incrementa los costos por corregir errores. Como acción de mejora basada en conocimientos previos, se decide integrar pruebas unitarias desde las etapas tempranas del ciclo de vida, logrando reducir el número de defectos encontrados en producción y optimizando el tiempo total del proyecto.",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "Requisitos de software",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo necesita asegurar que el producto final satisfaga las necesidades del cliente. ¿Cómo debe aplicarse este principio previo en el proyecto?",
+   "opciones": [
+    "Omitiendo la fase de especificación para avanzar directamente a la codificación del sistema.",
+    "Especificando y validando sistemáticamente los requisitos del cliente antes de iniciar la construcción.",
+    "Modificando los requerimientos del cliente de manera arbitraria durante la entrega final.",
+    "Evitando cualquier comunicación con el cliente para no alterar el diseño técnico."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Omitir la especificación genera desalineación con las expectativas del cliente y defectos graves.",
+    "Correcto. Valorar y especificar las necesidades del cliente garantiza que el software cumpla con lo solicitado desde el inicio.",
+    "Incorrecto. Cambiar los requerimientos sin control al final destruye la trazabilidad y la calidad.",
+    "Incorrecto. La comunicación constante con el cliente es obligatoria para asegurar la satisfacción de sus necesidades."
+   ],
+   "pistas": [
+    "Piensa en la etapa inicial donde se recopila lo que el cliente realmente quiere.",
+    "Relaciona la acción con la especificación sistemática previa.",
+    "La respuesta correcta involucra documentar y validar formalmente lo que pide el cliente."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "Ciclo de vida del software",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para desarrollar una solución informática aplicando métodos de software, ¿qué actividad del ciclo de vida debe considerarse?",
+   "opciones": [
+    "Realizar el mantenimiento antes de haber diseñado la arquitectura del sistema.",
+    "Integrar la especificación, diseño, construcción, prueba y verificación de forma estructurada.",
+    "Eliminar la etapa de construcción para enfocarse solo en la teoría del modelo.",
+    "Aplicar únicamente la fase de pruebas al finalizar todo el código sin diseño previo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El mantenimiento ocurre operativamente después de construir y verificar el software.",
+    "Correcto. El uso de métodos de software requiere incorporar todas las fases del ciclo de vida de forma organizada.",
+    "Incorrecto. La construcción es una fase indispensable para obtener un producto funcional.",
+    "Incorrecto. Dejar las pruebas para el final sin un proceso estructurado viola los principios del ciclo de vida."
+   ],
+   "pistas": [
+    "Recuerda las etapas clásicas por las que pasa un producto de software.",
+    "Piensa en cómo se construye y verifica un sistema de manera integral.",
+    "La opción correcta menciona el conjunto completo de diseño, construcción y prueba."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "Desempeño organizacional",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una organización busca mejorar su desempeño mediante el uso de soluciones informáticas. ¿Cuál es la forma correcta de aplicar esta competencia?",
+   "opciones": [
+    "Identificar oportunidades de mejora para implementar soluciones eficientes y eficaces.",
+    "Mantener los procesos manuales antiguos ignorando el potencial de las soluciones informáticas.",
+    "Adquirir software costoso sin analizar si aporta valor al desempeño de la empresa.",
+    "Reducir el personal técnico sin evaluar el impacto en los objetivos estratégicos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Identificar oportunidades de mejora con un uso eficiente de la informática apoya el desempeño organizacional.",
+    "Incorrecto. Mantener procesos obsoletos va en contra de la mejora del desempeño.",
+    "Incorrecto. Comprar software sin análisis no garantiza eficiencia ni eficacia.",
+    "Incorrecto. Reducir personal sin estrategia disminuye la capacidad de la organización."
+   ],
+   "pistas": [
+    "Analiza qué busca una organización al incorporar tecnología.",
+    "Busca la opción que habla de eficiencia y eficacia.",
+    "La respuesta correcta menciona identificar oportunidades para mejorar el desempeño."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "Estándares de calidad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al desarrollar y evaluar soluciones informáticas, ¿cómo se deben aplicar los estándares de calidad?",
+   "opciones": [
+    "Siguiendo criterios empíricos y personales en lugar de normas establecidas.",
+    "Integrando principios de ingeniería y normas de calidad durante el desarrollo y evaluación.",
+    "Aplicando los estándares únicamente cuando el cliente muestre su descontento.",
+    "Descartando los principios de ingeniería para acelerar la entrega del código fuente."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los estándares buscan estandarizar procesos, no depender de criterios puramente personales.",
+    "Correcto. Conciliar principios de ingeniería con estándares de calidad asegura soluciones robustas y normadas.",
+    "Incorrecto. La calidad debe ser preventiva y aplicarse durante todo el proceso, no solo por quejas.",
+    "Incorrecto. Descartar la ingeniería reduce drásticamente la calidad y mantenibilidad del software."
+   ],
+   "pistas": [
+    "Piensa en la relación entre la ingeniería y las normas de calidad.",
+    "Los estándares no se aplican al final como parche, sino de forma integrada.",
+    "La opción correcta integra los principios de ingeniería desde el desarrollo."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "Objetivos estratégicos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para liderar procesos de incorporación y adaptación de soluciones informáticas que apoyen los objetivos de una organización, se debe:",
+   "opciones": [
+    "Limitar la adaptación tecnológica para evitar cambios en los procesos internos.",
+    "Alinear la producción de soluciones informáticas con la estrategia y metas institucionales.",
+    "Imponer tecnologías complejas sin evaluar si la organización las necesita.",
+    "Desvincular el área de desarrollo de software de la dirección estratégica de la empresa."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Limitar la adaptación frena la competitividad y la mejora continua.",
+    "Correcto. La incorporación de soluciones debe apoyar directamente los objetivos estratégicos de la empresa.",
+    "Incorrecto. Imponer tecnología sin necesidad estratégica genera resistencia y desperdicio de recursos.",
+    "Incorrecto. El desarrollo debe estar estrechamente vinculado a la estrategia organizacional."
+   ],
+   "pistas": [
+    "Relaciona la tecnología con las metas generales del negocio.",
+    "Piensa en la palabra 'alineación' entre software y estrategia.",
+    "La respuesta correcta menciona apoyar directamente las metas institucionales."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

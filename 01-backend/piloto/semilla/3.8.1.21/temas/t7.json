@@ -1,0 +1,225 @@
+{
+ "tema": "t7",
+ "explicacion": "Los sistemas de representación y la perspectiva son fundamentales para proyectar entornos tridimensionales en pantallas bidimensionales dentro del desarrollo de videojuegos. Un sistema de representación establece el conjunto de reglas matemáticas y geométricas utilizadas para proyectar objetos tridimensionales en un plano visual bidimensional. Por su parte, la perspectiva visual determina la forma en que se percibe la profundidad, el tamaño relativo y la distancia de los elementos gráficos en la escena según el punto de vista observado. En los videojuegos, existen diferentes modalidades de proyección, como la perspectiva cónica, donde las líneas paralelas convergen en puntos de fuga simulando la visión humana, y las proyecciones ortogonales, donde las líneas conservan su paralelismo sin deformación por distancia. Comprender estos conceptos permite a los diseñadores estructurar adecuadamente el espacio visual de juego, garantizar una correcta percepción espacial para el jugador y tomar decisiones informadas sobre el estilo gráfico y la jugabilidad del título.",
+ "ejemplo": "Un diseñador necesita representar una ciudad en un videojuego 2.5D. Decide usar una proyección isométrica como sistema de representación, manteniendo las líneas paralelas sin puntos de fuga. Gracias a esto, los edificios distantes mantienen el mismo tamaño que los cercanos, facilitando el control táctico del jugador al evitar reducciones por distancia.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "Sistemas de representación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de un sistema de representación en el desarrollo visual de un videojuego?",
+   "opciones": [
+    "Calcular los scripts de inteligencia artificial y colisiones del personaje en tiempo real.",
+    "Convertir modelos y escenarios tridimensionales en una proyección comprensible sobre una pantalla bidimensional.",
+    "Reducir el consumo de memoria RAM eliminando texturas de objetos lejanos.",
+    "Generar los archivos de audio e iluminación del nivel según la posición de la cámara."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque la lógica de scripts y colisiones corresponde al motor de física y lógica, no a los sistemas de representación gráfica.",
+    "Es correcta porque los sistemas de representación establecen las reglas geométricas para proyectar el espacio 3D en la pantalla 2D.",
+    "Es incorrecta porque la gestión de memoria RAM de texturas es una tarea de optimización de recursos y renderizado, no del sistema de representación.",
+    "Es incorrecta porque el procesamiento de audio e iluminación responde a motores específicos de sonido y renderizado lumínico."
+   ],
+   "pistas": [
+    "Piensa en cómo se muestra un mundo tridimensional en un monitor plano.",
+    "El objetivo es traducir la geometría del espacio al plano visual de la pantalla.",
+    "Busca la opción que habla sobre proyectar elementos tridimensionales en dos dimensiones."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "Perspectiva visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué caracteriza a la perspectiva cónica o con punto de fuga en un entorno de juego?",
+   "opciones": [
+    "Permite rotar de forma infinita la cámara sin modificar la escala ni la posición proyectada del entorno.",
+    "Elimina por completo la profundidad visual mostrando la escena en dos dimensiones planas ortogonales.",
+    "Todos los objetos mantienen exactamente las mismas proporciones e inclinación sin importar la distancia a la cámara.",
+    "Las líneas paralelas parecen converger a lo lejos, haciendo que los objetos parezcan más pequeños a mayor distancia."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque la rotación de cámara en perspectiva cónica sí altera la escala y proyección de los elementos en pantalla.",
+    "Es incorrecta porque la perspectiva cónica precisamente acentúa la sensación de profundidad tridimensional.",
+    "Es incorrecta porque mantener las proporciones constantes a cualquier distancia es característico de las proyecciones ortogonales o isométricas.",
+    "Es correcta porque la perspectiva cónica simula la visión humana real haciendo converger las líneas paralelas en puntos de fuga y reduciendo la escala según la distancia."
+   ],
+   "pistas": [
+    "Recuerda cómo vemos las vías de un tren cuando miramos hacia el horizonte.",
+    "Implica una convergencia visual de las líneas hacia el fondo.",
+    "Elige la opción que describe la convergencia de líneas y la reducción de tamaño por distancia."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "Sistemas de representación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un videojuego utiliza una proyección isométrica, ¿cómo se comportan las líneas paralelas del escenario en la pantalla?",
+   "opciones": [
+    "Se curvan hacia los extremos para simular un lente de ojo de pez.",
+    "Permanecen paralelas entre sí y no convergen en ningún punto de fuga.",
+    "Se distorsionan en función de la velocidad a la que avanza el personaje.",
+    "Convergen hacia un único punto central de fuga en la línea del horizonte."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque la curvatura en los extremos corresponde a distorsiones ópticas o de lente, no a la proyección isométrica.",
+    "Es correcta porque las proyecciones isométricas forman parte de los sistemas ortogonales donde las paralelas no convergen, manteniendo la escala fija.",
+    "Es incorrecta porque la proyección geométrica del sistema de representación no depende de la velocidad del personaje.",
+    "Es incorrecta porque la convergencia hacia un punto de fuga ocurre en la perspectiva cónica de un punto de fuga."
+   ],
+   "pistas": [
+    "Considera el tipo de proyección en el que no hay deformación por distancia.",
+    "En la isometricidad no existen puntos hacia donde se crucen las paralelas.",
+    "Selecciona la opción que afirma que las líneas se mantienen paralelas y sin puntos de fuga."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Perspectiva visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué la perspectiva visual es clave para la experiencia del jugador en un entorno tridimensional?",
+   "opciones": [
+    "Facilita la percepción de la distancia, la profundidad y las relaciones espaciales entre los elementos.",
+    "Permite guardar automáticamente la partida cuando el jugador cambia de área.",
+    "Incrementa automáticamente los cuadros por segundo al procesar la física del escenario.",
+    "Determina el código de programación que ejecuta la lógica de combate de los enemigos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque la perspectiva brinda pistas visuales cruciales sobre la tridimensionalidad, permitiendo al jugador calcular distancias y volúmenes.",
+    "Es incorrecta porque el guardado de partidas es un sistema de persistencia de datos independiente del aspecto visual.",
+    "Es incorrecta porque la perspectiva afecta la representación visual y no el rendimiento de la física ni los fotogramas por segundo.",
+    "Es incorrecta porque la lógica de combate es parte de los scripts de juego y no de la representación visual de la perspectiva."
+   ],
+   "pistas": [
+    "Piensa en cómo el ojo calcula si un obstáculo está cerca o lejos.",
+    "Se relaciona con la manera en que interpretamos el espacio 3D en la pantalla.",
+    "Identifica la opción que menciona la percepción de distancia y profundidad."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "Sistemas de representación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la diferencia fundamental entre un sistema de proyección ortogonal y uno de perspectiva cónica en juegos?",
+   "opciones": [
+    "El sistema ortogonal no varía el tamaño de los objetos con la distancia, mientras que la perspectiva cónica sí lo hace.",
+    "El sistema de perspectiva cónica elimina los puntos de fuga mientras que el ortogonal utiliza múltiples puntos de fuga.",
+    "El sistema ortogonal solo se utiliza para audio tridimensional y la perspectiva cónica para renderizar sprites.",
+    "El sistema ortogonal requiere cálculo de iluminación compleja y la perspectiva cónica solo usa gráficos en 2D."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque la proyección ortogonal mantiene el tamaño invariante respecto a la distancia, mientras la perspectiva cónica escala según la profundidad.",
+    "Es incorrecta porque la perspectiva cónica es la que sí utiliza puntos de fuga, al contrario del sistema ortogonal.",
+    "Es incorrecta porque ambos sistemas representan geometría visual y no están relacionados con el procesamiento de audio.",
+    "Es incorrecta porque los requerimientos de iluminación dependen de los materiales y luces del motor, no del tipo de proyección de la cámara."
+   ],
+   "pistas": [
+    "Compara cómo afecta la distancia al tamaño proyectado en ambos sistemas.",
+    "Uno conserva las medidas reales en pantalla y el otro reduce los objetos según la profundidad.",
+    "La opción correcta destaca la variación de tamaño según la distancia en la perspectiva frente al tamaño constante en la proyección ortogonal."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "Perspectiva visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué efecto visual produce la disminución del tamaño relativo de los objetos conforme se alejan del observador?",
+   "opciones": [
+    "Crea la ilusión de profundidad e inmersión en un espacio tridimensional.",
+    "Genera un fallo gráfico conocido como desgarro de pantalla o tearing.",
+    "Provoca la superposición de mallas 3D sin respetar la jerarquía gráfica.",
+    "Mantiene la escala constante para un análisis táctico sin deformación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque la disminución del tamaño relativo es una pista de profundidad esencial que simula la visión tridimensional.",
+    "Es incorrecta porque el tearing es una desincronización del refresco de la pantalla y no un efecto de perspectiva.",
+    "Es incorrecta porque la profundidad en perspectiva no rompe la jerarquía gráfica ni la superposición de mallas.",
+    "Es incorrecta porque reducir el tamaño por distancia es lo opuesto a mantener una escala constante."
+   ],
+   "pistas": [
+    "Piensa en el efecto psicológico y visual que busca una escena en 3D.",
+    "Se trata de hacer creer al cerebro que la pantalla plana tiene fondo.",
+    "La opción correcta menciona la ilusión de profundidad e inmersión."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "Sistemas de representación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué beneficio ofrece el uso de un sistema de representación ortogonal en videojuegos de estrategia o construcción?",
+   "opciones": [
+    "Aumenta la aceleración del motor de física al eliminar la gravedad en el escenario.",
+    "Simula fielmente el ojo humano ofreciendo un realismo inmersivo cinematográfico en primera persona.",
+    "Permite renderizar modelos tridimensionales sin necesidad de utilizar memoria de video.",
+    "Proporciona una escala uniforme y constante que facilita medir distancias y comparar dimensiones en la pantalla."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque la proyección visual no modifica las leyes ni el rendimiento del motor de física.",
+    "Es incorrecta porque la simulación del ojo humano se logra mediante la perspectiva cónica y no con la proyección ortogonal.",
+    "Es incorrecta porque la renderización de modelos 3D en pantalla siempre requiere uso de memoria de video.",
+    "Es correcta porque al no alterar la escala por la distancia, los sistemas ortogonales permiten comparar tamaños de elementos de forma directa y precisa."
+   ],
+   "pistas": [
+    "Considera la necesidad de tomar medidas exactas en juegos tácticos o de gestión.",
+    "No hay acortamiento por distancia, lo que mantiene la proporción real.",
+    "Elige la respuesta que habla de una escala uniforme y constante."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 28
+}

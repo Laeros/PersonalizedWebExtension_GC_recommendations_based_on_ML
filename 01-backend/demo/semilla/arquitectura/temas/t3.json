@@ -1,0 +1,225 @@
+{
+ "tema": "t3",
+ "explicacion": "El diseño orientado a objetos con UML es una metodología esencial en la ingeniería de software para estructurar soluciones a partir de entidades llamadas objetos, los cuales combinan datos (atributos) y comportamientos (métodos). En este proceso, el Lenguaje Unificado de Modelado (UML) actúa como una herramienta visual estándar que permite representar, comunicar y documentar tanto la organización estática del sistema como su comportamiento dinámico. Para un nivel inicial, el modelado se centra en identificar clases principales, definir sus responsabilidades y establecer relaciones clave como la asociación, la herencia o la composición. Mediante diagramas visuales, como el diagrama de clases para la estructura o el diagrama de secuencia para la interacción temporal, los desarrolladores pueden planificar cómo colaboran los módulos antes de escribir el código fuente. Así, el modelado UML facilita la creación de software modular, mantenible y reutilizable, asegurando que las decisiones técnicas respondan adecuadamente a las necesidades arquitectónicas planteadas.",
+ "ejemplo": "En el diseño de un sistema básico para una biblioteca, se identifican las clases 'Usuario', 'Libro' y 'Prestamo'. La clase 'Libro' incluye atributos como 'titulo' y el método 'marcarPrestado()'. Mediante un diagrama de clases UML, se modela una asociación entre 'Usuario' y 'Prestamo' (uno a muchos) y entre 'Prestamo' y 'Libro'. En un diagrama de secuencia complementario, se representa cómo el objeto 'Prestamo' envía el mensaje 'marcarPrestado()' a la instancia de 'Libro' para actualizar su estado tras la solicitud del usuario.",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "Diseño orientado a objetos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de encapsular datos y comportamientos en una clase durante el diseño orientado a objetos?",
+   "opciones": [
+    "Acelerar la velocidad de compilación eliminando la verificación de tipos.",
+    "Ocultar los detalles internos de implementación y proteger el estado del objeto.",
+    "Garantizar que todo objeto sea accesible globalmente desde cualquier parte del sistema.",
+    "Evitar por completo el uso de relaciones de asociación o dependencia entre clases."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La encapsulación no se enfoca en acelerar los tiempos de compilación ni altera la verificación de tipos de los lenguajes.",
+    "Correcta. La encapsulación permite restringir el acceso directo al estado interno de los objetos, exponiendo solo interfaces controladas para mejorar la mantenibilidad y modularidad.",
+    "Incorrecta. La exposición global abierta contradice el principio de encapsulación, ya que debilita el control de acceso y el acoplamiento.",
+    "Incorrecta. Las asociaciones y dependencias siguen siendo indispensables para permitir la colaboración entre clases encapsuladas."
+   ],
+   "pistas": [
+    "Considera uno de los pilares fundamentales del paradigma orientado a objetos relativo a la privacidad de atributos.",
+    "Piensa en cómo proteger los datos de modificaciones imprevistas desde el exterior del objeto.",
+    "El objetivo esencial es restringir el acceso directo a la representación interna y controlar la interacción mediante métodos públicos."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Diagramas UML",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué diagrama UML se utiliza primordialmente para representar la estructura estática del sistema mostrando clases, atributos, operaciones y sus relaciones?",
+   "opciones": [
+    "Diagrama de secuencia.",
+    "Diagrama de clases.",
+    "Diagrama de casos de uso.",
+    "Diagrama de actividades."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. El diagrama de secuencia representa la interacción y el intercambio de mensajes en una línea de tiempo dinámica, no la estructura estática general.",
+    "Correcta. El diagrama de clases es el artefacto estándar de UML diseñado para ilustrar la vista estática, incluyendo clases, atributos, métodos y sus vínculos estructurales.",
+    "Incorrecta. El diagrama de casos de uso modela los requisitos funcionales y actores externos, no los detalles estructurales internos de clases y operaciones.",
+    "Incorrecta. El diagrama de actividades modela flujos de trabajo, control y procesos de negocio de forma dinámica, no la estructura estática de clases."
+   ],
+   "pistas": [
+    "Identifica cuál de las opciones pertenece al grupo de diagramas estructurales y no de comportamiento.",
+    "Busca el diagrama cuyo nombre coincide con la unidad básica del paradigma orientado a objetos.",
+    "Es el diagrama donde se especifican atributos, tipos de datos, visibilidad y operaciones de las entidades principales."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Modelado UML",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En el modelado UML de un sistema de ventas, una Factura no puede existir sin su respectiva Venta y, al eliminarse la Venta, la Factura debe destruirse automáticamente. ¿Qué tipo de relación debe representarse?",
+   "opciones": [
+    "Dependencia débil.",
+    "Generalización.",
+    "Composición.",
+    "Agregación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La dependencia débil indica un uso temporal (por ejemplo, pasar un parámetro) y no modela vínculos estructurales con control de ciclo de vida.",
+    "Incorrecta. La generalización representa una relación taxonómica de herencia (es-un), no una relación estructural de pertenencia o posesión.",
+    "Correcta. La composición es una forma fuerte de agregación donde las partes tienen una dependencia existencial estricta respecto al todo; si el todo se destruye, las partes también.",
+    "Incorrecta. La agregación representa una relación 'todo-parte' no exclusiva, donde las partes pueden existir independientemente de la vida del contenedor."
+   ],
+   "pistas": [
+    "Analiza el ciclo de vida compartido entre el contenedor y el elemento contenido.",
+    "Distingue entre agregación compartida y la forma fuerte de pertenencia donde las partes mueren con el todo.",
+    "En UML, este tipo de relación estructural fuerte se grafica habitualmente con un rombo relleno o negro."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "Diseño orientado a objetos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al revisar el diseño orientado a objetos de un sistema de cobros, un estudiante coloca toda la lógica de conexión a la base de datos, validación fiscal y renderizado de interfaz gráfica dentro de una única clase llamada 'ControladorSistema'. ¿Qué principio fundamental del diseño orientado a objetos se está violando principalmente?",
+   "opciones": [
+    "Principio de Abstracción de Datos.",
+    "Ocultamiento de información mediante sobrecarga.",
+    "Polimorfismo paramétrico.",
+    "Principio de Responsabilidad Única."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. La abstracción de datos sigue presente mediante campos y tipos, aunque esté mal distribuida en el diseño.",
+    "Incorrecta. La sobrecarga no es una técnica de ocultamiento de información ni describe el problema de sobrecargar de tareas una clase.",
+    "Incorrecta. El polimorfismo se refiere a la capacidad de responder a un mismo mensaje de diferentes formas según el tipo, lo cual no es el fallo central aquí.",
+    "Correcta. La clase asume múltiples responsabilidades divergentes (persistencia, negocio y presentación), lo que incrementa el acoplamiento y dificulta el mantenimiento al violar la Responsabilidad Única."
+   ],
+   "pistas": [
+    "Observa la diversidad de roles no relacionados que está asumiendo una misma clase.",
+    "Un componente debe tener una única razón clara para cambiar en el sistema.",
+    "Este principio aconseja que cada clase atienda una sola función o responsabilidad bien delimitada."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Diagramas UML",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué aspecto del sistema se ilustra principalmente en un diagrama de secuencia UML dentro del modelado orientado a objetos?",
+   "opciones": [
+    "La distribución física de componentes de software sobre nodos de hardware.",
+    "El esquema conceptual relacional de las tablas en un motor de base de datos.",
+    "La jerarquía estática de herencia entre clases abstractas e interfaces.",
+    "El orden cronológico en el que los objetos colaboran intercambiando mensajes."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. La distribución sobre hardware corresponde al diagrama de despliegue, no al de secuencia.",
+    "Incorrecta. Los esquemas relacionales de bases de datos pertenecen al modelado de datos físico o lógico, no a los diagramas de interacción de objetos de UML.",
+    "Incorrecta. La jerarquía estática de herencia se modela principalmente a través del diagrama de clases.",
+    "Correcta. El diagrama de secuencia enfatiza la dimensión temporal, mostrando la secuencia ordenada de mensajes transmitidos entre objetos a lo largo de sus líneas de vida."
+   ],
+   "pistas": [
+    "Revisa la categoría de diagramas de comportamiento e interacción de UML.",
+    "Observa la presencia de un eje vertical que representa el paso del tiempo o línea de vida.",
+    "Se enfoca en cómo interactúan los objetos dinámicamente mediante llamadas a métodos en un orden temporal específico."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Modelado UML",
+   "nivel_bloom": "Crear",
+   "enunciado": "Se te solicita modelar una solución en UML para procesar diferentes medios de pago (TarjetaCredito, TransferenciaBancaria, BilleteraDigital) de forma extensible sin modificar el módulo de compras. ¿Cuál es el diseño más adecuado para lograrlo?",
+   "opciones": [
+    "Establecer relaciones de composición donde cada pago destruya el módulo de compras al procesarse.",
+    "Definir una interfaz o clase abstracta 'MedioPago' con la operación 'procesarPago()' e implementar las clases concretas que heredan de ella.",
+    "Crear clases totalmente aisladas sin relación común y forzar al módulo de compras a instanciar directamente cada una según el caso.",
+    "Crear una sola clase concreta 'MedioPago' con un método gigante lleno de bifurcaciones condicionales para cada tipo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La composición no resuelve el problema de polimorfismo y vincularía erróneamente la existencia del módulo de compras al medio de pago.",
+    "Correcta. Diseñar una abstracción ('MedioPago') con subclases especializadas permite desacoplar el módulo de compras, habilitando extensibilidad mediante polimorfismo y modelado UML limpio.",
+    "Incorrecta. Clases sin interfaz o contrato común impiden el uso polimórfico, provocando que el cliente deba conocer los detalles de cada implementación concreta.",
+    "Incorrecta. Utilizar condicionales extensos genera alto acoplamiento y obliga a modificar la clase principal cada vez que se agrega un nuevo medio de pago."
+   ],
+   "pistas": [
+    "Busca una estructura orientada a objetos que permita agregar nuevas variantes sin alterar el código existente.",
+    "Requiere el uso de abstracción, generalización o implementación de interfaces.",
+    "La solución se apoya en definir un contrato unificado del que deriven las opciones específicas mediante herencia o realización."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "Diseño orientado a objetos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar un sistema de notificaciones, se requiere que múltiples tipos de avisos (Email, SMS, Push) reaccionen automáticamente cuando un pedido cambia a estado 'Despachado'. ¿Cuál es la estrategia de diseño orientada a objetos más apropiada para estructurar esta solución?",
+   "opciones": [
+    "Definir un mecanismo donde los notificadores implementen una interfaz común y se suscriban a los eventos de cambio de estado del Pedido.",
+    "Fusionar en una sola clase las entidades Pedido, Email y SMS para que compartan todas sus variables globales.",
+    "Hacer que el objeto Pedido conozca las clases concretas de cada canal de envío y las llame manualmente en su método interno.",
+    "Configurar una herencia múltiple donde el Pedido herede simultáneamente de Email, SMS y BaseDeDatos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Estructurar la interacción desacoplando al emisor (Pedido) de los receptores mediante una interfaz común de suscripción permite añadir nuevos mecanismos de notificación sin alterar el Pedido.",
+    "Incorrecta. Fusionar responsabilidades viola gravemente la cohesión y el principio de responsabilidad única.",
+    "Incorrecta. Si el Pedido conoce cada clase concreta, se genera un alto acoplamiento que dificulta añadir nuevos canales de notificación.",
+    "Incorrecta. La herencia debe reflejar una relación taxonómica 'es-un'; un Pedido no es un Email ni un SMS, por lo que este diseño es semánticamente erróneo."
+   ],
+   "pistas": [
+    "Piensa en cómo desacoplar la fuente que emite una notificación de quienes la reciben.",
+    "Considera una relación donde los objetos interesados se registran para ser informados de cambios sin que el objeto principal dependa de sus implementaciones.",
+    "Esta estructura define una interfaz común para los receptores y permite agregar nuevos canales simplemente suscribiendo una nueva clase observadora."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 42
+}

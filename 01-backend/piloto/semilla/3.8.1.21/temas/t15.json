@@ -1,0 +1,225 @@
+{
+ "tema": "t15",
+ "explicacion": "La estética en los videojuegos define la experiencia sensorial del jugador, abarcando el estilo visual, auditivo y la atmósfera general que transmite el mundo virtual. Dentro de este contexto, la creación de personajes implica diseñar tanto su aspecto visual como su personalidad y rol dentro de la narrativa, asegurando que comuniquen claramente su función al usuario. Por otro lado, el diseño de ítems se enfoca en la conceptualización de objetos interactivos o coleccionables que el jugador puede utilizar, recolectar o equipar, los cuales deben mantener una coherencia estética con el entorno y con los personajes que los manipulan. Juntos, estos elementos permiten construir una identidad visual sólida y atractiva, facilitando la inmersión y mejorando la jugabilidad en el desarrollo de software de entretenimiento.",
+ "ejemplo": "Ejemplo: Para un juego de rol fantástico, se define una estética medieval oscura. El personaje principal se diseña con una armadura desgastada y una capa para reflejar su historia de supervivencia, y se crea un ítem de 'Poción de salud' con un frasco de vidrio ámbar y un líquido brillante que encaja visualmente con dicho estilo.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "Estética de videojuegos",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes acciones representa de mejor manera la creación de la estética para un nuevo videojuego de exploración espacial?",
+   "opciones": [
+    "Escribir las líneas de código del menú principal de inicio del software.",
+    "Definir una paleta de colores basada en tonos fríos y metálicos junto con sonidos ambientales de baja frecuencia para transmitir aislamiento.",
+    "Establecer la cantidad exacta de puntos de daño que causa el arma principal.",
+    "Programar las colisiones físicas entre la nave del jugador y los asteroides del escenario."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esto es desarrollo de interfaz y programación de menús.",
+    "Correcto. La estética abarca la experiencia sensorial global, incluyendo colores, estilo visual y audio ambiental.",
+    "Incorrecto. Esto forma parte del balance y la mecánica del juego.",
+    "Incorrecto. Esto corresponde a la programación de físicas y colisiones, no a la estética."
+   ],
+   "pistas": [
+    "Piensa en lo que perciben los sentidos del jugador.",
+    "La estética no se trata de fórmulas matemáticas ni de físicas.",
+    "Busca la opción que involucre la atmósfera visual y auditiva del juego."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "Diseño de personajes",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar un nuevo personaje principal para un videojuego basado en el sílabo, ¿qué elemento visual es fundamental para comunicar su rol al jugador?",
+   "opciones": [
+    "Un diseño de vestimenta y silueta que refleje inmediatamente su personalidad y habilidades principales.",
+    "La cantidad de memoria RAM que consumirá su modelo 3D en el motor de juego.",
+    "La velocidad de procesamiento de las texturas de su armadura.",
+    "El algoritmo de inteligencia artificial utilizado para sus movimientos en combate."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El diseño visual y la silueta son claves para que el usuario identifique el rol y la personalidad del personaje.",
+    "Incorrecto. Esto es un aspecto técnico de rendimiento, no de diseño visual del personaje.",
+    "Incorrecto. Se refiere a optimización gráfica y técnica.",
+    "Incorrecto. Esto pertenece al área de inteligencia artificial del juego."
+   ],
+   "pistas": [
+    "Considera cómo se ve el personaje externamente.",
+    "El diseño de personajes busca que el usuario reconozca visualmente al protagonista.",
+    "Selecciona la opción centrada en la apariencia y comunicación visual."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Diseño de ítems",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si estás creando un nuevo ítem curativo para un juego de aventura, ¿cuál de los siguientes aspectos debes definir para asegurar una adecuada integración estética?",
+   "opciones": [
+    "Las fórmulas matemáticas exactas para calcular el daño por segundo de los enemigos.",
+    "La cantidad de líneas de código necesarias para conectarlo con la base de datos del servidor.",
+    "Su representación visual y forma para que destaque claramente en el inventario y guarde relación con el mundo del juego.",
+    "La resolución máxima de la pantalla donde se ejecutará la aplicación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Esto corresponde al balance del juego y estadísticas de combate.",
+    "Incorrecto. Esto es programación de backend o bases de datos.",
+    "Correcto. El diseño del ítem requiere coherencia visual y legibilidad en la interfaz y el mundo.",
+    "Incorrecto. Es un requisito de hardware general del sistema."
+   ],
+   "pistas": [
+    "Piensa en cómo el jugador reconoce el objeto a simple vista.",
+    "Un ítem debe ser coherente con el entorno estético.",
+    "La respuesta correcta involucra la apariencia y visibilidad del objeto interactivo."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Estética de videojuegos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Por qué es importante la estética dentro de la propuesta de diseño de un videojuego según los fundamentos del software de entretenimiento?",
+   "opciones": [
+    "Porque establece la atmósfera visual y la identidad sensorial que define la experiencia del usuario.",
+    "Porque elimina la necesidad de documentar el código fuente del proyecto.",
+    "Porque optimiza automáticamente el rendimiento del procesador gráfico.",
+    "Porque reemplaza por completo la necesidad de programar la lógica del juego."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La estética define la identidad sensorial y la atmósfera que experimenta el usuario.",
+    "Incorrecto. La documentación sigue siendo obligatoria en el desarrollo.",
+    "Incorrecto. La estética no optimiza código ni hardware de forma directa.",
+    "Incorrecto. La estética complementa, pero no sustituye, la programación lógica."
+   ],
+   "pistas": [
+    "Relaciona la estética con lo que el jugador experimenta sensorialmente.",
+    "No tiene relación directa con el rendimiento del hardware.",
+    "Piensa en la inmersión y la atmósfera del juego."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "Diseño de personajes",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al crear un personaje secundario para un videojuego, ¿cómo se aplica correctamente el concepto de diseño de personajes en la fase de desarrollo?",
+   "opciones": [
+    "Calculando el espacio en disco que ocupará el instalador del juego.",
+    "Diseñando su aspecto físico, vestimenta y rasgos distintivos para que concuerden con su rol narrativo.",
+    "Escribiendo las sentencias de control para las colisiones del escenario.",
+    "Configurando la red inalámbrica para el modo multijugador."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El espacio en disco es una métrica de almacenamiento.",
+    "Correcto. El diseño de personajes vincula la apariencia física y vestimenta con su función en la historia.",
+    "Incorrecto. Las colisiones pertenecen a la física del motor.",
+    "Incorrecto. La red multijugador es parte de la conectividad y arquitectura de red."
+   ],
+   "pistas": [
+    "Enfócate en los atributos visuales y narrativos del personaje.",
+    "Descarta opciones de infraestructura de red o almacenamiento.",
+    "Elige la alternativa que relaciona la apariencia con la historia."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Diseño de ítems",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de diseñar visualmente los ítems coleccionables en un videojuego?",
+   "opciones": [
+    "Reducir los errores de sintaxis en el script principal del juego.",
+    "Generar automáticamente los mapas de niveles sin intervención humana.",
+    "Permitir que el jugador los identifique rápidamente y comprenda su utilidad dentro del entorno estético.",
+    "Incrementar la velocidad del reloj del procesador central del equipo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los ítems no corrigen errores de programación en scripts.",
+    "Incorrecto. La generación procedural de mapas es un tema algorítmico diferente.",
+    "Correcto. El diseño visual facilita la identificación rápida y la coherencia del ítem en el mundo del juego.",
+    "Incorrecto. Los ítems no modifican la velocidad del procesador."
+   ],
+   "pistas": [
+    "Piensa en la visibilidad del objeto para el usuario.",
+    "El diseño de ítems busca claridad visual y coherencia.",
+    "La opción correcta menciona la identificación rápida del objeto."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Estética de videojuegos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para un nuevo proyecto de videojuego escolar, deseas proponer una estética unificada. ¿Qué debes integrar en tu propuesta inicial?",
+   "opciones": [
+    "Un concepto visual y sonoro coherente que guíe la creación de escenarios, personajes e ítems.",
+    "Las métricas de rendimiento de la tarjeta gráfica en formato de texto.",
+    "Un diagrama detallado de clases en UML para la base de datos de usuarios.",
+    "Una lista de los costos de licencias del motor de desarrollo de software."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La estética unificada agrupa el estilo visual y sonoro que da coherencia a todos los elementos del juego.",
+    "Incorrecto. Las métricas de hardware son datos técnicos de rendimiento.",
+    "Incorrecto. El diagrama UML pertenece a la ingeniería de software estructural.",
+    "Incorrecto. Los costos de licencias son temas administrativos y de gestión."
+   ],
+   "pistas": [
+    "Busca elementos creativos y artísticos aplicados al juego.",
+    "Deja de lado la gestión financiera y los diagramas de clases.",
+    "La estética une visual y sonoramente todos los elementos del juego."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

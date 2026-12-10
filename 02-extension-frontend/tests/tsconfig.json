@@ -1,0 +1,17 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "types": [
+      "jest",
+      "node",
+      "chrome"
+    ],
+    "noUnusedLocals": false
+  },
+  "include": [
+    "./unit"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t16",
+ "explicacion": "La persistencia de datos es la capacidad de un sistema de software para conservar la información más allá del tiempo de vida del proceso que la creó. Cuando una aplicación se cierra o se interrumpe el suministro de energía eléctrica, los datos residentes en la memoria principal volátil se pierden. Para evitar esto, la información debe transferirse a un medio de almacenamiento no volátil, como bases de datos, discos o archivos estructurados, garantizando su disponibilidad futura. En el diseño y la arquitectura de software, este proceso requiere coordinar dos aspectos fundamentales: el almacenamiento de datos, que define los mecanismos y soportes físicos o lógicos donde se resguarda la información de manera estable, y el mapeo de datos, que establece la correspondencia y traducción entre las estructuras de datos usadas en el código del programa y el formato requerido por el medio de almacenamiento persistente. Así, el sistema asegura la integridad y disponibilidad constante de la información del negocio.",
+ "ejemplo": "Un usuario completa un formulario de registro en una aplicación web y hace clic en 'Guardar'. La aplicación toma el objeto 'Usuario' en memoria, ejecuta un mapeo de datos traduciendo los atributos del objeto a columnas de una tabla, y finalmente realiza el almacenamiento de datos escribiendo el registro en una base de datos en disco. De este modo, aunque el servidor se reinicie o la sesión del navegador termine, los datos del usuario persisten y pueden consultarse posteriormente.",
+ "comprobar": [
+  {
+   "id": "t16-q1",
+   "concepto": "Persistencia",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué define formalmente a la persistencia en el contexto del software?",
+   "opciones": [
+    "La técnica de ocultar la complejidad de una interfaz gráfica de usuario.",
+    "La velocidad con la que un procesador ejecuta instrucciones aritméticas en memoria RAM.",
+    "La eliminación automática de datos obsoletos en la memoria de trabajo temporal.",
+    "La capacidad de conservar los datos más allá del tiempo de ejecución del proceso que los creó."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ocultar la complejidad visual corresponde a conceptos de abstracción e interfaz de usuario, no de persistencia.",
+    "Incorrecto. La velocidad de procesamiento en la memoria RAM corresponde al rendimiento del hardware, no a la persistencia.",
+    "Incorrecto. La eliminación de datos temporales describe la recolección de basura o limpieza de memoria, que es lo opuesto a persistir.",
+    "Correcto. La persistencia consiste precisamente en garantizar que los datos sobrevivan a la finalización del proceso que los originó."
+   ],
+   "pistas": [
+    "Piensa en qué ocurre con la información cuando la aplicación se apaga o se cierra.",
+    "Tiene relación directa con la vida útil de los datos frente a la del proceso ejecutable.",
+    "Se trata de la propiedad que asegura que los datos no desaparezcan al finalizar el programa."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q2",
+   "concepto": "Almacenamiento de datos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la función principal del almacenamiento de datos en un mecanismo de persistencia?",
+   "opciones": [
+    "Proveer un medio físico o lógico no volátil para conservar la información de forma estable.",
+    "Traducir estructuras de clases y objetos a sentencias de consulta de red.",
+    "Controlar la interacción del usuario mediante componentes visuales de pantalla.",
+    "Ejecutar la lógica de negocio y validar las reglas de la aplicación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El almacenamiento de datos ofrece el soporte duradero y no volátil donde reposa la información.",
+    "Incorrecto. La traducción entre representaciones de datos corresponde al mapeo de datos, no al almacenamiento en sí.",
+    "Incorrecto. El control de componentes visuales es responsabilidad de la capa de presentación o interfaz.",
+    "Incorrecto. La ejecución de reglas de negocio corresponde a la capa lógica de la aplicación."
+   ],
+   "pistas": [
+    "Considera el lugar o soporte donde residen físicamente los datos cuando se guardan.",
+    "Se enfoca en medios no volátiles como discos o bases de datos.",
+    "Su objetivo es brindar el soporte duradero y estable para guardar la información."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q3",
+   "concepto": "Mapeo de datos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿En qué consiste el mapeo de datos dentro de la arquitectura de software?",
+   "opciones": [
+    "En compilar el código fuente a lenguaje de máquina para permitir su ejecución.",
+    "En asignar direcciones IP dinámicas a los servidores de bases de datos.",
+    "En establecer la correspondencia y transformación entre los datos del modelo de la aplicación y el formato del almacenamiento.",
+    "En medir la velocidad de transferencia entre dos nodos de una red de computadoras."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La compilación es la traducción de código a lenguaje máquina, ajena al concepto de mapeo de datos.",
+    "Incorrecto. La asignación de direcciones IP es una función de redes (DHCP), no de arquitectura de persistencia.",
+    "Correcto. El mapeo de datos se encarga de asociar y transformar los modelos de la aplicación (como objetos) con el esquema del repositorio persistente (como tablas).",
+    "Incorrecto. Medir velocidades de red es una tarea de monitoreo de infraestructura."
+   ],
+   "pistas": [
+    "Observa la necesidad de conectar dos formatos de datos distintos.",
+    "Tiene que ver con la traducción entre estructuras del programa y tablas o esquemas de almacenamiento.",
+    "Consiste en relacionar y transformar las entidades del código con las columnas o registros del repositorio."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q4",
+   "concepto": "Persistencia",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué sucede con los datos que no han sido persistidos cuando se apaga el sistema de forma imprevista?",
+   "opciones": [
+    "Se convierten de forma inmediata en tablas dentro de una base de datos relacional.",
+    "Se pierden definitivamente debido a la volatilidad de la memoria principal.",
+    "Permanecen congelados en la memoria caché hasta el próximo encendido.",
+    "Se transfieren automáticamente a un archivo de respaldo en disco."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La conversión a base de datos requiere acciones de persistencia y mapeo que no ocurren espontáneamente al apagarse el equipo.",
+    "Correcto. La memoria RAM es volátil; si los datos no se persistieron en un medio no volátil, se pierden al apagarse el sistema.",
+    "Incorrecto. La memoria caché también depende de la energía eléctrica y pierde su contenido al apagarse.",
+    "Incorrecto. Sin una instrucción explícita de persistencia, los datos en memoria volátil no se respaldan de manera automática."
+   ],
+   "pistas": [
+    "Recuerda la diferencia física entre memoria volátil y medios no volátiles.",
+    "La memoria principal (RAM) necesita suministro eléctrico para retener los datos.",
+    "Si no hubo persistencia previa, la desconexión provoca la desaparición irreversible de esos datos."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q5",
+   "concepto": "Almacenamiento de datos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes elementos representa un soporte de almacenamiento de datos para lograr persistencia?",
+   "opciones": [
+    "Un sistema gestor de bases de datos sobre disco no volátil.",
+    "La memoria caché L2 del procesador.",
+    "La memoria de acceso aleatorio (RAM) del servidor.",
+    "Los registros internos de la Unidad Central de Procesamiento (CPU)."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una base de datos alojada en disco no volátil mantiene los datos guardados de forma permanente.",
+    "Incorrecto. La memoria caché L2 es volátil y solo sirve para agilizar el acceso inmediato del microprocesador.",
+    "Incorrecto. La memoria RAM es volátil y pierde su contenido cuando el proceso finaliza o no hay energía.",
+    "Incorrecto. Los registros de la CPU son memorias de trabajo ultrarrápidas y volátiles."
+   ],
+   "pistas": [
+    "Identifica cuál de las opciones no pierde la información cuando se corta la energía.",
+    "Los registros y cachés del procesador son elementos volátiles de corta duración.",
+    "Busca el repositorio estructurado que reside en soportes físicos permanentes como discos."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t16-q6",
+   "concepto": "Mapeo de datos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la función habitual de una herramienta de mapeo objeto-relacional (ORM)?",
+   "opciones": [
+    "Cifrar el tráfico de red mediante protocolos seguros de comunicación.",
+    "Traducir automáticamente objetos del lenguaje de programación a filas y columnas de una base de datos relacional.",
+    "Generar interfaces de usuario gráficas para dispositivos móviles.",
+    "Liberar memoria RAM cerrando hilos de ejecución inactivos en el sistema operativo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El cifrado de tráfico corresponde a la seguridad de redes y protocolos (como TLS/SSL).",
+    "Correcto. El mapeo objeto-relacional traduce las entidades de clases en memoria a registros y tablas de la base de datos.",
+    "Incorrecto. La generación de interfaces de usuario corresponde a bibliotecas de frontend o presentación.",
+    "Incorrecto. La gestión de hilos y memoria es función del sistema operativo o del recolector de basura."
+   ],
+   "pistas": [
+    "Fíjate en las dos palabras que componen el término: 'objeto' y 'relacional'.",
+    "El objetivo es tender un puente entre la programación orientada a objetos y las bases de datos relacionales.",
+    "Consiste en transformar los objetos del código en registros dentro de tablas relacionales."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q7",
+   "concepto": "Persistencia",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el motivo fundamental por el que una arquitectura de software requiere persistencia de datos?",
+   "opciones": [
+    "Evitar el uso de lenguajes de programación orientados a objetos en la aplicación.",
+    "Duplicar la velocidad del reloj interno del procesador principal.",
+    "Eliminar la necesidad de utilizar diagramas de diseño en el ciclo de vida del software.",
+    "Permitir que el estado del sistema y la información relevante se conserven entre distintas sesiones o ejecuciones."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La persistencia es complementaria a la programación orientada a objetos y se usa ampliamente con ella.",
+    "Incorrecto. La persistencia es un concepto de software y almacenamiento, no altera la frecuencia de reloj del procesador.",
+    "Incorrecto. Los diagramas de diseño siguen siendo necesarios para documentar la arquitectura independientemente de la persistencia.",
+    "Correcto. La persistencia asegura que el estado y los datos sigan existiendo después de que la sesión del usuario o el programa concluyan."
+   ],
+   "pistas": [
+    "Considera el beneficio que obtiene el usuario al volver a abrir la aplicación al día siguiente.",
+    "Se relaciona con mantener la información disponible aunque el programa se haya cerrado.",
+    "Busca la alternativa que habla sobre conservar el estado y la información del sistema en el tiempo."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 55
+}

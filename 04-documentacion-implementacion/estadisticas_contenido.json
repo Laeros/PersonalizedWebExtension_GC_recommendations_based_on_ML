@@ -1,0 +1,60 @@
+[
+ {
+  "curso": "Arquitectura de Software",
+  "codigo": "3.5.1.21",
+  "tipo": "conceptual",
+  "temas_en_ruta": 19,
+  "elementos": {
+   "temas": 19,
+   "nivelacion": 3,
+   "retos": 4
+  },
+  "estados": {
+   "completo": 26
+  },
+  "generadas": 160,
+  "aceptadas": 160,
+  "aceptadas_primera_ronda": 160,
+  "rechazadas_por_etapa": {},
+  "metodo": {
+   "resolucion_a_ciegas": 160
+  },
+  "rondas_reparacion": 0,
+  "segundos": 2776,
+  "modelos": {
+   "gemini-3.6-flash": 14,
+   "gemini-3.8-flash": 12
+  }
+ },
+ {
+  "curso": "Cálculo I",
+  "codigo": "3.2.4.21",
+  "tipo": "procedimental",
+  "temas_en_ruta": 21,
+  "elementos": {
+   "temas": 21,
+   "nivelacion": 4,
+   "retos": 4
+  },
+  "estados": {
+   "completo": 29
+  },
+  "generadas": 189,
+  "aceptadas": 179,
+  "aceptadas_primera_ronda": 170,
+  "rechazadas_por_etapa": {
+   "3": 8,
+   "4": 2
+  },
+  "metodo": {
+   "sympy": 151,
+   "resolucion_a_ciegas": 28
+  },
+  "rondas_reparacion": 7,
+  "segundos": 3227,
+  "modelos": {
+   "gemini-3.8-flash": 16,
+   "gemini-3.6-flash": 20
+  }
+ }
+]

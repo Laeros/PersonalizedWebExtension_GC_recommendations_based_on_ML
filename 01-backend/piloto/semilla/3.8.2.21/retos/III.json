@@ -1,0 +1,106 @@
+{
+ "unidad": "III",
+ "caso": "Una startup de comercio electrónico implementa un nuevo flujo de pagos en entornos ágiles utilizando una cultura DevOps. Antes de desplegar a producción, el equipo de ingeniería realiza un análisis estático del código para detectar vulnerabilidades y malas prácticas. Asimismo, ejecutan casos de prueba mediante herramientas de automatización para validar las pruebas funcionales y no funcionales del sistema. Durante este proceso, se identifican diversos defectos que son registrados en una plataforma de gestión de incidencias. Finalmente, el cliente valida el sistema mediante pruebas de aceptación para asegurar la calidad antes de dar la conformidad.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "Análisis estático",
+   "nivel_bloom": "Analizar",
+   "enunciado": "A partir del caso integrador, ¿por qué es fundamental realizar un análisis estático del código antes del despliegue a producción en el flujo de pagos?",
+   "opciones": [
+    "Porque reemplaza por completo la necesidad de realizar pruebas de aceptación con el cliente final.",
+    "Porque permite detectar vulnerabilidades, defectos y malas prácticas en el código fuente sin necesidad de ejecutarlo.",
+    "Porque ejecuta dinámicamente todas las pruebas funcionales simulando el comportamiento del usuario final en tiempo real.",
+    "Porque actualiza automáticamente los repositorios de código dentro del pipeline de DevOps."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de aceptación validan los requisitos del usuario y no pueden ser sustituidas por el análisis de código.",
+    "Correcto. El análisis estático evalúa el código fuente sin ejecutarlo para identificar vulnerabilidades y defectos tempranamente.",
+    "Incorrecto. El análisis estático no ejecuta el software; las pruebas dinámicas son las que simulan el comportamiento.",
+    "Incorrecto. El análisis estático detecta fallos, no gestiona ni actualiza los repositorios automáticamente."
+   ],
+   "pistas": [
+    "Piensa en qué significa la palabra 'estático' en el contexto del desarrollo de software.",
+    "Recuerda que este tipo de análisis se realiza sin poner en marcha la aplicación.",
+    "Relaciona la herramienta con la búsqueda de malas prácticas antes de la ejecución."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Automatización",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En el contexto del caso, ¿qué beneficio principal aporta la automatización de los casos de prueba dentro de los entornos ágiles?",
+   "opciones": [
+    "Permite ejecutar pruebas funcionales y no funcionales de forma rápida y repetitiva en cada iteración del desarrollo.",
+    "Reduce el costo de la infraestructura de servidores en la nube utilizada para DevOps.",
+    "Garantiza que el cliente acepte el software sin necesidad de realizar validaciones de negocio.",
+    "Elimina por completo la aparición de defectos complejos en el código fuente del sistema de pagos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La automatización facilita la ejecución rápida y constante de pruebas en entornos ágiles.",
+    "Incorrecto. La automatización optimiza procesos de pruebas, no la infraestructura en la nube directamente.",
+    "Incorrecto. La aceptación del cliente requiere validaciones funcionales específicas que van más allá de la ejecución automática.",
+    "Incorrecto. Ninguna herramienta de automatización elimina el 100% de los defectos."
+   ],
+   "pistas": [
+    "Considera la velocidad y frecuencia con la que se entrega software en metodologías ágiles.",
+    "Piensa en qué sucede con las pruebas cuando se realizan de forma manual versus automatizada en cada cambio.",
+    "Observa cómo la repetición constante ayuda a asegurar la calidad sin intervención humana constante."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "Aceptación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Según el caso integrador, ¿cuál es el propósito de las pruebas de aceptación en el proceso de entrega del flujo de pagos?",
+   "opciones": [
+    "Identificar errores de sintaxis y vulnerabilidades internas en el código fuente mediante herramientas estáticas.",
+    "Gestionar y reportar las incidencias encontradas durante las pruebas unitarias de integración.",
+    "Asegurar la calidad y obtener la conformidad del cliente validando que el software cumple con sus necesidades.",
+    "Medir el rendimiento y la eficiencia de los servidores web bajo cargas masivas de transacciones."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los errores de sintaxis se detectan en etapas previas como el análisis estático.",
+    "Incorrecto. La gestión de incidencias es una actividad transversal, pero no el objetivo de la aceptación.",
+    "Correcto. Las pruebas de aceptación validan que el producto satisface los requerimientos del usuario y permiten obtener su conformidad.",
+    "Incorrecto. Las pruebas de rendimiento corresponden a pruebas no funcionales, no de aceptación."
+   ],
+   "pistas": [
+    "Piensa en quién es el actor principal responsable de dar el visto bueno final al sistema.",
+    "Relaciona este concepto con la validación de los requerimientos iniciales del usuario.",
+    "Recuerda que ocurre en la fase final antes de liberar el producto al entorno productivo."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 21
+}

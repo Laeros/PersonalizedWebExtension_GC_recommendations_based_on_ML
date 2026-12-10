@@ -1,0 +1,225 @@
+{
+ "tema": "t13",
+ "explicacion": "En el desarrollo de software, la calidad se asegura mediante la verificación y validación del producto utilizando diferentes enfoques de prueba. Las pruebas funcionales se centran en comprobar que el sistema realiza correctamente lo que especifican los requisitos del usuario, validando entradas, salidas y comportamientos esperados frente a las reglas de negocio. Por otro lado, las pruebas no funcionales evalúan atributos operativos del sistema que no están directamente relacionados con una función específica, tales como el rendimiento, la seguridad, la usabilidad y la escalabilidad. Analizar ambos tipos de pruebas permite determinar si una solución informática no solo cumple con las tareas solicitadas por el cliente, sino que también ofrece un nivel adecuado de calidad en cuanto a su comportamiento bajo distintas condiciones de uso, garantizando así la satisfacción global y la robustez del sistema.",
+ "ejemplo": "Supongamos que estamos evaluando una aplicación de comercio electrónico. Una prueba funcional consistirá en verificar que al hacer clic en el botón 'Comprar', el producto se agregue correctamente al carrito y se descuente del inventario. Una prueba no funcional consistirá en medir cuánto tiempo tarda en cargar la página de pago cuando mil usuarios ingresan de forma simultánea, evaluando así el rendimiento del sistema.",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Pruebas funcionales",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar un sistema de gestión bancaria, un analista de calidad diseña una prueba para verificar que el cálculo de los intereses de un préstamo se realice exactamente como lo solicitan las reglas de negocio. ¿A qué tipo de prueba corresponde este análisis?",
+   "opciones": [
+    "Pruebas de estrés",
+    "Pruebas funcionales",
+    "Pruebas no funcionales",
+    "Pruebas de rendimiento"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Las pruebas de estrés evalúan el comportamiento del sistema ante cargas extremas, no la lógica funcional del cálculo.",
+    "Correcta. Las pruebas funcionales evalúan que el sistema cumpla con los requisitos específicos y las reglas de negocio descritas.",
+    "Incorrecta. Las pruebas no funcionales evalúan atributos como rendimiento o seguridad, no las reglas de negocio específicas del cálculo.",
+    "Incorrecta. Las pruebas de rendimiento miden la velocidad o capacidad de respuesta, no la exactitud del cálculo de los intereses."
+   ],
+   "pistas": [
+    "Piensa en qué tipo de prueba valida lo que el software 'hace' según los requerimientos.",
+    "El cálculo de intereses corresponde a una regla de negocio y comportamiento esperado del sistema.",
+    "Se está validando la lógica interna y el resultado de una operación solicitada por el usuario."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "Pruebas no funcionales",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Se requiere evaluar cuánto tiempo tarda en responder una aplicación web cuando se le exigen 500 solicitudes por segundo. ¿Qué concepto de calidad y pruebas permite clasificar este análisis?",
+   "opciones": [
+    "Pruebas funcionales",
+    "Pruebas de requisitos de usuario",
+    "Pruebas no funcionales",
+    "Pruebas de lógica de negocio"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Las pruebas funcionales validan qué hace el sistema, no el tiempo de respuesta bajo carga.",
+    "Incorrecta. Los requisitos de usuario suelen describir funciones, mientras que el tiempo de respuesta es un atributo operativo.",
+    "Correcta. Las pruebas no funcionales miden atributos del sistema como la velocidad, el rendimiento y la capacidad de respuesta.",
+    "Incorrecta. La lógica de negocio se evalúa mediante la funcionalidad, no mediante métricas de velocidad bajo carga."
+   ],
+   "pistas": [
+    "Identifica si la pregunta se enfoca en una tarea que el sistema ejecuta o en una característica de su desempeño.",
+    "El tiempo de respuesta y la velocidad son atributos medibles del funcionamiento operativo.",
+    "Este tipo de prueba analiza el 'cómo' se comporta el sistema bajo ciertas condiciones de rendimiento."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la evaluación de un software, se determina que este cumple perfectamente con todas las funciones especificadas en el documento de requerimientos y además opera con altos estándares de seguridad y rendimiento. Desde la perspectiva de la ingeniería de software, ¿qué concepto global resume estos hallazgos?",
+   "opciones": [
+    "Métricas de tamaño",
+    "Gestión de defectos",
+    "Calidad",
+    "Pruebas de integración"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Las métricas de tamaño miden la magnitud del código, como las líneas de código (LOC), no la excelencia integral del sistema.",
+    "Incorrecta. La gestión de defectos se centra en registrar y corregir errores, no en definir el nivel de excelencia global del producto.",
+    "Correcta. La calidad engloba tanto el cumplimiento de los requisitos funcionales como los atributos no funcionales que garantizan el éxito del producto.",
+    "Incorrecta. Las pruebas de integración son solo una técnica específica para unir módulos, no el concepto global que engloba el cumplimiento de requisitos y atributos."
+   ],
+   "pistas": [
+    "Busca el concepto principal que abarca tanto el funcionamiento correcto como el buen desempeño.",
+    "Es el objetivo fundamental que se busca asegurar mediante la aplicación de pruebas y estándares en el desarrollo.",
+    "Representa el grado en que el conjunto de características inherentes de un software cumple con los requisitos."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Pruebas funcionales",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de desarrollo necesita comprobar que el módulo de autenticación rechaza correctamente las credenciales inválidas y permite el acceso con credenciales válidas. Al analizar este escenario, ¿qué tipo de actividad de prueba se está ejecutando?",
+   "opciones": [
+    "Prueba funcional",
+    "Prueba de carga",
+    "Prueba de confiabilidad",
+    "Prueba de usabilidad"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. La validación de entradas correctas e incorrectas para permitir o denegar el acceso es una prueba funcional clásica.",
+    "Incorrecta. Las pruebas de carga evalúan el comportamiento con múltiples usuarios simultáneos, no la autenticación básica.",
+    "Incorrecta. La confiabilidad mide la probabilidad de fallo a lo largo del tiempo, no la lógica de aceptación de contraseñas.",
+    "Incorrecta. La usabilidad evalúa qué tan fácil es de usar el sistema, no la validación de las credenciales de acceso."
+   ],
+   "pistas": [
+    "Piensa en si se está evaluando una acción que el sistema debe ejecutar obligatoriamente según sus especificaciones.",
+    "El inicio de sesión y la validación de datos son características operativas explícitas del software.",
+    "Comprueba si la prueba verifica la correcta ejecución de una entrada y su salida correspondiente."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Pruebas no funcionales",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la interfaz de una aplicación móvil, un evaluador nota que las personas con discapacidad visual tienen dificultades para leer los textos debido al contraste de los colores. ¿Qué tipo de pruebas permitiría detectar y analizar esta deficiencia?",
+   "opciones": [
+    "Pruebas de caja blanca",
+    "Pruebas no funcionales",
+    "Pruebas unitarias",
+    "Pruebas funcionales"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Las pruebas de caja blanca analizan la estructura interna del código, no la accesibilidad visual.",
+    "Correcta. Las pruebas no funcionales incluyen la accesibilidad y la usabilidad como atributos de calidad del sistema.",
+    "Incorrecta. Las pruebas unitarias evalúan componentes individuales de código de forma aislada.",
+    "Incorrecta. Las pruebas funcionales verifican que las características operativas de la interfaz funcionen, pero la accesibilidad y el contraste pertenecen a atributos no funcionales."
+   ],
+   "pistas": [
+    "La accesibilidad y la facilidad de uso no son funciones lógicas del sistema, sino atributos de su calidad de uso.",
+    "Este tipo de prueba evalúa características relacionadas con la experiencia del usuario y el diseño exterior.",
+    "Se enfoca en evaluar 'cómo' el sistema facilita su uso a diferentes tipos de usuarios."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "Calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si una organización de software decide implementar procesos de aseguramiento (SQA) y realizar rigurosas pruebas funcionales y no funcionales, ¿cuál es el impacto principal esperado en el contexto de la ingeniería de software?",
+   "opciones": [
+    "Garantizar la satisfacción de los requisitos del cliente y minimizar fallas en producción.",
+    "Eliminar por completo la necesidad de documentar el software.",
+    "Reducir drásticamente el salario del equipo de desarrollo.",
+    "Aumentar la cantidad de líneas de código fuente escritas por día."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Incorrecta. La cantidad de líneas de código no es un indicador de calidad en la ingeniería de software moderna.",
+    "Incorrecta. La documentación es un pilar fundamental evidenciado en los procesos de calidad y aseguramiento.",
+    "Incorrecta. La calidad y las pruebas buscan optimizar procesos y costos a largo plazo, no afectar los salarios del personal.",
+    "Correcta. El objetivo de asegurar la calidad y probar el software es garantizar que cumpla con las expectativas y tenga los menores errores posibles al ser desplegado."
+   ],
+   "pistas": [
+    "Piensa en el propósito final de la calidad según las competencias del curso.",
+    "Se busca asegurar el correcto funcionamiento del producto considerando el impacto productivo y social.",
+    "Relaciona la calidad con la satisfacción de las necesidades del cliente y la reducción de riesgos."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Pruebas funcionales",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo está analizando los resultados de la ejecución de casos de prueba que comparan los datos ingresados en un formulario de registro con la información almacenada en la base de datos. ¿Qué tipo de pruebas están analizando?",
+   "opciones": [
+    "Pruebas de volumen",
+    "Pruebas funcionales",
+    "Pruebas de portabilidad",
+    "Pruebas de seguridad"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Las pruebas de volumen evalúan el comportamiento con grandes cantidades de datos, no la lógica de registro básica.",
+    "Correcta. Verificar que los datos del formulario se almacenen y procesen correctamente en la base de datos es una prueba de la funcionalidad del sistema.",
+    "Incorrecta. Las pruebas de portabilidad evalúan si el software puede instalarse en diferentes entornos.",
+    "Incorrecta. Las pruebas de seguridad evalúan vulnerabilidades ante accesos no autorizados, no el almacenamiento estándar de formularios."
+   ],
+   "pistas": [
+    "Se está comprobando si el sistema ejecuta correctamente una tarea solicitada por el usuario (el registro).",
+    "La interacción entre los formularios de entrada y la persistencia de datos pertenece al comportamiento esperado de la funcionalidad.",
+    "Analiza si la prueba mide una característica operativa o el cumplimiento de una tarea específica del sistema."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

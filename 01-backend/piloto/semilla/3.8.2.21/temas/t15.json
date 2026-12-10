@@ -1,0 +1,225 @@
+{
+ "tema": "t15",
+ "explicacion": "La automatización de pruebas permite ejecutar scripts repetitivos mediante herramientas especializadas para verificar el comportamiento del software de forma rápida y eficiente, reduciendo el esfuerzo manual y los errores humanos. Entre sus principales ventajas destacan la velocidad de ejecución y la alta repetibilidad en cada ciclo de desarrollo. Asimismo, la gestión de incidencias y defectos resulta fundamental para registrar, clasificar y dar seguimiento a cualquier anomalía detectada durante el proceso de pruebas. Al aplicar estas prácticas, el equipo de desarrollo puede identificar problemas oportunamente, optimizar la calidad del producto final y asegurar una mejor trazabilidad de los errores encontrados desde las primeras etapas hasta su resolución definitiva en el entorno de trabajo.",
+ "ejemplo": "En un proyecto de software, el equipo decide implementar una herramienta de automatización para ejecutar las pruebas de regresión cada vez que se sube un nuevo código al repositorio. Si el sistema calcula mal un impuesto, la herramienta genera automáticamente una incidencia en el gestor de defectos detallando los pasos reproducibles, permitiendo que el desarrollador asigne y corrija el error rápidamente.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "Automatización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la acción correcta al aplicar la automatización de pruebas en un proyecto para verificar un formulario de registro que se ejecuta repetidamente?",
+   "opciones": [
+    "Ejecutar el formulario una sola vez de forma manual al finalizar todo el ciclo de vida del proyecto.",
+    "Eliminar todas las pruebas manuales y confiar únicamente en que el usuario final encuentre los errores.",
+    "Imprimir los casos de prueba en papel y revisarlos visualmente cada vez que cambie el código fuente.",
+    "Programar scripts que ejecuten los datos de prueba en el formulario de manera automatizada y sin intervención manual constante."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La ejecución única manual contradice el propósito de la automatización repetitiva.",
+    "Incorrecto. Las pruebas manuales aún tienen su espacio y eliminar las pruebas por completo no asegura la calidad.",
+    "Incorrecto. Esto corresponde a una revisión manual y no aprovecha las ventajas de las herramientas automatizadas.",
+    "Correcto. La automatización utiliza scripts para ejecutar pruebas repetitivas de forma eficiente."
+   ],
+   "pistas": [
+    "Piensa en cómo las herramientas ejecutan tareas repetitivas sin intervención humana.",
+    "Busca la opción que mencione la creación de scripts o ejecuciones programadas.",
+    "La respuesta correcta involucra usar scripts para el formulario de forma automatizada."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "Gestión de incidencias",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un evaluador encuentra un fallo crítico durante la ejecución de pruebas automatizadas. ¿Cómo debe proceder según una correcta gestión de incidencias?",
+   "opciones": [
+    "Modificar directamente el código de producción sin reportar la incidencia en el sistema.",
+    "Ignorar el fallo si las pruebas automatizadas se ejecutaron fuera del horario laboral.",
+    "Llamar al desarrollador de manera informal y no dejar ningún registro escrito del error encontrado.",
+    "Registrar formalmente el defecto en una herramienta de seguimiento detallando los pasos para reproducirlo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los evaluadores no deben modificar el código de producción directamente sin el flujo de gestión adecuado.",
+    "Incorrecto. Ignorar un fallo crítico va en contra de los objetivos de la calidad del software.",
+    "Incorrecto. La falta de registro escrito impide llevar un control y métricas de las incidencias.",
+    "Correcto. Registrar formalmente el defecto garantiza la trazabilidad y el seguimiento adecuado de la incidencia."
+   ],
+   "pistas": [
+    "Considera la importancia de documentar los problemas encontrados.",
+    "Una herramienta de seguimiento ayuda a mantener un historial formal.",
+    "La respuesta correcta menciona registrar formalmente el defecto con pasos reproducibles."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Defectos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al analizar los resultados de una prueba automatizada, el sistema arroja un valor diferente al esperado en el cálculo de descuentos. ¿Qué acción se debe realizar con este defecto?",
+   "opciones": [
+    "Asumir que es un error de la herramienta de automatización y borrar el resultado sin investigar.",
+    "Documentar el defecto con la evidencia de la diferencia entre el valor obtenido y el esperado para su posterior análisis.",
+    "Ocultar el reporte para que el cliente no note la discrepancia en el cálculo.",
+    "Cambiar el requisito del sistema para que coincida con el valor erróneo generado."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Descartar el resultado sin investigar puede dejar pasar un error crítico en el software.",
+    "Correcto. Documentar la diferencia permite a los desarrolladores entender y corregir el defecto con precisión.",
+    "Incorrecto. Ocultar reportes vulnera los principios de transparencia y aseguramiento de la calidad.",
+    "Incorrecto. Los requisitos no deben alterarse arbitrariamente para encubrir fallos del sistema."
+   ],
+   "pistas": [
+    "Piensa en cómo se evidencia una discrepancia entre lo esperado y lo real.",
+    "El reporte debe servir para que los desarrolladores corrijan el problema.",
+    "La opción correcta incluye documentar la evidencia de la diferencia."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Automatización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se requiere seleccionar qué tipo de pruebas automatizar en un sistema que cambia constantemente de interfaz. ¿Qué criterio se debe aplicar?",
+   "opciones": [
+    "Evitar cualquier automatización y realizar todo el proceso exclusivamente de forma manual.",
+    "Priorizar la automatización de pruebas estables y repetitivas que aporten mayor valor al proceso.",
+    "Automatizar únicamente las funciones que se van a eliminar en la siguiente versión del software.",
+    "Crear pruebas automatizadas complejas para cada cambio visual diario sin evaluar su retorno de inversión."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esto niega por completo el concepto y las ventajas de la automatización estudiadas.",
+    "Correcto. Las pruebas estables y repetitivas son las ideales para obtener ventajas de la automatización.",
+    "Incorrecto. No tiene sentido invertir tiempo en automatizar componentes que desaparecerán.",
+    "Incorrecto. Cambios visuales diarios constantes pueden volver frágiles e ineficientes a las pruebas automatizadas."
+   ],
+   "pistas": [
+    "Busca aquellas tareas que se benefician más de ser ejecutadas por una máquina.",
+    "Se deben elegir pruebas que sean estables y repetitivas.",
+    "La respuesta correcta prioriza la automatización en procesos estables y de alto valor."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "Gestión de incidencias",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una vez corregido un defecto por el equipo de desarrollo, ¿cómo debe procederse en el flujo de gestión de incidencias?",
+   "opciones": [
+    "Eliminar la incidencia del sistema de seguimiento de inmediato para liberar espacio.",
+    "Asignar la incidencia nuevamente al cliente final para que él mismo la verifique manualmente.",
+    "Dejar la incidencia abierta permanentemente por precaución sin importar si fue corregida.",
+    "Verificar la corrección mediante una prueba, actualizar el estado de la incidencia a resuelta o cerrada, y documentar el cierre."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Borrar los registros destruye la trazabilidad histórica de los defectos del proyecto.",
+    "Incorrecto. La verificación técnica corresponde al equipo de calidad o pruebas, no directamente al usuario final sin control.",
+    "Incorrecto. Una incidencia corregida y verificada no debe permanecer abierta, ya que distorsiona las métricas.",
+    "Correcto. Verificar y actualizar el estado a cerrado garantiza el ciclo completo de la gestión de incidencias."
+   ],
+   "pistas": [
+    "Piensa en el ciclo de vida completo de un ticket o reporte de error.",
+    "Es necesario comprobar que la corrección funciona antes de finalizar.",
+    "La opción correcta menciona verificar, actualizar el estado y documentar el cierre."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Defectos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la fase de pruebas automatizadas, se detecta que el sistema permite inyecciones de datos no válidos. ¿Cómo se debe clasificar y tratar este hallazgo en el sistema de defectos?",
+   "opciones": [
+    "Modificar la base de datos manualmente sin reportar el fallo al equipo.",
+    "Tratarlo como una simple sugerencia de mejora estética de baja prioridad.",
+    "Registrarlo como un defecto de seguridad de alta prioridad para que sea atendido con urgencia.",
+    "Ignorarlo porque fue encontrado por una herramienta automatizada y no por una persona."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Arreglarlo de forma oculta no soluciona la vulnerabilidad en el código fuente ni deja registro.",
+    "Incorrecto. Los problemas de validación de datos y seguridad no son simples mejoras estéticas.",
+    "Correcto. Un fallo que permite datos no válidos representa un riesgo de seguridad que requiere atención urgente.",
+    "Incorrecto. Los hallazgos de herramientas automatizadas son igual de válidos y deben gestionarse."
+   ],
+   "pistas": [
+    "Evalúa el riesgo de que el sistema acepte datos no válidos.",
+    "Un problema de esta naturaleza afecta la integridad y seguridad del software.",
+    "La respuesta correcta lo cataloga como defecto de alta prioridad para atención urgente."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Automatización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para aprovechar las ventajas de la automatización en un entorno con múltiples pruebas de regresión, ¿qué estrategia debe aplicar el ingeniero de calidad?",
+   "opciones": [
+    "Escribir scripts complejos que tarden más tiempo en ejecutarse que las pruebas manuales tradicionales.",
+    "Integrar las pruebas automatizadas en rutinas frecuentes para detectar fallos de regresión de manera temprana.",
+    "Reemplazar las especificaciones de requisitos por código de prueba automatizado sin revisar.",
+    "Ejecutar las pruebas automatizadas una sola vez al final del proyecto y desactivar la herramienta."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Si tardan más que las manuales y son ineficientes, se pierde el propósito de optimización.",
+    "Correcto. Integrar las pruebas en rutinas frecuentes maximiza la ventaja de detectar errores de forma temprana.",
+    "Incorrecto. Los requisitos y las pruebas cumplen propósitos distintos y no deben sustituirse de forma desordenada.",
+    "Incorrecto. Ejecutar las pruebas una sola vez no explota el beneficio de la repetición automatizada."
+   ],
+   "pistas": [
+    "Piensa en el beneficio principal de la velocidad y repetición constante.",
+    "Las pruebas de regresión se benefician al correrse de manera frecuente.",
+    "La opción correcta habla de integrar las pruebas automatizadas en rutinas frecuentes."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

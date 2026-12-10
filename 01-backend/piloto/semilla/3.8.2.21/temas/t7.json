@@ -1,0 +1,225 @@
+{
+ "tema": "t7",
+ "explicacion": "Los modelos de madurez son marcos de referencia que ayudan a las organizaciones a mejorar sus procesos de desarrollo de software de manera sistemática. El modelo CMMI (Capability Maturity Model Integration) permite evaluar y mejorar el rendimiento de los procesos organizacionales a través de niveles de madurez estructurados. Por otro lado, la norma ISO/IEC 15504, también conocida como SPICE (Software Process Improvement and Capability Determination), proporciona un marco para la evaluación de procesos de software determinando su capacidad actual. La madurez organizativa refleja qué tan predecibles, controlados y efectivos son los procesos de una empresa para entregar productos de calidad. Analizar estos modelos permite a las empresas identificar fortalezas y debilidades operativas, estableciendo rutas claras para optimizar la gestión de proyectos, reducir riesgos y elevar la satisfacción del cliente mediante la estandarización y la mejora continua en la ingeniería de software.",
+ "ejemplo": "Una empresa de desarrollo de software evalúa sus procesos usando CMMI y detecta que se encuentran en el Nivel 2 (Gestionado), ya que gestionan los requisitos y proyectos de forma básica, pero carecen de procesos estandarizados a nivel corporativo. Deciden usar SPICE para realizar una evaluación detallada de capacidad por procesos, identificando que el proceso de pruebas se encuentra en el Nivel 1 (Realizado). Con este análisis, la empresa implementa mejoras para pasar a procesos definidos y predecibles.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "CMMI",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Una empresa de software desea analizar su estado actual para determinar qué tan institucionalizados y predecibles son sus procesos de desarrollo. ¿Cuál es el propósito principal de aplicar el modelo CMMI en este escenario?",
+   "opciones": [
+    "Mejorar el rendimiento organizacional y evaluar los procesos a través de niveles estructurados.",
+    "Diseñar la interfaz gráfica de usuario para aplicaciones móviles de alta concurrencia.",
+    "Medir únicamente las líneas de código fuente escritas por cada desarrollador diario.",
+    "Certificar de manera obligatoria y única los equipos de hardware utilizados en la red."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. CMMI se enfoca en la mejora y evaluación de procesos organizacionales mediante niveles.",
+    "Incorrecto. CMMI no es una herramienta de diseño de interfaces visuales.",
+    "Incorrecto. Las líneas de código son métricas de tamaño, no el propósito de CMMI.",
+    "Incorrecto. CMMI evalúa procesos de desarrollo de software y sistemas, no hardware."
+   ],
+   "pistas": [
+    "Piensa en la gestión y mejora de procesos dentro de una organización.",
+    "Relaciona el modelo con niveles de capacidad y madurez.",
+    "Descartar opciones que hablen de hardware o diseño gráfico."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "ISO/IEC 15504",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la norma ISO/IEC 15504 para una evaluación de procesos en un proyecto de software, ¿cuál característica fundamental define su enfoque?",
+   "opciones": [
+    "Especifica los algoritmos de encriptación requeridos para bases de datos relacionales.",
+    "Proporciona un marco estructurado enfocado en la evaluación de la capacidad de los procesos.",
+    "Establece los costos financieros exactos de la no calidad en una empresa.",
+    "Define exclusivamente los tipos de pruebas unitarias y de integración automatizadas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La encriptación corresponde a seguridad informática, no a este modelo.",
+    "Correcto. ISO/IEC 15504 es el estándar internacional para la evaluación de procesos.",
+    "Incorrecto. Los costos de calidad son temas económicos, no el objetivo de la norma 15504.",
+    "Incorrecto. Las pruebas de software se abordan en otros dominios, no en esta norma de procesos."
+   ],
+   "pistas": [
+    "Piensa en evaluación de procesos.",
+    "La norma busca determinar la capacidad de ejecución de los procesos.",
+    "Descarta opciones técnicas de código o costos."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "SPICE",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante una auditoría de calidad, se utiliza SPICE para determinar la capacidad de los procesos de desarrollo. ¿Qué implica analizar este modelo en la organización?",
+   "opciones": [
+    "Redactar requerimientos de usuario utilizando el estándar IEEE.",
+    "Calcular la cantidad de defectos encontrados por hora de revisión informal.",
+    "Ejecutar pruebas de estrés y rendimiento en el servidor de producción principal.",
+    "Evaluar cómo se ejecutan y gestionan los procesos frente a un marco de referencia estandarizado."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La redacción de requerimientos usa otro tipo de estándares como IEEE 830.",
+    "Incorrecto. Contar defectos por hora es una métrica, no el marco SPICE.",
+    "Incorrecto. Las pruebas de estrés pertenecen a la categoría de pruebas no funcionales.",
+    "Correcto. SPICE (Software Process Improvement and Capability Determination) evalúa la capacidad de los procesos."
+   ],
+   "pistas": [
+    "SPICE es sinónimo de ISO/IEC 15504.",
+    "Se relaciona con la determinación de capacidad de procesos.",
+    "Busca evaluar procesos, no realizar pruebas técnicas de software."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Madurez",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar el concepto de madurez en el contexto de los modelos de calidad, ¿cómo se interpreta una organización que alcanza un nivel alto de madurez?",
+   "opciones": [
+    "Modifica sus requerimientos en producción sin control ni trazabilidad.",
+    "No realiza ningún tipo de pruebas ni revisiones en sus etapas de desarrollo.",
+    "Sus procesos están definidos, son cuantitativamente controlados y optimizados continuamente.",
+    "Depende exclusivamente de la genialidad individual de cada programador novato."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El control de cambios es vital en organizaciones maduras.",
+    "Incorrecto. Una organización madura aplica rigurosamente prácticas de calidad y pruebas.",
+    "Correcto. La alta madurez implica procesos predecibles, medidos y en mejora continua.",
+    "Incorrecto. La madurez reduce la dependencia de héroes individuales estandarizando procesos."
+   ],
+   "pistas": [
+    "Piensa en empresas cuyos procesos son estables y predecibles.",
+    "La madurez implica menor variabilidad y mayor control.",
+    "Descartar opciones que fomenten el desorden o la falta de control."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "CMMI",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analizando la estructura de CMMI, un analista observa que una organización ha pasado de procesos caóticos a procesos caracterizados por proyectos y gestionados. ¿Qué aspecto del modelo se está analizando?",
+   "opciones": [
+    "La velocidad de procesamiento del hardware del servidor central.",
+    "La interfaz de usuario de las herramientas de gestión de código.",
+    "La progresión a través de los niveles de madurez del modelo.",
+    "El número de casos de prueba ejecutados por automatización."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El hardware no es evaluado por los niveles de madurez de CMMI.",
+    "Incorrecto. La interfaz de herramientas no define la madurez de los procesos.",
+    "Correcto. Pasar de procesos caóticos a gestionados refleja la progresión en los niveles de madurez de CMMI.",
+    "Incorrecto. Los casos de prueba automatizados forman parte de herramientas, no de la madurez CMMI per se."
+   ],
+   "pistas": [
+    "El paso de caótico a gestionado describe niveles.",
+    "CMMI estructura la evolución mediante niveles de madurez.",
+    "No tiene relación con hardware ni interfaces."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "ISO/IEC 15504",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Una consultora de calidad analiza la implementación de la norma ISO/IEC 15504 en un equipo de desarrollo. ¿Cuál es el enfoque principal al utilizar esta norma?",
+   "opciones": [
+    "Medir el consumo de memoria RAM de una aplicación durante su ejecución.",
+    "Determinar la capacidad de los procesos para identificar áreas de mejora sistemática.",
+    "Establecer la estimación de puntos de función orientados al tamaño del código.",
+    "Verificar el cumplimiento de estándares de diseño de clases orientadas a objetos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El consumo de memoria RAM es una métrica de rendimiento técnico.",
+    "Correcto. ISO/IEC 15504 evalúa la capacidad de procesos para orientar la mejora.",
+    "Incorrecto. Los puntos de función miden tamaño funcional, no capacidad de procesos.",
+    "Incorrecto. El diseño de clases se relaciona con atributos de diseño de software."
+   ],
+   "pistas": [
+    "La norma evalúa procesos y su capacidad.",
+    "Busca la mejora sistemática en la ingeniería de software.",
+    "Deja de lado métricas de rendimiento o tamaño de código."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "SPICE",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar los resultados de una evaluación bajo el marco SPICE, la organización nota que sus procesos tienen un nivel de capacidad definido. ¿Qué permite este análisis a la gerencia?",
+   "opciones": [
+    "Comprar licencias de software sin considerar los requerimientos del cliente.",
+    "Reducir los salarios del personal técnico por falta de rendimiento.",
+    "Eliminar por completo la necesidad de documentar las actividades del proyecto.",
+    "Tomar decisiones informadas para la mejora continua y asignación de recursos de calidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las compras deben basarse en necesidades, no en evaluaciones de procesos aisladas.",
+    "Incorrecto. Los modelos de madurez buscan mejorar procesos, no penalizar al personal.",
+    "Incorrecto. La documentación es un pilar fundamental en los modelos de calidad.",
+    "Correcto. Conocer el nivel de capacidad permite guiar la mejora continua y gestionar recursos eficazmente."
+   ],
+   "pistas": [
+    "El análisis de capacidad sirve para la toma de decisiones gerenciales.",
+    "Se busca mejorar continuamente los procesos.",
+    "Evita opciones que promuevan prácticas negativas o antiprofesionales."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

@@ -1,0 +1,416 @@
+"""Servicio de la ruta por temas: registro de cursos, ruta, contenido, respuestas, cierre de tema y reportes."""
+from __future__ import annotations
+
+import hashlib
+import hmac
+import logging
+import secrets
+from datetime import date
+from functools import lru_cache
+from pathlib import Path
+from typing import Any, Optional
+
+from sqlalchemy import delete, func, select
+from sqlalchemy.dialects.postgresql import insert as pg_insert
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.core.config import settings
+from app.core.google_auth import LoginInvalido, correo_verificado
+from app.core.security import AnonymizerService
+from app.models.ruta import (
+    ContenidoRuta, CursoEstudiante, Participante, ProgresoTema, ReportePregunta, RespuestaSUS, ResultadoQuiz,
+    SesionExtension, Silabo,
+)
+from app.models.telemetry import TelemetriaLog
+from app.models.user import UsuarioAnonimizado
+from app.services import ruta_logica as L
+from app.services.silabo.malla import Malla
+
+logger = logging.getLogger(__name__)
+
+RUTA_MALLA = Path(__file__).resolve().parents[3] / "00-especificaciones" / "Malla" / "malla-ingenieria-software-plan21.json"
+PASOS = ("aprender", "comprobar", "practicar")
+
+
+class NoEncontrado(LookupError):
+    """Sílabo, tema o pregunta inexistente (HTTP 404)."""
+
+
+class NoAutorizado(PermissionError):
+    """Falta el token de sesión o no corresponde al estudiante (HTTP 401)."""
+
+
+class SinConsentimiento(PermissionError):
+    """Primer uso sin consentimiento informado (HTTP 403)."""
+
+
+class LoginRequerido(PermissionError):
+    """Hay que iniciar sesión con Google para abrir una sesión nueva en este navegador (HTTP 401)."""
+
+
+# Versiones del consentimiento informado aceptadas (el texto está en la extensión: PantallaConsentimiento.tsx).
+CONSENTIMIENTOS_VALIDOS = {"piloto-v1"}
+
+
+def _hash_token(token: str) -> str:
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
+
+
+@lru_cache
+def get_malla() -> Malla:
+    return Malla.cargar(RUTA_MALLA)
+
+
+def _riesgo_rf(perfil: Optional[dict], eventos: list[tuple[str, dict]]) -> Optional[bool]:
+    """Inferencia del Random Forest con la telemetría del estudiante (entrenado con datos sintéticos)."""
+    try:
+        from app.services.risk_classifier_service import features_from_activity, get_risk_classifier
+        return get_risk_classifier().predict(features_from_activity(perfil, eventos)).at_risk
+    except Exception:  # el repaso se decide igual sin el modelo
+        logger.warning("No se pudo consultar el clasificador de riesgo.")
+        return None
+
+
+class RutaService:
+    def __init__(self, session: AsyncSession, anonymizer: AnonymizerService) -> None:
+        self.s = session
+        self.anon = anonymizer
+
+    # ------------------------------------------------------------------ identidad y cursos
+
+    async def sesion(self, raw_user_id: Optional[str], token: Optional[str], id_token: Optional[str],
+                     nonce: Optional[str], consentimiento: Optional[str]) -> tuple[str, str]:
+        """Abre (o reanuda) la sesión de la extensión. Devuelve (id_hash, token).
+
+        1. Si el navegador trae un token de sesión válido, se reanuda sin volver a pedir el inicio de sesión.
+        2. Si no, el estudiante se identifica con Google (id_token verificado). Sin GOOGLE_CLIENT_ID (solo fuera de
+           producción) se acepta el correo que lee la extensión, para el demo con la maqueta de Classroom.
+        3. El primer uso exige el consentimiento informado. Cada computadora obtiene su propia sesión, así que el
+           avance acompaña al estudiante en cualquier equipo donde inicie sesión.
+        """
+        if token:
+            fila = await self.s.get(SesionExtension, _hash_token(token))
+            if fila is not None:
+                return fila.id_hash, token
+
+        if settings.GOOGLE_CLIENT_ID:
+            if not id_token:
+                raise LoginRequerido()
+            correo, origen = correo_verificado(id_token, nonce), "google"
+            if raw_user_id and raw_user_id.strip().lower() != correo:
+                raise LoginInvalido("Inicia sesión con la misma cuenta de Google que tienes abierta en Classroom.")
+        elif settings.ENVIRONMENT == "production":
+            raise LoginRequerido()  # en producción nunca se acepta un correo sin verificar
+        else:
+            if not raw_user_id:
+                raise ValueError("Falta el correo de la cuenta.")
+            correo, origen = raw_user_id, "demo"
+
+        id_hash = self.anon.hash_user_id(correo)
+        if await self.s.get(Participante, id_hash) is None:
+            if consentimiento not in CONSENTIMIENTOS_VALIDOS:
+                raise SinConsentimiento()
+            await self.s.execute(pg_insert(UsuarioAnonimizado).values(id_hash=id_hash).on_conflict_do_nothing())
+            await self.s.execute(pg_insert(Participante).values(id_hash=id_hash, consentimiento_version=consentimiento)
+                                 .on_conflict_do_nothing())
+        nuevo = secrets.token_urlsafe(32)
+        self.s.add(SesionExtension(token_hash=_hash_token(nuevo), id_hash=id_hash, origen=origen))
+        await self.s.commit()
+        return id_hash, nuevo
+
+    async def verificar(self, id_hash: str, token: Optional[str]) -> None:
+        """Cada petición de la ruta debe traer un token de sesión de ese mismo estudiante."""
+        fila = await self.s.get(SesionExtension, _hash_token(token)) if token else None
+        if fila is None or not hmac.compare_digest(fila.id_hash, id_hash):
+            raise NoAutorizado()
+
+    async def cerrar_sesion(self, token: Optional[str]) -> None:
+        if token:
+            await self.s.execute(delete(SesionExtension).where(SesionExtension.token_hash == _hash_token(token)))
+            await self.s.commit()
+
+    async def retirarse(self, id_hash: str) -> None:
+        """Retiro voluntario del estudio: borra en cascada telemetría, cursos, progreso, respuestas y encuestas."""
+        await self.s.execute(delete(UsuarioAnonimizado).where(UsuarioAnonimizado.id_hash == id_hash))
+        await self.s.commit()
+
+    async def guardar_sus(self, id_hash: str, respuestas: list[int]) -> dict:
+        from uat.sus_scoring import sus_score
+
+        puntaje = sus_score(respuestas)
+        self.s.add(RespuestaSUS(id_hash=id_hash, respuestas={"items": list(respuestas)}, puntaje=puntaje))
+        await self.s.commit()
+        return {"puntaje": puntaje}
+
+    async def sus_respondida(self, id_hash: str) -> bool:
+        n = (await self.s.execute(select(func.count()).select_from(RespuestaSUS)
+                                  .where(RespuestaSUS.id_hash == id_hash))).scalar_one()
+        return n > 0
+
+    async def _silabo(self, silabo_id: int) -> Silabo:
+        silabo = await self.s.get(Silabo, silabo_id)
+        if silabo is None:
+            raise NoEncontrado("sílabo")
+        return silabo
+
+    async def emparejar(self, nombres: list[str]) -> list[dict]:
+        """Empareja los nombres de las tarjetas de Classroom con la malla y con los sílabos en caché."""
+        malla = get_malla()
+        salida = []
+        for nombre in nombres:
+            m = malla.emparejar(nombre)
+            silabo = None
+            if m:
+                fila = (await self.s.execute(
+                    select(Silabo).where(Silabo.codigo == m.codigo).order_by(Silabo.periodo.desc(), Silabo.id.desc())
+                )).scalars().first()
+                if fila:
+                    silabo = {"id": fila.id, "periodo": fila.periodo, "estado": fila.estado, "tipo": fila.tipo,
+                              "temas": sum(len(u["temas"]) for u in fila.datos["unidades"]),
+                              "unidades": len(fila.datos["unidades"])}
+            salida.append({"nombre_classroom": nombre, "codigo": m.codigo if m else None,
+                           "nombre_malla": m.nombre if m else None, "silabo": silabo})
+        return salida
+
+    async def registrar(self, id_hash: str, silabo_id: int, curso_classroom: Optional[str],
+                        fecha_inicio: Optional[date]) -> None:
+        await self._silabo(silabo_id)
+        await self.s.execute(pg_insert(UsuarioAnonimizado).values(id_hash=id_hash).on_conflict_do_nothing())
+        stmt = pg_insert(CursoEstudiante).values(id_hash=id_hash, silabo_id=silabo_id, curso_classroom=curso_classroom,
+                                                 fecha_inicio=fecha_inicio, nivelacion={})
+        await self.s.execute(stmt.on_conflict_do_update(
+            index_elements=["id_hash", "silabo_id"],
+            set_={"curso_classroom": stmt.excluded.curso_classroom, "fecha_inicio": stmt.excluded.fecha_inicio}))
+        await self.s.commit()
+
+    async def _curso(self, id_hash: str, silabo_id: int) -> CursoEstudiante:
+        curso = await self.s.get(CursoEstudiante, (id_hash, silabo_id))
+        if curso is None:
+            raise NoEncontrado("curso no registrado")
+        return curso
+
+    async def guardar_nivelacion(self, id_hash: str, silabo_id: int, elecciones: dict[str, str]) -> None:
+        curso = await self._curso(id_hash, silabo_id)
+        curso.nivelacion = dict(elecciones)
+        await self.s.commit()
+
+    async def _progreso(self, id_hash: str, silabo_id: int) -> dict[str, ProgresoTema]:
+        filas = (await self.s.execute(select(ProgresoTema).where(
+            ProgresoTema.id_hash == id_hash, ProgresoTema.silabo_id == silabo_id))).scalars().all()
+        return {f.clave: f for f in filas}
+
+    async def mis_cursos(self, id_hash: str) -> list[dict]:
+        filas = (await self.s.execute(select(CursoEstudiante, Silabo).join(Silabo, Silabo.id == CursoEstudiante.silabo_id)
+                                      .where(CursoEstudiante.id_hash == id_hash))).all()
+        salida = []
+        for curso, silabo in filas:
+            progreso = await self._progreso(id_hash, silabo.id)
+            total = sum(len(u["temas"]) for u in silabo.datos["unidades"])
+            hechos = sum(1 for k, p in progreso.items() if k.startswith("tema:") and p.estado in L.HECHO)
+            salida.append({"silabo_id": silabo.id, "codigo": silabo.codigo, "nombre": silabo.nombre,
+                           "periodo": silabo.periodo, "curso_classroom": curso.curso_classroom,
+                           "temas": total, "hechos": hechos})
+        return salida
+
+    # ------------------------------------------------------------------ ruta y contenido
+
+    async def _contenidos(self, silabo_id: int) -> dict[str, ContenidoRuta]:
+        filas = (await self.s.execute(select(ContenidoRuta).where(ContenidoRuta.silabo_id == silabo_id))).scalars().all()
+        return {f.clave: f for f in filas}
+
+    async def ruta(self, id_hash: str, silabo_id: int, hoy: Optional[date] = None) -> dict:
+        silabo = await self._silabo(silabo_id)
+        curso = await self._curso(id_hash, silabo_id)
+        progreso = await self._progreso(id_hash, silabo_id)
+        contenidos = await self._contenidos(silabo_id)
+        unidades = silabo.datos["unidades"]
+        estados = L.estados_temas(unidades, {k: p.estado for k, p in progreso.items()})
+        semana = L.semana_actual(curso.fecha_inicio, hoy or date.today())
+        siguiente = L.siguiente_tema(unidades, estados)
+        temas_salida = []
+        for u in unidades:
+            lista = []
+            for t in u["temas"]:
+                c = contenidos.get(f"tema:{t['id']}")
+                inicio = L.primera_semana(t.get("semana", ""))
+                lista.append({
+                    "id": t["id"], "nombre": t["nombre"], "estado": estados[t["id"]],
+                    "nivel_esperado": t["nivel_esperado"], "semana": t.get("semana", ""),
+                    "visto_en_clase": bool(semana and inicio and inicio < semana),
+                    "contenido": c.estado if c else "en_generacion",
+                    "nivel_alcanzado": progreso[f"tema:{t['id']}"].nivel_alcanzado if f"tema:{t['id']}" in progreso else None,
+                })
+            temas_salida.append({"numero": u["numero"], "nombre": u["nombre"], "semanas": u.get("semanas", ""),
+                                 "temas": lista,
+                                 "reto": (contenidos[f"reto:{u['numero']}"].estado if f"reto:{u['numero']}" in contenidos
+                                          else "en_generacion"),
+                                 "reto_disponible": all(estados[t["id"]] in ("completado", "saltado") for t in u["temas"])})
+        nivelacion = []
+        for clave, c in sorted(contenidos.items()):
+            if c.tipo != "nivelacion":
+                continue
+            nid = clave.split(":", 1)[1]
+            p = progreso.get(clave)
+            nivelacion.append({"id": nid, "titulo": c.datos["titulo"], "origen": c.datos["origen"],
+                               "eleccion": curso.nivelacion.get(nid, "claro"),
+                               "estado": p.estado if p else "pendiente"})
+        hechos = sum(1 for e in estados.values() if e in ("completado", "saltado"))
+        paso = progreso[f"tema:{siguiente['id']}"].paso if siguiente and f"tema:{siguiente['id']}" in progreso else "aprender"
+        return {
+            "silabo": {"id": silabo.id, "nombre": silabo.nombre, "codigo": silabo.codigo, "periodo": silabo.periodo,
+                       "tipo": silabo.tipo, "prerrequisitos": silabo.datos.get("prerrequisitos", []),
+                       "competencias_previas": silabo.datos.get("competencias_previas", [])},
+            "semana_actual": semana, "total": len(estados), "hechos": hechos,
+            "siguiente": {"id": siguiente["id"], "nombre": siguiente["nombre"], "paso": paso} if siguiente else None,
+            "unidades": temas_salida, "nivelacion": nivelacion,
+        }
+
+    async def contenido(self, id_hash: str, silabo_id: int, clave: str) -> dict:
+        silabo = await self._silabo(silabo_id)
+        c = await self.s.get(ContenidoRuta, (silabo_id, clave))
+        if c is None:
+            raise NoEncontrado("contenido")
+        retiradas = set(await self._retiradas(silabo_id, clave))
+        p = (await self._progreso(id_hash, silabo_id)).get(clave)
+        base = {"clave": clave, "tipo": c.tipo, "estado": c.estado, "paso": p.paso if p else "aprender",
+                "progreso": p.estado if p else None}
+        if c.tipo == "reto":
+            return {**base, "caso": c.datos["caso"],
+                    "preguntas": [L.pregunta_publica(q) for q in c.datos["preguntas"] if q["id"] not in retiradas]}
+        tema = None
+        if c.tipo == "tema":
+            tid = clave.split(":", 1)[1]
+            tema = next((t for t in L.temas_en_orden(silabo.datos["unidades"]) if t["id"] == tid), None)
+        return {
+            **base,
+            "nombre": tema["nombre"] if tema else c.datos.get("titulo", ""),
+            "unidad": tema["unidad"] if tema else None,
+            "cita": tema["cita"] if tema else None,
+            "nivel_esperado": tema["nivel_esperado"] if tema else "Aplicar",
+            "lectura": silabo.datos.get("lectura") if tema else None,
+            "explicacion": c.datos.get("explicacion", ""), "ejemplo": c.datos.get("ejemplo", ""),
+            "comprobar": [L.pregunta_publica(q) for q in c.datos.get("comprobar", []) if q["id"] not in retiradas],
+            "practicar": [L.pregunta_publica(q, con_pistas=True) for q in c.datos.get("practicar", [])
+                          if q["id"] not in retiradas],
+        }
+
+    async def avanzar(self, id_hash: str, silabo_id: int, clave: str, paso: str) -> None:
+        if paso not in PASOS:
+            raise ValueError("paso inválido")
+        await self._curso(id_hash, silabo_id)
+        stmt = pg_insert(ProgresoTema).values(id_hash=id_hash, silabo_id=silabo_id, clave=clave, estado="en_curso", paso=paso)
+        await self.s.execute(stmt.on_conflict_do_update(
+            index_elements=["id_hash", "silabo_id", "clave"],
+            set_={"paso": paso, "estado": func.coalesce(
+                func.nullif(ProgresoTema.estado, "en_curso"), "en_curso")}))  # no deshace un tema ya cerrado
+        await self.s.commit()
+
+    # ------------------------------------------------------------------ respuestas, cierre y reportes
+
+    async def _pregunta(self, silabo_id: int, clave: str, pregunta_id: str, tipo: str) -> dict:
+        c = await self.s.get(ContenidoRuta, (silabo_id, clave))
+        if c is None:
+            raise NoEncontrado("contenido")
+        q = next((q for q in L.preguntas_de(c.datos, tipo) if q["id"] == pregunta_id), None)
+        if q is None:
+            raise NoEncontrado("pregunta")
+        return q
+
+    async def responder(self, id_hash: str, silabo_id: int, clave: str, pregunta_id: str, tipo: str, elegida: int,
+                        pistas_usadas: int = 0, tiempo_ms: Optional[int] = None) -> dict:
+        await self._curso(id_hash, silabo_id)
+        q = await self._pregunta(silabo_id, clave, pregunta_id, tipo)
+        if not 0 <= elegida < len(q["opciones"]):
+            raise ValueError("opción inválida")
+        previos = (await self.s.execute(select(func.count()).select_from(ResultadoQuiz).where(
+            ResultadoQuiz.id_hash == id_hash, ResultadoQuiz.silabo_id == silabo_id,
+            ResultadoQuiz.pregunta_id == pregunta_id, ResultadoQuiz.tipo == tipo))).scalar_one()
+        correcta = elegida == q["correcta"]
+        self.s.add(ResultadoQuiz(id_hash=id_hash, silabo_id=silabo_id, clave=clave, pregunta_id=pregunta_id, tipo=tipo,
+                                 elegida=elegida, correcta=correcta, intento=previos + 1, pistas_usadas=pistas_usadas,
+                                 tiempo_ms=tiempo_ms))
+        await self.s.commit()
+        return {"correcta": correcta, "indice_correcto": q["correcta"],
+                "explicacion_elegida": q["explicaciones"][elegida],
+                "explicacion_correcta": q["explicaciones"][q["correcta"]]}
+
+    async def cerrar(self, id_hash: str, silabo_id: int, clave: str, tipo: str) -> dict:
+        """Cierre de tema (o prueba de suficiencia, nivelación o reto): nivel alcanzado frente al esperado."""
+        silabo = await self._silabo(silabo_id)
+        await self._curso(id_hash, silabo_id)
+        c = await self.s.get(ContenidoRuta, (silabo_id, clave))
+        if c is None:
+            raise NoEncontrado("contenido")
+        preguntas = L.preguntas_de(c.datos, tipo)
+        filas = (await self.s.execute(select(ResultadoQuiz).where(
+            ResultadoQuiz.id_hash == id_hash, ResultadoQuiz.silabo_id == silabo_id, ResultadoQuiz.clave == clave,
+            ResultadoQuiz.tipo == tipo).order_by(ResultadoQuiz.id))).scalars().all()
+        if tipo == "suficiencia":  # para saltar un tema vale solo el primer intento de cada pregunta
+            ultima: dict = {}
+            for f in filas:
+                ultima.setdefault(f.pregunta_id, f)
+        else:  # en los demás casos, la última respuesta de cada pregunta
+            ultima = {f.pregunta_id: f for f in filas}
+        aciertos = {pid: f.correcta for pid, f in ultima.items()}
+        respondidas = [q for q in preguntas if q["id"] in aciertos]
+        if not respondidas:
+            raise ValueError("Responde al menos una pregunta antes de cerrar.")
+        n_ok = sum(1 for q in respondidas if aciertos[q["id"]])
+        tema = None
+        if c.tipo == "tema":
+            tid = clave.split(":", 1)[1]
+            tema = next(t for t in L.temas_en_orden(silabo.datos["unidades"]) if t["id"] == tid)
+        esperado = tema["nivel_esperado"] if tema else "Aplicar"
+        alcanzado = L.nivel_alcanzado(n_ok, len(respondidas), esperado)
+        domina, reforzar = L.conceptos(preguntas, aciertos)
+        fraccion = n_ok / len(respondidas) if respondidas else 0.0
+
+        if tipo == "suficiencia":
+            estado = "saltado_por_suficiencia" if L.alcanza(alcanzado, esperado) else "en_curso"
+        else:
+            estado = "completado"
+        repaso = None
+        if tipo in ("comprobar", "reto", "nivelacion") and reforzar:
+            pistas = sum(f.pistas_usadas for f in filas)
+            fallidas = sum(1 for f in filas if not f.correcta)
+            perfil = (await self.s.get(UsuarioAnonimizado, id_hash)).perfil_coldstart
+            eventos = [(e.tipo_evento, e.payload_json) for e in (await self.s.execute(
+                select(TelemetriaLog).where(TelemetriaLog.id_hash == id_hash)
+                .order_by(TelemetriaLog.id_log.desc()).limit(500))).scalars().all()]
+            repaso = L.decidir_repaso(fraccion, pistas, fallidas, _riesgo_rf(perfil, eventos))
+
+        stmt = pg_insert(ProgresoTema).values(id_hash=id_hash, silabo_id=silabo_id, clave=clave, estado=estado,
+                                              paso="practicar", nivel_alcanzado=alcanzado,
+                                              repaso_recomendado=repaso == "principal")
+        await self.s.execute(stmt.on_conflict_do_update(
+            index_elements=["id_hash", "silabo_id", "clave"],
+            set_={"estado": stmt.excluded.estado, "nivel_alcanzado": stmt.excluded.nivel_alcanzado,
+                  "repaso_recomendado": stmt.excluded.repaso_recomendado}))
+        await self.s.commit()
+
+        siguiente = None
+        if c.tipo == "tema":
+            progreso = {k: p.estado for k, p in (await self._progreso(id_hash, silabo_id)).items()}
+            estados = L.estados_temas(silabo.datos["unidades"], progreso)
+            s = L.siguiente_tema(silabo.datos["unidades"], estados)
+            siguiente = {"id": s["id"], "nombre": s["nombre"]} if s else None
+            depende = bool(s and tema["id"] in s.get("prerrequisitos", []))
+        else:
+            depende = False
+        return {"nivel_esperado": esperado, "nivel_alcanzado": alcanzado, "aciertos": n_ok, "total": len(respondidas),
+                "domina": domina, "reforzar": reforzar, "repaso": repaso, "estado": estado,
+                "siguiente": siguiente, "siguiente_depende": depende}
+
+    async def _retiradas(self, silabo_id: int, clave: str) -> list[str]:
+        filas = (await self.s.execute(select(ReportePregunta.pregunta_id, func.count()).where(
+            ReportePregunta.silabo_id == silabo_id, ReportePregunta.clave == clave)
+            .group_by(ReportePregunta.pregunta_id))).all()
+        return [pid for pid, n in filas if n >= L.REPORTES_PARA_RETIRAR]
+
+    async def reportar(self, id_hash: str, silabo_id: int, clave: str, pregunta_id: str, motivo: str) -> dict:
+        await self._curso(id_hash, silabo_id)
+        await self.s.execute(pg_insert(ReportePregunta).values(
+            id_hash=id_hash, silabo_id=silabo_id, clave=clave, pregunta_id=pregunta_id, motivo=motivo[:500])
+            .on_conflict_do_nothing())
+        await self.s.commit()
+        return {"retirada": pregunta_id in await self._retiradas(silabo_id, clave)}

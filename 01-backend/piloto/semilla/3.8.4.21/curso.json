@@ -1,0 +1,346 @@
+{
+ "id": "3.8.4.21",
+ "codigo": "3.8.4.21",
+ "nombre": "Gestión de la Configuración y el Cambio",
+ "periodo": "2025-II",
+ "tipo": "conceptual",
+ "prerrequisitos": [],
+ "competencias_previas": [
+  "Concebir, diseñar, desarrollar y operar soluciones informáticas basándose en principios de ingeniería y estándares de calidad.",
+  "Aplicar el conocimiento de ciencias de la computación, de tecnologías de la información, y de las organizaciones, para desarrollar soluciones informáticas.",
+  "Aplicar el enfoque sistémico en el análisis y resolución de problemas."
+ ],
+ "lectura": null,
+ "hash_texto": "f4329b2e1eb8dda0b4eb75fb0d3c4dedac4f78db312b3a6754f85d466a32e371",
+ "unidades": [
+  {
+   "numero": "I",
+   "nombre": "Identificación de la configuración del software.",
+   "semanas": "1-4",
+   "desempenos": [
+    "Reconocer los elementos necesarios para la gestión de la configuración del software."
+   ],
+   "temas": [
+    {
+     "id": "t1",
+     "nombre": "El proceso de desarrollo de software",
+     "cita": "El proceso de desarrollo de software.",
+     "desempeno": "Reconocer los elementos necesarios para la gestión de la configuración del software.",
+     "semana": "1",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Ciclo de vida del software",
+      "Fases de desarrollo",
+      "Modelos de proceso"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t2",
+     "nombre": "Línea Base",
+     "cita": "2 Línea Base.",
+     "desempeno": "Reconocer los elementos necesarios para la gestión de la configuración del software.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Definición de línea base",
+      "Tipos de líneas base",
+      "Puntos de control"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t3",
+     "nombre": "Proceso de Gestión de Configuración de Software (GCS)",
+     "cita": "Proceso de Gestión de Configuración de Software (GCS).",
+     "desempeno": "Reconocer los elementos necesarios para la gestión de la configuración del software.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t1",
+      "t2"
+     ],
+     "conceptos": [
+      "Actividades de la GCS",
+      "Roles y responsabilidades",
+      "Plan de gestión de la configuración"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t4",
+     "nombre": "Identificación de objetos en la GCS",
+     "cita": "Identificación de objetos en la GCS.",
+     "desempeno": "Reconocer los elementos necesarios para la gestión de la configuración del software.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t2",
+      "t3"
+     ],
+     "conceptos": [
+      "Ítems de configuración (SCI)",
+      "Esquemas de nomenclatura",
+      "Estructura de configuración"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "II",
+   "nombre": "Control de la configuración del software.",
+   "semanas": "5-8",
+   "desempenos": [
+    "Realizar un control de cambios de software."
+   ],
+   "temas": [
+    {
+     "id": "t5",
+     "nombre": "Solicitudes de cambio",
+     "cita": "Solicitudes de cambio",
+     "desempeno": "Realizar un control de cambios de software.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t4"
+     ],
+     "conceptos": [
+      "Petición de cambio (RFC)",
+      "Evaluación de impacto",
+      "Registro de solicitudes"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t6",
+     "nombre": "Seguimiento de incidencias",
+     "cita": "Seguimiento de incidencias",
+     "desempeno": "Realizar un control de cambios de software.",
+     "semana": "6",
+     "prerrequisitos": [
+      "t5"
+     ],
+     "conceptos": [
+      "Reporte de defectos",
+      "Ciclo de vida de la incidencia",
+      "Trazabilidad de incidencias"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t7",
+     "nombre": "Aprobaciones de cambio",
+     "cita": "Aprobaciones de cambio",
+     "desempeno": "Realizar un control de cambios de software.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t5"
+     ],
+     "conceptos": [
+      "Comité de Control de Cambios (CCB)",
+      "Criterios de evaluación",
+      "Decisión y autorización"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t8",
+     "nombre": "Implementaciones de los cambios",
+     "cita": "Implementaciones de los cambios",
+     "desempeno": "Realizar un control de cambios de software.",
+     "semana": "8",
+     "prerrequisitos": [
+      "t6",
+      "t7"
+     ],
+     "conceptos": [
+      "Integración de modificaciones",
+      "Verificación de cambios",
+      "Actualización de versiones"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "Reportes del estado de la configuración del software.",
+   "semanas": "10-13",
+   "desempenos": [
+    "Elaborar la documentación del estado de la configuración del software"
+   ],
+   "temas": [
+    {
+     "id": "t9",
+     "nombre": "Información del estado de la configuración del software",
+     "cita": "Información del estado de la configuración del software",
+     "desempeno": "Elaborar la documentación del estado de la configuración del software",
+     "semana": "10",
+     "prerrequisitos": [
+      "t4",
+      "t8"
+     ],
+     "conceptos": [
+      "Auditoría de configuración",
+      "Registro histórico de ítems",
+      "Estado de líneas base"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t10",
+     "nombre": "Documentación del estado de la configuración del software",
+     "cita": "Documentación del estado de la configuración del",
+     "desempeno": "Elaborar la documentación del estado de la configuración del software",
+     "semana": "11",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Reporte de estado de configuración (CSAR)",
+      "Estructura documental",
+      "Trazabilidad de cambios"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t11",
+     "nombre": "Métricas de gestión de proyectos",
+     "cita": "Métricas de gestión de proyectos",
+     "desempeno": "Elaborar la documentación del estado de la configuración del software",
+     "semana": "12",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Frecuencia de cambios",
+      "Indicadores de esfuerzo",
+      "Volatilidad de requisitos"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t12",
+     "nombre": "Métricas de ejecución de pruebas",
+     "cita": "Métricas de ejecución de pruebas",
+     "desempeno": "Elaborar la documentación del estado de la configuración del software",
+     "semana": "13",
+     "prerrequisitos": [
+      "t11"
+     ],
+     "conceptos": [
+      "Densidad de defectos",
+      "Tasa de resolución",
+      "Eficacia de pruebas"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "IV",
+   "nombre": "Administración de la liberación del software.",
+   "semanas": "14-16",
+   "desempenos": [
+    "Elaborar documentación para la liberación del software"
+   ],
+   "temas": [
+    {
+     "id": "t13",
+     "nombre": "Despliegue de aplicaciones",
+     "cita": "Despliegue de aplicaciones",
+     "desempeno": "Elaborar documentación para la liberación del software",
+     "semana": "14",
+     "prerrequisitos": [
+      "t8"
+     ],
+     "conceptos": [
+      "Estrategias de despliegue",
+      "Empaquetado de software",
+      "Entornos de liberación"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t14",
+     "nombre": "Extracción, transformación y carga de data",
+     "cita": "Extracción, transformación y carga de data",
+     "desempeno": "Elaborar documentación para la liberación del software",
+     "semana": "15",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Migración de datos",
+      "Procesos ETL",
+      "Integridad de bases de datos"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t15",
+     "nombre": "Documentación para la liberación del software",
+     "cita": "Documentación para la liberación del software",
+     "desempeno": "Elaborar documentación para la liberación del software",
+     "semana": "16",
+     "prerrequisitos": [
+      "t10",
+      "t13",
+      "t14"
+     ],
+     "conceptos": [
+      "Notas de versión (Release Notes)",
+      "Manual de instalación",
+      "Guía de migración y reversión"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  }
+ ],
+ "autocorreccion_estructura": {
+  "rondas": 0,
+  "problemas_por_ronda": [
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_estructura": "gemini-3.8-flash",
+ "segundos_estructura": 106
+}

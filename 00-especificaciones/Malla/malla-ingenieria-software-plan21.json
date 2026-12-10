@@ -1,0 +1,1051 @@
+{
+  "carrera": "Ingeniería de Software",
+  "institucion_dominio": "ulasalle.edu.pe",
+  "plan": "21 (sufijo de los códigos)",
+  "fuente": "Capturas de la malla y del grafo curricular del portal del estudiante, transcritas a mano el 2026-11-15 y corregidas con el resaltado de cadenas de prerrequisitos. No incluye el avance personal del estudiante.",
+  "notas": [
+    "Teoría de la Computación (3.4.6.21) aparece en el grafo pero no en las tarjetas de la malla, así que no tiene créditos ni horas.",
+    "Todos los prerrequisitos están confirmados con el resaltado de cadenas del portal o se leen sin ambigüedad en el grafo.",
+    "Los cursos con \"electivo\": true aún no se han abierto para este plan; pueden abrirse en semestres posteriores o paralelos.",
+    "Verificado contra los sílabos: Cálculo I (3.2.4.21) exige Álgebra y Geometría y Arquitectura de Software (3.5.1.21) exige Fundamentos de Diseño de Software; ambas aristas coinciden.",
+    "El prerrequisito que declara cada sílabo prevalece sobre este grafo."
+  ],
+  "cursos": [
+    {
+      "codigo": "3.1.1.21",
+      "nombre": "Introducción a la Computación",
+      "semestre": 1,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.1.2.21",
+      "nombre": "Introducción a la Programación",
+      "semestre": 1,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.1.3.21",
+      "nombre": "Álgebra y Geometría",
+      "semestre": 1,
+      "creditos": 4,
+      "ht": 3,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.1.4.21",
+      "nombre": "Álgebra Lineal",
+      "semestre": 1,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.1.5.21",
+      "nombre": "Expresión Artística",
+      "semestre": 1,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.1.6.21",
+      "nombre": "Comunicación I",
+      "semestre": 1,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.1.7.21",
+      "nombre": "Metodología del Estudio",
+      "semestre": 1,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.1.21",
+      "nombre": "Lenguaje de Programación I",
+      "semestre": 2,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.1.2.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.2.21",
+      "nombre": "Introducción a la Ingeniería de Software",
+      "semestre": 2,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.3.21",
+      "nombre": "Matemática Discreta",
+      "semestre": 2,
+      "creditos": 4,
+      "ht": 3,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.4.21",
+      "nombre": "Cálculo I",
+      "semestre": 2,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.1.3.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.5.21",
+      "nombre": "Comunicación II",
+      "semestre": 2,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.1.6.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.6.21",
+      "nombre": "Economía Política",
+      "semestre": 2,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.2.7.21",
+      "nombre": "Realidad Nacional",
+      "semestre": 2,
+      "creditos": 3,
+      "ht": 3,
+      "hp": 0,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.1.21",
+      "nombre": "Lenguaje de Programación II",
+      "semestre": 3,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.2.1.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.2.21",
+      "nombre": "Requisitos de Software",
+      "semestre": 3,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.2.2.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.3.21",
+      "nombre": "Liderazgo y Trabajo en Equipo",
+      "semestre": 3,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.4.21",
+      "nombre": "Álgebra Abstracta",
+      "semestre": 3,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.2.3.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.5.21",
+      "nombre": "Estadística y Probabilidades",
+      "semestre": 3,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.2.4.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.6.21",
+      "nombre": "Inglés Aplicado",
+      "semestre": 3,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.3.7.21",
+      "nombre": "Cálculo II",
+      "semestre": 3,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.2.4.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.1.21",
+      "nombre": "Lenguaje de Programación III",
+      "semestre": 4,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.3.1.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.2.21",
+      "nombre": "Estructura de Datos",
+      "semestre": 4,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.3.1.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.3.21",
+      "nombre": "Fundamentos de Diseño de Software",
+      "semestre": 4,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.3.2.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.4.21",
+      "nombre": "Lógica Computacional",
+      "semestre": 4,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.5.21",
+      "nombre": "Formación Cristiana",
+      "semestre": 4,
+      "creditos": 3,
+      "ht": 3,
+      "hp": 0,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.6.21",
+      "nombre": "Teoría de la Computación",
+      "semestre": 4,
+      "creditos": null,
+      "ht": null,
+      "hp": null,
+      "hl": null,
+      "prerrequisitos": [
+        {
+          "codigo": "3.3.4.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.4.7.21",
+      "nombre": "Ecuaciones Diferenciales",
+      "semestre": 4,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.3.7.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.1.21",
+      "nombre": "Arquitectura de Software",
+      "semestre": 5,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.4.3.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.2.21",
+      "nombre": "Análisis y Diseño de Algoritmos",
+      "semestre": 5,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.4.2.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.3.21",
+      "nombre": "Base de Datos I",
+      "semestre": 5,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.4.1.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.4.21",
+      "nombre": "Métodos de Software",
+      "semestre": 5,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.4.4.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.5.21",
+      "nombre": "Sistemas Operativos",
+      "semestre": 5,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.6.21",
+      "nombre": "Compiladores",
+      "semestre": 5,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.4.6.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.5.7.21",
+      "nombre": "Métodos Numéricos",
+      "semestre": 5,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.4.7.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.1.21",
+      "nombre": "Procesos de Software",
+      "semestre": 6,
+      "creditos": 4,
+      "ht": 3,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.2.21",
+      "nombre": "Interacción Humano-Computador",
+      "semestre": 6,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.3.21",
+      "nombre": "Base de Datos II",
+      "semestre": 6,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.5.3.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.4.21",
+      "nombre": "Redes y Comunicación de Datos",
+      "semestre": 6,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.5.5.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.5.21",
+      "nombre": "Métodos Formales en Ingeniería de Software",
+      "semestre": 6,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.5.4.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.6.21",
+      "nombre": "Programación para Dispositivos Móviles",
+      "semestre": 6,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.6.7.21",
+      "nombre": "Doctrina Social de la Iglesia",
+      "semestre": 6,
+      "creditos": 3,
+      "ht": 3,
+      "hp": 0,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.1.21",
+      "nombre": "Evaluación y Mejora de Procesos de Software",
+      "semestre": 7,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.6.1.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.2.21",
+      "nombre": "Computación Distribuida y Paralela",
+      "semestre": 7,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.6.4.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.3.21",
+      "nombre": "Construcción de Software",
+      "semestre": 7,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.5.2.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.4.21",
+      "nombre": "Ingeniería Web",
+      "semestre": 7,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.6.3.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.5.21",
+      "nombre": "Inteligencia de Negocios y Minería de Datos",
+      "semestre": 7,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.6.21",
+      "nombre": "Auditoría de Sistemas de Información",
+      "semestre": 7,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.6.5.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.7.7.21",
+      "nombre": "Epistemología",
+      "semestre": 7,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.1.21",
+      "nombre": "Desarrollo de Videojuegos",
+      "semestre": 8,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 0,
+      "hl": 4,
+      "prerrequisitos": [
+        {
+          "codigo": "3.7.4.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.2.21",
+      "nombre": "Calidad de Software",
+      "semestre": 8,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.7.1.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.3.21",
+      "nombre": "Tecnologías de Construcción de Software",
+      "semestre": 8,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.7.3.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.4.21",
+      "nombre": "Gestión de la Configuración y el Cambio",
+      "semestre": 8,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.5.21",
+      "nombre": "Metodología de la Investigación Científica",
+      "semestre": 8,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.3.6.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15). La línea pasa detrás de Inteligencia de Negocios y no termina ahí."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.6.21",
+      "nombre": "Deontología",
+      "semestre": 8,
+      "creditos": 3,
+      "ht": 3,
+      "hp": 0,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.8.7.21",
+      "nombre": "Creatividad e Innovación de Empresas Tecnológicas",
+      "semestre": 8,
+      "creditos": 4,
+      "ht": 3,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": true,
+      "nota": "Electivo aún no abierto para este plan; puede abrirse en semestres posteriores o paralelos."
+    },
+    {
+      "codigo": "3.8.8.21",
+      "nombre": "Web Semántica y Ontologías",
+      "semestre": 8,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.1.21",
+      "nombre": "Evolución y Mantenimiento de Software",
+      "semestre": 9,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.8.4.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.2.21",
+      "nombre": "Internet de las Cosas y Robótica",
+      "semestre": 9,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.8.3.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.3.21",
+      "nombre": "Gestión de Proyectos de Software",
+      "semestre": 9,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 4,
+      "hl": 0,
+      "prerrequisitos": [],
+      "nota": "Sin prerrequisitos según el resaltado del portal. La línea que llega a su caja solo pasa por detrás.",
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.4.21",
+      "nombre": "Pruebas de Software",
+      "semestre": 9,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.8.2.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.5.21",
+      "nombre": "Seminario de Tesis I",
+      "semestre": 9,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.8.5.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.6.21",
+      "nombre": "Inteligencia Artificial",
+      "semestre": 9,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.7.5.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.7.21",
+      "nombre": "Marketing Digital",
+      "semestre": 9,
+      "creditos": 4,
+      "ht": 3,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.9.8.21",
+      "nombre": "Comercio Electrónico",
+      "semestre": 9,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": true,
+      "nota": "Electivo aún no abierto para este plan; puede abrirse en semestres posteriores o paralelos."
+    },
+    {
+      "codigo": "3.10.1.21",
+      "nombre": "Ciberseguridad",
+      "semestre": 10,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.7.6.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15). La línea pasa detrás de Metodología e Internet de las Cosas."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.2.21",
+      "nombre": "Tópicos Avanzados en Ingeniería de Software",
+      "semestre": 10,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.9.1.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.3.21",
+      "nombre": "Cloud Computing",
+      "semestre": 10,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.7.2.21",
+          "confianza": "alta",
+          "nota": "Confirmada con el resaltado de prerrequisitos del portal (2026-11-15)."
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.4.21",
+      "nombre": "Seminario de Tesis II",
+      "semestre": 10,
+      "creditos": 4,
+      "ht": 4,
+      "hp": 0,
+      "hl": 0,
+      "prerrequisitos": [
+        {
+          "codigo": "3.9.5.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.5.21",
+      "nombre": "Tópicos Avanzados en Inteligencia Artificial",
+      "semestre": 10,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 0,
+      "hl": 2,
+      "prerrequisitos": [
+        {
+          "codigo": "3.9.6.21",
+          "confianza": "alta"
+        }
+      ],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.6.21",
+      "nombre": "Derechos Humanos",
+      "semestre": 10,
+      "creditos": 3,
+      "ht": 2,
+      "hp": 2,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.7.21",
+      "nombre": "Dirección de Personas",
+      "semestre": 10,
+      "creditos": 4,
+      "ht": 4,
+      "hp": 0,
+      "hl": 0,
+      "prerrequisitos": [],
+      "electivo": false
+    },
+    {
+      "codigo": "3.10.8.21",
+      "nombre": "Realidad Virtual y Aumentada",
+      "semestre": 10,
+      "creditos": 4,
+      "ht": 2,
+      "hp": 2,
+      "hl": 2,
+      "prerrequisitos": [],
+      "electivo": true,
+      "nota": "Electivo aún no abierto para este plan; puede abrirse en semestres posteriores o paralelos."
+    }
+  ]
+}

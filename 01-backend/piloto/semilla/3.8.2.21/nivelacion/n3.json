@@ -1,0 +1,167 @@
+{
+ "id": "n3",
+ "titulo": "Conoce la especificación sistemática, diseño, construcción, prueba y verificación del producto de software final, así como sus productos asociados.",
+ "origen": "competencia_previa",
+ "explicacion": "En el desarrollo de software, la especificación sistemática, el diseño, la construcción, la prueba y la verificación son etapas fundamentales del ciclo de vida que garantizan la creación de un producto final confiable y de alta calidad. La especificación define formalmente qué debe hacer el sistema mediante requisitos claros. El diseño establece la arquitectura y los componentes necesarios. La construcción corresponde a la codificación o implementación de dicha arquitectura. Por su parte, la prueba evalúa el comportamiento dinámico del software ejecutándolo con casos de prueba para detectar errores y fallas, mientras que la verificación asegura estáticamente que el producto cumple con los requisitos especificados en cada fase previa, incluyendo todos los productos asociados como manuales, diagramas y documentación técnica. Comprender y aplicar estas fases permite identificar y mitigar riesgos tempranamente, optimizando los recursos y asegurando que la solución informática satisfaga las necesidades de los usuarios y cumpla con los estándares técnicos establecidos.",
+ "ejemplo": "Para desarrollar un sistema de gestión de inventarios, primero se realiza la especificación sistemática documentando los requerimientos funcionales y no funcionales. Luego, en la fase de diseño, se estructuran las clases y la base de datos. Durante la construcción, los programadores escriben el código fuente. Posteriormente, en la etapa de prueba, se ejecutan pruebas unitarias y de integración para validar el funcionamiento y, finalmente, mediante la verificación, se revisa que la documentación y el código coincidan con los requerimientos iniciales.",
+ "comprobar": [
+  {
+   "id": "n3-q1",
+   "concepto": "Especificación sistemática",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo necesita definir formalmente los requerimientos de un nuevo sistema de ventas para evitar ambigüedades antes de iniciar la codificación. ¿Qué acción corresponde aplicar en la fase de especificación sistemática?",
+   "opciones": [
+    "Documentar detalladamente los requerimientos funcionales y no funcionales de manera estructurada.",
+    "Ejecutar pruebas automatizadas de rendimiento sobre el código fuente ya finalizado.",
+    "Corregir los defectos visuales detectados por los usuarios finales en producción.",
+    "Escribir las líneas de código utilizando un lenguaje de programación orientado a objetos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La especificación sistemática se enfoca en documentar formal y estructuradamente los requerimientos antes de construir.",
+    "Incorrecto. Esto corresponde a la fase de pruebas de rendimiento, no a la especificación.",
+    "Incorrecto. Corregir defectos en producción ocurre después del despliegue, no en la especificación.",
+    "Incorrecto. Escribir código pertenece a la fase de construcción."
+   ],
+   "pistas": [
+    "Piensa en qué etapa se definen las reglas y necesidades del cliente.",
+    "La actividad debe realizarse antes de escribir cualquier línea de código.",
+    "Consiste en plasmar por escrito el comportamiento esperado del sistema."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q2",
+   "concepto": "Diseño de software",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Tras aprobar la especificación de un software educativo, los ingenieros deben estructurar la arquitectura general y la relación entre las clases antes de programar. ¿Cómo se aplica el diseño en este escenario?",
+   "opciones": [
+    "Implementando directamente el código fuente sin una estructura previa.",
+    "Redactando el manual de usuario y la documentación final del producto.",
+    "Creando diagramas de arquitectura y modelos de clases que guiarán la construcción.",
+    "Ejecutando casos de prueba para validar que el sistema cumpla con los requisitos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Programar sin diseño previo genera código desestructurado y propenso a fallas.",
+    "Incorrecto. La redacción de manuales es parte de los productos asociados posteriores o paralelos, no del diseño técnico.",
+    "Correcto. El diseño establece la estructura y los componentes técnicos que servirán de plano para la construcción.",
+    "Incorrecto. Validar con casos de prueba corresponde a la fase de pruebas."
+   ],
+   "pistas": [
+    "Piensa en la actividad que actúa como un plano arquitectónico.",
+    "Se relaciona con definir cómo se organizarán los componentes del sistema.",
+    "Se realiza después de especificar y antes de construir el código."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q3",
+   "concepto": "Construcción del producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un desarrollador cuenta con los diagramas de diseño aprobados para un módulo de pagos y debe proceder con su implementación. ¿Qué tarea debe realizar para aplicar la fase de construcción?",
+   "opciones": [
+    "Verificar que la documentación cumpla con los estándares de calidad IEEE.",
+    "Analizar los costos económicos asociados al desarrollo del software.",
+    "Escribir y compilar el código fuente utilizando un lenguaje de programación específico.",
+    "Diseñar los casos de prueba funcionales para el módulo de pagos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La revisión de documentación forma parte de la verificación.",
+    "Incorrecto. El análisis de costos es un aspecto administrativo y económico de la gestión, no de construcción.",
+    "Correcto. La construcción implica la codificación e implementación práctica del diseño de software.",
+    "Incorrecto. Diseñar casos de prueba pertenece a la fase de planificación de pruebas."
+   ],
+   "pistas": [
+    "Esta fase transforma los diseños conceptuales en código ejecutable.",
+    "Involucra el uso de un entorno de desarrollo integrado (IDE).",
+    "Es el momento en el que los programadores escriben las funciones y clases."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q4",
+   "concepto": "Prueba del software",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El equipo de desarrollo ha finalizado la construcción de un módulo de autenticación y necesita comprobar su comportamiento dinámico ejecutándolo con datos de entrada controlados. ¿Cómo se aplica la fase de pruebas?",
+   "opciones": [
+    "Definiendo formalmente los requerimientos iniciales del cliente.",
+    "Elaborando el diagrama de clases para estructurar las bases de datos.",
+    "Redactando la especificación sistemática del sistema de autenticación.",
+    "Ejecutando casos de prueba para identificar errores, defectos o fallas en tiempo de ejecución."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Definir requerimientos es parte de la especificación.",
+    "Incorrecto. Los diagramas de clases corresponden al diseño.",
+    "Incorrecto. La especificación es previa a la construcción y prueba.",
+    "Correcto. Las pruebas ejecutan el software dinámicamente para hallar discrepancias frente a lo esperado."
+   ],
+   "pistas": [
+    "Implica poner a funcionar el sistema con datos de prueba.",
+    "Busca activamente encontrar defectos antes de entregar el producto.",
+    "Se ejecuta de forma dinámica sobre el software ya construido."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q5",
+   "concepto": "Verificación del producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Antes de entregar el producto final y sus productos asociados (como manuales y diagramas) al cliente, el equipo desea asegurar estáticamente que cada artefacto cumple rigurosamente con las especificaciones técnicas acordadas. ¿Qué acción deben aplicar?",
+   "opciones": [
+    "Desplegar el sistema en el servidor de producción para que los usuarios lo evalúen.",
+    "Realizar revisiones y auditorías estáticas de los productos para comprobar su conformidad con los requisitos.",
+    "Compilar el código fuente para verificar que no existan errores de sintaxis en el IDE.",
+    "Escribir nuevas líneas de código para ampliar las funcionalidades del sistema."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Evaluar en producción con usuarios es parte de la validación o aceptación.",
+    "Correcto. La verificación evalúa estáticamente los productos del software para comprobar que cumplen con las especificaciones.",
+    "Incorrecto. La compilación es parte de la construcción y pruebas unitarias básicas.",
+    "Incorrecto. Escribir nuevo código pertenece a la fase de construcción."
+   ],
+   "pistas": [
+    "Se enfoca en revisar los productos y la documentación sin necesariamente ejecutar el código.",
+    "Responde a la pregunta: '¿Estamos construyendo el producto correctamente conforme a lo especificado?'.",
+    "Involucra auditorías y revisiones técnicas de los entregables."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

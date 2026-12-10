@@ -1,0 +1,225 @@
+{
+ "tema": "t9",
+ "explicacion": "Las vistas de módulos documentan el software como un conjunto de unidades de implementación estáticas, tales como clases, paquetes, subsistemas o capas, mostrando sus relaciones en tiempo de desarrollo y compilación en lugar del tiempo de ejecución. La estructura modular organiza el código fuente para gestionar la complejidad, delimitar responsabilidades entre equipos de trabajo y favorecer el mantenimiento y la reutilización. A su vez, los estilos de módulos establecen reglas y restricciones de diseño sobre los tipos de unidades de código y las relaciones permitidas entre ellas. Entre los estilos de módulos destacan la descomposición en partes más pequeñas, las relaciones de uso y la organización en capas jerárquicas. Analizar las vistas y los estilos de módulos permite a los arquitectos evaluar atributos como la modificabilidad, la portabilidad y el acoplamiento estático del sistema antes de su compilación y despliegue final.",
+ "ejemplo": "En un sistema universitario, se analiza la vista de módulos organizada bajo un estilo de capas: la capa de Presentación interactúa con la capa de Negocio ('Matrícula'), y esta con la capa de Persistencia. Al inspeccionar el código, se identifica que una clase de 'Matrícula' accede directamente a una tabla SQL omitiendo la capa de datos. Aplicar las reglas del estilo de módulos permite detectar este acoplamiento indebido y corregirlo para asegurar que los cambios de base de datos no alteren la lógica de negocio.",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Vistas de módulos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de desarrollo necesita evaluar el impacto que tendrá modificar la firma de un método en el código fuente de un subsistema. ¿Por qué es adecuada una vista de módulos para este análisis?",
+   "opciones": [
+    "Porque documenta las dependencias estáticas de implementación entre unidades de código.",
+    "Porque describe la asignación física de los binarios en los servidores de despliegue.",
+    "Porque mide el consumo de memoria y ancho de banda en la red durante la ejecución.",
+    "Porque muestra el flujo de mensajes en tiempo de ejecución entre hilos y procesos activos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Las vistas de módulos representan la estructura estática y de implementación, mostrando las dependencias entre unidades de código necesarias para evaluar el impacto de un cambio.",
+    "Incorrecta. La asignación física de binarios a servidores pertenece a las vistas de asignación.",
+    "Incorrecta. El consumo de memoria y recursos en ejecución es un aspecto dinámico ajeno a la organización estática de módulos.",
+    "Incorrecta. El flujo de mensajes en tiempo de ejecución corresponde a vistas de componente y conector, no a vistas de módulos."
+   ],
+   "pistas": [
+    "Identifica si el problema involucra inspección de código estático o comportamiento dinámico del sistema.",
+    "Recuerda qué tipo de elementos y relaciones documenta la categoría de vistas de módulos frente a las de ejecución.",
+    "La vista adecuada es aquella que describe dependencias y estructuras de compilación/desarrollo."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q2",
+   "concepto": "Estilos de módulos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al revisar la arquitectura de un software bancario, el arquitecto nota que un módulo de la capa superior accede directamente a utilidades internas privadas de un submódulo de infraestructura, violando el principio de encapsulamiento del estilo de capas. ¿Qué regla del estilo de módulos se ha transgredido?",
+   "opciones": [
+    "El protocolo de transporte de paquetes en las conexiones de red distribuidas.",
+    "La regla de asignación de hardware que limita los nodos de cómputo tolerantes a fallos.",
+    "La restricción de concurrencia sincrónica entre procesos concurrentes independientes.",
+    "La restricción de visibilidad e interfaz pública permitida por la jerarquía de capas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Los protocolos de red describen la comunicación en tiempo de ejecución, no las reglas entre módulos de software.",
+    "Incorrecta. La asignación de nodos de hardware es propia de estilos de asignación o despliegue.",
+    "Incorrecta. La concurrencia entre procesos pertenece a estilos de componente y conector, no a estilos de módulos.",
+    "Correcta. En los estilos de módulos por capas, las dependencias están restringidas por interfaces públicas definidas y niveles de abstracción permitidos."
+   ],
+   "pistas": [
+    "Observa la naturaleza del error: se trata de visibilidad entre unidades de código.",
+    "Distingue entre reglas de diseño estático y reglas de infraestructura de red o hardware.",
+    "El problema reside en cómo una capa expone o restringe el acceso a sus elementos internos."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "Estructura modular",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la auditoría del código de un sistema de ventas, se observa que cambiar una regla de cálculo de impuestos exige modificar 12 clases repartidas en paquetes sin relación aparente. ¿Qué falla estructural revela este análisis?",
+   "opciones": [
+    "Una mala distribución de balanceadores de carga en la vista de asignación.",
+    "Alta cohesión y un acoplamiento estático débil en el diseño modular.",
+    "Una partición modular deficiente con baja cohesión y alto acoplamiento.",
+    "Un cuello de botella en los conectores de comunicación asíncrona del middleware."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Los balanceadores de carga corresponden a infraestructura y vistas de asignación, no al código fuente modular.",
+    "Incorrecta. Si hubiera alta cohesión y bajo acoplamiento, el cambio estaría localizado en un único módulo bien delimitado.",
+    "Correcta. Cuando una sola modificación funcional se propaga a múltiples módulos dispersos, indica baja cohesión de responsabilidades y alto acoplamiento entre módulos.",
+    "Incorrecta. Los cuellos de botella en conectores son problemas dinámicos de ejecución, no de diseño de módulos."
+   ],
+   "pistas": [
+    "Analiza cómo se distribuyen las responsabilidades en el código ante un cambio de requisitos.",
+    "Recuerda los dos conceptos esenciales de calidad en el diseño modular: cohesión y acoplamiento.",
+    "Si los cambios se dispersan por todo el sistema, la agrupación de funciones afines no es la correcta."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q4",
+   "concepto": "Vistas de módulos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un nuevo desarrollador confunde una vista de módulos con una vista de componente-conector. ¿Cuál de los siguientes elementos pertenece genuinamente a una vista de módulos?",
+   "opciones": [
+    "Servidores web y canales de comunicación bajo protocolo HTTP.",
+    "Paquetes de código fuente y relaciones de dependencia de compilación.",
+    "Hilos de ejecución (threads) y semáforos de sincronización de procesos.",
+    "Pipes, filtros y flujos de datos binarios en memoria compartida."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Servidores y canales de red pertenecen a las vistas de asignación o despliegue.",
+    "Correcta. Los paquetes, clases y dependencias de compilación son entidades canónicas de las vistas de módulos.",
+    "Incorrecta. Hilos y semáforos son elementos dinámicos propios de las vistas de componente y conector.",
+    "Incorrecta. Pipes y filtros representan componentes y conectores en tiempo de ejecución."
+   ],
+   "pistas": [
+    "Busca elementos que existan en el repositorio de código antes de ejecutar la aplicación.",
+    "Descarta elementos que requieran CPU, memoria en ejecución o cables de red para existir.",
+    "Fíjate en las unidades de organización del código como paquetes y dependencias estáticas."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Estilos de módulos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema evaluado bajo el estilo de módulos de 'Descomposición', un módulo principal 'Facturación' se subdivide en 'CálculoTarifa', 'ValidaciónFiscal' y 'GeneradorRecibo'. ¿Cuál es el objetivo analítico de esta relación jerárquica?",
+   "opciones": [
+    "Garantizar que todos los módulos compartan el mismo espacio de memoria en tiempo de ejecución.",
+    "Indicar en qué servidor virtualizado se alojará cada archivo binario compilado.",
+    "Mostrar cómo una responsabilidad amplia se subdivide en sub-responsabilidades más manejables.",
+    "Especificar el orden temporal en que los hilos ejecutan los métodos concurrentemente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La memoria compartida es una consideración de conectores y ejecución, no de descomposición de código.",
+    "Incorrecta. La ubicación en servidores virtuales corresponde a estilos de asignación y despliegue.",
+    "Correcta. El estilo de descomposición documenta la relación de inclusión o refinamiento funcional ('es parte de') para facilitar la comprensión y gestión del trabajo.",
+    "Incorrecta. El orden de ejecución temporal pertenece al análisis dinámico de comportamiento, no al estilo de descomposición."
+   ],
+   "pistas": [
+    "Examina la frase 'se subdivide en': denota una relación de todo y partes.",
+    "Considera qué beneficio otorga dividir tareas complejas en el código durante el desarrollo.",
+    "El propósito es organizar y delimitar funciones del sistema en unidades más simples."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q6",
+   "concepto": "Estructura modular",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si dos módulos A y B tienen una relación circular estricta (A depende directamente de la compilación de B, y B de A), ¿qué problema de análisis de la estructura modular se genera principalmente?",
+   "opciones": [
+    "Un fallo de replicación en la base de datos distribuida en tiempo de ejecución.",
+    "Imposibilidad absoluta de asignar más memoria RAM al proceso durante la ejecución.",
+    "Incompatibilidad con los protocolos de red TCP/IP configurados en el sistema.",
+    "Dificultad para compilar, probar y reutilizar cualquiera de los dos módulos de forma aislada."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. La replicación de bases de datos es un mecanismo de ejecución y persistencia, no una consecuencia directa del acoplamiento de código.",
+    "Incorrecta. El límite de asignación de RAM depende del sistema operativo y hardware, no de la estructura modular estática.",
+    "Incorrecta. Los protocolos TCP/IP operan a nivel de comunicación de red y no se ven directamente afectados por ciclos estáticos de código.",
+    "Correcta. Las dependencias circulares rompen la modularidad estática, impidiendo probar o reutilizar un módulo sin arrastrar forzosamente al otro."
+   ],
+   "pistas": [
+    "Piensa en lo que sucede cuando intentas compilar o crear una prueba unitaria para A sin incluir B.",
+    "Considera las consecuencias del alto acoplamiento mutuo sobre la mantenibilidad del software.",
+    "La dependencia mutua impide el aislamiento y la independencia de las unidades de código."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Estilos de módulos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar un estilo de 'Uso' (uses) en la arquitectura modular, el arquitecto verifica si el módulo X 'usa' al módulo Y. ¿Qué significa formalmente esta relación según los principios de documentación arquitectónica?",
+   "opciones": [
+    "Que X y Y se ejecutan obligatoriamente en el mismo procesador físico.",
+    "Que la corrección del funcionamiento de X depende de que Y satisfaga su especificación.",
+    "Que Y es una subclase que hereda todos los atributos protegidos de X.",
+    "Que X envía paquetes UDP a Y a través de un socket no bloqueante."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La asignación de procesadores pertenece a vistas de asignación.",
+    "Correcta. En el estilo de módulos 'uses', un módulo X usa a Y si la correcta ejecución de X requiere que la funcionalidad provista por Y esté presente y sea correcta.",
+    "Incorrecta. La herencia es una relación del estilo de generalización, no necesariamente la definición general de 'uses'.",
+    "Incorrecta. El envío de paquetes UDP define una relación de conector en tiempo de ejecución, no una relación de uso modular."
+   ],
+   "pistas": [
+    "Recuerda la definición formal de dependencia de uso entre partes de software.",
+    "Distingue la dependencia de comportamiento funcional estático de mecanismos de comunicación en red o herencia estricta.",
+    "La relación 'usa' implica que una unidad necesita del correcto servicio de otra para cumplir su tarea."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 42
+}

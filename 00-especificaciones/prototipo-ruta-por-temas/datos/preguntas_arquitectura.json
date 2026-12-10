@@ -1,0 +1,252 @@
+{
+ "lote": {
+  "explicacion": "El patrón Modelo-Vista-Controlador (MVC) es una arquitectura de software que separa una aplicación en tres componentes principales para organizar mejor el código y facilitar su mantenimiento. El Modelo se encarga de gestionar los datos y aplicar las reglas de negocio de la aplicación. La Vista representa la interfaz de usuario y muestra los datos de forma visual al cliente. El Controlador actúa como intermediario entre la Vista y el Modelo, procesando las entradas del usuario y coordinando las acciones correspondientes. Esta separación de responsabilidades permite modificar la interfaz de usuario sin alterar la lógica de negocio, o cambiar la gestión de almacenamiento sin afectar la forma en que se presentan los datos en pantalla, mejorando la reutilización del código y la escalabilidad del sistema.",
+  "ejemplo": "En un sistema de registro de usuarios, cuando una persona ingresa sus datos y hace clic en 'Registrar', la Vista captura el evento y lo envía al Controlador. El Controlador recibe la solicitud, solicita al Modelo que valide e inserte la información en la base de datos, y finalmente indica a la Vista que muestre una pantalla con el mensaje de registro exitoso.",
+  "preguntas": [
+   {
+    "id": "1",
+    "concepto": "Patrón MVC",
+    "nivel_bloom": "Analizar",
+    "enunciado": "En un sistema web, se requiere actualizar el diseño visual de los formularios sin alterar las reglas de cálculo financieras ni la estructura de los datos. ¿Cómo ayuda la arquitectura MVC a resolver esta necesidad?",
+    "opciones": [
+     "Permite modificar únicamente el componente Vista sin alterar las reglas de negocio contenidas en el Modelo.",
+     "Permite cambiar la lógica del Controlador sin necesidad de utilizar componentes visuales en la aplicación.",
+     "Obliga a redistribuir las funciones de cálculo dentro de la Vista para acelerar la interfaz gráfica.",
+     "Elimina la necesidad de conectar la base de datos con la interfaz de usuario durante el desarrollo."
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. La separación entre Vista y Modelo en MVC permite modificar la interfaz gráfica sin afectar la lógica de negocio.",
+     "Incorrecto. El requerimiento solicita cambiar el diseño visual (Vista), no la lógica de coordinación del Controlador.",
+     "Incorrecto. Las reglas de cálculo pertenecen al Modelo; moverlas a la Vista viola el principio de separación de responsabilidades.",
+     "Incorrecto. MVC organiza la comunicación entre componentes, pero no elimina la interacción con la base de datos."
+    ],
+    "tema": "t13",
+    "verificacion": {
+     "metodo": "resolucion_a_ciegas",
+     "coincide": true
+    }
+   },
+   {
+    "id": "2",
+    "concepto": "Modelo",
+    "nivel_bloom": "Analizar",
+    "enunciado": "Analice la siguiente situación: un desarrollador coloca la consulta SQL de inserción y la validación de impuestos directamente dentro del archivo HTML que dibuja la pantalla. ¿Qué componente del patrón MVC está siendo mal utilizado al no separar sus responsabilidades?",
+    "opciones": [
+     "La Vista, porque los archivos HTML no forman parte de la arquitectura MVC.",
+     "El Modelo, ya que su lógica de negocio y acceso a datos fueron indebidamente mezclados dentro de la Vista.",
+     "El Controlador, porque las consultas SQL siempre deben ejecutarse dentro de la interfaz gráfica.",
+     "La interfaz de usuario, porque centraliza de forma adecuada las consultas SQL y el diseño gráfico."
+    ],
+    "correcta": 1,
+    "explicaciones": [
+     "Incorrecto. El archivo HTML representa la Vista dentro de MVC, por lo que sí forma parte del patrón.",
+     "Correcto. La lógica de negocio y el acceso a datos corresponden al Modelo y deben estar desacoplados de la Vista.",
+     "Incorrecto. El error principal es incluir responsabilidades del Modelo en la Vista; las consultas SQL nunca van en la interfaz visual.",
+     "Incorrecto. Centralizar el acceso a datos en la interfaz gráfica viola los principios del patrón MVC."
+    ],
+    "tema": "t13",
+    "verificacion": {
+     "metodo": "resolucion_a_ciegas",
+     "coincide": true
+    }
+   },
+   {
+    "id": "3",
+    "concepto": "Vista",
+    "nivel_bloom": "Analizar",
+    "enunciado": "Un componente de software recibe datos procesados y genera la estructura visual en pantalla para desplegarlos al usuario, sin realizar cálculos de negocio ni persistir información. ¿A qué componente del patrón MVC corresponde esta descripción?",
+    "opciones": [
+     "Al Controlador, porque procesa la información antes de enviarla a la pantalla.",
+     "Al Modelo, porque almacena los datos que el usuario requiere observar.",
+     "A la Vista, porque su responsabilidad exclusiva es la representación visual de la información.",
+     "A la Base de Datos, porque define la estructura final de presentación al usuario."
+    ],
+    "correcta": 2,
+    "explicaciones": [
+     "Incorrecto. El Controlador coordina las peticiones e interacciones, pero no construye la representación visual.",
+     "Incorrecto. El Modelo gestiona la lógica de negocio y los datos, no la forma en que se presentan en la interfaz.",
+     "Correcto. La Vista tiene el rol exclusivo de presentar la información y la interfaz gráfica al usuario.",
+     "Incorrecto. La base de datos es un sistema de almacenamiento y no gestiona el renderizado de la interfaz."
+    ],
+    "tema": "t13",
+    "verificacion": {
+     "metodo": "resolucion_a_ciegas",
+     "coincide": true
+    }
+   },
+   {
+    "id": "4",
+    "concepto": "Controlador",
+    "nivel_bloom": "Analizar",
+    "enunciado": "Un usuario presiona el botón 'Guardar' en una aplicación. El sistema recibe la petición HTTP, lee los parámetros del formulario y decide qué método del Modelo llamar y qué página mostrar a continuación. ¿Qué componente realiza esta función de coordinación?",
+    "opciones": [
+     "El Modelo.",
+     "La Vista.",
+     "El Controlador.",
+     "La Base de Datos."
+    ],
+    "correcta": 2,
+    "explicaciones": [
+     "Incorrecto. El Modelo ejecuta la lógica de negocio y persiste datos, pero no gestiona directamente las peticiones HTTP.",
+     "Incorrecto. La Vista captura la interacción inicial pero no coordina la lógica de flujo de la aplicación.",
+     "Correcto. El Controlador intercepta las peticiones del usuario, procesa los datos de entrada y coordina al Modelo y la Vista.",
+     "Incorrecto. La base de datos solo almacena información y no atiende ni coordina eventos de la interfaz."
+    ],
+    "tema": "t13",
+    "verificacion": {
+     "metodo": "resolucion_a_ciegas",
+     "coincide": true
+    }
+   },
+   {
+    "id": "5",
+    "concepto": "Patrón MVC",
+    "nivel_bloom": "Analizar",
+    "enunciado": "En un sistema desarrollado con MVC, se requiere cambiar el motor de base de datos relacional por un repositorio de archivos en la nube. ¿Por qué razón arquitectónica este cambio no exige rehacer las pantallas de la interfaz de usuario?",
+    "opciones": [
+     "Porque el Controlador ejecuta las consultas SQL directamente sobre la interfaz gráfica.",
+     "Porque el Modelo está desacoplado de la Vista, aislando los cambios de almacenamiento de la presentación.",
+     "Porque la Vista contiene la lógica necesaria para adaptarse automáticamente a cualquier origen de datos.",
+     "Porque el patrón MVC elimina la necesidad de transferir información entre componentes."
+    ],
+    "correcta": 1,
+    "explicaciones": [
+     "Incorrecto. El Controlador no maneja SQL ni reside en la interfaz gráfica.",
+     "Correcto. El desacoplamiento entre Modelo y Vista permite modificar el origen de los datos sin alterar la interfaz visual.",
+     "Incorrecto. La Vista no debe contener lógica de adaptación a servicios ni acceso a datos.",
+     "Incorrecto. MVC organiza y facilita la transferencia de información entre sus tres componentes principales."
+    ],
+    "tema": "t13",
+    "verificacion": {
+     "metodo": "resolucion_a_ciegas",
+     "coincide": true
+    }
+   }
+  ]
+ },
+ "aceptadas": [
+  {
+   "id": "1",
+   "concepto": "Patrón MVC",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema web, se requiere actualizar el diseño visual de los formularios sin alterar las reglas de cálculo financieras ni la estructura de los datos. ¿Cómo ayuda la arquitectura MVC a resolver esta necesidad?",
+   "opciones": [
+    "Permite modificar únicamente el componente Vista sin alterar las reglas de negocio contenidas en el Modelo.",
+    "Permite cambiar la lógica del Controlador sin necesidad de utilizar componentes visuales en la aplicación.",
+    "Obliga a redistribuir las funciones de cálculo dentro de la Vista para acelerar la interfaz gráfica.",
+    "Elimina la necesidad de conectar la base de datos con la interfaz de usuario durante el desarrollo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La separación entre Vista y Modelo en MVC permite modificar la interfaz gráfica sin afectar la lógica de negocio.",
+    "Incorrecto. El requerimiento solicita cambiar el diseño visual (Vista), no la lógica de coordinación del Controlador.",
+    "Incorrecto. Las reglas de cálculo pertenecen al Modelo; moverlas a la Vista viola el principio de separación de responsabilidades.",
+    "Incorrecto. MVC organiza la comunicación entre componentes, pero no elimina la interacción con la base de datos."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "2",
+   "concepto": "Modelo",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice la siguiente situación: un desarrollador coloca la consulta SQL de inserción y la validación de impuestos directamente dentro del archivo HTML que dibuja la pantalla. ¿Qué componente del patrón MVC está siendo mal utilizado al no separar sus responsabilidades?",
+   "opciones": [
+    "La Vista, porque los archivos HTML no forman parte de la arquitectura MVC.",
+    "El Modelo, ya que su lógica de negocio y acceso a datos fueron indebidamente mezclados dentro de la Vista.",
+    "El Controlador, porque las consultas SQL siempre deben ejecutarse dentro de la interfaz gráfica.",
+    "La interfaz de usuario, porque centraliza de forma adecuada las consultas SQL y el diseño gráfico."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El archivo HTML representa la Vista dentro de MVC, por lo que sí forma parte del patrón.",
+    "Correcto. La lógica de negocio y el acceso a datos corresponden al Modelo y deben estar desacoplados de la Vista.",
+    "Incorrecto. El error principal es incluir responsabilidades del Modelo en la Vista; las consultas SQL nunca van en la interfaz visual.",
+    "Incorrecto. Centralizar el acceso a datos en la interfaz gráfica viola los principios del patrón MVC."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "3",
+   "concepto": "Vista",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un componente de software recibe datos procesados y genera la estructura visual en pantalla para desplegarlos al usuario, sin realizar cálculos de negocio ni persistir información. ¿A qué componente del patrón MVC corresponde esta descripción?",
+   "opciones": [
+    "Al Controlador, porque procesa la información antes de enviarla a la pantalla.",
+    "Al Modelo, porque almacena los datos que el usuario requiere observar.",
+    "A la Vista, porque su responsabilidad exclusiva es la representación visual de la información.",
+    "A la Base de Datos, porque define la estructura final de presentación al usuario."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El Controlador coordina las peticiones e interacciones, pero no construye la representación visual.",
+    "Incorrecto. El Modelo gestiona la lógica de negocio y los datos, no la forma en que se presentan en la interfaz.",
+    "Correcto. La Vista tiene el rol exclusivo de presentar la información y la interfaz gráfica al usuario.",
+    "Incorrecto. La base de datos es un sistema de almacenamiento y no gestiona el renderizado de la interfaz."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "4",
+   "concepto": "Controlador",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un usuario presiona el botón 'Guardar' en una aplicación. El sistema recibe la petición HTTP, lee los parámetros del formulario y decide qué método del Modelo llamar y qué página mostrar a continuación. ¿Qué componente realiza esta función de coordinación?",
+   "opciones": [
+    "El Modelo.",
+    "La Vista.",
+    "El Controlador.",
+    "La Base de Datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El Modelo ejecuta la lógica de negocio y persiste datos, pero no gestiona directamente las peticiones HTTP.",
+    "Incorrecto. La Vista captura la interacción inicial pero no coordina la lógica de flujo de la aplicación.",
+    "Correcto. El Controlador intercepta las peticiones del usuario, procesa los datos de entrada y coordina al Modelo y la Vista.",
+    "Incorrecto. La base de datos solo almacena información y no atiende ni coordina eventos de la interfaz."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "5",
+   "concepto": "Patrón MVC",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema desarrollado con MVC, se requiere cambiar el motor de base de datos relacional por un repositorio de archivos en la nube. ¿Por qué razón arquitectónica este cambio no exige rehacer las pantallas de la interfaz de usuario?",
+   "opciones": [
+    "Porque el Controlador ejecuta las consultas SQL directamente sobre la interfaz gráfica.",
+    "Porque el Modelo está desacoplado de la Vista, aislando los cambios de almacenamiento de la presentación.",
+    "Porque la Vista contiene la lógica necesaria para adaptarse automáticamente a cualquier origen de datos.",
+    "Porque el patrón MVC elimina la necesidad de transferir información entre componentes."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El Controlador no maneja SQL ni reside en la interfaz gráfica.",
+    "Correcto. El desacoplamiento entre Modelo y Vista permite modificar el origen de los datos sin alterar la interfaz visual.",
+    "Incorrecto. La Vista no debe contener lógica de adaptación a servicios ni acceso a datos.",
+    "Incorrecto. MVC organiza y facilita la transferencia de información entre sus tres componentes principales."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "modelo": "gemini-3.6-flash"
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t2",
+ "explicacion": "Una línea base es una especificación o producto de software que ha sido revisado formalmente y acordado, y que a partir de ese momento sirve como base para un desarrollo posterior. Una vez establecida, solo puede modificarse mediante procedimientos formales y rigurosos de control de cambios. En la gestión de la configuración del software, las líneas base proporcionan estabilidad, trazabilidad e integridad a lo largo del ciclo de vida del proyecto. Existen distintos tipos de líneas base según la fase de avance, tales como la funcional, la de diseño o asignada, y la de producto o desarrollo. Por su parte, los puntos de control son momentos o hitos predefinidos en el cronograma donde se realizan revisiones técnicas formales para evaluar los entregables. Cuando un elemento supera con éxito un punto de control, adquiere el estado de línea base, evitando modificaciones arbitrarias y asegurando que todo el equipo trabaje sobre versiones oficiales y aprobadas del software.",
+ "ejemplo": "Un equipo de desarrollo concluye el documento de especificación de requisitos de software (SRS). Se convoca a un punto de control formal con el cliente y los líderes técnicos para revisar el documento. Tras verificar que cumple con los estándares, el comité aprueba el documento formalmente. En ese instante, el SRS se convierte en la Línea Base Funcional del proyecto. Si más adelante un miembro del equipo desea añadir un requisito nuevo, ya no podrá editar el documento directamente, sino que deberá ingresar una solicitud formal de cambio para que sea evaluada y aprobada.",
+ "comprobar": [
+  {
+   "id": "t2-q1",
+   "concepto": "Definición de línea base",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes afirmaciones define con precisión una línea base en la gestión de la configuración?",
+   "opciones": [
+    "Es un presupuesto financiero preliminar utilizado para estimar el costo total del proyecto de software.",
+    "Es un borrador de trabajo que los desarrolladores modifican continuamente sin necesidad de avisar al equipo.",
+    "Es un artefacto formalmente revisado y aprobado que sirve de referencia y solo puede modificarse mediante un control formal de cambios.",
+    "Es un respaldo físico diario que se guarda en un servidor para evitar pérdidas fortuitas de información."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El presupuesto financiero pertenece a la gestión de costos del proyecto y no a la definición de línea base en configuración de software.",
+    "Incorrecto. Un borrador no sujeto a control es lo opuesto a una línea base, la cual requiere aprobación formal previa.",
+    "Correcto. La línea base se define formalmente como una especificación o producto revisado y acordado que únicamente cambia mediante procedimientos de control.",
+    "Incorrecto. Una copia de seguridad o respaldo es una medida de seguridad de datos, no una línea base de configuración."
+   ],
+   "pistas": [
+    "Piensa en qué elemento otorga estabilidad técnica oficial y exige procesos estrictos para admitir modificaciones.",
+    "Recuerda las dos características esenciales: haber pasado por una revisión/acuerdo formal y la necesidad de un proceso de control para alterarlo.",
+    "Busca la alternativa que menciona la aprobación formal del producto y la restricción de cambios mediante un proceso formal."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q2",
+   "concepto": "Tipos de líneas base",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué tipo de línea base se establece tras la aprobación formal de la especificación de requisitos del sistema?",
+   "opciones": [
+    "Línea base de producto",
+    "Línea base de soporte",
+    "Línea base funcional",
+    "Línea base de cierre"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La línea base de producto corresponde al software ya codificado, probado e integrado para entrega.",
+    "Incorrecto. La línea base de soporte no corresponde a una clasificación estándar de líneas base de desarrollo.",
+    "Correcto. La línea base funcional se establece al aprobarse la especificación de requerimientos, definiendo las funciones que el sistema debe cumplir.",
+    "Incorrecto. No existe una categoría estándar llamada línea base de cierre dentro de las etapas del ciclo de configuración."
+   ],
+   "pistas": [
+    "Relaciona la etapa inicial del ciclo de vida donde se definen las funciones y requisitos que debe tener el sistema.",
+    "El nombre de esta línea base hace referencia directa a las funciones operativas que el cliente espera del software.",
+    "Se trata de la línea base que lleva la palabra 'funcional' en su denominación."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q3",
+   "concepto": "Puntos de control",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un punto de control en el ciclo de vida de la gestión de la configuración?",
+   "opciones": [
+    "Un evento o hito donde se efectúa una revisión técnica formal para evaluar y aprobar entregables.",
+    "Un servidor de respaldo asignado exclusivamente para registrar los accesos de los programadores.",
+    "Una herramienta que mide automáticamente la velocidad de descarga del repositorio de código.",
+    "Una reunión informal de cinco minutos entre programadores para asignar tareas del día."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un punto de control es un hito preestablecido en el que se evalúa formalmente un elemento para decidir si se aprueba como línea base.",
+    "Incorrecto. Un servidor de respaldo o logs de acceso es una herramienta de infraestructura, no un punto de control metodológico.",
+    "Incorrecto. La medición de ancho de banda o velocidad no constituye un punto de control en la gestión de configuración.",
+    "Incorrecto. Los puntos de control requieren revisiones formales y documentadas, no charlas informales breves."
+   ],
+   "pistas": [
+    "Piensa en el momento en que se evalúa si un entregable cumple con los estándares para congelarse.",
+    "Asocia el concepto con una revisión técnica formal organizada en una fecha o hito específico del cronograma.",
+    "Busca la opción que describe un hito de revisión técnica formal para aprobar entregables."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q4",
+   "concepto": "Definición de línea base",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la consecuencia directa de que un elemento de configuración se convierta en una línea base?",
+   "opciones": [
+    "Cualquier modificación posterior deberá gestionarse a través de un procedimiento formal de control de cambios.",
+    "Los desarrolladores pueden editarlo directamente sin necesidad de avisar al comité de cambios.",
+    "El elemento debe borrarse del repositorio principal para almacenarlo de forma aislada e inaccesible.",
+    "Queda prohibido de forma definitiva e irreversible cualquier cambio futuro en el producto de software."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Al establecerse la línea base, el elemento queda protegido contra cambios informales y toda alteración debe seguir el control formal de cambios.",
+    "Incorrecto. Permitir ediciones directas e informales anularía por completo el propósito de la línea base.",
+    "Incorrecto. La línea base debe estar disponible y visible para servir de referencia al equipo de desarrollo.",
+    "Incorrecto. Los cambios no se prohíben de forma absoluta; se controlan rigurosamente mediante solicitudes de cambio."
+   ],
+   "pistas": [
+    "Recuerda qué mecanismo formal se activa cuando alguien desea alterar un elemento ya aprobado.",
+    "No se trata de impedir cambios para siempre, sino de evitar cambios no autorizados o arbitrarios.",
+    "La respuesta correcta destaca que toda modificación futura debe pasar por un proceso formal de control de cambios."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q5",
+   "concepto": "Tipos de líneas base",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué tipo de línea base representa el producto de software completamente integrado, probado y listo para su liberación?",
+   "opciones": [
+    "Línea base preliminar",
+    "Línea base operativa inicial",
+    "Línea base conceptual",
+    "Línea base de producto"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El término preliminar alude a fases de inicio o borradores, no a la fase final de liberación.",
+    "Incorrecto. La denominación técnica estándar en gestión de configuración para el software final listo es línea base de producto.",
+    "Incorrecto. Una línea conceptual se relacionaría con la etapa temprana de ideas o viabilidad, no con el producto final.",
+    "Correcto. La línea base de producto corresponde a la versión final del software que ha superado las pruebas del sistema y está lista para entrega."
+   ],
+   "pistas": [
+    "Piensa en el resultado final tangible de todo el esfuerzo de desarrollo y pruebas.",
+    "Este tipo de línea base toma el nombre del entregable final que se entrega al cliente.",
+    "Busca la alternativa que lleva exactamente la palabra 'producto'."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t2-q6",
+   "concepto": "Puntos de control",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué actividad esencial debe ocurrir en un punto de control para que un entregable se convierta en línea base?",
+   "opciones": [
+    "Una revisión técnica formal con su respectiva aprobación documentada.",
+    "La asignación del presupuesto financiero restante del año.",
+    "La contratación de nuevo personal para el equipo de desarrollo.",
+    "La desinstalación de versiones previas en los equipos de los desarrolladores."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Para que un artefacto sea línea base, debe ser examinado en una revisión técnica formal y contar con aprobación explícita.",
+    "Incorrecto. La asignación presupuestaria es una función administrativa de gestión de proyectos, no un criterio técnico de configuración.",
+    "Incorrecto. La contratación de personal concierne a recursos humanos y no a la validación de un elemento de configuración.",
+    "Incorrecto. Desinstalar versiones en equipos de programadores no determina la validez técnica de un entregable."
+   ],
+   "pistas": [
+    "Identifica la acción de evaluación técnica requerida antes de aceptar un documento o código.",
+    "Involucra examinar la calidad del artefacto y emitir una aprobación oficial.",
+    "Selecciona la opción que habla explícitamente de una 'revisión técnica formal' y su aprobación."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q7",
+   "concepto": "Tipos de líneas base",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué tipo de línea base se establece típicamente al concluir y aprobar la arquitectura del software y el diseño detallado de los subsistemas?",
+   "opciones": [
+    "Línea base de despliegue físico",
+    "Línea base contractual de cierre",
+    "Línea base asignada (o de diseño)",
+    "Línea base de mercado"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El despliegue físico ocurre en la fase final de instalación, no al concluir el diseño del sistema.",
+    "Incorrecto. El cierre contractual es un evento administrativo final y no la línea base vinculada al diseño del sistema.",
+    "Correcto. La línea base asignada (también conocida como de diseño) se formaliza una vez que las especificaciones de diseño y arquitectura son revisadas y aprobadas.",
+    "Incorrecto. La línea base de mercado no es una categoría reconocida en la gestión de configuración del software."
+   ],
+   "pistas": [
+    "Ubica la etapa del ciclo de vida situada entre los requisitos funcionales y la codificación final.",
+    "Esta línea base define cómo se distribuyen las funciones en componentes de diseño o módulos asignados.",
+    "Elige la opción que contiene los términos 'asignada' o 'de diseño'."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 64
+}

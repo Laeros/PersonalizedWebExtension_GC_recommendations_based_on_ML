@@ -1,0 +1,1 @@
+calculo 661s modelo: gemini-3.6-flash temas: 21 problemas por ronda: [0] descartados: []

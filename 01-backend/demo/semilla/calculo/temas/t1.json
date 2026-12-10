@@ -1,0 +1,299 @@
+{
+ "tema": "t1",
+ "explicacion": "Una función es una relación entre dos conjuntos, donde a cada elemento del conjunto de partida le corresponde un único elemento en el conjunto de llegada. El dominio de una función representa el conjunto de todos los valores reales de entrada para los cuales la expresión matemática está bien definida, evitando indeterminaciones como divisiones entre cero o raíces pares de números negativos. Por su parte, el rango o recorrido es el conjunto de todos los valores de salida resultantes que toma la variable dependiente. La gráfica de una función consiste en el conjunto de puntos en el plano cartesiano con coordenadas de la forma entrada y salida. Para verificar gráficamente si una curva corresponde a una función, se utiliza el criterio de la recta vertical, el cual establece que cualquier recta paralela al eje vertical debe cortar a la gráfica a lo sumo en un punto.",
+ "ejemplo": "Dada la función f(x) = 2x - 4, determinamos su dominio, rango y evaluamos f(3). El dominio corresponde a todos los números reales (ℝ) porque no presenta restricciones. Al sustituir x = 3, obtenemos f(3) = 2(3) - 4 = 6 - 4 = 2, por lo que el punto (3, 2) pertenece a la gráfica. Dado que es una recta con pendiente distinta de cero, su rango abarca también todos los números reales (ℝ).",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Función",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función f(x) = 2x + 3, ¿cuál es el valor de f(4)?",
+   "opciones": [
+    "8",
+    "5",
+    "11",
+    "14"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de calcular solo 2(4) olvidando sumar la constante 3.",
+    "Incorrecto. Este valor se obtiene al calcular 2 + 3 sin multiplicar por el valor de entrada 4.",
+    "Correcto. Sustituyendo x = 4 en la regla de correspondencia: f(4) = 2(4) + 3 = 8 + 3 = 11.",
+    "Incorrecto. Este resultado se obtiene si se suma primero 4 + 3 = 7 y luego se multiplica por 2."
+   ],
+   "pistas": [
+    "Recuerda que evaluar una función consiste en reemplazar la variable x por el valor dado.",
+    "Reemplaza la variable x por el número 4 dentro de la expresión 2x + 3.",
+    "Calcula el producto 2(4) y súmale 3 para obtener el resultado final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*x + 3",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "8",
+    "5",
+    "11",
+    "14"
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "11"
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Dominio",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para determinar el valor excluido del dominio de f(x) = 1 / (2x - 8), ¿cuál es la solución de la ecuación 2x - 8 = 0?",
+   "opciones": [
+    "8",
+    "4",
+    "-4",
+    "2"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Este valor corresponde al término independiente sin dividir entre el coeficiente 2.",
+    "Correcto. Al resolver 2x - 8 = 0 se obtiene 2x = 8, por lo tanto x = 4.",
+    "Incorrecto. Este resultado proviene de un error de signos al despejar, pasando 8 como negativo.",
+    "Incorrecto. Este resultado se obtiene erróneamente al dividir 8 entre 4 en lugar de dividir 8 entre 2."
+   ],
+   "pistas": [
+    "El denominador no puede anularse, por lo que debes encontrar el valor que hace cero a 2x - 8.",
+    "Suma 8 a ambos lados de la ecuación 2x - 8 = 0.",
+    "Divide 8 entre 2 para despejar completamente la variable x."
+   ],
+   "operacion": "resolver",
+   "expresion": "2*x - 8",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "8",
+    "4",
+    "-4",
+    "2"
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{4}"
+   }
+  },
+  {
+   "id": "t1-q6",
+   "concepto": "Función",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función cuadrática f(x) = x² - 3x, ¿cuál es el valor de f(5)?",
+   "opciones": [
+    "22",
+    "10",
+    "4",
+    "25"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de calcular 5² - 3 = 25 - 3 = 22, olvidando multiplicar el 3 por x.",
+    "Correcto. Evaluando en x = 5: f(5) = 5² - 3(5) = 25 - 15 = 10.",
+    "Incorrecto. Este valor se obtiene al calcular (5 - 3)² = 2² = 4, aplicando una operación errónea.",
+    "Incorrecto. Corresponde únicamente al término 5², omitiendo restar 3(5)."
+   ],
+   "pistas": [
+    "Sustituye cada aparición de x en la función por el número 5.",
+    "Calcula por separado 5² y luego 3 multiplicado por 5.",
+    "Efectúa la resta 25 - 15 para obtener la respuesta definitiva."
+   ],
+   "operacion": "evaluar",
+   "expresion": "x**2 - 3*x",
+   "punto": "5",
+   "lado": "+-",
+   "opciones_sympy": [
+    "22",
+    "10",
+    "4",
+    "25"
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "10"
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Gráfica de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La intersección con el eje x de la gráfica de f(x) = 3x - 9 ocurre cuando f(x) = 0. ¿Cuál es el valor de x en dicho punto de corte?",
+   "opciones": [
+    "9",
+    "-3",
+    "3",
+    "-9"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este valor corresponde al término independiente sin dividir entre la pendiente 3.",
+    "Incorrecto. Este valor surge de un error de signos al transponer el término -9.",
+    "Correcto. Al resolver 3x - 9 = 0, se suma 9 a ambos lados obteniendo 3x = 9, de donde x = 3.",
+    "Incorrecto. Corresponde al punto de corte con el eje vertical y = -9, no con el eje horizontal x."
+   ],
+   "pistas": [
+    "El punto de corte con el eje horizontal ocurre cuando la salida f(x) es igual a cero.",
+    "Plantea la ecuación lineal 3x - 9 = 0 y despeja el término con la incógnita.",
+    "Divide 9 entre 3 para obtener el valor exacto de x donde la gráfica corta al eje horizontal."
+   ],
+   "operacion": "resolver",
+   "expresion": "3*x - 9",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "9",
+    "-3",
+    "3",
+    "-9"
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3}"
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Dominio",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el dominio de la función real f(x) = 1 / (x - 5)?",
+   "opciones": [
+    "ℝ",
+    "(5, ∞)",
+    "ℝ \\ {5}",
+    "ℝ \\ {-5}"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La función no puede tomar cualquier valor real porque en x = 5 el denominador se anula.",
+    "Incorrecto. Los valores menores que 5 también pertenecen al dominio porque el denominador solo requiere ser diferente de cero, no necesariamente positivo.",
+    "Correcto. La división por cero no está definida en los reales, por lo que el denominador x - 5 debe ser distinto de cero, es decir, x ≠ 5.",
+    "Incorrecto. El número que anula el denominador x - 5 es 5 positivo, no -5."
+   ],
+   "pistas": [
+    "Observa la restricción que impone tener una fracción con la variable en el denominador.",
+    "Plantea la condición de que el denominador no puede ser igual a cero.",
+    "Resuelve la ecuación x - 5 = 0 para determinar el único valor que se debe excluir de los números reales."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q3",
+   "concepto": "Rango",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál es el rango de la función f(x) = x² + 1 para x ∈ ℝ?",
+   "opciones": [
+    "ℝ",
+    "y ≥ 0",
+    "y > 1",
+    "y ≥ 1"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Una expresión cuadrática real sumada con un número positivo nunca produce valores negativos ni menores que 1.",
+    "Incorrecto. Ese sería el rango de la función cuadrática básica y = x², sin el desplazamiento vertical de una unidad hacia arriba.",
+    "Incorrecto. El valor y = 1 sí se alcanza cuando x = 0, por lo que la desigualdad debe ser no estricta.",
+    "Correcto. Para cualquier número real x, se cumple que x² ≥ 0. Al sumar 1 a ambos lados, x² + 1 ≥ 1, por lo que el rango es [1, ∞) o y ≥ 1."
+   ],
+   "pistas": [
+    "Analiza los posibles valores que puede tomar el término x² para cualquier número real.",
+    "Considera cuál es el valor mínimo que alcanza x² y qué ocurre al sumarle 1.",
+    "El mínimo de x² es 0 en x = 0; suma 1 a ese valor mínimo para hallar la cota inferior del rango."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Gráfica de funciones",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué criterio geométrico se utiliza para determinar si una curva en el plano cartesiano representa la gráfica de una función de x?",
+   "opciones": [
+    "La prueba del origen, donde la curva siempre debe pasar por las coordenadas (0, 0).",
+    "La prueba de la recta horizontal, donde ninguna recta horizontal corta la gráfica en más de un punto.",
+    "La prueba de continuidad, donde la curva debe ser necesariamente una línea recta sin quiebres.",
+    "La prueba de la recta vertical, donde ninguna recta vertical corta la gráfica en más de un punto."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No todas las funciones pasan por el origen de coordenadas.",
+    "Incorrecto. La prueba de la recta horizontal se emplea para verificar si una función es inyectiva, no para determinar si es función.",
+    "Incorrecto. Existen muchas funciones cuyas gráficas son curvas no lineales o presentan saltos.",
+    "Correcto. La prueba de la recta vertical asegura que a cada valor de entrada x le corresponda como máximo un único valor de salida y."
+   ],
+   "pistas": [
+    "Recuerda la definición de función: a cada elemento del dominio le corresponde una única imagen.",
+    "Imagina trazar rectas paralelas a los ejes para comprobar cuántas salidas le corresponden a una misma entrada x.",
+    "La recta que representa un valor constante de x es perpendicular al eje horizontal."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 46
+}

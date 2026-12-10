@@ -1,0 +1,167 @@
+{
+ "id": "n1",
+ "titulo": "Repaso de Fundamentos de Diseño de Software",
+ "origen": "curso_prerrequisito",
+ "explicacion": "El repaso de los fundamentos de diseño de software permite consolidar las competencias previas necesarias para abordar la arquitectura de software. En este nivel inicial, es fundamental dominar los mecanismos del enfoque orientado a objetos, tales como la abstracción, el encapsulamiento, la herencia y el polimorfismo. Estos conceptos permiten estructurar modularmente una solución informática antes de pasar a decisiones arquitectónicas más complejas. Asimismo, la elaboración de diagramas UML de diseño —entre los que destacan los diagramas de clases, de secuencia y de comunicación— resulta indispensable para representar gráficamente las interacciones y responsabilidades de cada componente del sistema. Al aplicar estos conocimientos previos, el estudiante logra transformar los requisitos de un usuario en un diseño estandarizado y coherente. De este modo, se garantiza una base sólida para especificar la estructura del software, facilitando su posterior mantenimiento, reutilización e integración con diversos marcos de trabajo y patrones dentro de la carrera de Ingeniería de Software.",
+ "ejemplo": "Un sistema de pagos define una superclase 'MedioPago' con un método abstracto 'procesarPago()'. Las clases derivadas 'Tarjeta' y 'Transferencia' heredan de 'MedioPago' y reimplementan 'procesarPago()' según sus reglas específicas. En el diagrama de clases de UML de diseño, esta estructura se modela representando las relaciones de herencia con flechas de triángulo cerrado apuntando a la superclase, permitiendo al sistema procesar cualquier pago mediante polimorfismo sin acoplarse a un tipo específico.",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo necesita diseñar un módulo de autenticación donde distintos tipos de usuario (como 'Cliente' y 'Administrador') respondan al método 'autenticar()', pero ejecuten validaciones completamente diferentes según su rol. ¿Qué mecanismo del enfoque orientado a objetos se debe aplicar principalmente para resolver este requerimiento?",
+   "opciones": [
+    "Persistencia de datos",
+    "Polimorfismo",
+    "Encapsulamiento",
+    "Abstracción"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La persistencia de datos se encarga de guardar la información en almacenamiento permanente y no es un mecanismo de diseño del enfoque orientado a objetos.",
+    "Correcto. El polimorfismo permite que objetos de distintas clases respondan a una misma llamada a un método ('autenticar()') ejecutando su propio comportamiento específico.",
+    "Incorrecto. El encapsulamiento oculta los detalles internos de la clase y restringe el acceso directo a sus atributos, pero no define el comportamiento diferenciado de una misma interfaz.",
+    "Incorrecto. La abstracción identifica las características esenciales de un concepto, pero no es la responsable directa de permitir comportamientos dinámicos mediante una interfaz común."
+   ],
+   "pistas": [
+    "Piensa en la propiedad que permite a diferentes clases implementar una misma firma o interfaz con comportamientos propios.",
+    "Identifica cuál de los cuatro pilares de la programación orientada a objetos permite tratar a múltiples subclases como su tipo general mientras cada una ejecuta su código particular.",
+    "El concepto buscado significa 'muchas formas' y se relaciona con la redefinición de métodos en clases derivadas."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al elaborar los diagramas UML de diseño de una aplicación bancaria, se requiere representar explícitamente el orden cronológico de los mensajes que se envían los objetos 'Usuario', 'ControladorPago' y 'ServicioBanco' durante la ejecución de una transferencia. ¿Qué diagrama de UML de diseño es el indicado para este caso?",
+   "opciones": [
+    "Diagrama de despliegue",
+    "Diagrama de paquetes",
+    "Diagrama de clases",
+    "Diagrama de secuencia"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El diagrama de despliegue representa la arquitectura física y la distribución de nodos de hardware, no la secuencia de mensajes de código.",
+    "Incorrecto. El diagrama de paquetes organiza el código en agrupaciones lógicas o módulos, pero no detalla el flujo cronológico de mensajes entre objetos.",
+    "Incorrecto. El diagrama de clases muestra la estructura estática del sistema (clases, atributos y relaciones), no la secuencia temporal de interacción entre objetos.",
+    "Correcto. El diagrama de secuencia es un diagrama dinámico de UML de diseño estructurado en ejes temporales para mostrar la interacción ordenada de mensajes entre objetos."
+   ],
+   "pistas": [
+    "Busca el diagrama enfocado en la dimensión temporal del comportamiento del sistema.",
+    "Evalúa cuál diagrama de comportamiento de UML organiza los objetos en la parte superior e ilustra los mensajes mediante flechas horizontales descendentes.",
+    "El nombre del diagrama alude directamente al orden temporal o 'secuencia' en que se envían los mensajes."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se requiere proteger el estado del saldo de la clase 'CuentaBancaria', asegurando que no se pueda modificar directamente desde fuera de la clase y obligando a utilizar métodos como 'depositar()' o 'retirar()'. ¿Qué mecanismo del enfoque orientado a objetos se debe aplicar?",
+   "opciones": [
+    "Polimorfismo",
+    "Herencia",
+    "Reutilización COTS",
+    "Encapsulamiento"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El polimorfismo permite la ejecución de métodos homogéneos con comportamientos distintos, no la protección o restricción de acceso a los atributos internos.",
+    "Incorrecto. La herencia facilita la jerarquía y la compartición de código entre superclases y subclases, pero no gestiona por sí misma los modificadores de acceso de los atributos.",
+    "Incorrecto. COTS se refiere a la integración de componentes de software comerciales fuera de estantería, lo cual es una técnica de reutilización y no un principio orientado a objetos.",
+    "Correcto. El encapsulamiento combina datos y métodos dentro de una misma unidad, ocultando los detalles internos y protegiendo los datos mediante visibilidad (privada/protegida)."
+   ],
+   "pistas": [
+    "Considera el principio orientado a objetos que oculta la representación interna de un objeto a la vista exterior.",
+    "Determina qué concepto se apoya en modificadores de acceso como 'private' y métodos 'getters/setters' para proteger la integridad de los datos.",
+    "La palabra clave está asociada a la cápsula que envuelve datos y funciones en una sola entidad restringida."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la fase de modelado de un sistema de gestión académica, se necesita especificar la estructura estática del sistema, definiendo clases como 'Estudiante' y 'Curso', sus atributos, operaciones y las asociaciones entre ellas. ¿Qué diagrama de UML de diseño debe elaborarse?",
+   "opciones": [
+    "Diagrama de actividades",
+    "Diagrama de componentes",
+    "Diagrama de casos de uso",
+    "Diagrama de clases"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El diagrama de actividades modela flujos de trabajo y procesos de negocio paso a paso, no las entidades estáticas del modelo de dominio/diseño.",
+    "Incorrecto. El diagrama de componentes ilustra la organización de módulos de software físico o piezas de código ejecutable a alto nivel, no la definición estática de clases y atributos.",
+    "Incorrecto. El diagrama de casos de uso modela los requerimientos funcionales y la interacción actor-sistema, no la estructura detallada de las clases del diseño.",
+    "Correcto. El diagrama de clases es el diagrama UML estático por excelencia que especifica las clases del sistema, sus atributos, métodos y sus relaciones."
+   ],
+   "pistas": [
+    "Necesitas el diagrama de diseño que representa los bloques constructivos básicos de la orientación a objetos.",
+    "Identifica cuál diagrama de UML utiliza rectángulos divididos en tres secciones (nombre, atributos, operaciones).",
+    "Su nombre proviene directamente de la estructura fundamental del enfoque orientado a objetos: las 'clases'."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un diseñador crea la clase 'Vehículo' con atributos comunes como 'placa' y 'modelo'. Posteriormente, define las clases 'Automóvil' y 'Motocicleta' para que adopten estos atributos sin tener que reescribirlos. ¿Qué mecanismo del enfoque orientado a objetos se aplicó?",
+   "opciones": [
+    "Encapsulamiento",
+    "Inyección de dependencias",
+    "Persistencia",
+    "Herencia"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El encapsulamiento oculta la implementación interna de una clase, mientras que este requerimiento busca compartir atributos comunes entre clases.",
+    "Incorrecto. La inyección de dependencias es un patrón de diseño para proveer objetos que otra clase necesita, no la derivación de atributos de una superclase.",
+    "Incorrecto. La persistencia guarda datos en memoria secundaria (como bases de datos) y no es un mecanismo de la POO para derivar atributos de otra clase.",
+    "Correcto. La herencia es el mecanismo que permite a una subclase adquirir los atributos y métodos de una superclase, favoreciendo la reutilización del código."
+   ],
+   "pistas": [
+    "Piensa en cómo una clase 'hija' adopta características y conductas de una clase 'padre'.",
+    "Identifica la relación 'es-un' (is-a) que permite compartir estructura y código entre superclases y clases derivadas.",
+    "El término se refiere al acto de recibir elementos de un antecesor."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 75
+}

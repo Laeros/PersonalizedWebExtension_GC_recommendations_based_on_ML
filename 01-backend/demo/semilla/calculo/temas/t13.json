@@ -1,0 +1,302 @@
+{
+ "tema": "t13",
+ "explicacion": "Para derivar funciones compuestas y operaciones algebraicas entre funciones, empleamos reglas fundamentales de derivación. La regla del producto establece que la derivada de una multiplicación f(x)·g(x) es igual a la derivada de la primera función por la segunda sin derivar, más la primera función por la derivada de la segunda: (f·g)' = f'·g + f·g'. La regla del cociente se aplica a divisiones f(x)/g(x), donde g(x) ≠ 0; su fórmula indica que la derivada es la derivada del numerador por el denominador sin derivar, menos el numerador por la derivada del denominador, todo dividido entre el denominador al cuadrado: (f/g)' = (f'·g - f·g') / g². Por último, la regla de la cadena permite derivar funciones compuestas de la forma f(g(x)). Consiste en derivar la función exterior evaluada en la función interior y multiplicarla por la derivada de la función interior: [f(g(x))]' = f'(g(x))·g'(x). Estas reglas permiten descomponer expresiones complejas en pasos sencillos y ordenados.",
+ "ejemplo": "Calculemos la derivada de h(x) = (2x + 1)³. Identificamos la función exterior f(u) = u³ y la interior u = g(x) = 2x + 1. La derivada exterior es f'(u) = 3u² y la derivada interior es g'(x) = 2. Aplicando la regla de la cadena: h'(x) = 3(2x + 1)² · 2 = 6(2x + 1)².",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Regla del producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule la derivada de la función f(x) = x²(2x + 5).",
+   "opciones": [
+    "6x + 10",
+    "2x² + 5x",
+    "6x² + 10x",
+    "4x² + 10x"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este resultado deriva cada factor de forma independiente y los suma, en vez de usar la regla del producto.",
+    "Incorrecto. Esta expresión no corresponde a la derivada; se omitió aplicar correctamente las reglas de potencias y producto.",
+    "Correcto. Aplicando (u·v)' = u'v + uv', tenemos (2x)(2x + 5) + (x²)(2) = 4x² + 10x + 2x² = 6x² + 10x.",
+    "Incorrecto. Este resultado olvida sumar el término x²·(2) proveniente de derivar el segundo factor."
+   ],
+   "pistas": [
+    "Identifica los dos factores que componen el producto: u = x² y v = 2x + 5.",
+    "Aplica la fórmula de la derivada del producto: f'(x) = u'·v + u·v'.",
+    "Calcula u' = 2x y v' = 2, luego sustituye: 2x(2x + 5) + x²(2) y simplifica los términos semejantes."
+   ],
+   "operacion": "derivada",
+   "expresion": "x**2 * (2*x + 5)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "6*x + 10",
+    "2*x**2 + 5*x",
+    "6*x**2 + 10*x",
+    "4*x**2 + 10*x"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2*x**2 + 2*x*(2*x + 5)"
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "Regla del cociente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halle la derivada de la función f(x) = x / (x + 1).",
+   "opciones": [
+    "1 / (x + 1)",
+    "(2x + 1) / (x + 1)²",
+    "-1 / (x + 1)²",
+    "1 / (x + 1)²"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se olvidó elevar al cuadrado el denominador al aplicar la regla del cociente.",
+    "Incorrecto. En el numerador se sumaron los términos en lugar de restarlos: (x + 1) + x = 2x + 1.",
+    "Incorrecto. Se restaron los términos del numerador en orden invertido: x - (x + 1) = -1.",
+    "Correcto. Por la regla del cociente, [(1)(x + 1) - (x)(1)] / (x + 1)² = (x + 1 - x) / (x + 1)² = 1 / (x + 1)²."
+   ],
+   "pistas": [
+    "Identifica el numerador u = x y el denominador v = x + 1.",
+    "Utiliza la fórmula del cociente: f'(x) = (u'·v - u·v') / v².",
+    "Deriva u' = 1 y v' = 1; el numerador queda (1)(x + 1) - (x)(1) = 1, conservando (x + 1)² en el denominador."
+   ],
+   "operacion": "derivada",
+   "expresion": "x / (x + 1)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1 / (x + 1)",
+    "(2*x + 1) / (x + 1)**2",
+    "-1 / (x + 1)**2",
+    "1 / (x + 1)**2"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-x/(x + 1)**2 + 1/(x + 1)"
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Regla de la cadena",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine la derivada de la función f(x) = (3x - 2)⁴.",
+   "opciones": [
+    "3(3x - 2)³",
+    "12(3x - 2)⁴",
+    "12(3x - 2)³",
+    "4(3x - 2)³"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se multiplicó por la derivada interior pero no se bajó el exponente 4 de la función exterior.",
+    "Incorrecto. No se disminuyó en 1 el exponente de la función exterior al aplicar la regla de la potencia.",
+    "Correcto. Derivando la parte exterior se obtiene 4(3x - 2)³, y multiplicando por la derivada interna d/dx(3x - 2) = 3, resulta 12(3x - 2)³.",
+    "Incorrecto. Se derivó la potencia exterior pero se omitió multiplicar por la derivada interna de (3x - 2)."
+   ],
+   "pistas": [
+    "Visualiza la función como una composición donde u = 3x - 2 y la función exterior es u⁴.",
+    "Aplica la regla de la cadena: d/dx[u⁴] = 4·u³ · u'.",
+    "Calcula la derivada interior u' = 3 y multiplica: 4(3x - 2)³ · 3."
+   ],
+   "operacion": "derivada",
+   "expresion": "(3*x - 2)**4",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3*(3*x - 2)**3",
+    "12*(3*x - 2)**4",
+    "12*(3*x - 2)**3",
+    "4*(3*x - 2)**3"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "12*(3*x - 2)**3"
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Regla del producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule la derivada de f(x) = (2x + 1)(x - 3).",
+   "opciones": [
+    "4x - 5",
+    "4x + 5",
+    "2x - 5",
+    "2"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Mediante la regla del producto: (2)(x - 3) + (2x + 1)(1) = 2x - 6 + 2x + 1 = 4x - 5.",
+    "Incorrecto. Se cometió un error de signos al operar los términos constantes: (-6 + 1 = -5, no +5).",
+    "Incorrecto. Este error ocurre al no sumar ambos términos con x de manera adecuada, sumando solo 2x en vez de 4x.",
+    "Incorrecto. Este valor es solo el producto de las derivadas de los factores individuales (2 · 1 = 2), lo cual es incorrecto."
+   ],
+   "pistas": [
+    "Aplica la regla para el producto de dos factores: f'(x) = u'v + uv'.",
+    "Calcula las derivadas de cada factor: d/dx(2x + 1) = 2 y d/dx(x - 3) = 1.",
+    "Efectúa la operación 2(x - 3) + 1(2x + 1) y reduce términos semejantes."
+   ],
+   "operacion": "derivada",
+   "expresion": "(2*x + 1)*(x - 3)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4*x - 5",
+    "4*x + 5",
+    "2*x - 5",
+    "2"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4*x - 5"
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Regla del cociente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule la derivada de f(x) = (2x - 1) / (x + 3).",
+   "opciones": [
+    "(4x + 5) / (x + 3)²",
+    "5 / (x + 3)²",
+    "7 / (x + 3)²",
+    "7 / (x + 3)"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se sumaron los términos del numerador en vez de restarlos: (2x + 6) + (2x - 1) = 4x + 5.",
+    "Incorrecto. Se cometió un error de signos al distribuir el signo negativo en -(2x - 1), calculando 6 - 1 = 5 en vez de 6 + 1 = 7.",
+    "Correcto. f'(x) = [2(x + 3) - (2x - 1)(1)] / (x + 3)² = (2x + 6 - 2x + 1) / (x + 3)² = 7 / (x + 3)².",
+    "Incorrecto. Se calculó bien el numerador pero no se elevó al cuadrado el denominador."
+   ],
+   "pistas": [
+    "Define u = 2x - 1 y v = x + 3 para usar f'(x) = (u'v - uv') / v².",
+    "Halla u' = 2 y v' = 1, y escribe el numerador como 2(x + 3) - (2x - 1).",
+    "Distribuye cuidando el signo menos: 2x + 6 - 2x + 1 = 7, sobre el denominador (x + 3)²."
+   ],
+   "operacion": "derivada",
+   "expresion": "(2*x - 1) / (x + 3)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "(4*x + 5) / (x + 3)**2",
+    "5 / (x + 3)**2",
+    "7 / (x + 3)**2",
+    "7 / (x + 3)"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2/(x + 3) - (2*x - 1)/(x + 3)**2"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "Regla de la cadena",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule la derivada de la función f(x) = (x² + 4)³.",
+   "opciones": [
+    "3x(x² + 4)²",
+    "6x(x² + 4)²",
+    "3(x² + 4)²",
+    "6(x² + 4)²"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se multiplicó por x en lugar de multiplicar por la derivada interior completa que es 2x.",
+    "Correcto. Derivando la función exterior resulta 3(x² + 4)², y multiplicando por la derivada del interior d/dx(x² + 4) = 2x, da 6x(x² + 4)².",
+    "Incorrecto. Se derivó la potencia exterior pero no se multiplicó por la derivada del argumento interior (2x).",
+    "Incorrecto. Se multiplicó por el coeficiente de derivación pero se omitió la variable x proveniente de d/dx(x²)."
+   ],
+   "pistas": [
+    "Reconoce la estructura [u(x)]³ donde u(x) = x² + 4.",
+    "Aplica la regla de la cadena: d/dx[u³] = 3u² · u'.",
+    "Obtén u' = 2x y efectúa el producto: 3(x² + 4)² · (2x)."
+   ],
+   "operacion": "derivada",
+   "expresion": "(x**2 + 4)**3",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3*x*(x**2 + 4)**2",
+    "6*x*(x**2 + 4)**2",
+    "3*(x**2 + 4)**2",
+    "6*(x**2 + 4)**2"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6*x*(x**2 + 4)**2"
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Regla de la cadena",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Encuentre la derivada de f(x) = √(2x + 5).",
+   "opciones": [
+    "1 / (2√(2x + 5))",
+    "√(2x + 5)",
+    "2 / √(2x + 5)",
+    "1 / √(2x + 5)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Corresponde a derivar √(u) sin multiplicar por la derivada interna u' = 2.",
+    "Incorrecto. Esta es la función original sin derivar.",
+    "Incorrecto. Se multiplicó por la derivada interna 2 pero se omitió el factor 1/2 proveniente de la regla de la potencia.",
+    "Correcto. Reescribiendo como (2x + 5)^(1/2), su derivada es (1/2)(2x + 5)^(-1/2) · 2 = 1 / √(2x + 5)."
+   ],
+   "pistas": [
+    "Expresa la raíz cuadrada en forma de exponente fraccionario: f(x) = (2x + 5)^(1/2).",
+    "Aplica la regla de la cadena: d/dx[u^(1/2)] = (1/2)u^(-1/2) · u'.",
+    "Calcula u' = 2 y simplifica el factor 1/2 con el 2 para obtener la expresión final."
+   ],
+   "operacion": "derivada",
+   "expresion": "sqrt(2*x + 5)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1 / (2*sqrt(2*x + 5))",
+    "sqrt(2*x + 5)",
+    "2 / sqrt(2*x + 5)",
+    "1 / sqrt(2*x + 5)"
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1/sqrt(2*x + 5)"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 69
+}

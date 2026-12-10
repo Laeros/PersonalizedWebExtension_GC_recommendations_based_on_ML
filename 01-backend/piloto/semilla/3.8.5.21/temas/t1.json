@@ -1,0 +1,225 @@
+{
+ "tema": "t1",
+ "explicacion": "La importancia de la investigación radica en su capacidad para generar nuevos conocimientos y resolver problemas prácticos en nuestra sociedad. Para comprender este proceso, es fundamental reconocer qué es la investigación como un procedimiento sistemático y ordenado. A través de la ciencia, construimos saberes fiables que explican la realidad y nos permiten transformar nuestro entorno. Todo proceso investigativo parte de la identificación de un problema, el cual representa una dificultad, vacíos de conocimiento o una necesidad insatisfecha que requiere una respuesta fundamentada. En el ámbito de la ingeniería y la tecnología, la investigación nos ayuda a fundamentar soluciones informáticas adecuadas, optimizar procesos y responder a las demandas del entorno profesional. Comprender estos conceptos iniciales permite al estudiante estructurar de manera adecuada cualquier proyecto o trabajo académico que emprenda a lo largo de su formación profesional universitaria, sentando las bases metodológicas necesarias para el desarrollo de soluciones prácticas y eficientes.",
+ "ejemplo": "Ejemplo resuelto: Identificar un problema en una organización donde los sistemas de registro de asistencia son manuales y generan retrasos. La investigación científica aborda esta situación aplicando la ciencia para proponer un sistema informático automatizado que resuelva dicho problema de manera eficiente.",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "De acuerdo con los fundamentos del curso, ¿cómo se define principalmente a la investigación?",
+   "opciones": [
+    "La memorización de conceptos teóricos sin aplicación práctica",
+    "Un resumen de libros sin análisis crítico",
+    "Una opinión personal sobre un tema de interés cotidiano",
+    "Un proceso sistemático orientado a generar nuevos conocimientos y resolver problemas"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La investigación va más allá de la simple memorización teórica.",
+    "Incorrecto. Un resumen bibliográfico no es el propósito central de la investigación.",
+    "Incorrecto. Las opiniones personales no constituyen investigación científica.",
+    "Correcto. La investigación es un proceso sistemático que busca generar nuevos conocimientos."
+   ],
+   "pistas": [
+    "Piensa en una actividad ordenada y estructurada.",
+    "Busca la opción que habla de generar conocimiento.",
+    "La respuesta correcta menciona un proceso sistemático."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Ciencia",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué rol cumple la ciencia en el contexto de la investigación científica según los fundamentos del curso?",
+   "opciones": [
+    "Crear creencias sin fundamento empírico",
+    "Proveer un conjunto de conocimientos sistemáticos y comprobables",
+    "Limitar el desarrollo de nuevas tecnologías en la sociedad",
+    "Eliminar la necesidad de resolver problemas prácticos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La ciencia se basa en evidencias, no en creencias sin fundamento.",
+    "Correcto. La ciencia provee conocimientos sistemáticos y comprobables que sustentan la investigación.",
+    "Incorrecto. La ciencia impulsa y no limita el desarrollo tecnológico.",
+    "Incorrecto. La ciencia busca activamente dar solución a problemas prácticos."
+   ],
+   "pistas": [
+    "Relaciona este término con saberes organizados.",
+    "La ciencia se apoya en evidencias y comprobación.",
+    "La opción correcta destaca conocimientos sistemáticos y comprobables."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q3",
+   "concepto": "Problema",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se define un problema dentro del marco del planteamiento de la investigación?",
+   "opciones": [
+    "Un tema que no requiere ninguna indagación",
+    "Una dificultad, necesidad o vacío de conocimiento que requiere solución",
+    "Una solución ya implementada y exitosa",
+    "Una meta personal sin relación académica"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Todo problema de investigación exige un proceso de indagación.",
+    "Correcto. El problema representa la dificultad o vacío que motiva la investigación.",
+    "Incorrecto. Si ya está solucionado, no constituye un problema de investigación.",
+    "Incorrecto. Los problemas de investigación tienen un carácter académico y profesional."
+   ],
+   "pistas": [
+    "Piensa en aquello que motiva iniciar un estudio.",
+    "Hace referencia a una dificultad o carencia.",
+    "La respuesta correcta señala una dificultad o vacío de conocimiento."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según los contenidos de la semana 1, ¿cuál es uno de los propósitos centrales de la importancia de la investigación?",
+   "opciones": [
+    "Cumplir trámites administrativos sin rigor científico",
+    "Evitar el uso de metodologías formales en los proyectos",
+    "Reducir la importancia de la teoría en la práctica",
+    "Desarrollar trabajos que propongan soluciones a problemas del entorno"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El rigor científico es indispensable en todo trabajo de investigación.",
+    "Incorrecto. La investigación requiere rigurosidad metodológica.",
+    "Incorrecto. La teoría es fundamental para fundamentar la investigación.",
+    "Correcto. La investigación busca proponer soluciones prácticas a los problemas identificados."
+   ],
+   "pistas": [
+    "Recuerda las actividades de responsabilidad social y formativa del sílabo.",
+    "La investigación busca aportar utilidad práctica.",
+    "La opción correcta menciona proponer soluciones a problemas."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Ciencia",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Dentro de las bases metodológicas, ¿con qué se relaciona directamente el concepto de ciencia?",
+   "opciones": [
+    "Con la invención de historias de ficción sin sustento",
+    "Con la repetición de dogmas inalterables",
+    "Con la suposición subjetiva sin método",
+    "Con la construcción de saberes fiables sobre la realidad"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La ciencia no se basa en la ficción.",
+    "Incorrecto. Los conocimientos científicos son dinámicos y cuestionables.",
+    "Incorrecto. La ciencia descarta la subjetividad sin método.",
+    "Correcto. La ciencia construye saberes fiables mediante métodos rigurosos."
+   ],
+   "pistas": [
+    "Piensa en la confiabilidad de los saberes.",
+    "La ciencia busca explicaciones objetivas de la realidad.",
+    "La opción correcta alude a saberes fiables."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q6",
+   "concepto": "Problema",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto de la Unidad I del sílabo, ¿qué permite identificar un adecuado problema de investigación?",
+   "opciones": [
+    "Ignorar las necesidades del contexto profesional",
+    "Resolver de inmediato el tema sin recopilar datos",
+    "Delimitar la situación que será objeto de estudio y análisis",
+    "Eliminar la necesidad de formular objetivos"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El problema surge usualmente de las necesidades del contexto.",
+    "Incorrecto. Ningún problema se resuelve sin recopilar y analizar datos.",
+    "Correcto. Identificar el problema permite delimitar la situación de estudio.",
+    "Incorrecto. El problema es la base para formular los objetivos posteriores."
+   ],
+   "pistas": [
+    "Analiza qué se hace al inicio de cualquier proyecto.",
+    "El problema delimita el objeto de estudio.",
+    "La respuesta correcta menciona delimitar la situación de estudio."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué elemento caracteriza principalmente a los fundamentos de la investigación científica en el curso?",
+   "opciones": [
+    "La práctica de redactar ensayos libres sin bibliografía",
+    "La aplicación exclusiva de conjeturas empíricas informales",
+    "La ausencia de normas y estilos bibliográficos",
+    "El uso de principios metodológicos para estructurar trabajos de investigación"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los ensayos libres sin sustento no forman parte del rigor científico.",
+    "Incorrecto. La investigación científica requiere formalidad y método.",
+    "Incorrecto. El uso de estilos bibliográficos es esencial en el curso.",
+    "Correcto. Los principios metodológicos guían la elaboración del trabajo de investigación."
+   ],
+   "pistas": [
+    "Revisa la competencia general del curso en el sílabo.",
+    "Se habla de principios metodológicos.",
+    "La opción correcta incluye principios metodológicos estructurados."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

@@ -1,0 +1,106 @@
+{
+ "unidad": "III",
+ "caso": "Una empresa de comercio electronico renueva su sistema de ventas. Para el cliente movil implementan una interfaz interactiva donde los elementos visuales se actualizan automaticamente ante cambios de estado mediante enlace bidireccional de datos con el ViewModel (MVVM). En el backend, adoptan un patron en capas con niveles de abstraccion bien definidos: la capa de presentacion recibe peticiones HTTP y delega la logica a la capa de negocio, la cual coordina la ejecucion invocando servicios independientes de pago e inventario mediante orquestacion de servicios. Finalmente, la capa de persistencia gestiona el almacenamiento de datos relacionales, realizando el mapeo de objetos de dominio a tablas para garantizar la consistencia de las transacciones de compra.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "Data binding",
+   "nivel_bloom": "Analizar",
+   "enunciado": "A partir del diseno para la aplicacion movil presentado en el caso, ¿que mecanismo hace posible que las vistas se actualicen automaticamente ante los cambios de estado sin programar eventos manuales?",
+   "opciones": [
+    "El data binding que sincroniza de forma reactiva la interfaz visual con el ViewModel.",
+    "La orquestacion de servicios que envia notificaciones push desde la capa de negocio.",
+    "El mapeo de datos relacional ejecutado en el almacenamiento local del dispositivo.",
+    "El controlador tradicional que manipula directamente los widgets de la pantalla."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. El patron MVVM utiliza data binding para conectar las propiedades visuales con el ViewModel, propagando cambios de datos y eventos de interfaz automaticamente.",
+    "Incorrecta. La orquestacion de servicios coordina flujos de negocio en el backend y no interviene en el refresco de componentes de la vista movil.",
+    "Incorrecta. El mapeo de datos convierte estructuras entre objetos y tablas, funcion asociada a la persistencia y no al enlace visual de la interfaz.",
+    "Incorrecta. El controlador es propio del patron MVC y suele requerir manipulacion o actualizacion explicita de la vista, no la sincronizacion declarativa del caso."
+   ],
+   "pistas": [
+    "Revisa la seccion del caso donde se describe como interactua la pantalla con el ViewModel.",
+    "Identifica la caracteristica propia de MVVM encargada de conectar propiedades sin llamadas directas de actualizacion.",
+    "Busca el termino tecnico que describe la union o enlace bidireccional entre datos y componentes visuales."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Orquestacion de servicios",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar el backend del caso, ¿por que la integracion de pago e inventario se cataloga como una orquestacion de servicios dentro de la arquitectura?",
+   "opciones": [
+    "Porque desacopla la persistencia fusionando la vista con el controlador en un solo bloque ejecutable.",
+    "Porque un componente central en la logica de negocio dirige la secuencia e invocacion de servicios independientes.",
+    "Porque la interfaz movil enlaza directamente los datos con los servicios web externos.",
+    "Porque la base de datos combina tablas de inventario y pago en un unico procedimiento almacenado."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Fusionar capas o componentes visuales contradice la separacion de responsabilidades y no define la orquestacion de servicios.",
+    "Correcta. La orquestacion implica un coordinador central (aqui en la capa de negocio) que gestiona el orden de ejecucion y las transacciones entre servicios autonomos.",
+    "Incorrecta. La orquestacion ocurre en el backend bajo la capa de negocio, no en la interfaz cliente mediante enlaces directos.",
+    "Incorrecta. Un procedimiento en la base de datos pertenece a la persistencia y almacenamiento, no al patron de coordinacion de servicios de aplicacion."
+   ],
+   "pistas": [
+    "Analiza el rol que desempena la capa de negocio con respecto a los servicios de pago e inventario.",
+    "Observa si existe un elemento que asuma el control centralizado del flujo de trabajo entre multiples proveedores de servicio.",
+    "La orquestacion requiere un director que coordine pasos sucesivos en vez de dejar que los servicios se comuniquen al azar."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "Persistencia",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Segun la estructura por capas descrita, ¿cual es la responsabilidad esencial asignada a la persistencia al procesar la compra?",
+   "opciones": [
+    "Actualizar inmediatamente las propiedades enlazadas dentro del ViewModel del dispositivo movil.",
+    "Garantizar la conservacion duradera de los datos transaccionales mediante el mapeo de objetos a tablas.",
+    "Despachar la respuesta HTTP adecuada hacia los controladores de la aplicacion cliente.",
+    "Validar las reglas de negocio vinculadas a los saldos bancarios de los clientes."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La sincronizacion del ViewModel ocurre en la capa de presentacion del cliente movil, lejos de la persistencia de datos del servidor.",
+    "Correcta. La persistencia se encarga del almacenamiento no volatil y de la transformacion de las entidades de dominio hacia el modelo de datos relacional.",
+    "Incorrecta. Gestionar peticiones y respuestas HTTP es responsabilidad de la capa de presentacion o de interfaces de red.",
+    "Incorrecta. Las reglas de validacion y aprobacion de transacciones corresponden a la capa de logica de negocio o servicios externos."
+   ],
+   "pistas": [
+    "Observa el parrafo final del caso donde se menciona el destino final de la transaccion de compra.",
+    "Distingue entre la logica que aprueba una regla y el mecanismo que asegura que la informacion no se pierda al apagar el sistema.",
+    "Fijate en la capa que transforma objetos a tablas para mantener la informacion guardada en el almacenamiento de datos."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 55
+}

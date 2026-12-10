@@ -1,0 +1,14 @@
+{
+  "estudiantes": 200,
+  "precision_at_3": 1.0,
+  "precision_at_3_min": 1.0,
+  "mrr": 1.0,
+  "noise_rate": 0.0,
+  "tarjetas_promedio": 3.0,
+  "umbral": 0.5,
+  "criterios": {
+    "precision_at_3": ">= 0.8",
+    "mrr": ">= 0.75",
+    "noise_rate": "= 0"
+  }
+}

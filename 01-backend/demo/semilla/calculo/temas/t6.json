@@ -1,0 +1,298 @@
+{
+ "tema": "t6",
+ "explicacion": "Una función f de A en B relaciona elementos del conjunto de partida A con el conjunto de llegada B. Decimos que una función es inyectiva o uno a uno si a elementos distintos del dominio corresponden imágenes distintas en el conjunto de llegada. Matemáticamente, si f(x1) es igual a f(x2), necesariamente x1 es igual a x2. En un gráfico, la prueba de la recta horizontal confirma la inyectividad cuando ninguna línea horizontal interseca la curva en más de un punto. Por otra parte, una función es sobreyectiva cuando cada elemento del conjunto de llegada es imagen de al menos un elemento del dominio, haciendo que el rango sea igual al codominio. Si una función es inyectiva y sobreyectiva simultáneamente, se califica como biyectiva. La biyectividad garantiza la correspondencia perfecta uno a uno entre ambos conjuntos y asegura la existencia de una función inversa.",
+ "ejemplo": "Determine si la función f: ℝ → ℝ dada por f(x) = 3x - 5 es inyectiva. Solución: Sean x₁ y x₂ tales que f(x₁) = f(x₂). Entonces 3x₁ - 5 = 3x₂ - 5. Sumando 5 a ambos lados, obtenemos 3x₁ = 3x₂. Dividiendo entre 3, resulta x₁ = x₂. Por lo tanto, la función es inyectiva.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "Inyectividad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función lineal f(x) = 4x - 1 definida de ℝ en ℝ, resuelva la ecuación f(x) = 11 para encontrar el único valor x que tiene a 11 como imagen.",
+   "opciones": [
+    "x = 3",
+    "x = 4",
+    "x = 2",
+    "x = 12"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. 4x - 1 = 11 implica 4x = 12, por lo que x = 3. Al ser inyectiva, existe una única preimagen.",
+    "Incorrecto. Si x = 4, f(4) = 15, no 11.",
+    "Incorrecto. Si x = 2, f(2) = 7, no 11.",
+    "Incorrecto. 12 es la suma de 11 y 1, pero falta dividir por 4."
+   ],
+   "pistas": [
+    "Plantea la ecuación 4x - 1 = 11.",
+    "Suma 1 a ambos lados para despejar 4x.",
+    "Divide 12 entre 4 para obtener el valor de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "4*x - 12",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "4",
+    "2",
+    "12"
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3}"
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "Sobreyectividad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función f: ℝ → ℝ definida por f(x) = 2x + 6, halle la preimagen x del elemento y = 0 del codominio para verificar que pertenece al rango.",
+   "opciones": [
+    "x = 3",
+    "x = -3",
+    "x = -6",
+    "x = 0"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Al despejar 2x = -6, la división de -6 entre 2 resulta en -3, no 3.",
+    "Correcto. Igualando 2x + 6 = 0, se obtiene 2x = -6, de donde x = -3.",
+    "Incorrecto. Olvidaste dividir entre el coeficiente 2.",
+    "Incorrecto. f(0) = 6, no 0."
+   ],
+   "pistas": [
+    "Iguala la expresión 2x + 6 a 0 para encontrar la preimagen.",
+    "Resta 6 a ambos lados de la ecuación.",
+    "Divide -6 entre 2 para hallar el valor de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "2*x + 6",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "-3",
+    "-6",
+    "0"
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-3}"
+   }
+  },
+  {
+   "id": "t6-q6",
+   "concepto": "Biyectividad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Considere la función biyectiva f: ℝ → ℝ dada por f(x) = 5x - 10. Evalúe la función en x = 4.",
+   "opciones": [
+    "20",
+    "0",
+    "14",
+    "10"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 20 es únicamente la multiplicación de 5 por 4, falta restar 10.",
+    "Incorrecto. 0 es el resultado de evaluar f en x = 2, no en x = 4.",
+    "Incorrecto. Este valor resulta de sumar 4 a 10 en lugar de multiplicar por 5.",
+    "Correcto. f(4) = 5(4) - 10 = 20 - 10 = 10."
+   ],
+   "pistas": [
+    "Sustituye la variable x por el valor 4 en la expresión 5x - 10.",
+    "Calcula la multiplicación 5 por 4.",
+    "Resta 10 al resultado obtenido de la multiplicación."
+   ],
+   "operacion": "evaluar",
+   "expresion": "5*x - 10",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "20",
+    "0",
+    "14",
+    "10"
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "10"
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "Inyectividad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes afirmaciones describe correctamente la definición formal de una función inyectiva f: A → B?",
+   "opciones": [
+    "Para todo y en B, existe x en A tal que f(x) = y.",
+    "Si f(a) = f(b), entonces a = b para todo a, b en A.",
+    "El rango de f es exactamente igual al codominio B.",
+    "Si a = b, entonces f(a) ≠ f(b)."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esa es la definición de función sobreyectiva.",
+    "Correcto. Esta es la definición formal de inyectividad: imágenes iguales implican preimágenes iguales.",
+    "Incorrecto. Esa es la definición de función sobreyectiva.",
+    "Incorrecto. Si a = b, por la definición misma de función, f(a) debe ser igual a f(b)."
+   ],
+   "pistas": [
+    "Recuerda que la inyectividad indica que elementos distintos tienen imágenes distintas.",
+    "Busca la implicación lógica que parte de la igualdad de imágenes f(a) = f(b).",
+    "La forma lógica equivalente a a ≠ b ⇒ f(a) ≠ f(b) es f(a) = f(b) ⇒ a = b."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Sobreyectividad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "La función f: ℝ → ℝ dada por f(x) = x² no es sobreyectiva debido a que:",
+   "opciones": [
+    "Los números reales negativos no tienen preimagen en el dominio ℝ.",
+    "El dominio de la función comprende a todos los números reales.",
+    "La gráfica pasa por el origen de coordenadas (0,0).",
+    "Cada número positivo tiene dos preimágenes distintas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El rango de f(x) = x² es [0, ∞), por lo cual los números negativos en el codominio ℝ no se alcanzan.",
+    "Incorrecto. Que el dominio sea ℝ es un dato inicial, no la razón de no ser sobreyectiva.",
+    "Incorrecto. Pasar por el origen no afecta la sobreyectividad.",
+    "Incorrecto. Tener dos preimágenes se relaciona con la inyectividad, no con la sobreyectividad."
+   ],
+   "pistas": [
+    "Analiza qué conjunto de valores produce la expresión x² para cualquier x real.",
+    "Recuerda que x² nunca toma valores negativos en los números reales.",
+    "Como los reales negativos están en el codominio pero no en el rango, no es sobreyectiva."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q5",
+   "concepto": "Biyectividad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué condiciones debe cumplir una función f: A → B para ser considerada biyectiva?",
+   "opciones": [
+    "Debe ser inyectiva y sobreyectiva simultáneamente.",
+    "Debe ser únicamente inyectiva.",
+    "Debe ser únicamente sobreyectiva.",
+    "Debe tener como dominio únicamente el conjunto de números enteros."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La definición de biyectividad exige que la función sea tanto inyectiva como sobreyectiva.",
+    "Incorrecto. Ser solo inyectiva no asegura que cubra todo el codominio.",
+    "Incorrecto. Ser solo sobreyectiva no garantiza que la relación entre elementos sea uno a uno.",
+    "Incorrecto. El dominio puede ser cualquier conjunto, no solo los números enteros."
+   ],
+   "pistas": [
+    "La biyectividad combina dos propiedades fundamentales de las funciones.",
+    "Requiere que cada elemento del codominio tenga exactamente una preimagen.",
+    "Es la unión de la inyectividad (uno a uno) y la sobreyectividad (cobertura total del codominio)."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Inyectividad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al aplicar la prueba de la recta horizontal a la gráfica de una función f: ℝ → ℝ, se observa que la recta horizontal y = 3 interseca a la gráfica en dos puntos distintos. ¿Qué se concluye sobre la función?",
+   "opciones": [
+    "La relación no es una función.",
+    "La función es biyectiva.",
+    "La función no es inyectiva.",
+    "La función es sobreyectiva de forma obligatoria."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Para verificar si es función se utiliza la prueba de la recta vertical, no la horizontal.",
+    "Incorrecto. Al no ser inyectiva, es imposible que sea biyectiva.",
+    "Correcto. Si una recta horizontal corta la gráfica en más de un punto, existen al menos dos elementos distintos del dominio con la misma imagen, por lo que no es inyectiva.",
+    "Incorrecto. Que corte en dos puntos no brinda información sobre si cubre o no todo el codominio."
+   ],
+   "pistas": [
+    "Recuerda el propósito gráfico de la prueba de la recta horizontal.",
+    "Si y = 3 se alcanza en dos valores x₁ y x₂ distintos, f(x₁) = f(x₂) = 3 con x₁ ≠ x₂.",
+    "Tener imágenes iguales para preimágenes distintas contradice la inyectividad."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 84
+}

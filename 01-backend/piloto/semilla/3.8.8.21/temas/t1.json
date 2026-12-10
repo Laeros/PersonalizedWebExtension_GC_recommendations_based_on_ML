@@ -1,0 +1,225 @@
+{
+ "tema": "t1",
+ "explicacion": "La Web Semántica es una extensión de la Web actual donde la información se organiza con un significado bien definido, permitiendo que las computadoras no solo lean el contenido, sino que lo comprendan y procesen automáticamente. Para lograr esto, se apoya en una estructura organizada conocida como el stack o pila semántica de tecnologías. La arquitectura de la Web Semántica se compone de diversas capas jerárquicas que van desde los identificadores básicos hasta la lógica y la confianza, permitiendo representar el conocimiento de manera estandarizada mediante metadatos y lenguajes formales. Mientras que la Web tradicional está diseñada principalmente para la lectura humana mediante documentos enlazados, la Web Semántica busca interconectar datos estructurados para facilitar la integración, interoperabilidad y la búsqueda inteligente de información a nivel global.",
+ "ejemplo": "Imagina que buscas un libro en internet. En la Web tradicional, buscas texto plano y debes leer varias páginas para saber si está disponible en tu ciudad. En la Web Semántica, los datos del libro tienen etiquetas con significado (como 'autor', 'precio', 'ubicación de la biblioteca'), permitiendo que una aplicación informática encuentre automáticamente la copia exacta más cercana sin intervención humana compleja.",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Web",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la principal limitación de la Web tradicional (actual) desde la perspectiva de la Web Semántica?",
+   "opciones": [
+    "Las máquinas no pueden comprender el significado semántico del contenido de manera automática.",
+    "Solo puede ser visualizada utilizando un único tipo de navegador web.",
+    "Requiere necesariamente el uso de bases de datos relacionales avanzadas.",
+    "No permite el uso de imágenes ni videos en las páginas web."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La web actual está diseñada para humanos y las máquinas solo procesan texto y diseño, sin entender el significado.",
+    "Incorrecto. Los estándares web permiten múltiples navegadores.",
+    "Incorrecto. La web actual no impone el uso exclusivo de bases de datos relacionales en el front-end.",
+    "Incorrecto. La web actual maneja multimedia perfectamente; la limitación es la falta de significado para las máquinas."
+   ],
+   "pistas": [
+    "Piensa en qué puede hacer un humano frente a lo que puede hacer una computadora al leer una página.",
+    "El problema principal no es técnico de visualización, sino de interpretación de datos.",
+    "Las computadoras procesan sintaxis pero carecen de semántica automática."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Arquitectura",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué propósito fundamental cumple la arquitectura en la Web Semántica?",
+   "opciones": [
+    "Reemplazar por completo el protocolo HTTP tradicional por un protocolo privado.",
+    "Eliminar la necesidad de utilizar identificadores únicos en los recursos web.",
+    "Organizar un conjunto de tecnologías en capas jerárquicas para representar y procesar datos con significado.",
+    "Establecer un diseño visual único y obligatorio para todas las páginas de internet."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La Web Semántica se basa en los protocolos existentes de la web, enriqueciéndolos.",
+    "Incorrecto. Los identificadores únicos (como URIs) son fundamentales en la arquitectura semántica.",
+    "Correcto. La arquitectura organiza tecnologías en capas para asegurar que el conocimiento sea interoperable y procesable.",
+    "Incorrecto. La arquitectura semántica no define diseño visual ni interfaces gráficas."
+   ],
+   "pistas": [
+    "Relaciona la arquitectura con la forma en que se estructuran las tecnologías.",
+    "Piensa en un modelo basado en capas que se apoyan unas sobre otras.",
+    "La arquitectura ayuda a que las tecnologías trabajen en conjunto de manera ordenada."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q3",
+   "concepto": "Stack semántico",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Dentro del stack semántico, ¿qué función cumple la capa de URI y Unicode?",
+   "opciones": [
+    "Definir las reglas de negocio y la interfaz gráfica del usuario final.",
+    "Ejecutar consultas complejas de tipo SQL sobre bases de datos relacionales.",
+    "Proveer la identificación universal y la codificación de caracteres para todos los recursos.",
+    "Validar la seguridad y el cifrado de las contraseñas de los usuarios."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La interfaz gráfica no es responsabilidad de esta capa fundacional.",
+    "Incorrecto. Las consultas SQL pertenecen a bases de datos relacionales tradicionales, no al stack semántico.",
+    "Correcto. URI y Unicode forman la base del stack para identificar inequívocamente recursos y soportar múltiples idiomas.",
+    "Incorrecto. El cifrado de contraseñas es gestionado por protocolos de seguridad de red, no por URIs."
+   ],
+   "pistas": [
+    "Ubica esta tecnología en la parte más baja o inicial del stack.",
+    "Piensa en cómo nombramos o identificamos de forma única cualquier recurso en la web.",
+    "Unicode maneja textos y URIs identifican recursos."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Web",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la visión principal que motivó el desarrollo de la Web Semántica?",
+   "opciones": [
+    "Crear una red exclusiva para instituciones gubernamentales y científicas.",
+    "Sustituir los lenguajes de programación tradicionales por inteligencia artificial avanzada.",
+    "Transformar la web en un medio donde las máquinas puedan procesar, integrar y razonar sobre la información.",
+    "Aumentar la velocidad de descarga de archivos multimedia pesados mediante compresión."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La Web Semántica es de alcance global y abierto, no exclusiva.",
+    "Incorrecto. No busca sustituir lenguajes de programación, sino estructurar datos.",
+    "Correcto. La visión central es permitir que las máquinas procesen y conecten información con significado.",
+    "Incorrecto. La velocidad de descarga es un aspecto de infraestructura de red, no el objetivo semántico."
+   ],
+   "pistas": [
+    "Enfócate en el rol que desempeñan las máquinas ante la información.",
+    "El término 'semántica' está directamente relacionado con el significado y el procesamiento inteligente.",
+    "Busca la opción que habla de procesar y razonar información."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Arquitectura",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En la arquitectura de la Web Semántica, ¿por qué se dice que las capas superiores dependen de las inferiores?",
+   "opciones": [
+    "Porque cada capa se apoya en los estándares y servicios definidos en las capas base para añadir nuevas capacidades.",
+    "Porque las capas superiores borran y reemplazan el funcionamiento de las inferiores.",
+    "Porque las capas inferiores son opcionales y pueden omitirse por completo.",
+    "Porque solo se pueden utilizar las capas superiores si no se usa internet."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las capas se construyen incrementalmente; las superiores aprovechan la estructura y sintaxis de las inferiores.",
+    "Incorrecto. Las capas no se reemplazan, sino que se complementan en una jerarquía.",
+    "Incorrecto. Las capas base como URIs y XML/RDF son esenciales para sostener todo el stack.",
+    "Incorrecto. La arquitectura requiere de la conectividad de internet en todos sus niveles."
+   ],
+   "pistas": [
+    "Visualiza una pirámide tecnológica.",
+    "Cada nivel aporta características más complejas utilizando el soporte de los niveles previos.",
+    "La base sostiene todo el edificio tecnológico."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q6",
+   "concepto": "Stack semántico",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué rol juegan los lenguajes como RDF dentro del stack semántico?",
+   "opciones": [
+    "Compilar código fuente en lenguajes como Java o C++ para optimizar el rendimiento.",
+    "Diseñar las hojas de estilo visuales para las páginas web en dispositivos móviles.",
+    "Modelar y representar la información mediante tripletas estructuradas (sujeto, predicado, objeto).",
+    "Administrar sistemas operativos en servidores web distribuidos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. RDF no es un lenguaje de programación de propósito general ni un compilador.",
+    "Incorrecto. Las hojas de estilo visuales corresponden a CSS.",
+    "Correcto. RDF es el lenguaje estándar del stack para representar datos mediante tripletas semánticas.",
+    "Incorrecto. La administración de servidores operativos está fuera del alcance de RDF."
+   ],
+   "pistas": [
+    "Recuerda el formato fundamental basado en tres elementos (sujeto, predicado, objeto).",
+    "Es el modelo de datos básico para la interoperabilidad semántica.",
+    "Aparece en las capas intermedias del stack."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Web",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Cuál de las siguientes afirmaciones describe mejor el cambio de paradigma de la Web actual a la Web Semántica:",
+   "opciones": [
+    "Pasar de una web centrada en documentos enlazados para lectura humana a una web centrada en datos enlazados comprensibles por máquinas.",
+    "Eliminar por completo el uso de texto y reemplazarlo únicamente por gráficos vectoriales.",
+    "Dejar de usar computadoras personales para depender exclusivamente de teléfonos inteligentes.",
+    "Cambiar los hipervínculos tradicionales por botones animados en formato Flash."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Es la definición exacta del cambio evolutivo: de documentos para personas a datos estructurados para máquinas.",
+    "Incorrecto. El texto estructurado sigue siendo fundamental junto con los metadatos.",
+    "Incorrecto. El tipo de dispositivo de acceso no es el cambio de paradigma central.",
+    "Incorrecto. Las tecnologías de animación no definen la Web Semántica."
+   ],
+   "pistas": [
+    "Compara el enfoque tradicional de leer páginas web con el procesamiento automatizado.",
+    "El concepto clave es la transición de 'documentos' a 'datos'.",
+    "Involucra dar capacidad de comprensión a las máquinas."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

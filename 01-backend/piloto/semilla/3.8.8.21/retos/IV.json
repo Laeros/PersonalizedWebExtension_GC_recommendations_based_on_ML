@@ -1,0 +1,106 @@
+{
+ "unidad": "IV",
+ "caso": "Como ingeniero de software en un proyecto de interoperabilidad hospitalaria, se requiere integrar bases de datos relacionales legadas con el ecosistema de datos enlazados. Para lograrlo, aplicas transformaciones relacionales mediante Direct Mapping para estructurar el esquema base y utilizas R2RML para configuraciones avanzadas. Asimismo, expones endpoints SPARQL para consultar la información semántica y desarrollas algoritmos de matching junto a técnicas de link discovery para conectar los registros locales con grafos externos. Finalmente, integras todo esto consumiendo APIs desde una moderna aplicación web orientada a la visualización de grafos, asegurando alta calidad de enlaces en todo el sistema.",
+ "preguntas": [
+  {
+   "id": "uIV-q1",
+   "concepto": "R2RML",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para definir reglas de mapeo personalizadas y complejas que transformen las tablas relacionales de la base de datos de pacientes en un grafo RDF con propiedades específicas, ¿qué tecnología del curso debes diseñar e implementar?",
+   "opciones": [
+    "Un algoritmo de matching para descubrir duplicados de pacientes.",
+    "Una API REST tradicional basada en formato JSON plano.",
+    "Una consulta SPARQL para actualizar el grafo directamente en memoria.",
+    "Un script de R2RML para especificar las reglas de transformación relacional a RDF."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los algoritmos de matching sirven para el descubrimiento de enlaces, no para definir transformaciones relacionales.",
+    "Incorrecto. Una API REST en JSON no utiliza los estándares semánticos requeridos para la transformación relacional-RDF.",
+    "Incorrecto. SPARQL es un lenguaje de consultas, no un lenguaje de mapeo relacional a RDF.",
+    "Correcto. R2RML permite definir mapeos personalizados y avanzados entre bases de datos relacionales y RDF."
+   ],
+   "pistas": [
+    "Piensa en el lenguaje estándar del W3C basado en RDF para mapear bases de datos relacionales.",
+    "Se relaciona con el diseño de mapeos avanzados más allá de la correspondencia directa.",
+    "Es un lenguaje expresado en sintaxis Turtle o RDF/XML para definir mapeos."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q2",
+   "concepto": "Endpoints SPARQL",
+   "nivel_bloom": "Crear",
+   "enunciado": "Necesitas construir un servicio centralizado que permita a la aplicación web realizar consultas complejas sobre el grafo semántico de historias clínicas. ¿Qué interfaz o protocolo debes habilitar?",
+   "opciones": [
+    "Un mapeo directo automático.",
+    "Un motor de validación de calidad de enlaces.",
+    "Un algoritmo de link discovery.",
+    "Un endpoint SPARQL."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El mapeo directo transforma esquemas, pero no actúa como una interfaz de consulta para la aplicación.",
+    "Incorrecto. La calidad de enlaces evalúa métricas, pero no es la interfaz de consulta del grafo.",
+    "Incorrecto. El link discovery se enfoca en encontrar relaciones entre recursos, no en proveer consultas web de grafos.",
+    "Correcto. El endpoint SPARQL es la interfaz estándar para consultar grafos RDF mediante consultas estructuradas."
+   ],
+   "pistas": [
+    "Es el punto de acceso web estándar para consultar repositorios de grafos RDF.",
+    "Utiliza el lenguaje de consulta oficial de la Web Semántica.",
+    "Permite que aplicaciones externas envíen peticiones de consulta y reciban resultados estructurados."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "Visualización de grafos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para permitir que los médicos analicen gráficamente las conexiones complejas entre los síntomas, diagnósticos y tratamientos modelados en el grafo semántico dentro de la aplicación web, ¿qué componente de interfaz debes diseñar?",
+   "opciones": [
+    "Una tabla relacional estática con paginación clásica.",
+    "Un script automatizado de limpieza de APIs.",
+    "Un archivo de configuración basado en Direct Mapping.",
+    "Un módulo interactivo de visualización de grafos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las tablas relacionales estáticas no muestran la red de relaciones semánticas propias de un grafo.",
+    "Incorrecto. La limpieza de APIs es un proceso de backend, no un componente visual para el usuario.",
+    "Incorrecto. Direct Mapping es para transformar datos relacionales a RDF, no para renderizar interfaces gráficas.",
+    "Correcto. La visualización de grafos permite representar de forma visual nodos y aristas para el análisis de relaciones complejas."
+   ],
+   "pistas": [
+    "Es una técnica de representación visual orientada a nodos y enlaces.",
+    "Facilita la comprensión de datos interconectados en la interfaz de usuario.",
+    "Traduce estructuras de grafos RDF a componentes visuales interactivos en la web."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 9
+}

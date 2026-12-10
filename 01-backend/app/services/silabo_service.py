@@ -1,0 +1,220 @@
+"""Alta de sílabos: carga de contenido ya generado (semilla del demo) y proceso de un PDF nuevo en segundo plano.
+
+El proceso de un PDF nuevo sigue la sección 4.1: si la identidad (institución, código, periodo, hash) ya está en
+caché, el curso queda listo al instante; si no, se genera una sola vez y se guarda para todos los estudiantes.
+
+La generación se puede reanudar: si se agota la cuota gratuita de Gemini, el sílabo queda en estado "sin_cuota"
+con lo ya generado guardado, y se continúa con otra clave (por ejemplo, la propia del estudiante) sin repetir nada.
+"""
+from __future__ import annotations
+
+import json
+import logging
+from dataclasses import asdict
+from pathlib import Path
+from typing import Any, Optional
+
+from sqlalchemy import select
+from sqlalchemy.dialects.postgresql import insert as pg_insert
+from sqlalchemy.ext.asyncio import AsyncSession
+from starlette.concurrency import run_in_threadpool
+
+from app.core.database import SessionLocal
+from app.models.ruta import ContenidoRuta, Silabo
+from app.services.ruta_service import get_malla
+from app.services.silabo import gemini
+from app.services.silabo.preparacion import MetadatosSilabo, SilaboPreparado, preparar
+
+logger = logging.getLogger(__name__)
+VERSION_PIPELINE = "2"
+# Sílabos con una generación activa en este proceso (evita dos generaciones simultáneas del mismo sílabo).
+_EN_CURSO: set[int] = set()
+
+
+class GeneracionEnCurso(RuntimeError):
+    """Ya hay una generación activa para ese sílabo (HTTP 409)."""
+
+
+async def _guardar_contenido(session: AsyncSession, silabo_id: int, clave: str, tipo: str, datos: dict) -> None:
+    stmt = pg_insert(ContenidoRuta).values(silabo_id=silabo_id, clave=clave, tipo=tipo,
+                                           estado=datos.get("estado", "completo"), datos=datos)
+    await session.execute(stmt.on_conflict_do_update(
+        index_elements=["silabo_id", "clave"], set_={"estado": stmt.excluded.estado, "datos": stmt.excluded.datos}))
+
+
+async def cargar_semilla(session: AsyncSession, dir_curso: Path, institucion: str = "ulasalle.edu.pe") -> tuple[int, int]:
+    """Carga un curso de demo/semilla/<curso>/ (curso.json, temas/, nivelacion/, retos/). Devuelve (id, elementos)."""
+    curso = json.loads((dir_curso / "curso.json").read_text(encoding="utf-8"))
+    datos = {k: curso[k] for k in ("unidades", "competencias_previas", "prerrequisitos", "lectura")}
+    datos["autocorreccion"] = curso.get("autocorreccion_estructura", {})
+    stmt = pg_insert(Silabo).values(institucion=institucion, codigo=curso["codigo"], periodo=curso["periodo"],
+                                    hash_texto=curso["hash_texto"], nombre=curso["nombre"], tipo=curso["tipo"],
+                                    estado="listo", version_pipeline=VERSION_PIPELINE, datos=datos)
+    fila = await session.execute(stmt.on_conflict_do_update(
+        constraint="uq_silabo_identidad",
+        set_={"datos": stmt.excluded.datos, "nombre": stmt.excluded.nombre, "estado": "listo"}).returning(Silabo.id))
+    silabo_id = fila.scalar_one()
+    n = 0
+    for carpeta, tipo in (("temas", "tema"), ("nivelacion", "nivelacion"), ("retos", "reto")):
+        for archivo in sorted((dir_curso / carpeta).glob("*.json")) if (dir_curso / carpeta).exists() else []:
+            await _guardar_contenido(session, silabo_id, f"{tipo}:{archivo.stem}", tipo,
+                                     json.loads(archivo.read_text(encoding="utf-8")))
+            n += 1
+    await session.commit()
+    return silabo_id, n
+
+
+# --------------------------------------------------------------------------- PDF nuevo
+
+def _prep_a_dict(prep: SilaboPreparado) -> dict:
+    """Solo datos ya redactados (sin datos del docente): permiten reanudar sin volver a subir el PDF."""
+    return {"texto_redactado": prep.texto_redactado, "metadatos": asdict(prep.metadatos),
+            "dominio_institucional": prep.dominio_institucional, "hash_texto": prep.hash_texto,
+            "tipo": prep.tipo, "puntaje_procedimental": prep.puntaje_procedimental}
+
+
+def _prep_de_dict(d: dict) -> SilaboPreparado:
+    return SilaboPreparado(texto_redactado=d["texto_redactado"], metadatos=MetadatosSilabo(**d["metadatos"]),
+                           dominio_institucional=d["dominio_institucional"], hash_texto=d["hash_texto"],
+                           tipo=d["tipo"], puntaje_procedimental=d["puntaje_procedimental"])
+
+
+async def recibir_pdf(session: AsyncSession, contenido: bytes, codigo_esperado: Optional[str],
+                      periodo: Optional[str]) -> dict:
+    """Etapa 0 (sin IA) y consulta de la caché. Si hace falta generar, devuelve el sílabo en estado 'generando'.
+
+    `codigo_esperado` es el código del curso de Classroom en el que el estudiante subió el PDF: si el sílabo es de
+    otro curso, se rechaza en lugar de generar una ruta con el código equivocado.
+    """
+    prep = await run_in_threadpool(preparar, contenido)
+    md = prep.metadatos
+    malla = get_malla()
+    if codigo_esperado and md.codigo and md.codigo != codigo_esperado:
+        detectado = malla.cursos.get(md.codigo, {}).get("nombre") or md.nombre_curso or md.codigo
+        esperado = malla.cursos.get(codigo_esperado, {}).get("nombre") or codigo_esperado
+        raise ValueError(f"Este sílabo es de {detectado} ({md.codigo}), no de {esperado} ({codigo_esperado}).")
+    codigo = md.codigo or codigo_esperado
+    periodo = md.periodo or periodo
+    if not codigo or not periodo:
+        raise ValueError("No se detectó el código o el periodo del curso: confírmalos en el formulario.")
+    institucion = prep.dominio_institucional or "desconocida"
+    existente = (await session.execute(select(Silabo).where(
+        Silabo.institucion == institucion, Silabo.codigo == codigo, Silabo.periodo == periodo,
+        Silabo.hash_texto == prep.hash_texto))).scalars().first()
+    if existente:
+        return {"silabo_id": existente.id, "estado": existente.estado, "en_cache": True,
+                "generar": existente.estado != "listo" and existente.id not in _EN_CURSO}
+    nombre = malla.cursos[codigo]["nombre"] if codigo in malla.cursos else (md.nombre_curso or codigo)
+    previos = [malla.cursos[c]["nombre"] for c in malla.prerrequisitos(codigo)] if codigo in malla.cursos else []
+    silabo = Silabo(institucion=institucion, codigo=codigo, periodo=periodo, hash_texto=prep.hash_texto, nombre=nombre,
+                    tipo=prep.tipo, estado="generando", version_pipeline=VERSION_PIPELINE,
+                    datos={"unidades": [], "competencias_previas": md.competencias_previas, "prerrequisitos": previos,
+                           "lectura": None, "preparacion": _prep_a_dict(prep),
+                           "avance": {"etapa": "estructura", "listos": 0, "total": 0}})
+    session.add(silabo)
+    await session.commit()
+    return {"silabo_id": silabo.id, "estado": "generando", "en_cache": False, "generar": True}
+
+
+async def preparar_reanudacion(session: AsyncSession, silabo_id: int) -> None:
+    """Valida que el sílabo se pueda reanudar y lo marca como 'generando'."""
+    silabo = await session.get(Silabo, silabo_id)
+    if silabo is None:
+        raise LookupError("sílabo")
+    if silabo_id in _EN_CURSO:
+        raise GeneracionEnCurso("La generación de este sílabo ya está en curso.")
+    if silabo.estado == "listo":
+        raise ValueError("El sílabo ya está listo.")
+    if "preparacion" not in silabo.datos:
+        raise ValueError("Este sílabo no guarda su preparación: vuelve a subir el PDF.")
+    silabo.estado = "generando"
+    silabo.datos = {**silabo.datos, "motivo": None}
+    await session.commit()
+
+
+async def _actualizar(silabo_id: int, **cambios: Any) -> None:
+    async with SessionLocal() as s:
+        silabo = await s.get(Silabo, silabo_id)
+        datos = dict(silabo.datos)
+        for k, v in cambios.items():
+            if k == "estado":
+                silabo.estado = v
+            else:
+                datos[k] = v
+        silabo.datos = datos
+        await s.commit()
+
+
+async def _ya_generados(silabo_id: int) -> set[str]:
+    async with SessionLocal() as s:
+        return set((await s.execute(select(ContenidoRuta.clave).where(ContenidoRuta.silabo_id == silabo_id))).scalars())
+
+
+async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] = None) -> None:
+    """Etapas 1 a 6 con Gemini, reanudables. Corre en el proceso del servidor; tarda varios minutos por sílabo.
+
+    `clave_gemini` es la clave propia del estudiante: se usa solo en esta ejecución y no se guarda.
+    """
+    from app.services.silabo.contenido import contenido_nivelacion, contenido_tema, reto_unidad
+    from app.services.silabo.generacion import generar_estructura
+
+    if silabo_id in _EN_CURSO:
+        return
+    _EN_CURSO.add(silabo_id)
+    try:
+        async with SessionLocal() as s:
+            silabo = await s.get(Silabo, silabo_id)
+            datos = dict(silabo.datos)
+        prep = _prep_de_dict(datos["preparacion"])
+
+        def ia(funcion, *args):
+            return run_in_threadpool(gemini.con_clave, clave_gemini, funcion, *args)
+
+        unidades = datos.get("unidades") or []
+        if not unidades:  # etapas 1, 2 y 5 sobre la estructura (solo si no se generó antes)
+            estructura, registro = await ia(generar_estructura, prep)
+            unidades = estructura["unidades"]
+            await _actualizar(silabo_id, unidades=unidades, autocorreccion=registro.__dict__)
+
+        temas = [t for u in unidades for t in u["temas"]]
+        niveles = [(f"n{i + 1}", f"Repaso de {p}", "curso_prerrequisito") for i, p in enumerate(datos.get("prerrequisitos", []))]
+        niveles += [(f"n{len(niveles) + i + 1}", c, "competencia_previa") for i, c in enumerate(datos.get("competencias_previas", []))]
+        pendientes = ([(f"tema:{t['id']}", "tema", (contenido_tema, prep, t)) for t in temas]
+                      + [(f"nivelacion:{n}", "nivelacion", (contenido_nivelacion, prep, n, titulo, origen))
+                         for n, titulo, origen in niveles]
+                      + [(f"reto:{u['numero']}", "reto", (reto_unidad, prep, u)) for u in unidades])
+        hechos = await _ya_generados(silabo_id)
+        total = len(pendientes)
+        listos = sum(1 for clave, _, _ in pendientes if clave in hechos)
+        await _actualizar(silabo_id, avance={"etapa": "contenido", "listos": listos, "total": total})
+        for clave, tipo, (funcion, *args) in pendientes:
+            if clave in hechos:
+                continue
+            resultado = await ia(funcion, *args)
+            async with SessionLocal() as s:
+                await _guardar_contenido(s, silabo_id, clave, tipo, resultado)
+                await s.commit()
+            listos += 1
+            await _actualizar(silabo_id, avance={"etapa": "contenido", "listos": listos, "total": total})
+        await _actualizar(silabo_id, estado="listo", motivo=None)
+    except gemini.CuotaAgotada:
+        logger.warning("Sílabo %s en pausa: se agotó la cuota de Gemini.", silabo_id)
+        await _actualizar(silabo_id, estado="sin_cuota", motivo="cuota")
+    except gemini.ClaveInvalida:
+        logger.warning("Sílabo %s en pausa: Google rechazó la clave de Gemini.", silabo_id)
+        await _actualizar(silabo_id, estado="sin_cuota", motivo="clave_invalida")
+    except Exception:
+        logger.exception("Falló la generación del sílabo %s.", silabo_id)
+        await _actualizar(silabo_id, estado="error", motivo="error")
+    finally:
+        _EN_CURSO.discard(silabo_id)
+
+
+async def estado_silabo(session: AsyncSession, silabo_id: int) -> dict:
+    silabo = await session.get(Silabo, silabo_id)
+    if silabo is None:
+        raise LookupError("sílabo")
+    return {"silabo_id": silabo.id, "nombre": silabo.nombre, "codigo": silabo.codigo, "periodo": silabo.periodo,
+            "estado": silabo.estado, "motivo": silabo.datos.get("motivo"), "avance": silabo.datos.get("avance"),
+            "temas": sum(len(u["temas"]) for u in silabo.datos.get("unidades", [])),
+            "unidades": len(silabo.datos.get("unidades", []))}

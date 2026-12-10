@@ -1,0 +1,225 @@
+{
+ "tema": "t4",
+ "explicacion": "En el contexto de la investigación científica, la ética y la responsabilidad social son pilares fundamentales que guían el comportamiento del investigador. La ética se refiere al conjunto de normas y principios morales, como la honestidad, la integridad y el respeto hacia los participantes y fuentes de información, evitando cualquier tipo de plagio o manipulación de datos. Por otro lado, la responsabilidad social implica que toda investigación debe considerar el impacto de sus resultados en la comunidad y en la sociedad en general. Ambas dimensiones aseguran que el conocimiento generado aporte un beneficio real, protegiendo los derechos humanos y el bienestar colectivo. Al realizar un trabajo de investigación, es indispensable mantener una conducta transparente y comprometida con el desarrollo sostenible y la solución de problemas de su entorno.",
+ "ejemplo": "Un investigador que decide no falsificar datos en su estudio y busca que los resultados de su trabajo ayuden a resolver un problema de la comunidad local, está aplicando los principios de la ética y la responsabilidad social.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "Ética",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué concepto define el conjunto de normas y principios morales que guían la conducta correcta de un investigador?",
+   "opciones": [
+    "Metodología",
+    "Estadística",
+    "Bibliografía",
+    "Ética"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La metodología agrupa los procedimientos y técnicas para realizar la investigación.",
+    "Incorrecto. La estadística se enfoca en el análisis y tratamiento de datos numéricos.",
+    "Incorrecto. La bibliografía comprende las referencias y fuentes de información consultadas.",
+    "Correcto. La ética se encarga de los principios morales que orientan la conducta del investigador."
+   ],
+   "pistas": [
+    "Piensa en los valores y normas morales que regulan el comportamiento humano.",
+    "Este término empieza con la letra E y se relaciona con la honestidad en el estudio.",
+    "Es el concepto central de la moralidad en la ciencia."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "Responsabilidad social",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se denomina al compromiso de que la investigación genere un impacto positivo y aporte soluciones a la sociedad?",
+   "opciones": [
+    "Responsabilidad social",
+    "Diseño experimental",
+    "Planteamiento del problema",
+    "Revisión de literatura"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La responsabilidad social vincula el trabajo de investigación con las necesidades y el bienestar de la comunidad.",
+    "Incorrecto. El diseño experimental es la estructura operativa para probar hipótesis.",
+    "Incorrecto. El planteamiento del problema delimita y formula la situación a investigar.",
+    "Incorrecto. La revisión de literatura consiste en buscar antecedentes en bases de datos."
+   ],
+   "pistas": [
+    "Está vinculado con el compromiso hacia la comunidad y el entorno.",
+    "Incluye las palabras responsabilidad y un término colectivo.",
+    "Se refiere al deber del investigador con el impacto social de su trabajo."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q3",
+   "concepto": "Ética",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Dentro de la investigación, ¿cuál de las siguientes acciones viola directamente los principios de la ética?",
+   "opciones": [
+    "Uso de normas de redacción",
+    "Plagio y falsificación de datos",
+    "Consulta de bases de datos indexadas",
+    "Definición correcta de variables"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El uso de normas de redacción es una práctica metodológica y formal correcta.",
+    "Correcto. El plagio y la falsificación rompen la honestidad y los principios éticos.",
+    "Incorrecto. Consultar bases de datos indexadas es parte fundamental de la revisión de literatura.",
+    "Incorrecto. Definir variables es una etapa adecuada en el planteamiento de la investigación."
+   ],
+   "pistas": [
+    "Piensa en las faltas graves a la honestidad académica.",
+    "Involucra copiar ideas ajenas o inventar resultados.",
+    "Es una mala práctica sancionada en cualquier trabajo científico."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "Responsabilidad social",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según el sílabo y las actividades de la asignatura, ¿cuál es el objetivo principal de los trabajos de investigación desde la perspectiva de la responsabilidad social universitaria?",
+   "opciones": [
+    "Proponer soluciones a un problema para el desarrollo de investigación",
+    "Copiar información de internet sin citar autores",
+    "Incrementar únicamente el puntaje del examen parcial",
+    "Ocultar los resultados obtenidos a la comunidad"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las actividades de responsabilidad social buscan proponer soluciones a problemas mediante el desarrollo de investigación.",
+    "Incorrecto. Copiar sin citar es una falta ética grave.",
+    "Incorrecto. Las calificaciones son evaluaciones, no el objetivo social de la investigación.",
+    "Incorrecto. Ocultar resultados va en contra de la divulgación científica y la utilidad social."
+   ],
+   "pistas": [
+    "Revisa la sección de actividades del sílabo relacionada con la responsabilidad social.",
+    "El objetivo apunta a resolver problemas reales de su entorno.",
+    "Busca la opción que habla de proponer soluciones."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Ética",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué valor ético fundamental exige que el investigador presente los resultados tal como se obtuvieron, sin alterar la verdad?",
+   "opciones": [
+    "Uso de software avanzado",
+    "Honestidad e integridad",
+    "Cantidad de páginas",
+    "Velocidad de redacción"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El uso de software es una herramienta técnica, no un valor moral.",
+    "Correcto. La honestidad y la integridad garantizan la veracidad y confianza en la investigación.",
+    "Incorrecto. La extensión del documento no mide la calidad ética del trabajo.",
+    "Incorrecto. La velocidad no es un valor ético del proceso científico."
+   ],
+   "pistas": [
+    "Es un valor moral relacionado con decir la verdad y actuar con rectitud.",
+    "Empieza por H y es clave para evitar fraudes científicos.",
+    "Se relaciona con ser sincero con los datos recolectados."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q6",
+   "concepto": "Responsabilidad social",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué aspecto debe considerar un investigador guiado por la responsabilidad social al momento de elegir su tema?",
+   "opciones": [
+    "Ignorar por completo el contexto de su comunidad",
+    "Únicamente el beneficio económico personal",
+    "Elegir un tema al azar sin importar su utilidad",
+    "Las necesidades y problemas reales de la sociedad"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ignorar el contexto va en contra de la vinculación con el entorno.",
+    "Incorrecto. Buscar solo el lucro personal contradice el sentido social de la ciencia.",
+    "Incorrecto. La selección de temas debe ser planificada y orientada a resolver situaciones concretas.",
+    "Correcto. La responsabilidad social prioriza atender problemáticas reales que beneficien a la comunidad."
+   ],
+   "pistas": [
+    "Piensa en el bienestar de la comunidad y el entorno.",
+    "El tema debe responder a una necesidad real.",
+    "Se enfoca en aportar valor a la sociedad."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "Ética",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el marco de la investigación científica, ¿por qué es importante respetar los derechos de los participantes humanos según la ética?",
+   "opciones": [
+    "Para terminar el trabajo más rápido",
+    "Para evitar pagar costos de impresión",
+    "Para proteger su dignidad, bienestar y seguridad",
+    "Para cumplir con los estilos bibliográficos"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La ética busca proteger a las personas, no acelerar los tiempos.",
+    "Incorrecto. Los costos no tienen relación con los principios éticos hacia personas.",
+    "Correcto. El respeto a los participantes protege su integridad física y psicológica, siendo un deber ético.",
+    "Incorrecto. Los estilos bibliográficos sirven para citar fuentes, no para proteger a sujetos de estudio."
+   ],
+   "pistas": [
+    "Se centra en el cuidado y protección de las personas que colaboran en el estudio.",
+    "Tiene que ver con la dignidad y la seguridad humana.",
+    "Evita daños a los participantes de la investigación."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

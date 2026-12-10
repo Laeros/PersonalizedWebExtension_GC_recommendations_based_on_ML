@@ -1,0 +1,225 @@
+{
+ "tema": "t11",
+ "explicacion": "Las vistas de asignación describen cómo los elementos de software se relacionan y mapean con elementos del entorno que no son propiamente software, tales como el hardware de ejecución, los sistemas de archivos o los equipos de desarrollo. Estas vistas permiten analizar atributos de calidad cruciales como el rendimiento, la disponibilidad y los costos de infraestructura. Por su parte, los estilos de asignación proporcionan patrones o formas estandarizadas de organizar dicho mapeo. Entre los estilos más representativos se encuentran el estilo de despliegue, que mapea a hardware y nodos de red; el estilo de implementación, que mapea a estructuras de archivos y directorios; y el estilo de asignación de trabajo, que mapea a equipos de personas y responsabilidades. El mapeo de arquitectura es la correspondencia explícita entre las estructuras lógicas de software y los recursos físicos u organizacionales. Comprender estas vistas y estilos permite a los ingenieros evaluar cuellos de botella y viabilidad antes de la construcción.",
+ "ejemplo": "Ejemplo: Un sistema web cuenta con un componente 'GestorPagos' y un módulo 'ServicioReportes'. En una vista de asignación con estilo de despliegue, el arquitecto mapea 'GestorPagos' a un servidor dedicado con alta seguridad, mientras que 'ServicioReportes' se asigna a un servidor secundario. Mediante este mapeo, se analiza y asegura la alta disponibilidad y seguridad del pago sin que la generación de reportes sature los recursos del servidor crítico.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Vistas de asignación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito fundamental de una vista de asignación dentro de la arquitectura de software?",
+   "opciones": [
+    "Modelar exclusivamente la sincronización y el paso de mensajes entre hilos de ejecución en tiempo real.",
+    "Mostrar la relación entre los elementos de software y el entorno físico u organizacional en el que se ejecutan o desarrollan.",
+    "Describir la interacción funcional entre interfaces de software sin considerar el entorno físico.",
+    "Definir únicamente la estructura interna del código fuente y las jerarquías de herencia entre clases."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La sincronización y concurrencia entre hilos corresponden a vistas de componentes y conectores (o vistas de procesos).",
+    "Correcta. Las vistas de asignación se centran específicamente en vincular entidades de software con elementos externos como hardware, almacenamiento o personas.",
+    "Incorrecta. Omitir el entorno físico corresponde a vistas puramente lógicas o de módulos, no a vistas de asignación.",
+    "Incorrecta. Las jerarquías de herencia y código interno corresponden a las vistas de módulos."
+   ],
+   "pistas": [
+    "Piensa en cómo el software se conecta con cosas que existen en el mundo real fuera del código puro.",
+    "Considera qué elementos albergan o ejecutan físicamente a los componentes lógicos del software.",
+    "Busca la opción que mencione la relación entre el software y su entorno físico u organizacional."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q2",
+   "concepto": "Estilos de asignación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué caracteriza principalmente a los estilos de asignación frente a los estilos de módulos o de componente y conector?",
+   "opciones": [
+    "Detallan la secuencia temporal de llamadas a métodos dentro de la pila de memoria.",
+    "Definen protocolos de comunicación en red mediante conectores de middleware abstracto.",
+    "Modelan relaciones internas de composición entre paquetes de clases de software.",
+    "Establecen reglas y tipos para asociar entidades de software con elementos no pertenecientes al software."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. El flujo de llamadas a métodos describe comportamiento en tiempo de ejecución propio de vistas dinámicas o de componentes y conectores.",
+    "Incorrecta. Los conectores y protocolos lógicos de comunicación pertenecen a la categoría de componente y conector.",
+    "Incorrecta. Las relaciones entre paquetes pertenecen a la categoría de estilos de módulos.",
+    "Correcta. Los estilos de asignación se definen precisamente por asociar elementos de software con elementos externos (hardware, archivos, equipos humanos)."
+   ],
+   "pistas": [
+    "Identifica cuál es el dominio de destino al que se asignan los elementos de software.",
+    "Recuerda que estas vistas cruzan la frontera entre el software y el entorno externo.",
+    "La respuesta correcta señala la vinculación de entidades de software con entidades que no son software."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q3",
+   "concepto": "Mapeo de arquitectura",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo detecta que un servidor web colapsa constantemente bajo carga moderada. Al revisar el mapeo de arquitectura, notan que tres servicios de procesamiento intensivo fueron asignados al mismo nodo físico de procesamiento individual. ¿Qué deducción arquitectónica explica mejor el origen del fallo?",
+   "opciones": [
+    "El mapeo sobrecargó la capacidad física del nodo al concentrar componentes de alto consumo sin distribuir la carga.",
+    "El fallo se originó por un error de sintaxis en el código interno de las funciones de cálculo.",
+    "El problema ocurrió porque los servicios fueron programados en lenguajes de programación diferentes.",
+    "Los componentes no pudieron comunicarse porque carecían de una arquitectura basada en capas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Un mapeo inadecuado concentra recursos lógicos demandantes en un único recurso físico limitado, generando un cuello de botella de rendimiento.",
+    "Incorrecta. Los errores de sintaxis impedirían compilar o iniciar el servicio, no generarían una falla por saturación de concurrencia bajo carga.",
+    "Incorrecta. El uso de diferentes lenguajes no es la causa de saturación física identificada en la vista de asignación.",
+    "Incorrecta. El estilo arquitectónico en capas no resuelve por sí solo la falta de capacidad de hardware en un nodo saturado."
+   ],
+   "pistas": [
+    "Analiza el impacto del hardware compartido entre varios procesos que consumen muchos recursos.",
+    "Observa la relación entre la cantidad de procesamiento asignada y el único nodo físico disponible.",
+    "El problema radica en concentrar componentes pesados en una misma máquina física."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q4",
+   "concepto": "Estilos de asignación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un arquitecto necesita documentar en qué servidor físico, máquina virtual o dispositivo de red se ejecutará cada componente del sistema. ¿Qué estilo de asignación específico debe aplicar?",
+   "opciones": [
+    "Estilo de despliegue (Deployment).",
+    "Estilo de asignación de trabajo (Work assignment).",
+    "Estilo cliente-servidor.",
+    "Estilo de implementación (Implementation)."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. El estilo de despliegue mapea componentes de software ejecutables a nodos de hardware, entornos virtuales y redes de ejecución.",
+    "Incorrecta. El estilo de asignación de trabajo mapea módulos de software a personas o equipos de desarrollo, no a infraestructura.",
+    "Incorrecta. Cliente-servidor es un estilo de componente y conector, no un estilo de asignación.",
+    "Incorrecta. El estilo de implementación mapea elementos de software a estructuras de archivos y carpetas en entornos de desarrollo."
+   ],
+   "pistas": [
+    "Distingue entre personas, sistemas de archivos y hardware de ejecución.",
+    "El término se refiere al acto de situar el software ejecutable en su plataforma operativa final.",
+    "Es el estilo conocido comúnmente en inglés como 'Deployment'."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q5",
+   "concepto": "Vistas de asignación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la arquitectura de un proyecto, el líder técnico revisa una vista que vincula cada módulo de código con un equipo de programadores y sus fechas de entrega. ¿A qué categoría de vista corresponde y qué atributo de gestión permite evaluar?",
+   "opciones": [
+    "Vista de módulos, y permite evaluar el nivel de acoplamiento lógico del código fuente.",
+    "Vista de componente y conector, y permite evaluar el ancho de banda consumido por la red.",
+    "Vista de asignación, y permite evaluar la distribución de responsabilidades organizacionales y viabilidad del cronograma.",
+    "Vista de despliegue, y permite evaluar la latencia de acceso a la memoria del servidor."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Aunque intervienen módulos, la vinculación con equipos humanos sitúa la vista dentro de las vistas de asignación.",
+    "Incorrecta. No se están analizando conectores ni tráfico de datos, sino la organización humana del trabajo.",
+    "Correcta. Mapear software hacia personas o equipos constituye una vista de asignación (estilo de asignación de trabajo), útil para la gestión de recursos.",
+    "Incorrecta. El estilo de despliegue mapea a hardware, no a personas ni cronogramas de desarrollo."
+   ],
+   "pistas": [
+    "Observa que el destino de la relación son personas y equipos de trabajo.",
+    "Recuerda qué categoría incluye el mapeo hacia entidades del entorno organizacional.",
+    "Se trata de una vista de asignación que evalúa cómo se reparten las tareas en el equipo."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-q6",
+   "concepto": "Mapeo de arquitectura",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la evaluación de disponibilidad de un sistema bancario, se identifica que tanto la base de datos activa como su réplica de respaldo están alojadas en el mismo rack físico conectado a una única fuente de energía eléctrica. ¿Qué deficiencia revela este mapeo de arquitectura?",
+   "opciones": [
+    "Una selección inadecuada del protocolo de comunicación entre capas lógicas.",
+    "Una falta de normalización en las tablas de la base de datos relacional.",
+    "Un mapeo de redundancia de software que introduce un punto único de fallo en la infraestructura física.",
+    "Un fallo en el uso de patrones de diseño orientado a objetos en los datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. El protocolo de capas no previene la caída simultánea por corte de energía física.",
+    "Incorrecta. La normalización de base de datos afecta la consistencia de datos, no la resiliencia del hardware.",
+    "Correcta. Aunque el software diseñó una réplica para garantizar alta disponibilidad, el mapeo físico a un solo rack y fuente eléctrica crea un punto único de fallo que invalida la redundancia lógica.",
+    "Incorrecta. El problema radica en la infraestructura y el mapeo físico, no en el diseño orientado a objetos."
+   ],
+   "pistas": [
+    "Fíjate en qué le ocurre a la réplica de respaldo si se corta la energía de ese rack individual.",
+    "Compara la redundancia diseñada a nivel lógico con la realidad del soporte físico.",
+    "El mapeo ubicó ambos componentes redundantes sobre un mismo elemento físico vulnerable."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q7",
+   "concepto": "Estilos de asignación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué elementos se relacionan típicamente en el estilo de implementación dentro de las vistas de asignación?",
+   "opciones": [
+    "Procesos concurrentes en ejecución asignados a núcleos de procesador y memorias RAM físicas.",
+    "Clases orientadas a objetos mapeadas a tablas y columnas de una base de datos relacional.",
+    "Elementos de software (como archivos de código fuente o módulos) asignados a estructuras de directorios y sistemas de archivos.",
+    "Módulos de software asignados a equipos de programadores y especialistas de soporte técnico."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Mapear a procesadores y núcleos corresponde al estilo de despliegue (deployment).",
+    "Incorrecta. Mapear clases a tablas corresponde a persistencia de datos o mapeo objeto-relacional, no al estilo de implementación en arquitectura.",
+    "Correcta. El estilo de implementación muestra cómo los artefactos de software (módulos, código fuente, binarios) se mapean en la estructura de archivos y directorios del entorno de desarrollo.",
+    "Incorrecta. Mapear a programadores y especialistas corresponde al estilo de asignación de trabajo (work assignment)."
+   ],
+   "pistas": [
+    "Piensa en cómo se organizan los archivos de tu proyecto en el disco duro o en el repositorio.",
+    "El destino de este estilo no son máquinas en ejecución ni personas, sino carpetas y archivos.",
+    "Busca la alternativa que hace referencia explícita a estructuras de directorios y sistemas de archivos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 48
+}

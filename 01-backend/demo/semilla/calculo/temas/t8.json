@@ -1,0 +1,302 @@
+{
+ "tema": "t8",
+ "explicacion": "El límite de una función f(x) cuando x se aproxima a un valor a representa el valor L al cual se acercan las imágenes de f(x) a medida que x está infinitamente cerca de a, independientemente de si la función está definida en dicho punto. Para comprender este comportamiento se utilizan los límites laterales. El límite por la izquierda, denotado como lim (x->a^-) f(x), analiza el comportamiento de la función al tomar valores de x estrictamente menores que a. Por otra parte, el límite por la derecha, denotado como lim (x->a^+) f(x), evalúa la función al tomar valores de x estrictamente mayores que a. La condición indispensable para la existencia del límite bilateral es que ambos límites laterales existan y adopten exactamente el mismo valor numérico. Si los límites laterales difieren o no existen, entonces el límite bilateral de la función no existe en ese punto.",
+ "ejemplo": "Dada la función f(x) = 2x + 1, determine el límite por la derecha cuando x tiende a 3. Solución: lim_{x->3^+} (2x + 1) = 2(3) + 1 = 7.",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "Noción de límite",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite bilateral: lim_{x->4} (3x - 2).",
+   "opciones": [
+    "8",
+    "14",
+    "12",
+    "10"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Error de cálculo aritmético al evaluar la constante.",
+    "Incorrecto. Ocurre si se efectúa la suma 12 + 2 en lugar de restar 2.",
+    "Incorrecto. Este valor corresponde solo a multiplicar 3 por 4 sin restar 2.",
+    "Correcto. Sustituyendo x = 4 se obtiene 3(4) - 2 = 12 - 2 = 10."
+   ],
+   "pistas": [
+    "Analice a qué valor se aproxima la expresión polinómica cuando x se acerca a 4.",
+    "Para funciones polinómicas continuas, evalúe directamente reemplazando x por 4.",
+    "Calcule 3*(4) - 2 para obtener el resultado final."
+   ],
+   "operacion": "limite",
+   "expresion": "3*x - 2",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "8",
+    "14",
+    "12",
+    "10"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "10"
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "Límite por la izquierda",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite por la izquierda: lim_{x->1^-} (2x + 5).",
+   "opciones": [
+    "7",
+    "6",
+    "5",
+    "2"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Sustituyendo x por 1 en la función se obtiene 2(1) + 5 = 7.",
+    "Incorrecto. Ocurre si se olvida sumar 1 al resultado final.",
+    "Incorrecto. Corresponde solo al término independiente.",
+    "Incorrecto. Corresponde únicamente al coeficiente de x sin considerar la constante."
+   ],
+   "pistas": [
+    "Identifique la dirección de aproximación hacia 1 con valores menores a 1.",
+    "Como 2x + 5 es una función continua, sustituya x = 1 en la expresión.",
+    "Efectúe la operación 2*(1) + 5 para hallar el límite."
+   ],
+   "operacion": "limite",
+   "expresion": "2*x + 5",
+   "punto": "1",
+   "lado": "--",
+   "opciones_sympy": [
+    "7",
+    "6",
+    "5",
+    "2"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "7"
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Límite por la derecha",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite por la derecha: lim_{x->2^+} (x² - 3).",
+   "opciones": [
+    "-1",
+    "1",
+    "4",
+    "7"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Error al cambiar el signo del resultado final.",
+    "Correcto. Al evaluar x = 2 en la expresión se obtiene 2² - 3 = 4 - 3 = 1.",
+    "Incorrecto. Corresponde únicamente a evaluar x² en x = 2 sin restar 3.",
+    "Incorrecto. Ocurre si se suma 3 en lugar de restar 3."
+   ],
+   "pistas": [
+    "Considere valores de x mayores a 2 y muy cercanos a él.",
+    "Sustituya directamente x por 2 en la expresión cuadrática x² - 3.",
+    "Eleve 2 al cuadrado y réstele 3."
+   ],
+   "operacion": "limite",
+   "expresion": "x**2 - 3",
+   "punto": "2",
+   "lado": "+",
+   "opciones_sympy": [
+    "-1",
+    "1",
+    "4",
+    "7"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1"
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "Existencia del límite",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor del límite bilateral lim_{x->2} |x - 2| / (x - 2).",
+   "opciones": [
+    "No existe",
+    "-1",
+    "1",
+    "0"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El límite por la derecha es 1 y por la izquierda es -1; al ser diferentes, el límite bilateral no existe.",
+    "Incorrecto. -1 es únicamente el límite lateral por la izquierda.",
+    "Incorrecto. 1 es únicamente el límite lateral por la derecha.",
+    "Incorrecto. Se obtiene por una mala simplificación de 0/0."
+   ],
+   "pistas": [
+    "Evalúe los límites laterales por la derecha y por la izquierda en x = 2.",
+    "Recuerde que |x - 2| = x - 2 si x > 2 y |x - 2| = -(x - 2) si x < 2.",
+    "Compara ambos límites laterales: si son distintos (1 y -1), concluya sobre la existencia."
+   ],
+   "operacion": "limite",
+   "expresion": "Abs(x - 2)/(x - 2)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "no_existe",
+    "-1",
+    "1",
+    "0"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "no_existe"
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "Noción de límite",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúe el límite bilateral: lim_{x->3} (x² + 2x).",
+   "opciones": [
+    "9",
+    "15",
+    "21",
+    "6"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Corresponde solo a evaluar x² sin sumar 2x.",
+    "Correcto. Evaluando en x = 3 se tiene 3² + 2(3) = 9 + 6 = 15.",
+    "Incorrecto. Se obtiene si se calcula 3³ - 6 por un error algebraico.",
+    "Incorrecto. Corresponde solo a evaluar 2x sin sumar x²."
+   ],
+   "pistas": [
+    "Considere la aproximación de la función cuadrática a medida que x se acerca a 3.",
+    "Sustituya x = 3 en ambos términos de la expresión.",
+    "Sume 3² = 9 con 2*(3) = 6."
+   ],
+   "operacion": "limite",
+   "expresion": "x**2 + 2*x",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "9",
+    "15",
+    "21",
+    "6"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "15"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "Límite por la izquierda",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite lateral por la izquierda: lim_{x->2^-} (4 - x).",
+   "opciones": [
+    "6",
+    "0",
+    "2",
+    "4"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Ocurre si se suma x en lugar de restarlo.",
+    "Incorrecto. Error de sustitución al asumir x = 4.",
+    "Correcto. Sustituyendo x = 2 en la expresión resulta 4 - 2 = 2.",
+    "Incorrecto. Ocurre si se ignora la resta de la variable x."
+   ],
+   "pistas": [
+    "Aproxímese a 2 con valores menores que 2.",
+    "Sustituya x = 2 en la función lineal 4 - x.",
+    "Reste 2 de 4 para obtener el resultado."
+   ],
+   "operacion": "limite",
+   "expresion": "4 - x",
+   "punto": "2",
+   "lado": "--",
+   "opciones_sympy": [
+    "6",
+    "0",
+    "2",
+    "4"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "Límite por la derecha",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite por la derecha: lim_{x->0^+} (5x - 1).",
+   "opciones": [
+    "0",
+    "-1",
+    "5",
+    "1"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Ocurre si se asume que todo término evaluado en 0 resulta 0.",
+    "Correcto. Al evaluar x = 0 se obtiene 5(0) - 1 = -1.",
+    "Incorrecto. Corresponde solo al coeficiente de x.",
+    "Incorrecto. Se obtiene al omitir el signo negativo de la constante."
+   ],
+   "pistas": [
+    "Considere valores de x mayores que 0 pero muy cercanos a 0.",
+    "Evalúe la función en x = 0.",
+    "Multiplique 5 por 0 y réstele 1."
+   ],
+   "operacion": "limite",
+   "expresion": "5*x - 1",
+   "punto": "0",
+   "lado": "+",
+   "opciones_sympy": [
+    "0",
+    "-1",
+    "5",
+    "1"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 64
+}

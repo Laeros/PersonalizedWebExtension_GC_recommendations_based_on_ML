@@ -1,0 +1,167 @@
+{
+ "id": "n6",
+ "titulo": "Habilidad para la investigación y resolución de problemas de manera autónoma.",
+ "origen": "competencia_previa",
+ "explicacion": "La habilidad para la investigación y resolución de problemas de manera autónoma es una competencia previa esencial para enfrentar los retos del curso de Web Semántica y Ontologías. Implica la capacidad de identificar vacíos de conocimiento, formular preguntas de investigación relevantes, buscar información en fuentes confiables y aplicar metodologías sistemáticas para resolver problemas técnicos sin depender exclusivamente de la supervisión constante. En el contexto de la ingeniería de software y el modelado de datos, esta competencia permite al estudiante explorar por cuenta propia la documentación oficial de estándares, investigar errores en herramientas de desarrollo o comprender especificaciones técnicas complejas como las de W3C. Desarrollar esta autonomía facilita un aprendizaje significativo y una adaptación ágil a nuevas tecnologías y paradigmas de representación del conocimiento.",
+ "ejemplo": "Ejemplo resuelto: Ante un error desconocido al importar una librería en un entorno de desarrollo para ontologías, el estudiante aplica la investigación autónoma buscando el mensaje exacto del error en la documentación oficial, identifica que falta una dependencia del sistema, la instala por su cuenta y documenta el procedimiento para resolver futuros incidentes similares.",
+ "comprobar": [
+  {
+   "id": "n6-q1",
+   "concepto": "Búsqueda de información técnica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la primera acción autónoma recomendada al enfrentarse a un concepto o término desconocido en la documentación de tecnologías web?",
+   "opciones": [
+    "Modificar aleatoriamente el código fuente hasta que el sistema deje de mostrar advertencias.",
+    "Consultar fuentes oficiales y especificaciones técnicas estandarizadas como las de W3C.",
+    "Abandonar el estudio y esperar a que el docente explique el tema en la siguiente clase.",
+    "Asumir que el concepto no es relevante para el curso y omitir su lectura."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La modificación aleatoria es una práctica ineficiente y contraria a la investigación metódica.",
+    "Correcto. Consultar fuentes oficiales garantiza obtener información precisa y alineada con los estándares de la Web Semántica.",
+    "Incorrecto. Esto contradice directamente la competencia de resolución autónoma de problemas.",
+    "Incorrecto. Omitir información técnica limita el desarrollo profesional y la comprensión del curso."
+   ],
+   "pistas": [
+    "Piensa en dónde se originan los estándares que rigen las tecnologías de la web.",
+    "La fuente debe ser confiable y directamente relacionada con la tecnología estudiada.",
+    "Busca la opción que promueve una consulta directa a los creadores o mantenedores del estándar tecnológico."
+   ],
+   "tema": "n6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n6-q2",
+   "concepto": "Formulación de hipótesis",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al intentar resolver un problema de lógica matemática de forma autónoma, ¿cómo se debe aplicar la formulación de hipótesis?",
+   "opciones": [
+    "Copiar directamente la solución de un compañero sin verificar si cumple con las condiciones.",
+    "Ignorar las reglas del cálculo proposicional y responder basándose en intuiciones subjetivas.",
+    "Proponiendo una posible solución basada en premisas lógicas para luego validarla con ejemplos.",
+    "Creer que el problema no tiene solución y solicitar la respuesta final inmediatamente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Copiar no fomenta el aprendizaje autónomo ni la comprensión analítica.",
+    "Ignorar las reglas lógicas invalida cualquier intento de resolución formal en ingeniería.",
+    "Correcto. Proponer y validar premisas es parte fundamental del método científico y la resolución autónoma.",
+    "Incorrecto. Rendirse sin intentar formular una hipótesis obstaculiza el desarrollo de habilidades de investigación."
+   ],
+   "pistas": [
+    "Una hipótesis es una suposición que se pone a prueba.",
+    "Relaciona la hipótesis con la validación mediante reglas formales.",
+    "La opción correcta plantea una propuesta inicial para después comprobarla."
+   ],
+   "tema": "n6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n6-q3",
+   "concepto": "Uso de herramientas de diagnóstico",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Cuando un entorno de desarrollo de software presenta un fallo inesperado, ¿qué acción autónoma demuestra un nivel básico de aplicación de resolución de problemas?",
+   "opciones": [
+    "Culpar a la herramienta sin realizar ninguna prueba de diagnóstico.",
+    "Apagar el equipo y asumir que el software está dañado permanentemente.",
+    "Analizar el registro de errores (logs) para identificar el origen exacto del fallo antes de buscar una solución.",
+    "Desinstalar todo el sistema operativo y formatear el computador sin revisar ninguna causa."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No realizar pruebas impide el desarrollo de competencias prácticas y autónomas.",
+    "Incorrecto. Asumir daños permanentes sin revisar evidencia técnica carece de fundamento.",
+    "Correcto. Leer y analizar los registros de errores es el paso metódico inicial para cualquier diagnóstico técnico.",
+    "Incorrecto. Es una medida desproporcionada que no aplica el razonamiento lógico."
+   ],
+   "pistas": [
+    "Las aplicaciones suelen registrar qué falló y por qué.",
+    "Busca el archivo o panel donde la herramienta guarda los mensajes de error.",
+    "El análisis metódico empieza por leer la traza del error."
+   ],
+   "tema": "n6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n6-q4",
+   "concepto": "Gestión del tiempo y planificación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para abordar una investigación teórica extensa de manera autónoma antes de iniciar el curso, ¿qué estrategia de planificación debe aplicar el estudiante?",
+   "opciones": [
+    "Dejar toda la lectura acumulada para la última noche antes de la evaluación.",
+    "Estudiar únicamente los temas que parezcan más fáciles y descartar los complejos.",
+    "Dividir el contenido en bloques temáticos diarios y establecer metas de lectura específicas.",
+    "Leer sin un orden establecido y sin fijar objetivos de tiempo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El estudio de última hora perjudica la asimilación profunda de conceptos previos.",
+    "Incorrecto. Descartar temas complejos deja vacíos críticos en la formación académica.",
+    "Correcto. La división en bloques y el establecimiento de metas facilitan el autoaprendizaje estructurado.",
+    "Incorrecto. La falta de estructura reduce la efectividad del tiempo dedicado a la investigación."
+   ],
+   "pistas": [
+    "Organizarse ayuda a cubrir grandes volúmenes de información.",
+    "Piensa en fraccionar el conocimiento en partes manejables.",
+    "La planificación requiere metas y tiempos definidos."
+   ],
+   "tema": "n6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n6-q5",
+   "concepto": "Evaluación de fuentes",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al investigar de forma autónoma sobre un concepto técnico para el curso, ¿cómo debe proceder el estudiante para evaluar la fiabilidad de la fuente encontrada?",
+   "opciones": [
+    "Confiar ciegamente en cualquier foro de internet sin importar la reputación del autor.",
+    "Verificar que la información provenga de publicaciones académicas, manuales oficiales o sitios web especializados reconocidos.",
+    "Elegir la primera página que aparezca en el motor de búsqueda sin contrastar datos.",
+    "Utilizar únicamente redes sociales informales como referencia técnica principal."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los foros sin moderación o reputación pueden contener errores conceptuales graves.",
+    "Correcto. Las fuentes académicas y oficiales garantizan la veracidad y rigor técnico de la información.",
+    "Incorrecto. El primer resultado no siempre es el más riguroso ni verídico.",
+    "Incorrecto. Las redes sociales informales carecen del rigor necesario para la investigación universitaria."
+   ],
+   "pistas": [
+    "No todo lo que está en internet tiene el mismo rigor científico o técnico.",
+    "Busca criterios de autoridad y respaldo institucional.",
+    "La opción correcta prioriza la validez académica y oficial de los datos."
+   ],
+   "tema": "n6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

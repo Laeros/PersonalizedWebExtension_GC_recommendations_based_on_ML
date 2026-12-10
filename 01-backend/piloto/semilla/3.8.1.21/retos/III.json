@@ -1,0 +1,106 @@
+{
+ "unidad": "III",
+ "caso": "Como ingeniero de software en un estudio de videojuegos, estás a cargo del desarrollo de un nuevo título en 3D. Tu equipo debe estructurar la interfaz de usuario y los elementos visuales del juego. Para ello, necesitas integrar el diseño de personajes y la recreación de escenarios con la colocación estratégica de ítems interactivos. Asimismo, debes garantizar que la disposición de los game objects y la semiótica visual guíen de manera intuitiva al jugador a través de los diferentes niveles, manteniendo una estética cohesiva y asegurando una óptima jugabilidad en este entorno tridimensional.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "Semiótica visual",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo debes aplicar los principios de semiótica visual al diseñar los elementos de la interfaz y los escenarios en tu juego 3D?",
+   "opciones": [
+    "Diseñar símbolos abstractos y desconectados del contexto para incrementar la dificultad artificialmente.",
+    "Crear un sistema de signos visuales coherentes que comuniquen funciones y rutas al jugador de forma intuitiva.",
+    "Eliminar toda señalética visual para obligar al usuario a explorar sin ninguna clase de guía.",
+    "Utilizar únicamente textos extensos para explicar cada una de las mecánicas sin depender de elementos gráficos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Símbolos abstractos y desconectados generan confusión y frustración, rompiendo los principios básicos de diseño de interfaces.",
+    "Correcto. La semiótica visual en el diseño de interfaces y escenarios busca que los signos gráficos comuniquen de manera efectiva y comprensible para el usuario.",
+    "Incorrecto. Eliminar la señalética perjudica la jugabilidad y la accesibilidad, apartándose de las buenas prácticas de ingeniería de software para entretenimiento.",
+    "Incorrecto. El uso exclusivo de textos ignora el propósito principal de la semiótica visual y afecta la experiencia de usuario en entornos interactivos 3D."
+   ],
+   "pistas": [
+    "Piensa en cómo los elementos visuales transmiten significado sin necesidad de explicaciones complejas.",
+    "Relaciona el concepto con la interpretación de signos y símbolos dentro del entorno gráfico.",
+    "Busca la opción que establece una comunicación intuitiva y coherente mediante recursos gráficos."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Diseño de niveles",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al estructurar la progresión espacial del juego 3D, ¿qué estrategia de diseño de niveles debes implementar?",
+   "opciones": [
+    "Diseñar la disposición espacial y la distribución de desafíos para guiar al jugador y controlar el ritmo de la experiencia.",
+    "Colocar todos los desafíos al inicio del nivel para saturar la capacidad de respuesta del usuario.",
+    "Dejar que el diseño de los niveles dependa exclusivamente de la generación procedural sin revisión de software.",
+    "Construir escenarios aleatorios sin conexión lógica entre las distintas zonas de juego."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El diseño de niveles implica planificar la distribución espacial y el ritmo para ofrecer una experiencia equilibrada y progresiva.",
+    "Incorrecto. Saturar al usuario al inicio destruye la curva de aprendizaje y el flujo del juego.",
+    "Incorrecto. La generación sin control de calidad o diseño previo suele derivar en fallas graves de jugabilidad.",
+    "Incorrecto. Niveles sin conexión lógica rompen la inmersión y la coherencia del diseño de software de entretenimiento."
+   ],
+   "pistas": [
+    "Considera cómo se relacionan el espacio físico del juego y la progresión del desafío.",
+    "Piensa en la experiencia global del jugador a través de las diferentes zonas del proyecto.",
+    "Enfócate en la distribución espacial que controla el ritmo y guía al usuario."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "Interacciones 3D",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para lograr que el usuario manipule los game objects dentro del entorno tridimensional de manera fluida, ¿qué aspecto debes considerar al programar las interacciones 3D?",
+   "opciones": [
+    "Permitir que las interacciones ocurran únicamente mediante comandos de texto escritos por consola.",
+    "Desactivar la detección de colisiones para simplificar el código de respuesta del software.",
+    "Aislar los controles de entrada para que no tengan efecto directo sobre los objetos tridimensionales.",
+    "Diseñar mecanismos de respuesta directa entre los controladores de entrada y los objetos del escenario."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los comandos por consola no corresponden al estándar de interacción directa en juegos 3D modernos.",
+    "Incorrecto. Desactivar colisiones elimina la retroalimentación física esencial para la manipulación de objetos en 3D.",
+    "Incorrecto. Aislar los controles impide cualquier tipo de jugabilidad interactiva efectiva.",
+    "Correcto. Las interacciones 3D requieren vincular eficientemente los controles de entrada con la respuesta de los objetos en el espacio tridimensional."
+   ],
+   "pistas": [
+    "Piensa en cómo el usuario se comunica y manipula elementos dentro de un espacio virtual.",
+    "Relaciona la acción del controlador de entrada con la reacción de los objetos virtuales.",
+    "Busca la opción que conecta la respuesta directa entre dispositivos de entrada y el entorno 3D."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 10
+}

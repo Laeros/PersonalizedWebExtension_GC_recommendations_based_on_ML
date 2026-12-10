@@ -1,0 +1,298 @@
+{
+ "tema": "t14",
+ "explicacion": "Cuando una función no se presenta de forma explícita como y = f(x), sino mediante una ecuación que vincula ambas variables, empleamos la derivación implícita. En este método se deriva cada término respecto a x, aplicando la regla de la cadena al derivar expresiones con y, lo que genera el factor y' (o dy/dx). Luego, se agrupan los términos que contienen y' para despejarlo algebraicamente. Por otro lado, las derivadas de orden superior representan el resultado de derivar sucesivamente una función dada. La segunda derivada, denotada f''(x) o d²y/dx², se calcula aplicando la derivada a la primera derivada f'(x). Si continuamos este procedimiento de cálculo iterado, se obtienen la tercera derivada, la cuarta derivada y, de manera general, la derivada n-ésima f^(n)(x), la cual describe una fórmula o regla general válida para cualquier entero positivo n.",
+ "ejemplo": "Para hallar la segunda derivada de f(x) = 2x³ - 5x² + 7:\n1. Calculamos la primera derivada: f'(x) = 6x² - 10x.\n2. Derivamos f'(x) respecto a x: f''(x) = 12x - 10.\nEn el caso implícito, dada la ecuación x² + y² = 9, derivamos ambos miembros respecto a x: 2x + 2y·y' = 0. Despejando: 2y·y' = -2x, por lo que y' = -x/y.",
+ "comprobar": [
+  {
+   "id": "t14-q3",
+   "concepto": "Segunda derivada",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la primera derivada de una función, f'(x) = 4x³ - 9x² + 2, halle la segunda derivada f''(x).",
+   "opciones": [
+    "12x² - 18x",
+    "12x³ - 18x²",
+    "12x² - 18x + 2",
+    "x⁴ - 3x³ + 2x"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La derivada de 4x³ es 12x², la de -9x² es -18x y la derivada de la constante 2 es 0.",
+    "Incorrecto. No se disminuyó en 1 el exponente de cada término al aplicar la regla de la potencia.",
+    "Incorrecto. La derivada de la constante 2 es 0, no permanece como 2.",
+    "Incorrecto. Se integraron los términos en lugar de derivarlos."
+   ],
+   "pistas": [
+    "Para hallar f''(x), derive la expresión dada de f'(x) respecto a x.",
+    "Aplique la regla de la potencia d/dx(x^n) = n·x^(n-1) a cada monomio.",
+    "Multiplique el coeficiente por el exponente y reste 1 al exponente en cada término, recordando que d/dx(2) = 0."
+   ],
+   "operacion": "derivada",
+   "expresion": "4*x**3 - 9*x**2 + 2",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "12*x**2 - 18*x",
+    "12*x**3 - 18*x**2",
+    "12*x**2 - 18*x + 2",
+    "x**4 - 3*x**3 + 2*x"
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "12*x**2 - 18*x"
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "Segunda derivada",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si la segunda derivada de una función está dada por f''(x) = 6x² - 4x + 1, calcule el valor de f''(2).",
+   "opciones": [
+    "5",
+    "15",
+    "17",
+    "25"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No se elevó x al cuadrado al evaluar el término cuadrático: 6(2) - 4(2) + 1 = 12 - 8 + 1 = 5.",
+    "Incorrecto. Se restó indebidamente el término constante 1 en vez de sumarlo (24 - 8 - 1 = 15).",
+    "Correcto. Sustituyendo x = 2: f''(2) = 6(2)² - 4(2) + 1 = 6(4) - 8 + 1 = 24 - 8 + 1 = 17.",
+    "Incorrecto. Este valor resulta de olvidar restar el término lineal -4(2), calculando simplemente 24 + 1 = 25."
+   ],
+   "pistas": [
+    "Recuerde que f''(2) consiste en evaluar la función f''(x) en el valor x = 2.",
+    "Sustituya cada x por 2 en la expresión 6x² - 4x + 1, respetando la jerarquía de las operaciones.",
+    "Calcule 6(4) - 4(2) + 1, realizando las multiplicaciones antes de sumar y restar."
+   ],
+   "operacion": "evaluar",
+   "expresion": "6*x**2 - 4*x + 1",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "5",
+    "15",
+    "17",
+    "25"
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "17"
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "Segunda derivada",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si la primera derivada de una función es f'(x) = 6x³ - 5x² + 4x - 7, ¿cuál es la segunda derivada f''(x)?",
+   "opciones": [
+    "6x² - 5x + 4",
+    "18x² - 10x + 4",
+    "18x³ - 10x² + 4",
+    "18x² - 10x"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se copiaron los coeficientes originales dividiéndolos erróneamente en vez de multiplicarlos por la potencia.",
+    "Correcto. Derivando cada monomio: d/dx(6x³) = 18x², d/dx(-5x²) = -10x, d/dx(4x) = 4 y d/dx(-7) = 0.",
+    "Incorrecto. Se multiplicaron los coeficientes por los exponentes sin reducir los exponentes en una unidad.",
+    "Incorrecto. Se omitió la derivada del término lineal 4x, la cual es 4."
+   ],
+   "pistas": [
+    "Para obtener f''(x), diferencie término a término la primera derivada f'(x).",
+    "Aplique la regla de potencias: multiplique el coeficiente por el exponente y reduzca este en 1.",
+    "Derive 6x³ para obtener 18x², -5x² para -10x, 4x para 4, y recuerde que la derivada de -7 es 0."
+   ],
+   "operacion": "derivada",
+   "expresion": "6*x**3 - 5*x**2 + 4*x - 7",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "6*x**2 - 5*x + 4",
+    "18*x**2 - 10*x + 4",
+    "18*x**3 - 10*x**2 + 4",
+    "18*x**2 - 10*x"
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "18*x**2 - 10*x + 4"
+   }
+  },
+  {
+   "id": "t14-q1",
+   "concepto": "Derivación implícita",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la ecuación x² + y² = 25, halle la derivada y' = dy/dx mediante derivación implícita.",
+   "opciones": [
+    "-x/(2y)",
+    "-y/x",
+    "-x/y",
+    "x/y"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se cancela el factor constante 2 en el numerador y denominador (-2x / (2y) = -x/y).",
+    "Incorrecto. Este resultado invierte las variables; la derivada de x² es 2x y la de y² es 2y·y', por lo que x queda en el numerador.",
+    "Correcto. Al derivar respecto a x se obtiene 2x + 2y·y' = 0, de donde 2y·y' = -2x, resultando y' = -x/y.",
+    "Incorrecto. Se omitió el signo negativo que surge al restar 2x en ambos miembros de la ecuación."
+   ],
+   "pistas": [
+    "Derive término a término respecto a x teniendo en cuenta que y es una función de x.",
+    "Aplique la regla de la cadena al término y², obteniendo 2y·y', y derive 25 como una constante (cero).",
+    "Plantee la igualdad 2x + 2y·y' = 0 y despeje y' dividiendo -2x entre 2y."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "Derivación implícita",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la curva definida por x³ - y³ = 8, determine la derivada y' = dy/dx.",
+   "opciones": [
+    "-x²/y²",
+    "3x²/y²",
+    "y²/x²",
+    "x²/y²"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El signo menos se cancela al pasar -3y²·y' al otro miembro de la igualdad.",
+    "Incorrecto. Se omitió simplificar el factor constante 3 que aparece tanto en el numerador como en el denominador.",
+    "Incorrecto. Las variables están invertidas; el término que multiplica a y' pasa dividiendo, dejando y² en el denominador.",
+    "Correcto. Al derivar implícitamente respecto a x se tiene 3x² - 3y²·y' = 0. Despejando: 3y²·y' = 3x², por lo tanto y' = x²/y²."
+   ],
+   "pistas": [
+    "Derive ambos lados de la ecuación respecto a x usando la regla de potencias y la regla de la cadena.",
+    "Recuerde que d/dx(y³) = 3y²·y' y que la derivada de la constante 8 es 0.",
+    "Aísle el término con y' en la ecuación 3x² - 3y²·y' = 0 y divida entre 3y²."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "Derivadas n-ésimas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función f(x) = e^(3x), ¿cuál es la fórmula para su derivada n-ésima f^(n)(x) para cualquier entero positivo n?",
+   "opciones": [
+    "n · 3ⁿ e^(3x)",
+    "3ⁿ e^(3x)",
+    "3ⁿ x e^(3x)",
+    "3 e^(3x)"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La regla de la cadena para funciones exponenciales no agrega una n multiplicativa al frente.",
+    "Correcto. Al derivar repetidamente, cada aplicación de la regla de la cadena aporta un factor 3: f'(x) = 3e^(3x), f''(x) = 3²e^(3x), generalizando a f^(n)(x) = 3ⁿ e^(3x).",
+    "Incorrecto. La variable x no baja a multiplicar; el exponente 3x permanece en la función exponencial.",
+    "Incorrecto. Esta expresión corresponde únicamente a la primera derivada (n = 1), no a la derivada de orden n."
+   ],
+   "pistas": [
+    "Calcule las primeras derivadas sucesivas (primera, segunda, tercera) para identificar un patrón.",
+    "Observe que cada vez que deriva e^(3x), la regla de la cadena hace aparecer un nuevo factor 3 multiplicando.",
+    "Al derivar n veces, el factor 3 se habrá multiplicado por sí mismo n veces junto a la exponencial original."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "Derivadas n-ésimas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para la función f(x) = e^(-x), ¿cuál es la fórmula de su derivada n-ésima f^(n)(x) para todo n ≥ 1?",
+   "opciones": [
+    "e^(-x)",
+    "-e^(-x)",
+    "(-1)ⁿ e^(-x)",
+    "(-1)^(n+1) e^(-x)"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Solo es válida cuando n es un número par; para órdenes impares la derivada debe ser negativa.",
+    "Incorrecto. Corresponde solo a la primera derivada o a las derivadas de orden impar, pero no es válida cuando n es par.",
+    "Correcto. f'(x) = -e^(-x) = (-1)¹ e^(-x), f''(x) = e^(-x) = (-1)² e^(-x); por ende, el signo se alterna según la paridad de n mediante (-1)ⁿ.",
+    "Incorrecto. Con esta fórmula la primera derivada resultaría positiva: (-1)² = 1, lo cual contradice f'(x) = -e^(-x)."
+   ],
+   "pistas": [
+    "Derive sucesivamente f(x) = e^(-x) unas cuantas veces y observe cómo cambia el signo.",
+    "Note que la primera derivada es negativa, la segunda es positiva, la tercera es negativa, alternando según la paridad de n.",
+    "El factor de alternancia de signo que vale -1 para n = 1 y +1 para n = 2 se expresa como (-1)ⁿ."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 134
+}

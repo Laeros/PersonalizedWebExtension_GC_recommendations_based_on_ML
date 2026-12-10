@@ -1,0 +1,300 @@
+{
+ "tema": "t5",
+ "explicacion": "Una función f es creciente en un intervalo si al aumentar el valor de x, el valor de la imagen f(x) también aumenta. Es decir, si x1 < x2 implica que f(x1) < f(x2). De forma análoga, una función es decreciente en un intervalo si al aumentar x, el valor de f(x) disminuye, cumpliéndose que si x1 < x2 entonces f(x1) > f(x2). El concepto general que describe si una función preserva o invierte el orden del dominio se denomina monotonía. Para analizar el comportamiento de funciones polinómicas simples o lineales, podemos evaluar puntos en distintos intervalos o analizar la pendiente. Si la función es una recta f(x) = mx + b, su monotonía depende del signo de la pendiente m: si m > 0 la función es creciente en todo su dominio, mientras que si m < 0 la función es decreciente. Entender la monotonía permite interpretar el comportamiento cuantitativo de modelos matemáticos reales.",
+ "ejemplo": "Dada la función lineal f(x) = 3x - 5, determine si es creciente o decreciente evaluando en x1 = 1 y x2 = 4. Solución: Evaluamos f(1) = 3(1) - 5 = -2 y f(4) = 3(4) - 5 = 7. Como 1 < 4 y f(1) < f(4) (-2 < 7), la función preserva el orden de la desigualdad. Por lo tanto, f(x) = 3x - 5 es una función creciente en todo su dominio.",
+ "comprobar": [
+  {
+   "id": "t5-q2",
+   "concepto": "Función creciente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función creciente f(x) = 2x - 4, evalúe f(3) para determinar el valor de la función en x = 3.",
+   "opciones": [
+    "2",
+    "12",
+    "-2",
+    "0"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. f(3) = 2(3) - 4 = 6 - 4 = 2.",
+    "Incorrecto. Se multiplicaron los valores 2*(3+3) en lugar de evaluar 2(3) - 4.",
+    "Incorrecto. Se cometió un error de signo restando 4 - 6 = -2.",
+    "Incorrecto. 0 es el resultado de resolver f(x) = 0 para x = 2, no el valor f(3)."
+   ],
+   "pistas": [
+    "Sustituye la variable x por el valor 3 en la expresión dada.",
+    "Multiplica 2 por 3 y luego resta 4.",
+    "El cálculo es 6 - 4."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*x - 4",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2",
+    "12",
+    "-2",
+    "0"
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Función decreciente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función decreciente f(x) = -3x + 9, evalúe la función en el punto x = 2.",
+   "opciones": [
+    "15",
+    "-3",
+    "0",
+    "3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se sumaron los módulos de -6 y 9 como si ambos fueran positivos.",
+    "Incorrecto. Se ignoró la suma con 9 o se multiplicó de manera errónea.",
+    "Incorrecto. 0 sería la evaluación en x = 3.",
+    "Correcto. f(2) = -3(2) + 9 = -6 + 9 = 3."
+   ],
+   "pistas": [
+    "Reemplaza x por 2 en la función.",
+    "Calcula primero -3 por 2, obteniendo -6.",
+    "Suma -6 + 9."
+   ],
+   "operacion": "evaluar",
+   "expresion": "-3*x + 9",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "15",
+    "-3",
+    "0",
+    "3"
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Monotonía",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para analizar los valores críticos donde f(x) = x² - 4 cambia de monotonía, resuelva la ecuación f(x) = 0.",
+   "opciones": [
+    "0",
+    "-4, 4",
+    "2",
+    "-2, 2"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 0 es la evaluación de f(2), no la solución completa de x.",
+    "Incorrecto. Se tomó la constante 4 sin aplicar la raíz cuadrada.",
+    "Incorrecto. Se omitió la raíz negativa al despejar el cuadrado.",
+    "Correcto. Al resolver x² - 4 = 0 se obtiene x² = 4, por lo que x = 2 y x = -2."
+   ],
+   "pistas": [
+    "Iguala la expresión x² - 4 a cero.",
+    "Despeja x² pasando el 4 al otro lado de la igualdad.",
+    "Aplica la raíz cuadrada considerando los signos positivo y negativo."
+   ],
+   "operacion": "resolver",
+   "expresion": "x**2 - 4",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "-4, 4",
+    "2",
+    "-2, 2"
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-2, 2}"
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Función creciente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La función lineal creciente f(x) = 5x - 15 cruza el eje X cuando f(x) = 0. Resuelva la ecuación f(x) = 0.",
+   "opciones": [
+    "15",
+    "-3",
+    "3",
+    "5"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se omitió dividir entre el coeficiente 5 de la variable x.",
+    "Incorrecto. Se cometió un error de signo al pasar -15 al otro miembro.",
+    "Correcto. Al resolver 5x - 15 = 0 se obtiene 5x = 15, de modo que x = 3.",
+    "Incorrecto. El valor 5 es el coeficiente de la pendiente, no la solución."
+   ],
+   "pistas": [
+    "Plantea la ecuación 5x - 15 = 0.",
+    "Pasa el término independiente -15 sumando al lado derecho.",
+    "Divide 15 entre 5 para hallar x."
+   ],
+   "operacion": "resolver",
+   "expresion": "5*x - 15",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "15",
+    "-3",
+    "3",
+    "5"
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3}"
+   }
+  },
+  {
+   "id": "t5-q6",
+   "concepto": "Función decreciente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La función f(x) = -x² + 4 es decreciente para los x positivos. Evalúe f(1) para hallar su valor en x = 1.",
+   "opciones": [
+    "-3",
+    "5",
+    "0",
+    "3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se restaron ambos números negativos por error.",
+    "Incorrecto. Se eliminó el signo negativo de -(1)² haciendo (-1)² = 1 y luego 1 + 4 = 5.",
+    "Incorrecto. 0 es la solución cuando f(x) = 0 para x = 2.",
+    "Correcto. f(1) = -(1)² + 4 = -1 + 4 = 3."
+   ],
+   "pistas": [
+    "Sustituye x por 1 en la expresión -(x²) + 4.",
+    "Recuerda que el signo negativo está fuera del cuadrado: -(1) = -1.",
+    "Calcula -1 + 4."
+   ],
+   "operacion": "evaluar",
+   "expresion": "-x**2 + 4",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-3",
+    "5",
+    "0",
+    "3"
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Monotonía",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué describe el término monotonía al estudiar una función f en un intervalo dado?",
+   "opciones": [
+    "El valor exacto en el eje Y donde la función corta a la vertical.",
+    "El grado máximo del polinomio que representa a la función en el plano cartesiano.",
+    "El comportamiento de una función en términos de si sube (crece), baja (decrece) o se mantiene constante.",
+    "La cantidad exacta de raíces reales que posee la función en su dominio de definición."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El corte con el eje Y es la intersección vertical f(0), no la monotonía.",
+    "Incorrecto. El grado del polinomio define su forma general, pero no el comportamiento monótono en un intervalo.",
+    "Correcto. La monotonía describe la tendencia de crecimiento, decrecimiento o constancia de una función.",
+    "Incorrecto. La cantidad de raíces corresponde a los ceros de la función, no a su monotonía."
+   ],
+   "pistas": [
+    "Piensa en cómo cambia la función a medida que te mueves de izquierda a derecha en el plano.",
+    "La monotonía tiene que ver con la variación del valor de f(x) respecto al incremento de x.",
+    "Se refiere a si la función es creciente, decreciente o constante."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Monotonía",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si para una función f se cumple que para cualesquiera x1 y x2 con x1 < x2 se tiene que f(x1) > f(x2), ¿cuál es el comportamiento de f?",
+   "opciones": [
+    "Es una función discontinua.",
+    "Es una función estrictamente creciente.",
+    "Es una función constante.",
+    "Es una función estrictamente decreciente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La condición define monotonía, no la presencia de discontinuidades.",
+    "Incorrecto. En una función creciente la desigualdad se conserva: f(x1) < f(x2).",
+    "Incorrecto. En una función constante f(x1) = f(x2).",
+    "Correcto. Si al aumentar la entrada x disminuye la salida f(x), la función es decreciente."
+   ],
+   "pistas": [
+    "Observa qué sucede con los valores f(x) cuando x aumenta.",
+    "Si los valores de x aumentan pero los valores de f(x) disminuyen, el orden se invierte.",
+    "Invertir el orden de la desigualdad caracteriza a las funciones decrecientes."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 82
+}

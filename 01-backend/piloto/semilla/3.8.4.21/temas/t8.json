@@ -1,0 +1,225 @@
+{
+ "tema": "t8",
+ "explicacion": "La implementacion de los cambios es la fase del control de configuracion donde se aplican formalmente las modificaciones autorizadas sobre los elementos de software. Este proceso inicia con la integracion de modificaciones, que consiste en incorporar el codigo o los artefactos ajustados dentro de la rama o entorno de trabajo correspondiente. Seguidamente, se ejecuta la verificacion de cambios mediante pruebas tecnicas para asegurar que el ajuste cumple los requisitos aprobados y no introduce defectos ni regresiones en el sistema existente. Finalmente, se realiza la actualizacion de versiones, identificando de manera univoca el nuevo estado del producto mediante una nueva numeracion o etiqueta de version en la linea base. Para un desarrollador, aplicar estos pasos garantiza que cada alteracion este completamente controlada, sea rastreable frente a la solicitud que le dio origen y mantenga la estabilidad e integridad del software durante todo el ciclo de vida del proyecto.",
+ "ejemplo": "Un equipo aprueba corregir un error en el calculo de impuestos (solicitud CC-104). El programador integra la correccion en la rama de desarrollo (\"Integracion de modificaciones\"). Luego, ejecuta pruebas unitarias y de regresion comprobando que el calculo es exacto y no afecta otros modulos (\"Verificacion de cambios\"). Finalmente, actualiza el identificador del componente de 1.2.0 a 1.2.1 en el repositorio del proyecto (\"Actualizacion de versiones\").",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "Integracion de modificaciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un desarrollador recibe una solicitud de cambio aprobada para corregir la validacion de contraseñas. Para aplicar correctamente la integracion de modificaciones segun el control de configuracion, ¿que accion debe realizar primero?",
+   "opciones": [
+    "Modificar directamente los archivos del servidor de produccion sin pasar por el repositorio de desarrollo.",
+    "Reemplazar toda la base de datos del sistema para reflejar los cambios tecnicos.",
+    "Incorporar el codigo corregido en la rama de desarrollo correspondiente asociandolo al identificador de la solicitud aprobada.",
+    "Crear una nueva linea base final y liberar el producto de inmediato a los clientes."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Alterar directamente el entorno de produccion elude todos los controles de configuracion y arriesga la disponibilidad del sistema.",
+    "Incorrecto. Reemplazar la base de datos destruye informacion previa y no es el procedimiento para integrar una correccion de codigo fuente.",
+    "Correcto. La integracion de modificaciones exige incorporar el codigo en el entorno de desarrollo controlado y vincularlo con la solicitud de cambio aprobada para asegurar la trazabilidad.",
+    "Incorrecto. La linea base final y la liberacion ocurren tras la verificacion de los cambios, no durante el inicio de la integracion."
+   ],
+   "pistas": [
+    "Piensa en cual es el entorno controlado donde se consolida el cambio tecnico antes de cualquier validacion.",
+    "El cambio debe quedar registrado en el sistema de control de versiones y enlazado con la orden que lo justifico.",
+    "Busca la opcion que une el codigo nuevo a la rama de desarrollo conservando la trazabilidad con la solicitud autorizada."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "Verificacion de cambios",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Tras integrar un ajuste que soluciona un fallo en el calculo de descuentos comerciales, el equipo necesita aplicar la verificacion de cambios. ¿Cual de las siguientes actividades demuestra la aplicacion correcta de este concepto?",
+   "opciones": [
+    "Asignar un nuevo numero de version al ejecutable sin someterlo a pruebas.",
+    "Ejecutar pruebas funcionales y de regresion para confirmar que el fallo desaparecio sin alterar otras funciones.",
+    "Enviar una nueva solicitud de cambio al comite pidiendo autorizacion para compilar.",
+    "Eliminar el historial de versiones anterior para ocultar el defecto que se corrigio."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Numerar una version sin haberla probado es riesgoso y omite por completo la etapa de verificacion.",
+    "Correcto. La verificacion de cambios requiere realizar pruebas directas sobre la correccion y pruebas de regresion para comprobar que no se introdujeron nuevos errores.",
+    "Incorrecto. Las pruebas son parte de la implementacion del cambio que ya fue previamente aprobado; no requieren otra aprobacion inicial.",
+    "Incorrecto. El historial de versiones debe preservarse siempre para mantener la auditoria y el control de la configuracion."
+   ],
+   "pistas": [
+    "Considera el proposito de comprobar tecnicamente la calidad del software modificado.",
+    "Es necesario validar que la correccion funciona y que el resto de las operaciones no sufrieron impactos negativos.",
+    "Identifica la opcion que recurre a la ejecucion metodica de pruebas sobre el sistema."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Actualizacion de versiones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo completo con exito la correccion de un defecto menor en el modulo de reportes, el cual se encontraba en la version 2.1.0. Al aplicar la actualizacion de versiones, ¿como debe identificarse el nuevo estado del artefacto?",
+   "opciones": [
+    "Cambiar a la version 3.0.0 indicando una reestructuracion completa de la arquitectura.",
+    "Eliminar el numero de version y utilizar unicamente la fecha del dia en el archivo ejecutable.",
+    "Incrementar el identificador a la version 2.1.1 para reflejar formalmente la correccion aplicada.",
+    "Mantener la version 2.1.0 sin cambios para no alterar los registros del cliente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El salto a una version mayor (3.0.0) se reserva para cambios estructurales o incompatibles, no para un parche menor.",
+    "Incorrecto. Reemplazar la numeracion de versiones por fechas destruye los estandares de gestion de la configuracion y versionado semantico.",
+    "Correcto. Al tratarse de una correccion menor de defectos, se actualiza el digito de revision o parche (de 2.1.0 a 2.1.1), manteniendo la trazabilidad.",
+    "Incorrecto. Conservar la misma version impide distinguir entre el archivo con fallas y el archivo corregido."
+   ],
+   "pistas": [
+    "Observa la magnitud del cambio: se trata unicamente de un defecto menor corregido.",
+    "En los esquemas convencionales de versionado, los fallos puntuales incrementan el nivel de parche.",
+    "Busca la alternativa que modifica unicamente el ultimo digito del identificador original."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "Integracion de modificaciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dos desarrolladores trabajaron en el mismo archivo para cumplir dos solicitudes de cambio distintas. Al momento de aplicar la integracion de modificaciones, el sistema reporta un conflicto de fusion (merge conflict). ¿Como debe actuar el equipo?",
+   "opciones": [
+    "Sobrescribir el archivo con los cambios del ultimo programador, descartando el trabajo del primero.",
+    "Analizar y conciliar manualmente las diferencias en el archivo asegurando que ambos cambios aprobados coexistan correctamente.",
+    "Desactivar el sistema de control de versiones para evitar que señale conflictos futuros.",
+    "Cancelar ambas solicitudes de cambio y reiniciar el proyecto desde una version previa."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Sobrescribir sin analizar elimina codigo autorizado y causa perdida de trabajo ya aprobado.",
+    "Correcto. En la integracion, los conflictos de fusion se resuelven analizando y combinando conscientemente las modificaciones para mantener la validez de ambos cambios.",
+    "Incorrecto. Desactivar el control de versiones rompe por completo las bases de la gestion de la configuracion.",
+    "Incorrecto. Cancelar solicitudes autorizadas por un conflicto cotidiano de integracion es innecesario e ineficiente."
+   ],
+   "pistas": [
+    "Piensa en como conciliar el trabajo colaborativo sin perder el aporte de ninguno de los desarrolladores.",
+    "La solucion involucra revisar y unificar las lineas de codigo en conflicto preservando ambas funcionalidades.",
+    "Elige la opcion que describe la mediacion y fusion de diferencias de manera controlada."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "Verificacion de cambios",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se aplico una modificacion tecnica para mejorar la velocidad de carga de la pagina principal. Para aplicar una adecuada verificacion de cambios antes de cerrar la tarea, ¿que evidencia debe recabar el equipo?",
+   "opciones": [
+    "El comprobante de pago de la licencia del software de diseño grafico utilizado.",
+    "La confirmacion verbal del programador de que la modificacion no presenta problemas en su computadora.",
+    "El acta de inicio de proyecto firmada al inicio del semestre.",
+    "Reportes comparativos de pruebas de carga y tiempo de respuesta que evidencien la mejora obtenida."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los pagos administrativos de licencias no tienen relacion con la verificacion del comportamiento funcional o no funcional del software.",
+    "Incorrecto. Las afirmaciones verbales carecen de respaldo formal y no constituyen evidencia tecnica verificable de configuracion.",
+    "Incorrecto. El acta de inicio es un documento de gestion general del proyecto que no valida la implementacion de un cambio especifico.",
+    "Correcto. La verificacion de cambios exige pruebas tecnicas objetivas y documentadas (como mediciones de rendimiento) que respalden que el cambio resolvio el objetivo."
+   ],
+   "pistas": [
+    "Determina que tipo de prueba técnica responde directamente a la mejora de velocidad implementada.",
+    "La evidencia debe ser cuantitativa, reproducible y almacenada formalmente.",
+    "Selecciona la opcion que menciona informes de pruebas de rendimiento y respuesta."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "Actualizacion de versiones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un sistema bancario que opera en la version 3.2.1 recibe una nueva funcionalidad aprobada para transferencias internacionales, manteniendo compatibilidad con las funciones previas. Al aplicar la actualizacion de versiones, ¿que identificador corresponde asignar?",
+   "opciones": [
+    "Version 4.0.0, indicando que se rediseño la arquitectura de la aplicacion de manera incompatible.",
+    "Version 3.2.1, ya que no se creo un software completamente nuevo.",
+    "Version 3.2.2, indicando que solo se corrigio un error menor en el codigo.",
+    "Version 3.3.0, reflejando la incorporacion de nueva funcionalidad compatible."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La version mayor (4.0.0) se reserva para cambios que rompen la compatibilidad retroactiva, lo cual no ocurre en este caso.",
+    "Incorrecto. Agregar funcionalidad altera el contenido de la linea base y exige actualizar la identificacion de la version.",
+    "Incorrecto. El incremento de version de parche (3.2.2) se utiliza para soluciones de defectos menores, no para caracteristicas funcionales nuevas.",
+    "Correcto. La incorporacion de nueva funcionalidad compatible con las caracteristicas existentes amerita un incremento en la version menor (de 3.2.1 a 3.3.0)."
+   ],
+   "pistas": [
+    "Analiza el tipo de cambio introducido: es una nueva funcion que no rompe lo existente.",
+    "Bajo el esquema de versionado, la adicion de funciones compatibles afecta al segundo segmento numerico.",
+    "Identifica la opcion que incrementa el digito menor a 3 y reinicia el digito de revision a 0."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "Integracion de modificaciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un ingeniero implemento localmente una modificacion aprobada en el modulo de autenticacion. Para aplicar la integracion de modificaciones asegurando la trazabilidad segun las reglas de GCS, ¿cual es el procedimiento correcto?",
+   "opciones": [
+    "Publicar el codigo en una red social para que otros colegas opinen antes de integrarlo al repositorio.",
+    "Enviar los cambios al repositorio central mediante un commit que incluya en su mensaje el codigo de la solicitud de cambio.",
+    "Copiar el codigo modificado en una memoria USB y pegarlo directamente en el servidor de pruebas sin registrar nada.",
+    "Cerrar la solicitud de cambio en el sistema de gestion asegurando que el codigo quedara en su equipo personal."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Compartir codigo en redes sociales viola politicas de seguridad y no forma parte del proceso de gestion de la configuracion.",
+    "Correcto. Integrar mediante un commit en el repositorio central referenciando el codigo de la solicitud vincula el cambio fisico con su autorizacion formal.",
+    "Incorrecto. Usar medios extraibles directos elude el control de versiones y rompe el registro historico de la configuracion.",
+    "Incorrecto. Mantener el cambio en un equipo local no constituye integracion y deja el sistema centralizado desactualizado."
+   ],
+   "pistas": [
+    "Enfocate en el uso de los canales formales del repositorio de control de versiones.",
+    "El registro de la accion debe permitir saber que solicitud origino esas lineas de codigo.",
+    "Elige la opcion que describe la consolidacion en el repositorio formal con el identificador del cambio."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 195
+}

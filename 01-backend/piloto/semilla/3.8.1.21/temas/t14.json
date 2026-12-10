@@ -1,0 +1,225 @@
+{
+ "tema": "t14",
+ "explicacion": "La semiótica y la jugabilidad son dos conceptos fundamentales al momento de diseñar interfaces gráficas y experiencias en los videojuegos. La semiótica visual se encarga de estudiar cómo los signos, símbolos, colores, formas y elementos visuales comunican significados directos a los jugadores sin necesidad de textos largos o explicaciones complejas. Por otro lado, el diseño de jugabilidad engloba las reglas, las interacciones y la forma en que el usuario experimenta y responde a los estímulos del juego. Cuando combinamos ambos conceptos, logramos que los elementos visuales en pantalla guíen de manera intuitiva las acciones del jugador. Por ejemplo, si un objeto brilla con un tono dorado, la semiótica visual le indica instantáneamente al usuario que es valioso o interactivo, mejorando así la jugabilidad al permitirle tomar decisiones rápidas y fluidas dentro del entorno virtual.",
+ "ejemplo": "En un videojuego de aventura, una puerta con una cruz roja pintada indica visualmente (semiótica visual) que está bloqueada o prohibida. El jugador comprende esto de inmediato y no pierde tiempo intentando abrirla, lo cual optimiza la fluidez y la experiencia del diseño de jugabilidad.",
+ "comprobar": [
+  {
+   "id": "t14-q1",
+   "concepto": "Semiótica visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué función principal cumple la semiótica visual dentro de una interfaz de videojuegos?",
+   "opciones": [
+    "Programar la lógica de colisiones entre los diferentes objetos 3D.",
+    "Comunicar significados y mensajes a través de símbolos, colores y formas.",
+    "Definir el género literario y la historia principal del protagonista.",
+    "Calcular la cantidad de memoria RAM que consumen las texturas gráficas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La lógica de colisiones corresponde a la programación y física del motor de juego, no a la semiótica.",
+    "Correcto. La semiótica visual se enfoca en el estudio de los signos y cómo transmiten información visualmente.",
+    "Incorrecto. La historia y el género literario pertenecen a la narrativa general, no a la semiótica visual.",
+    "Incorrecto. El consumo de memoria es un aspecto técnico de rendimiento, ajeno al estudio de los signos visuales."
+   ],
+   "pistas": [
+    "Piensa en cómo interpretas imágenes, colores o iconos sin leer texto.",
+    "Relaciona el término 'visual' con la transmisión de información mediante elementos gráficos.",
+    "La respuesta correcta involucra signos, símbolos y la comunicación de mensajes."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "Diseño de jugabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿A qué se refiere principalmente el diseño de jugabilidad en el desarrollo de videojuegos?",
+   "opciones": [
+    "A la estructuración de las interacciones, reglas y la experiencia del usuario.",
+    "A la composición de la banda sonora y los efectos de audio 3D.",
+    "A la optimización del código fuente para reducir errores de compilación.",
+    "Al modelado poligonal y creación de mallas 3D para escenarios."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La jugabilidad define cómo interactúa el jugador con las reglas y sistemas del juego.",
+    "Incorrecto. La música y el audio pertenecen a la teoría del sonido, no a la jugabilidad.",
+    "Incorrecto. La optimización de código es una tarea de ingeniería de software y programación.",
+    "Incorrecto. El modelado poligonal forma parte del diseño gráfico 3D, no de la jugabilidad."
+   ],
+   "pistas": [
+    "Piensa en lo que hace que un juego sea divertido y en cómo interactúas con él.",
+    "Busca la opción que mencione reglas e interacciones del usuario.",
+    "La jugabilidad se centra en la experiencia interactiva del jugador con el software."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q3",
+   "concepto": "Semiótica visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si en un videojuego un icono con forma de escudo sobre un personaje indica que tiene mayor defensa, ¿qué concepto se está aplicando?",
+   "opciones": [
+    "Inteligencia artificial básica.",
+    "Semiótica visual.",
+    "Rendering en 2D.",
+    "Teoría del audio por computadora."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La inteligencia artificial controla conductas autónomas, no la representación de iconos.",
+    "Correcto. Se usan símbolos gráficos para comunicar un estado o propiedad de forma visual.",
+    "Incorrecto. El rendering 2D trata sobre cómo se dibuja la imagen en pantalla, no sobre su significado.",
+    "Incorrecto. El audio se relaciona con el sonido, no con elementos gráficos representativos."
+   ],
+   "pistas": [
+    "Observa que se usa un icono gráfico para transmitir un concepto sin usar palabras.",
+    "Piensa en el significado detrás de las formas y símbolos visuales.",
+    "El concepto clave estudia los signos y su significado en la interfaz."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "Diseño de jugabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante el diseño de jugabilidad al integrar interfaces gráficas?",
+   "opciones": [
+    "Porque permite que el usuario comprenda rápidamente cómo interactuar y jugar.",
+    "Porque reduce automáticamente los costos de producción del software.",
+    "Porque elimina la necesidad de utilizar gráficos en tres dimensiones.",
+    "Porque garantiza que el juego funcione sin bugs en cualquier sistema operativo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un buen diseño de jugabilidad facilita la interacción intuitiva y fluida del jugador.",
+    "Incorrecto. Los costos dependen de la gestión del proyecto, no directamente de este diseño.",
+    "Incorrecto. El diseño de jugabilidad es independiente de que el juego sea en 2D o 3D.",
+    "Incorrecto. Los bugs se solucionan con pruebas y depuración, no mediante el diseño de jugabilidad."
+   ],
+   "pistas": [
+    "Piensa en cómo la interacción afecta la experiencia del usuario.",
+    "Relaciona la jugabilidad con la facilidad de uso y la acción del jugador.",
+    "El objetivo principal es guiar la interacción del usuario de forma efectiva."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "Semiótica visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Un diseñador utiliza el color rojo para alertar peligro y verde para indicar salud segura. ¿Qué herramienta conceptual está utilizando?",
+   "opciones": [
+    "Patrones de diseño de software para bases de datos.",
+    "Algoritmos de inteligencia artificial para enemigos.",
+    "Coordenadas espaciales para posicionamiento 3D.",
+    "Semiótica visual mediante el uso de códigos de color."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los patrones de software estructuran código, no comunican colores en interfaces.",
+    "Incorrecto. Los algoritmos de IA controlan comportamientos, no asignan significados a colores.",
+    "Incorrecto. Las coordenadas espaciales ubican objetos en el espacio tridimensional.",
+    "Correcto. Los colores funcionan como signos visuales que comunican significados específicos."
+   ],
+   "pistas": [
+    "Considera cómo los colores transmiten mensajes universales sin texto.",
+    "Piensa en el significado asignado a los estímulos visuales.",
+    "El uso de colores para comunicar información se alinea con la semiótica."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "Diseño de jugabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes acciones corresponde directamente al ámbito del diseño de jugabilidad?",
+   "opciones": [
+    "Definir las reglas sobre cómo el jugador gana o pierde puntos.",
+    "Escribir el código para cargar texturas en la memoria de video.",
+    "Modelar los vértices y polígonos de un escenario montañoso.",
+    "Configurar los parámetros de iluminación ambiental del nivel."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Establecer reglas, metas y sistemas de puntuación forma parte esencial de la jugabilidad.",
+    "Incorrecto. Cargar texturas es una tarea técnica de asset pipeline y programación.",
+    "Incorrecto. Modelar polígonos corresponde al diseño gráfico y creación de objetos.",
+    "Incorrecto. Configurar la iluminación es parte de la estética visual del entorno 3D."
+   ],
+   "pistas": [
+    "Busca la opción relacionada con las reglas y la mecánica del juego.",
+    "La jugabilidad define la experiencia interactiva y las condiciones de éxito o fracaso.",
+    "Piensa en las reglas que rigen la actividad del jugador."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "Semiótica visual",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si una barra de energía en la pantalla disminuye de tamaño y cambia de verde a gris, ¿qué tipo de comunicación se está utilizando?",
+   "opciones": [
+    "Comunicación a través de la semiótica visual para mostrar estado.",
+    "Comunicación basada en síntesis de audio 3D.",
+    "Comunicación mediante protocolos de red multijugador.",
+    "Comunicación por medio de scripts de inteligencia artificial."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La barra utiliza elementos visuales (tamaño y color) para informar el estado del jugador.",
+    "Incorrecto. La síntesis de audio utiliza sonidos, no cambios visuales en pantalla.",
+    "Incorrecto. Los protocolos de red comunican datos entre computadoras, no estados visuales al usuario.",
+    "Incorrecto. Los scripts de IA controlan decisiones de personajes no jugables."
+   ],
+   "pistas": [
+    "Analiza cómo se transmite información a los ojos del jugador en la interfaz.",
+    "El cambio gráfico representa un significado claro sobre el personaje.",
+    "La representación visual de estados pertenece al campo de la semiótica visual."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

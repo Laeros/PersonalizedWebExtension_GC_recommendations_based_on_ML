@@ -1,0 +1,302 @@
+{
+ "tema": "t15",
+ "explicacion": "Una función o curva en el plano puede describirse mediante ecuaciones paramétricas, donde las variables x e y se expresan en función de una tercera variable independiente común llamada parámetro, comúnmente denotada como t: x = x(t) e y = y(t). Esta representación es especialmente útil en física e ingeniería para modelar la trayectoria y posición de un objeto a lo largo del tiempo. Para calcular la derivada dy/dx, que representa la pendiente de la recta tangente a la curva en un punto, no es necesario eliminar el parámetro t algebraicamente. Aplicando la regla de la cadena, se establece que dy/dx = (dy/dt) / (dx/dt), siempre que la derivada dx/dt sea distinta de cero. Si dx/dt = 0 y dy/dt ≠ 0, la recta tangente a la curva es vertical. Este método permite analizar pendientes y razones de cambio directamente desde las funciones paramétricas.",
+ "ejemplo": "Dadas las ecuaciones paramétricas x(t) = t² y y(t) = 3t - 1, halle dy/dx en t = 2. Primero, se derivan ambas funciones respecto a t: dx/dt = 2t y dy/dt = 3. Luego, se aplica la fórmula dy/dx = (dy/dt) / (dx/dt) = 3 / (2t). Finalmente, evaluando en t = 2, se obtiene dy/dx = 3 / (2 · 2) = 3/4.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "Derivación de funciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas las ecuaciones paramétricas x(t) = t² + 3 y y(t) = 2t³ - 1, calcule el valor de la derivada dy/dx cuando t = 1.",
+   "opciones": [
+    "6",
+    "2",
+    "1/3",
+    "3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Corresponde únicamente a dy/dt evaluada en t = 1, omitiendo dividir entre dx/dt.",
+    "Incorrecto. Corresponde únicamente a dx/dt evaluada en t = 1, sin considerar la razón dy/dt.",
+    "Incorrecto. Este resultado invierte la fórmula, calculando dx/dy = 2t/(6t²) = 1/(3t) = 1/3 en lugar de dy/dx.",
+    "Correcto. Se calcula dx/dt = 2t y dy/dt = 6t². Por lo tanto, dy/dx = (6t²)/(2t) = 3t. Al evaluar en t = 1 se obtiene dy/dx = 3."
+   ],
+   "pistas": [
+    "Recuerde que para hallar dy/dx se debe calcular el cociente entre las derivadas de y y x respecto al parámetro t.",
+    "Calcule por separado la derivada dx/dt y la derivada dy/dt usando las reglas de derivación de potencias.",
+    "Plantee el cociente (dy/dt) / (dx/dt) = (6t²) / (2t), simplifique a 3t y finalmente sustituya t = 1."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3*x",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "6",
+    "2",
+    "1/3",
+    "3"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "Ecuaciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una curva está dada paramétricamente por x(t) = 2t + 1 y y(t) = (t - 1)² + 3. ¿Cuál es el valor de y cuando x = 5?",
+   "opciones": [
+    "12",
+    "7",
+    "3",
+    "4"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Resulta de un despeje erróneo del parámetro, tomando t = 4 en lugar de t = 2.",
+    "Incorrecto. Se obtiene al sustituir erróneamente x = 5 en la variable t dentro de y(t).",
+    "Incorrecto. Corresponde a evaluar y en t = 1, valor para el cual x sería 3 y no 5.",
+    "Correcto. De x(t) = 5 se deduce 2t + 1 = 5, lo que da t = 2. Sustituyendo t = 2 en y(t) resulta (2 - 1)² + 3 = 1 + 3 = 4."
+   ],
+   "pistas": [
+    "Identifique primero el valor del parámetro t correspondiente a la coordenada x indicada.",
+    "Iguale la ecuación x(t) a 5 para despejar t: 2t + 1 = 5.",
+    "Con el valor t = 2, sustituya en la ecuación de y(t) para calcular (2 - 1)² + 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "((x - 3)/2)**2 + 3",
+   "punto": "5",
+   "lado": "+-",
+   "opciones_sympy": [
+    "12",
+    "7",
+    "3",
+    "4"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4"
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Derivación de funciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas las ecuaciones paramétricas x(t) = 3t² - 1 y y(t) = t³ + 2t, halle el valor de la pendiente dy/dx en el punto donde t = 2.",
+   "opciones": [
+    "7/6",
+    "12",
+    "6/7",
+    "14"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Se calcula dy/dt = 3t² + 2 y dx/dt = 6t. Evaluando en t = 2, dy/dt = 14 y dx/dt = 12, con lo cual dy/dx = 14/12 = 7/6.",
+    "Incorrecto. Es únicamente dx/dt evaluada en t = 2.",
+    "Incorrecto. Este valor corresponde a dx/dy = (dx/dt)/(dy/dt), invirtiendo el orden correcto del cociente.",
+    "Incorrecto. Es únicamente la derivada dy/dt evaluada en t = 2, sin dividir entre dx/dt."
+   ],
+   "pistas": [
+    "La pendiente de la recta tangente dy/dx se obtiene como el cociente de las derivadas de y y x con respecto a t.",
+    "Diferencie x(t) e y(t) respecto a t y evalúe ambas derivadas en t = 2.",
+    "Divida el valor dy/dt = 14 entre el valor dx/dt = 12 y simplifique la fracción."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(3*x**2 + 2)/(6*x)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "7/6",
+    "12",
+    "6/7",
+    "14"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "7/6"
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Derivación de funciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para la curva paramétrica x(t) = cos(t) y y(t) = sin(t), ¿cuál es el valor de la derivada dy/dx en t = π/4?",
+   "opciones": [
+    "1",
+    "-1",
+    "0",
+    "√2"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se omitió el signo negativo al derivar cos(t), cuya derivada es -sin(t).",
+    "Correcto. dx/dt = -sin(t) y dy/dt = cos(t). Luego dy/dx = cos(t)/(-sin(t)) = -cot(t). En t = π/4, -cot(π/4) = -1.",
+    "Incorrecto. Confunde la derivada con el valor de funciones trigonométricas en otros ángulos.",
+    "Incorrecto. Resulta de operar erróneamente los valores de seno y coseno sin simplificar el cociente."
+   ],
+   "pistas": [
+    "Recuerde las derivadas trigonométricas estándar para obtener dx/dt y dy/dt.",
+    "Preste atención al signo: la derivada de cos(t) respecto a t es -sin(t).",
+    "Forme el cociente cos(t)/(-sin(t)) y evalúe en t = π/4 sabiendo que sen(π/4) = cos(π/4)."
+   ],
+   "operacion": "evaluar",
+   "expresion": "-cot(x)",
+   "punto": "pi/4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "-1",
+    "0",
+    "sqrt(2)"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1"
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "Derivación de funciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine los valores del parámetro t en los cuales la curva paramétrica x(t) = t³ - 3t y y(t) = 2t² tiene una recta tangente vertical.",
+   "opciones": [
+    "t = 0",
+    "t = -1, t = 1",
+    "t = -√3, t = √3",
+    "t = -3, t = 3"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. En t = 0 se anula dy/dt = 4t, lo que genera una recta tangente horizontal, no vertical.",
+    "Correcto. Una tangente vertical ocurre cuando dx/dt = 0 y dy/dt ≠ 0. Aquí dx/dt = 3t² - 3 = 0 implica t² = 1, dando t = -1 y t = 1.",
+    "Incorrecto. Corresponde a la solución de t² - 3 = 0 y no de 3t² - 3 = 0.",
+    "Incorrecto. Proviene de resolver erróneamente 3t² - 3 = 0 olvidando simplificar el factor 3."
+   ],
+   "pistas": [
+    "Una tangente vertical se presenta cuando la tasa de cambio dx/dt es igual a cero y dy/dt no es cero.",
+    "Derive x(t) = t³ - 3t respecto a t e iguale el resultado a cero.",
+    "Resuelva la ecuación 3t² - 3 = 0 dividiendo entre 3 y despejando t."
+   ],
+   "operacion": "resolver",
+   "expresion": "3*x**2 - 3",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "-1, 1",
+    "-sqrt(3), sqrt(3)",
+    "-3, 3"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-1, 1}"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Ecuaciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas las ecuaciones paramétricas x(t) = eᵗ y y(t) = 2e^(2t) + 1, exprese y en términos de x y calcule el valor de y cuando x = 3.",
+   "opciones": [
+    "7",
+    "19",
+    "37",
+    "13"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Corresponde a asumir que e^(2t) es x, resultando en 2(3) + 1 = 7.",
+    "Correcto. Como x = eᵗ, entonces e^(2t) = (eᵗ)² = x². La relación cartesiana es y = 2x² + 1. Al evaluar en x = 3, se obtiene y = 2(3)² + 1 = 19.",
+    "Incorrecto. Resulta de calcular (2·3)² + 1 = 37, aplicando mal la potencia al multiplicar antes de elevar al cuadrado.",
+    "Incorrecto. Se obtiene al sustituir erróneamente e^(2t) por 2x en lugar de x²."
+   ],
+   "pistas": [
+    "Escriba el término e^(2t) como una potencia de eᵗ usando las leyes de exponentes.",
+    "Note que e^(2t) = (eᵗ)² = x², lo que elimina el parámetro t en favor de x.",
+    "Evalúe la función resultante y = 2x² + 1 sustituyendo el valor x = 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*x**2 + 1",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "7",
+    "19",
+    "37",
+    "13"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "19"
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Derivación de funciones paramétricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el valor de la derivada dy/dx para las ecuaciones paramétricas x(t) = 4√t y y(t) = t² en t = 4.",
+   "opciones": [
+    "4",
+    "8",
+    "16",
+    "1/8"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Proviene de un error al derivar 4√t o al simplificar los radicales.",
+    "Correcto. dx/dt = 4/(2√t) = 2/√t y dy/dt = 2t. Evaluando en t = 4: dx/dt = 2/√4 = 1 y dy/dt = 2(4) = 8. Por tanto dy/dx = 8/1 = 8.",
+    "Incorrecto. Corresponde a multiplicar dy/dt y dx/dt en vez de dividirlas.",
+    "Incorrecto. Invierte la razón de cambio calculando dx/dy en vez de dy/dx."
+   ],
+   "pistas": [
+    "Derive x(t) recordando que la derivada de √t es 1/(2√t), y derive y(t) con la regla de la potencia.",
+    "Evalúe ambas derivadas por separado en el punto t = 4.",
+    "Divida el valor obtenido para dy/dt entre el valor de dx/dt para hallar dy/dx."
+   ],
+   "operacion": "evaluar",
+   "expresion": "x**(3/2)",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "8",
+    "16",
+    "1/8"
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "8"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 138
+}

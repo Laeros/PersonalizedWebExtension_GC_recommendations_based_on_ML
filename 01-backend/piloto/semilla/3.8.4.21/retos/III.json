@@ -1,0 +1,106 @@
+{
+ "unidad": "III",
+ "caso": "En la empresa FinTechSoft, el equipo finalizó la iteración del módulo de pagos. Para la consolidación de la Unidad III, el líder de configuración emite un Reporte de estado de configuración (CSAR). El informe compila la información del estado de la configuración: registra 15 solicitudes de cambio aprobadas sobre los requisitos de procesamiento, evidenciando la volatilidad de requisitos y la trazabilidad de cambios desde el requerimiento hasta la implementación. Asimismo, se consolida la documentación del estado mediante la estructura documental del proyecto y la medición de métricas de ejecución de pruebas y de gestión: se identificaron 8 defectos en 1000 líneas de código (densidad de defectos) y se auditó el estado de líneas base previo al despliegue.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "Reporte de estado de configuración (CSAR)",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para estructurar un Reporte de estado de configuración (CSAR) efectivo para el módulo de pagos de FinTechSoft según la Unidad III, ¿qué conjunto de elementos informativos debe consolidarse formalmente?",
+   "opciones": [
+    "El manual de usuario final y el plan de marketing del módulo de pagos sin incluir historiales de cambios.",
+    "La lista de salarios del equipo de desarrollo y el cronograma general de contratación de personal.",
+    "Únicamente el código fuente ejecutable junto con las credenciales de acceso a la base de datos de producción.",
+    "Un consolidado que incluya el estado de las líneas base, las solicitudes de cambio procesadas y el registro histórico de los ítems de configuración."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los manuales de usuario y planes de marketing no documentan el estado de la configuración del software.",
+    "Incorrecto. La información administrativa salarial no forma parte de la información ni métricas del estado de la configuración.",
+    "Incorrecto. Los accesos de producción y el binario no constituyen la estructura documental ni el reporte de estado de configuración.",
+    "Correcto. El CSAR compila la información del estado de la configuración, incorporando el estado de líneas base, cambios y registro histórico de ítems."
+   ],
+   "pistas": [
+    "Considera los elementos de información del estado descritos en el proceso de configuración.",
+    "Identifica los registros que documentan la evolución de los ítems y las líneas base.",
+    "La opción correcta reúne el historial de ítems, el estado de líneas base y las solicitudes de cambio."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Densidad de defectos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al proponer un plan de métricas de ejecución de pruebas para evaluar la calidad del módulo de pagos, ¿cómo se calcula e interpreta la densidad de defectos según lo observado en el caso?",
+   "opciones": [
+    "Contando exclusivamente la cantidad total de requisitos cambiados durante el sprint sin evaluar errores.",
+    "Calculando la cantidad de desarrolladores asignados al proyecto dividida entre las pruebas unitarias creadas.",
+    "Dividiendo la cantidad de defectos confirmados entre el tamaño del software (por ejemplo, número de defectos por cada 1000 líneas de código).",
+    "Sumando el tiempo total de reunión del equipo de desarrollo y multiplicándolo por las líneas de código."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El conteo de cambios en requisitos mide volatilidad, no densidad de defectos.",
+    "Incorrecto. La proporción de desarrolladores por prueba no representa la densidad de defectos.",
+    "Correcto. La densidad de defectos es una métrica de ejecución de pruebas que relaciona los defectos hallados con el tamaño del software.",
+    "Incorrecto. El tiempo de reuniones no mide la densidad de defectos del producto software."
+   ],
+   "pistas": [
+    "Piensa en cómo se relaciona el número de errores encontrados con el volumen de código.",
+    "Recuerda que una métrica de densidad compara fallas detectadas contra el tamaño del producto.",
+    "Busca la opción que divide el total de defectos reportados entre la escala o tamaño del código."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "Trazabilidad de cambios",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar el esquema de trazabilidad de cambios para FinTechSoft, ¿cuál es el objetivo principal de este mecanismo dentro del reporte del estado de la configuración?",
+   "opciones": [
+    "Garantizar que no se realicen pruebas de software antes de publicar la aplicación a producción.",
+    "Asignar de manera aleatoria las tareas de programación entre los miembros del equipo sin documentación.",
+    "Eliminar el registro histórico de versiones anteriores para ahorrar espacio en el repositorio central.",
+    "Vincular formalmente cada solicitud de cambio con el requerimiento afectado, los ítems modificados y su prueba correspondiente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La trazabilidad exige verificar y probar cada cambio realizado, no omitir las pruebas.",
+    "Incorrecto. La trazabilidad requiere registro riguroso y documentado, no asignaciones aleatorias descontroladas.",
+    "Incorrecto. Eliminar historiales destruye la trazabilidad y la memoria del estado de configuración.",
+    "Correcto. La trazabilidad de cambios permite rastrear la relación entre la solicitud, la modificación en los ítems de configuración y su verificación."
+   ],
+   "pistas": [
+    "Reflexiona sobre el propósito de seguir el rastro de una modificación desde su origen.",
+    "Conecta la solicitud de cambio con los elementos de software impactados y comprobados.",
+    "La respuesta correcta establece el vínculo explícito entre requerimiento, ítem modificado y su validación."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 20
+}

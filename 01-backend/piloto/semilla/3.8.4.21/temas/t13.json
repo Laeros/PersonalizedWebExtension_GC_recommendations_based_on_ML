@@ -1,0 +1,225 @@
+{
+ "tema": "t13",
+ "explicacion": "El despliegue de aplicaciones es el proceso mediante el cual una solución de software se prepara, empaqueta y transfiere desde los entornos de desarrollo hacia los entornos de liberación, permitiendo que esté disponible para el usuario final de forma segura y controlada. Para lograr un despliegue exitoso, se requiere definir adecuadamente las estrategias de despliegue, tales como despliegues directos, progresivos o por fases, las cuales determinan cómo se introduce el nuevo software minimizando los riesgos de interrupción del servicio. Asimismo, el empaquetado de software permite agrupar el código ejecutable, bibliotecas, scripts y archivos de configuración en artefactos estandarizados y listos para ser instalados. Finalmente, la gestión de entornos de liberación garantiza que existan ambientes controlados y aislados (como desarrollo, pruebas, preproducción y producción) con las configuraciones apropiadas para validar la aplicación antes de su puesta en marcha final. La correcta combinación de estos elementos facilita liberaciones continuas, predecibles y de alta calidad dentro de la gestión de la configuración del software.",
+ "ejemplo": "Un equipo de desarrollo prepara la versión 2.0 de un sistema web. Primero, compilan el código y agrupan los binarios y librerías en una imagen contenedora inmutable (empaquetado de software). Luego, despliegan este paquete en un entorno de pruebas staging (entorno de liberación) para validar su correcto comportamiento sin afectar a los usuarios. Finalmente, aplican una estrategia de despliegue progresivo (Canary) enviando el 10% del tráfico a la nueva versión para evaluar estabilidad antes de migrar el 100% en producción.",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Estrategias de despliegue",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de utilizar una estrategia de despliegue progresivo al liberar software?",
+   "opciones": [
+    "Eliminar la necesidad de empaquetar la aplicación antes de su distribución.",
+    "Modificar la estructura de la base de datos sin generar respaldos.",
+    "Reemplazar el código fuente en el repositorio sin realizar pruebas previas.",
+    "Reducir el riesgo de caídas globales al actualizar el software de manera gradual."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El empaquetado sigue siendo indispensable para poder desplegar el software.",
+    "Incorrecto. La estrategia de despliegue no busca alterar bases de datos sin respaldos, lo cual representa un alto riesgo.",
+    "Incorrecto. El despliegue se enfoca en la entrega del artefacto funcional, no en omitir pruebas en el repositorio.",
+    "Correcto. Permite monitorear el impacto de los cambios en un grupo reducido de usuarios antes de completar el despliegue general."
+   ],
+   "pistas": [
+    "Piensa en cómo afecta una falla a los usuarios cuando una actualización se entrega a todos al mismo tiempo versus a un grupo pequeño.",
+    "Identifica la opción que busca mitigar riesgos operacionales durante la introducción del cambio.",
+    "La respuesta correcta destaca la entrega gradual para evitar fallos masivos."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "Empaquetado de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué acción define adecuadamente la fase de empaquetado de software en el proceso de liberación?",
+   "opciones": [
+    "La redacción de las actas de reunión del comité de control de cambios.",
+    "El diseño de las interfaces de usuario y maquetas del software.",
+    "La asignación de credenciales a los usuarios finales del sistema.",
+    "La agrupación de ejecutables, dependencias y configuraciones en un artefacto distribuible."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Documentar reuniones pertenece a la gestión administrativa del cambio.",
+    "Incorrecto. El diseño de interfaz ocurre en fases previas del desarrollo de software.",
+    "Incorrecto. La asignación de credenciales es una tarea de administración de accesos, no de empaquetado.",
+    "Correcto. Empaquetar consiste en consolidar los elementos requeridos para que la aplicación ejecute en un artefacto estandarizado."
+   ],
+   "pistas": [
+    "Recuerda la definición de empaquetar como la creación de un paquete o artefacto listo para instalar.",
+    "Busca la opción que menciona agrupar componentes y dependencias del sistema.",
+    "La respuesta correcta involucra consolidar ejecutables y configuraciones en un solo entregable."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Entornos de liberación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo requiere validar una aplicación en un ambiente idéntico a producción antes de la salida en vivo. ¿Qué entorno deben utilizar?",
+   "opciones": [
+    "Entorno de pruebas unitarias.",
+    "Entorno de archivo histórico.",
+    "Entorno de preproducción o staging.",
+    "Entorno de desarrollo local."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las pruebas unitarias validan componentes aislados y no simulan el ambiente productivo real.",
+    "Incorrecto. Un entorno de archivo almacena datos o versiones antiguas sin uso activo de validación.",
+    "Correcto. Preproducción o staging replica las condiciones de producción para pruebas finales de integración.",
+    "Incorrecto. El entorno local sirve para la construcción inicial y varía según el equipo de cada programador."
+   ],
+   "pistas": [
+    "Analiza cuál entorno de la cadena de liberación imita la infraestructura de producción final.",
+    "Descarte ambientes locales o de pruebas aisladas que no reflejan el comportamiento global.",
+    "El entorno buscado suele denominarse staging o preproducción."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Estrategias de despliegue",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un equipo aplica una estrategia de despliegue directo (Big Bang) en producción y surge un error crítico, ¿cuál es la consecuencia técnica principal?",
+   "opciones": [
+    "El error solo afecta al 5% de los usuarios mientras el resto usa la versión estable.",
+    "El fallo afecta de inmediato a la totalidad de los usuarios del sistema.",
+    "Se crea de forma automática una versión corregida sin intervención humana.",
+    "El servidor redirige automáticamente el tráfico al entorno de desarrollo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Limitar el impacto al 5% corresponde a una estrategia progresiva (Canary), no al despliegue directo.",
+    "Correcto. Al sustituir todo el sistema de una sola vez, cualquier fallo impacta a todos los usuarios simultáneamente.",
+    "Incorrecto. El despliegue directo no genera correcciones automáticas de código.",
+    "Incorrecto. Los entornos de desarrollo no reciben tráfico de producción de forma automática."
+   ],
+   "pistas": [
+    "Considera que en el despliegue directo se reemplaza el 100% de la versión anterior de golpe.",
+    "Evalúa qué ocurre con el universo total de usuarios si el artefacto instalado falla.",
+    "La respuesta correcta indica un impacto total e inmediato sobre el servicio."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Empaquetado de software",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué estructura de empaquetado asegura que una aplicación se ejecute exactamente igual en todos los entornos de liberación?",
+   "opciones": [
+    "Copiar el código fuente sin compilar a cada servidor y compilar manualmente en producción.",
+    "Descargar las librerías desde internet directamente en el servidor de producción al iniciar.",
+    "Construir un artefacto inmutable que incluya el ejecutable, runtime y dependencias necesarias.",
+    "Empaquetar únicamente los archivos de base de datos sin incluir los binarios del sistema."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Compilar manualmente en cada servidor genera inconsistencias por diferencias de ambiente.",
+    "Incorrecto. Descargar dependencias en producción introduce variabilidad y riesgos de red o versiones.",
+    "Correcto. Un artefacto inmutable (como un contenedor o paquete autosuficiente) garantiza repetibilidad y consistencia entre entornos.",
+    "Incorrecto. Omitir los binarios impide la ejecución del aplicativo."
+   ],
+   "pistas": [
+    "Piensa en un enfoque donde el paquete creado no cambie al trasladarse de un ambiente a otro.",
+    "Busca el principio de inmutabilidad y empaquetado completo de dependencias.",
+    "La respuesta correcta se basa en crear un artefacto inmutable distribuible."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "Entornos de liberación",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Al auditar el proceso de liberación de una empresa, detectas que las pruebas funcionales finales se realizan directamente en el entorno de producción. ¿Por qué es una práctica inadecuada?",
+   "opciones": [
+    "Porque optimiza demasiado el tiempo de respuesta al cliente.",
+    "Porque incrementa el espacio en disco utilizado en el entorno de desarrollo.",
+    "Porque pone en riesgo la estabilidad del servicio y la integridad de los datos reales.",
+    "Porque impide el uso de herramientas de control de versiones."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Probar en producción no es una optimización válida, es un riesgo operativo grave.",
+    "Incorrecto. No afecta el espacio en disco de los entornos de desarrollo aislados.",
+    "Correcto. Ejecutar pruebas no validadas en producción puede corruptor datos reales o provocar caídas del servicio activo.",
+    "Incorrecto. El control de versiones es independiente de dónde se ejecuten las pruebas."
+   ],
+   "pistas": [
+    "Sopesa los riesgos de ejecutar transacciones de prueba sobre una base de datos con clientes reales.",
+    "Evalúa el impacto en la disponibilidad e integridad del sistema vivo.",
+    "La respuesta correcta resalta el peligro para la estabilidad del servicio y los datos reales."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Estrategias de despliegue",
+   "nivel_bloom": "Crear",
+   "enunciado": "Debes diseñar un plan de despliegue para una aplicación bancaria crítica que exige cero tiempo de inactividad. ¿Qué estrategia debes proponer?",
+   "opciones": [
+    "Despliegue directo sin entorno de pruebas previo.",
+    "Despliegue manual archivo por archivo mientras los usuarios transaccionan.",
+    "Despliegue Blue-Green, alternando el tráfico entre dos entornos idénticos mediante el enrutador.",
+    "Despliegue con parada programada total durante horas de la noche."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Omitir pruebas en un sistema crítico representa un riesgo inaceptable.",
+    "Incorrecto. Modificar archivos manualmente en caliente genera inestabilidad y fallas catastróficas.",
+    "Correcto. Blue-Green mantiene dos entornos (uno activo y uno pasivo actualizado); al validar, el enrutador conmuta el tráfico al instante sin interrupción.",
+    "Incorrecto. Una parada programada implica tiempo de inactividad, lo que incumple el requisito."
+   ],
+   "pistas": [
+    "Necesitas un esquema que mantenga una versión funcionando mientras la nueva se prepara en paralelo.",
+    "Busca la estrategia basada en dos ambientes idénticos (Azul y Verde) y conmutación de tráfico.",
+    "La respuesta correcta es el despliegue Blue-Green."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 32
+}

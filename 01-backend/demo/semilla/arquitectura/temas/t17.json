@@ -1,0 +1,225 @@
+{
+ "tema": "t17",
+ "explicacion": "Los atributos de calidad son propiedades medibles o apreciables de un sistema de software que indican qué tan bien satisface las necesidades de los usuarios y desarrolladores. En el marco del análisis de la calidad del diseño de software, estos atributos incluyen aspectos como el rendimiento, la seguridad, la mantenibilidad, la disponibilidad y la usabilidad. Mientras que la funcionalidad describe lo que el sistema hace, los atributos de calidad determinan la forma o cuán bien lo ejecuta. Para estructurar, organizar y evaluar estas propiedades de manera sistemática, se emplean modelos de calidad reconocidos en la industria, como ISO/IEC 25010 o McCall. Estos atributos se especifican formalmente mediante requisitos no funcionales durante el diseño arquitectónico. Comprender la relación entre atributos de calidad, modelos de calidad y requisitos no funcionales es fundamental para evaluar el comportamiento del software y garantizar un diseño sólido antes de la implementación final del sistema.",
+ "ejemplo": "Ejemplo: Un banco requiere que su sistema procese transferencias interbancarias en menos de dos segundos. El atributo de calidad evaluado aquí es el rendimiento (tiempo de respuesta). Esto se documenta dentro de los requisitos no funcionales del proyecto y se analiza utilizando modelos de calidad estandarizados para verificar la eficiencia del diseño arquitectónico.",
+ "comprobar": [
+  {
+   "id": "t17-q1",
+   "concepto": "Atributos de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se definen principalmente los atributos de calidad en la arquitectura de software?",
+   "opciones": [
+    "Secuencias de pasos algorítmicos que ejecutan las funciones principales del sistema.",
+    "Líneas de código fuente escritas exclusivamente en lenguajes de programación estructurados.",
+    "Diagramas UML que representan únicamente las interfaces gráficas del usuario.",
+    "Propiedades medibles o apreciables que caracterizan el comportamiento no funcional del sistema."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las secuencias de pasos algorítmicos corresponden a la lógica funcional y no a los atributos de calidad.",
+    "Incorrecto. El código fuente es la implementación, no la definición conceptual de los atributos de calidad.",
+    "Incorrecto. Los diagramas UML son herramientas de modelado, no definen en sí mismos la propiedad del atributo de calidad.",
+    "Correcto. Los atributos de calidad son propiedades medibles o apreciables del software como la mantenibilidad o disponibilidad."
+   ],
+   "pistas": [
+    "Piensa en la propiedad general del software que evalúa 'cómo' se comporta el sistema.",
+    "Recuerda que no se refieren a las funciones individuales, sino a características del diseño evaluable.",
+    "La opción correcta identifica los atributos de calidad como propiedades medibles o apreciables del comportamiento no funcional."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q2",
+   "concepto": "Atributos de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes opciones constituye un ejemplo representativo de un atributo de calidad?",
+   "opciones": [
+    "Calcular el impuesto a las ventas.",
+    "Mantenibilidad.",
+    "Registrar a un nuevo usuario.",
+    "Imprimir una factura de venta."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Calcular impuestos es un requisito funcional o regla de negocio.",
+    "Correcto. La mantenibilidad es un atributo de calidad que indica la facilidad para modificar el software.",
+    "Incorrecto. Registrar un usuario es una funcionalidad o caso de uso del sistema.",
+    "Incorrecto. Imprimir una factura es una función específica del sistema."
+   ],
+   "pistas": [
+    "Distingue entre lo que el sistema 'hace' (función) y 'cuán bien' lo hace.",
+    "Busca el término que exprese una propiedad global del software y no una acción puntual.",
+    "El atributo de calidad de la lista indica qué tan fácil es modificar o reparar el software."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q3",
+   "concepto": "Atributos de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según el análisis de calidad en la arquitectura de software, ¿cuál es la diferencia clave entre la funcionalidad y los atributos de calidad?",
+   "opciones": [
+    "La funcionalidad define qué hace el sistema y los atributos determinan cuán bien lo hace.",
+    "La funcionalidad trata sobre lenguajes de programación y los atributos sobre hardware.",
+    "La funcionalidad es siempre opcional y los atributos de calidad son siempre obligatorios.",
+    "La funcionalidad solo aplica a bases de datos y los atributos a la interfaz de usuario."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La funcionalidad especifica las tareas o servicios que realiza el sistema, mientras que los atributos evalúan aspectos como rendimiento o seguridad.",
+    "Incorrecto. Ambos conceptos aplican al software en general, no se dividen entre lenguaje y hardware.",
+    "Incorrecto. La funcionalidad no es opcional, es la razón principal de existencia del software.",
+    "Incorrecto. La funcionalidad abarca todas las capas del sistema, no únicamente las bases de datos."
+   ],
+   "pistas": [
+    "Reflexiona sobre los términos 'qué hace' versus 'cuán bien lo hace'.",
+    "Identifica cuál opción compara la función ejecutada con las propiedades de calidad del sistema.",
+    "La respuesta correcta establece que la funcionalidad responde a 'qué hace' y los atributos a 'cuán bien lo hace'."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q4",
+   "concepto": "Modelos de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un modelo de calidad en el contexto del software?",
+   "opciones": [
+    "Una herramienta para convertir código ejecutable directamente a diagrama de clases.",
+    "Un conjunto de diagramas de secuencia que muestran el tráfico de red en tiempo real.",
+    "Un marco o estructura estándar que categoriza y organiza diversos atributos de calidad.",
+    "Un algoritmo de ordenamiento rápido para optimizar bases de datos relacionales."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las herramientas de ingeniería inversa no son modelos de calidad.",
+    "Incorrecto. Los diagramas de secuencia de red son artefactos de diseño o monitoreo, no un modelo de calidad.",
+    "Correcto. Un modelo de calidad clasifica y organiza las características y subcaracterísticas de calidad del software.",
+    "Incorrecto. Un algoritmo de ordenamiento es un componente de software, no un modelo de calidad."
+   ],
+   "pistas": [
+    "Piensa en el propósito de estandarizar u organizar los atributos de calidad.",
+    "Busca la opción que defina una estructura o marco conceptual de clasificación.",
+    "La opción correcta menciona el marco estandarizado que categoriza los atributos de calidad."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q5",
+   "concepto": "Modelos de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes es un estándar o modelo reconocido para categorizar los atributos de calidad del software?",
+   "opciones": [
+    "TCP/IP.",
+    "HTTP/2.",
+    "ISO/IEC 25010.",
+    "SQL-92."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. TCP/IP es un conjunto de protocolos de comunicación en red.",
+    "Incorrecto. HTTP/2 es un protocolo de transferencia de hipertexto en redes.",
+    "Correcto. ISO/IEC 25010 es un estándar internacional ampliamente utilizado como modelo de calidad de software.",
+    "Incorrecto. SQL-92 es un estándar para el lenguaje de consulta estructurado de bases de datos."
+   ],
+   "pistas": [
+    "Identifica cuál de las opciones corresponde a una norma ISO de calidad de software.",
+    "Excluye los protocolos de red y lenguajes de consulta de bases de datos.",
+    "El estándar buscado comienza con las siglas ISO/IEC."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t17-q6",
+   "concepto": "Requisitos no funcionales",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿De qué manera se relacionan los requisitos no funcionales con los atributos de calidad?",
+   "opciones": [
+    "Los requisitos no funcionales son siempre automáticos y no se documentan.",
+    "Los requisitos no funcionales reemplazan por completo la necesidad de medir la calidad.",
+    "Los requisitos no funcionales describen únicamente las ecuaciones matemáticas del dominio.",
+    "Los requisitos no funcionales especifican los criterios y restricciones relativas a los atributos de calidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se deben analizar y documentar formalmente durante el desarrollo.",
+    "Incorrecto. No reemplazan la medición, sino que la hacen explícita mediante restricciones y metas.",
+    "Incorrecto. No se limitan a ecuaciones matemáticas, sino a restricciones del sistema.",
+    "Correcto. Los requisitos no funcionales capturan de forma concreta y medible las expectativas sobre los atributos de calidad."
+   ],
+   "pistas": [
+    "Considera cómo se especifican en el proyecto las expectativas sobre la calidad del software.",
+    "Observa la opción que conecta la especificación de restricciones con los atributos de calidad.",
+    "La respuesta correcta indica que los requisitos no funcionales especifican criterios y restricciones de calidad."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q7",
+   "concepto": "Requisitos no funcionales",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes enunciados representa un requisito no funcional?",
+   "opciones": [
+    "El administrador debe autenticarse ingresando su nombre y contraseña.",
+    "El sistema debe responder a las consultas en un tiempo máximo de 500 milisegundos.",
+    "El usuario debe poder hacer clic en el botón 'Guardar' para almacenar los datos.",
+    "El sistema debe emitir un reporte semanal en formato PDF."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El proceso de autenticación de usuario es un requisito funcional.",
+    "Correcto. Especifica una restricción de rendimiento (tiempo de respuesta), que es un requisito no funcional.",
+    "Incorrecto. Describir la acción de guardar datos es un requisito funcional.",
+    "Incorrecto. Generar un reporte específico es una funcionalidad del sistema."
+   ],
+   "pistas": [
+    "Busca la declaración que establezca una restricción cuantitativa de desempeño o comportamiento global.",
+    "Diferencia entre las acciones del usuario/sistema y una restricción de tiempo de respuesta.",
+    "La opción correcta establece un límite de 500 milisegundos para el tiempo de respuesta."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 105
+}

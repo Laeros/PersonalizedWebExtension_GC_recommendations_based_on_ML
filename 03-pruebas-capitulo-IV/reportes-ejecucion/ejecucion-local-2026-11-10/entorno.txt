@@ -1,0 +1,16 @@
+Entorno de ejecución local de las pruebas del Capítulo IV
+Fecha de ejecución: 2026-11-10
+
+Sistema operativo : Microsoft Windows 11 Home Single Language 10.0.26200 (64 bits)
+CPU               : 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz - 4 núcleos / 8 hilos, 2419 MHz
+RAM               : 5.04 GB
+Python            : 3.14.6 | scikit-learn 1.9.1 | fastapi 0.162.2 | sqlalchemy 2.0.57
+Node.js           : v24.18.0 | npm 11.16.0
+Playwright        : Version 1.65.0 (Chromium headless con la extensión cargada)
+PostgreSQL        : psql (PostgreSQL) 18.4 (servicio postgresql-x64-18, localhost:5432)
+Base de datos     : elearning_telemetry_test (usuario de pruebas dedicado; credenciales solo como variables de sesión)
+
+Condiciones de carga:
+- Primera ejecución del día (descartada): CPU al 100 % y 402 MB de RAM libre por un videojuego abierto;
+  se cerró antes de las mediciones finales.
+- Ejecución final: carga de CPU medida antes de cada suite: PyTest 23 %, E2E 18 %.

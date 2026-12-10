@@ -1,0 +1,225 @@
+{
+ "tema": "t10",
+ "explicacion": "En la ingeniería de software, las métricas orientadas al tamaño y los atributos de calidad nos permiten cuantificar las características del producto y del proceso. Las métricas orientadas al tamaño se enfocan en medir directamente el tamaño del software desarrollado. Entre ellas destacan las Líneas de Código (LOC), que cuentan las líneas de instrucciones físicas o lógicas, y los Puntos de Función (PF), que miden la funcionalidad entregada al usuario basándose en entradas, salidas, consultas, archivos e interfaces externas de manera independiente del lenguaje de programación. Por otro lado, la confiabilidad evalúa la probabilidad de que el software opere sin fallas durante un tiempo determinado bajo condiciones específicas. Finalmente, el rendimiento mide el comportamiento del sistema respecto al uso de recursos y tiempos de respuesta bajo cargas de trabajo definidas. Estas métricas son fundamentales para planificar proyectos, estimar costos y controlar la calidad del producto final durante su ciclo de vida.",
+ "ejemplo": "Si un módulo de software consta de 500 Líneas de Código (LOC) y durante las pruebas se detectan 5 defectos, la densidad de defectos se calcula dividiendo los defectos entre el tamaño (5 / 0.5 KLOC = 10 defectos por KLOC). Asimismo, si el sistema procesa 5 entradas de usuario estandarizadas y calculamos sus Puntos de Función, podemos estimar el esfuerzo total de programación de forma independiente de si se programó en Java o Python.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "LOC",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo ha finalizado un componente de software en lenguaje Java que cuenta con 1200 líneas de código físicas. Si el estándar de la organización indica que se debe calcular el total de LOC netas excluyendo líneas en blanco y comentarios, y el análisis revela que hay 200 líneas entre comentarios y espacios vacíos, ¿cuál es el valor de LOC netas a registrar para la métrica?",
+   "opciones": [
+    "200 LOC",
+    "1000 LOC",
+    "1200 LOC",
+    "1400 LOC"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. 200 representa únicamente la cantidad de líneas excluidas, no el resultado final de LOC netas.",
+    "Correcto. Se restan las 200 líneas de comentarios y espacios vacíos del total de 1200 líneas físicas (1200 - 200 = 1000).",
+    "Incorrecto. 1200 corresponde al total físico bruto sin descontar comentarios ni líneas en blanco.",
+    "Incorrecto. Sumar las líneas en blanco y comentarios no es el procedimiento para obtener las LOC netas de código ejecutable."
+   ],
+   "pistas": [
+    "Recuerda que las métricas orientadas al tamaño basadas en código distinguen entre código ejecutable y elementos decorativos.",
+    "Identifica cuáles líneas deben ser descartadas según la definición de LOC netas.",
+    "Realiza la operación aritmética de sustracción entre el total físico y las líneas no ejecutables."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "Puntos de Función",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para estimar el tamaño funcional de un nuevo sistema de gestión, se identifican 10 entradas externas, 5 salidas externas y 4 archivos lógicos internos. Utilizando un factor de ponderación promedio estándar donde cada entrada vale 4 puntos, cada salida vale 5 puntos y cada archivo vale 10 puntos, ¿cuál es el cálculo correcto de los puntos de función no ajustados?",
+   "opciones": [
+    "65 Puntos de Función",
+    "95 Puntos de Función",
+    "19 Puntos de Función",
+    "105 Puntos de Función"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de un cálculo erróneo en las multiplicaciones de los componentes.",
+    "Incorrecto. Este resultado omite o calcula mal uno de los componentes ponderados del sistema.",
+    "Incorrecto. 19 es simplemente la suma de la cantidad de elementos (10 + 5 + 4) sin aplicar los factores de ponderación.",
+    "Correcto. El cálculo es (10 * 4) + (5 * 5) + (4 * 10) = 40 + 25 + 40 = 105 Puntos de Función."
+   ],
+   "pistas": [
+    "Los Puntos de Función se calculan multiplicando la cantidad de cada componente funcional por su peso asignado.",
+    "Multiplica las entradas por 4, las salidas por 5 y los archivos por 10 antes de sumar los totales.",
+    "Suma los tres subtotales obtenidos para llegar al puntaje funcional total."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "Confiabilidad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un sistema software crítico ha operado durante 200 horas en un entorno de pruebas controlado y ha experimentado exactamente 4 fallas durante ese periodo. ¿Cuál es el valor del Tiempo Medio Entre Fallas (MTBF) para medir la confiabilidad del producto?",
+   "opciones": [
+    "4 horas por falla",
+    "800 horas por falla",
+    "50 horas por falla",
+    "200 horas por falla"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 4 es el número total de fallas, no el resultado del cociente de confiabilidad.",
+    "Incorrecto. 800 resulta de multiplicar el tiempo por las fallas en lugar de dividir.",
+    "Correcto. El MTBF se calcula dividiendo el tiempo total de operación entre el número de fallas (200 / 4 = 50 horas).",
+    "Incorrecto. 200 es el tiempo total acumulado, no el promedio por falla."
+   ],
+   "pistas": [
+    "La confiabilidad utiliza métricas como el tiempo medio entre fallas para evaluar la estabilidad operativa.",
+    "La fórmula del MTBF relaciona el tiempo operacional total con la cantidad de fallas registradas.",
+    "Divide el tiempo total de funcionamiento entre el número de fallas reportadas."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Rendimiento",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la evaluación del rendimiento de una aplicación web, se registra que el servidor procesa una transacción de pago en un tiempo promedio de 2.5 segundos bajo una carga de 100 usuarios concurrentes. Si el objetivo de calidad exige que el tiempo de respuesta sea inferior a 2.0 segundos bajo esa misma carga, ¿qué acción debe tomar el equipo de ingeniería?",
+   "opciones": [
+    "Cambiar la métrica a Puntos de Función para que el tiempo de respuesta cumpla el estándar.",
+    "Optimizar el código y las consultas para reducir el tiempo de respuesta, ya que no cumple la meta.",
+    "Aceptar el sistema tal como está porque 2.5 segundos es una métrica orientada al tamaño adecuada.",
+    "Incrementar el número de líneas de código (LOC) para mejorar automáticamente el rendimiento."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los Puntos de Función miden tamaño funcional, no el rendimiento ni los tiempos de respuesta ante cargas.",
+    "Correcto. Como 2.5 segundos es mayor al límite aceptable de 2.0 segundos, el rendimiento es deficiente y requiere optimización.",
+    "Incorrecto. El tiempo de respuesta no es una métrica orientada al tamaño, y el valor supera el límite permitido.",
+    "Incorrecto. Añadir más líneas de código generalmente empeora o no afecta directamente el rendimiento del sistema."
+   ],
+   "pistas": [
+    "El rendimiento evalúa aspectos como el tiempo de respuesta en relación con los requisitos establecidos.",
+    "Compara el valor obtenido de 2.5 segundos con el límite máximo permitido de 2.0 segundos.",
+    "Determina si el sistema cumple o infringe la meta de rendimiento y selecciona la medida correctiva adecuada."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "LOC",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes afirmaciones describe mejor la principal limitación de utilizar las Líneas de Código (LOC) como métrica orientada al tamaño?",
+   "opciones": [
+    "Mide exclusivamente la funcionalidad orientada al usuario final sin importar las instrucciones internas.",
+    "Es dependiente del lenguaje de programación utilizado, requiriendo más líneas en unos lenguajes que en otros para lograr la misma funcionalidad.",
+    "Calcula de forma automática la confiabilidad y el rendimiento del software en tiempo de ejecución.",
+    "Es una métrica completamente estandarizada a nivel mundial que no presenta variaciones entre desarrolladores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las LOC miden código fuente técnico, no la funcionalidad directa percibida por el usuario.",
+    "Correcto. Las LOC dependen fuertemente del lenguaje; un programa en lenguaje ensamblador tendrá muchas más LOC que uno en un lenguaje de cuarta generación para hacer lo mismo.",
+    "Incorrecto. Las LOC son una métrica estática de tamaño, no miden atributos dinámicos como confiabilidad o rendimiento.",
+    "Incorrecto. No existe un estándar universal estricto de qué constituye una línea de código entre diferentes estilos y lenguajes."
+   ],
+   "pistas": [
+    "Piensa en cómo diferentes lenguajes de programación expresan las mismas instrucciones.",
+    "Considera si un lenguaje de alto nivel requiere la misma cantidad de líneas que uno de bajo nivel.",
+    "Analiza el impacto de la sintaxis del lenguaje en el conteo final de líneas."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "Puntos de Función",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Una de las ventajas fundamentales de los Puntos de Función frente a las Líneas de Código (LOC) en la estimación de proyectos de software es que:",
+   "opciones": [
+    "Reemplazan por completo la necesidad de realizar pruebas de rendimiento y confiabilidad.",
+    "Se obtienen automáticamente compilando el código fuente del sistema en el servidor de pruebas.",
+    "Pueden estimarse desde las primeras etapas del ciclo de vida (como el análisis de requisitos) antes de escribir código.",
+    "Miden directamente el número de errores de hardware presentes en la infraestructura."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No sustituyen las pruebas de rendimiento o confiabilidad, ya que miden tamaño funcional.",
+    "Incorrecto. No se obtienen compilando código fuente, ya que no dependen de las líneas escritas.",
+    "Correcto. Los Puntos de Función se basan en el modelo lógico de requisitos y requerimientos de usuario, permitiendo estimaciones tempranas antes de codificar.",
+    "Incorrecto. No evalúan fallas de hardware ni infraestructura física."
+   ],
+   "pistas": [
+    "Piensa en qué momento del desarrollo del software se conocen las entradas y salidas del sistema.",
+    "Relaciona la métrica con la especificación de requisitos del usuario descrita en fases iniciales.",
+    "Recuerda que no se necesita programar para contar funciones orientadas al negocio."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Confiabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el contexto de las métricas de calidad de software, ¿cómo se relaciona la confiabilidad con la presencia de defectos?",
+   "opciones": [
+    "Un software con alta confiabilidad necesariamente posee un número elevado de fallas diarias en producción.",
+    "La confiabilidad se mide únicamente contando el número total de líneas de código escritas por el equipo.",
+    "A menor cantidad de defectos críticos encontrados y corregidos en operación, mayor tiende a ser la confiabilidad del software.",
+    "La confiabilidad y los defectos son métricas totalmente independientes que no guardan ninguna relación matemática ni lógica."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Un sistema altamente confiable se caracteriza por tener muy pocas o nulas fallas en operación.",
+    "Incorrecto. Las líneas de código miden tamaño, no la confiabilidad operativa del producto.",
+    "Correcto. La confiabilidad mide la probabilidad de operación libre de fallas; por lo tanto, menos defectos significan mayor estabilidad y confiabilidad.",
+    "Incorrecto. Están estrechamente relacionadas, ya que las fallas ocurren debido a defectos presentes en el software."
+   ],
+   "pistas": [
+    "Relaciona la estabilidad del sistema con la cantidad de errores o fallas que experimenta el usuario.",
+    "Piensa en qué sucede con la confianza en un sistema cuando este falla constantemente debido a bugs.",
+    "Identifica que un software confiable opera sin interrupciones gracias a un bajo nivel de defectos."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

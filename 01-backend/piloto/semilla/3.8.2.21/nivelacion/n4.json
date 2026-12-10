@@ -1,0 +1,167 @@
+{
+ "id": "n4",
+ "titulo": "Utiliza métodos de software incorporando las técnicas y actividades requeridas en el ciclo de vida del desarrollo de software.",
+ "origen": "competencia_previa",
+ "explicacion": "El ciclo de vida del desarrollo de software (SDLC) comprende una serie de fases estructuradas, como la especificación de requisitos, diseño, construcción, prueba y verificación, que permiten transformar una necesidad del cliente en un producto funcional. Utilizar métodos de software dentro del SDLC implica incorporar técnicas y actividades sistemáticas para garantizar que cada fase se ejecute con orden y rigor técnico. Para un nivel básico, es fundamental comprender que estas actividades no ocurren de forma aislada, sino que se integran en etapas progresivas. Por ejemplo, la especificación de requerimientos según el estándar IEEE Std 830 guía la fase inicial, mientras que las actividades de verificación y pruebas aseguran que el producto final satisfaga los requerimientos establecidos. Al aplicar estos métodos, los equipos de desarrollo logran estandarizar sus procesos, reducir la introducción de defectos y asegurar que las soluciones informáticas se entreguen cumpliendo con los estándares de calidad esperados desde el inicio hasta la operación del software.",
+ "ejemplo": "En un proyecto de desarrollo de software para una tienda virtual, el equipo aplica el ciclo de vida comenzando con la especificación de requisitos mediante el estándar IEEE Std 830 para documentar claramente qué hará el sistema. Luego, en la fase de construcción y prueba, aplican métodos de software ejecutando pruebas unitarias y de integración para verificar que el código cumpla con dichos requisitos antes de entregar el producto final.",
+ "comprobar": [
+  {
+   "id": "n4-q1",
+   "concepto": "Requisitos del cliente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo necesita iniciar un nuevo proyecto informático asegurando que comprenden y registran formalmente las peticiones del cliente. ¿Cuál de las siguientes acciones aplica correctamente los métodos del ciclo de vida para esta necesidad?",
+   "opciones": [
+    "Comenzar a programar inmediatamente las pantallas principales basándose en suposiciones para mostrárselas al cliente después.",
+    "Diseñar las pruebas de aceptación final sin haber definido previamente qué funciones tendrá el sistema.",
+    "Redactar un documento de especificación de requisitos utilizando el estándar IEEE Std 830 para plasmar las necesidades del cliente antes de iniciar el diseño.",
+    "Implementar métricas de líneas de código (LOC) para medir la velocidad de los desarrolladores en la primera semana."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Programar sin requisitos claros es un error frecuente que genera reprocesos y no cumple con la especificación sistemática.",
+    "Incorrecto. No se pueden diseñar pruebas de aceptación válidas si previamente no se han especificado y valorado las necesidades del cliente.",
+    "Correcto. El uso del estándar IEEE Std 830 permite especificar sistemáticamente los requisitos del cliente, lo cual es la actividad inicial requerida en el ciclo de vida.",
+    "Incorrecto. Las métricas de LOC miden el tamaño del código, pero no corresponden a la actividad de valorar y especificar los requisitos iniciales del cliente."
+   ],
+   "pistas": [
+    "Piense en qué etapa y con qué estándar documentar las peticiones del cliente.",
+    "Recuerde el estándar mencionado en el sílabo para la especificación de requerimientos.",
+    "Busque la opción que relaciona la especificación formal con el inicio del ciclo de desarrollo."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q2",
+   "concepto": "Especificación y diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la fase inicial de un sistema de gestión, el ingeniero de software debe pasar de la necesidad del cliente a la estructuración técnica del producto. ¿Cómo se aplica correctamente esta actividad en el ciclo de vida?",
+   "opciones": [
+    "Aplicando directamente herramientas de prueba estática como SonarQube antes de escribir cualquier línea de código.",
+    "Utilizando los resultados de la especificación sistemática de requisitos para guiar el diseño y construcción del software.",
+    "Calculando el costo de la no calidad mediante métricas financieras avanzadas en la etapa de pruebas de sistema.",
+    "Realizando únicamente pruebas de aceptación sin documentar atributos de diseño ni clases."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las herramientas de análisis estático se aplican sobre código existente, no antes de iniciar la construcción.",
+    "Correcto. El ciclo de vida requiere que la especificación y el diseño sirvan de base estructurada para la construcción y prueba posterior del producto.",
+    "Incorrecto. Los costos de la no calidad se gestionan analizando defectos, pero no es el paso para transformar requisitos en diseño.",
+    "Incorrecto. Omitir el diseño y la documentación de atributos de clases incumple los principios básicos de ingeniería y diseño de calidad."
+   ],
+   "pistas": [
+    "Considere la secuencia lógica entre lo que pide el cliente y cómo se construye técnicamente.",
+    "Recuerde que el diseño utiliza los productos asociados de la especificación previa.",
+    "Seleccione la opción donde el diseño se apoya directamente en la especificación."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q3",
+   "concepto": "Construcción y prueba",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo ha terminado de codificar un módulo del sistema y debe asegurar su correcto funcionamiento antes de pasarlo a producción. ¿Qué actividad del ciclo de vida debe aplicar en este momento?",
+   "opciones": [
+    "Modificar los requisitos iniciales del cliente utilizando el estándar IEEE Std 830 para ajustarlos al código escrito.",
+    "Calcular los puntos de función del sistema sin realizar ninguna ejecución de pruebas.",
+    "Ejecutar pruebas y verificar el producto de software final para garantizar que cumple con los atributos esperados.",
+    "Definir los roles y responsabilidades gerenciales del proyecto de software."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los requisitos no deben alterarse arbitrariamente para ajustarse a un código defectuoso; deben verificarse contra él.",
+    "Incorrecto. Los puntos de función miden el tamaño del software, pero no validan el funcionamiento correcto del módulo construido.",
+    "Correcto. La construcción debe ir seguida de la prueba y verificación del producto final para asegurar su calidad.",
+    "Incorrecto. La definición de roles es una actividad organizativa, no la acción técnica de probar el código construido."
+   ],
+   "pistas": [
+    "Piense en qué se hace inmediatamente después de construir el código.",
+    "Busque el concepto de verificación y comprobación del producto final.",
+    "La respuesta correcta involucra evaluar el funcionamiento del software desarrollado."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q4",
+   "concepto": "Métodos y técnicas del SDLC",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para un proyecto que busca incorporar métodos de software de manera coherente, ¿cómo se deben integrar las técnicas y actividades del ciclo de vida del desarrollo?",
+   "opciones": [
+    "Modificando los objetivos estratégicos de la organización basándose solo en la intuición del programador.",
+    "Eliminando la documentación de diseño para acelerar la escritura de código fuente.",
+    "Aplicando únicamente pruebas automáticas de aceptación al final de la vida del proyecto sin fases intermedias.",
+    "Incorporando metodológicamente actividades de especificación, diseño, construcción, prueba y verificación en las fases correspondientes del desarrollo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las decisiones deben basarse en métodos de ingeniería y métricas, no en la simple intuición.",
+    "Incorrecto. Eliminar la documentación de diseño reduce la calidad y va en contra de los principios de ingeniería de software.",
+    "Incorrecto. Dejar las pruebas únicamente para el final sin fases intermedias contradice las buenas prácticas del ciclo de vida.",
+    "Correcto. Incorporar métodos de software implica seguir las actividades del ciclo de vida (especificación, diseño, construcción, prueba y verificación) de forma ordenada."
+   ],
+   "pistas": [
+    "Analice qué abarca integralmente el ciclo de vida del software.",
+    "Recuerde que se requiere estructurar las fases desde la especificación hasta la verificación.",
+    "Elija la opción que integra múltiples actividades del SDLC de forma metódica."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q5",
+   "concepto": "Verificación del producto final",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al finalizar el desarrollo de una solución informática, el responsable de calidad debe comprobar que el software cumple con lo planificado. ¿Qué aplicación práctica corresponde a este objetivo?",
+   "opciones": [
+    "Rediseñar todo el ciclo de vida desde cero sin considerar los requisitos iniciales.",
+    "Registrar únicamente las quejas del cliente tras el despliegue sin realizar pruebas previas.",
+    "Verificar de forma sistemática el producto final de software y sus productos asociados para asegurar su correcto funcionamiento.",
+    "Incrementar masivamente las líneas de código (LOC) para demostrar mayor esfuerzo en el desarrollo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Rediseñar todo el proyecto sin causa justificada rompe la trazabilidad y los métodos del SDLC.",
+    "Incorrecto. Esperar a las quejas del cliente es una práctica reactiva que denota ausencia de actividades formales de verificación.",
+    "Correcto. La verificación del producto final y sus artefactos asociados es la actividad clave para certificar que el software funciona correctamente.",
+    "Incorrecto. Más líneas de código no garantizan calidad ni equivalen a verificar el producto."
+   ],
+   "pistas": [
+    "Piense en el objetivo final de entregar un producto de software confiable.",
+    "La acción correcta valida tanto el software como sus artefactos asociados.",
+    "Seleccione la opción centrada en comprobar y verificar el resultado final."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

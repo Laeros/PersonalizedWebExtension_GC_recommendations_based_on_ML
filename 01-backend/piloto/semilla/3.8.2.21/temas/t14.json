@@ -1,0 +1,225 @@
+{
+ "tema": "t14",
+ "explicacion": "En el desarrollo de software, asegurar la calidad sin necesidad de ejecutar el código es posible gracias al análisis estático. Este proceso permite revisar el código fuente o la documentación en busca de errores, vulnerabilidades y malas prácticas antes de la fase de pruebas dinámicas. Para lograrlo de forma eficiente, se emplean herramientas especializadas como TestLink, que facilita la gestión y organización de los casos de prueba, y SonarQube, una plataforma líder enfocada en la inspección continua de la calidad del código mediante la medición de la mantenibilidad, seguridad y detección de bugs. Aplicar estas herramientas en un nivel básico implica comprender cómo configurar un proyecto, registrar casos de prueba y ejecutar análisis automatizados para interpretar métricas iniciales que orienten la mejora del software.",
+ "ejemplo": "Un equipo de desarrollo desea verificar las reglas de codificación y detectar posibles vulnerabilidades en su aplicación Java sin ejecutarla. Para ello, integran SonarQube en su entorno de trabajo para realizar un análisis estático del repositorio, obteniendo un reporte con los hallazgos. Simultáneamente, utilizan TestLink para documentar los casos de prueba funcionales planificados para el proyecto.",
+ "comprobar": [
+  {
+   "id": "t14-q1",
+   "concepto": "Análisis estático",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál de las siguientes acciones representa correctamente la aplicación de análisis estático en un proyecto de software?",
+   "opciones": [
+    "Revisar el código fuente con una herramienta automatizada para detectar vulnerabilidades antes de ejecutarlo.",
+    "Probar la velocidad de respuesta del sistema simulando quinientos usuarios concurrentes.",
+    "Ejecutar pruebas unitarias interactivas en un navegador web conectado a una base de datos.",
+    "Validar los requerimientos funcionales directamente con el cliente final mediante entrevistas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: El análisis estático examina el código fuente sin requerir su ejecución.",
+    "Incorrecto: Esto se refiere a pruebas de rendimiento y carga, las cuales son dinámicas.",
+    "Incorrecto: Esto corresponde a pruebas dinámicas y funcionales, no estáticas.",
+    "Incorrecto: Esta es una actividad de elicitación de requisitos, no de análisis estático de código."
+   ],
+   "pistas": [
+    "Piensa en qué significa la palabra 'estático' en el contexto del desarrollo de software.",
+    "El análisis estático no pone en marcha la aplicación.",
+    "Busca la opción que mencione la revisión directa del código fuente sin ejecución."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "TestLink",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un ingeniero de calidad necesita organizar y documentar los casos de prueba de un sistema recién desarrollado. ¿Cómo debe aplicar TestLink en este escenario?",
+   "opciones": [
+    "Crear un plan de pruebas, definir los casos de prueba y estructurarlos dentro de un repositorio centralizado.",
+    "Analizar el código fuente automáticamente para medir la complejidad ciclomática de las funciones.",
+    "Configurar un pipeline de integración continua para compilar la aplicación en cada commit.",
+    "Ejecutar pruebas de estrés automatizadas enviando peticiones HTTP masivas al servidor."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: TestLink es una herramienta de gestión de pruebas diseñada para crear planes y casos de prueba.",
+    "Incorrecto: Esta función corresponde a herramientas de análisis estático como SonarQube.",
+    "Incorrecto: La compilación continua pertenece a herramientas de CI/CD, no a TestLink.",
+    "Incorrecto: TestLink no ejecuta pruebas de estrés automatizadas."
+   ],
+   "pistas": [
+    "Recuerda que TestLink es un administrador de pruebas y no un ejecutor de código.",
+    "Piensa en la gestión y diseño de casos de prueba.",
+    "La herramienta ayuda a estructurar planes de prueba centralizados."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q3",
+   "concepto": "SonarQube",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El equipo de desarrollo observa que su código tiene múltiples advertencias sobre duplicación y malas prácticas. ¿Cómo se aplica SonarQube para resolver este problema?",
+   "opciones": [
+    "Escribiendo manuales de usuario detallados para la fase de aceptación del sistema.",
+    "Diseñando diagramas de casos de uso UML para la validación de los requerimientos del usuario.",
+    "Administrando los perfiles y permisos de los evaluadores dentro de un plan de pruebas.",
+    "Ejecutando un análisis del código fuente para identificar 'code smells', vulnerabilidades y métricas de calidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Los manuales de usuario son documentación funcional, no métricas de código.",
+    "Incorrecto: Los diagramas UML pertenecen al diseño de software, no a SonarQube.",
+    "Incorrecto: La gestión de evaluadores y planes de prueba se realiza en TestLink.",
+    "Correcto: SonarQube se especializa en la inspección continua para detectar code smells y vulnerabilidades."
+   ],
+   "pistas": [
+    "Piensa en qué tipo de hallazgos busca SonarQube en el código.",
+    "La herramienta evalúa la salud técnica del código fuente.",
+    "Busca la opción relacionada con code smells y vulnerabilidades."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "Análisis estático",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al aplicar herramientas estáticas en el control de calidad, ¿en qué momento del ciclo de vida del software se deben utilizar principalmente?",
+   "opciones": [
+    "Únicamente cuando el software se encuentra desplegado en el servidor de producción.",
+    "Antes de la fase de pruebas dinámicas, durante la revisión del código fuente.",
+    "Solamente al momento de recopilar los requerimientos iniciales del sistema.",
+    "Durante la fase de pruebas de aceptación con el cliente final."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto: En producción se monitorea el sistema operativo y dinámico, no con análisis estático de código.",
+    "Correcto: El análisis estático se aplica tempranamente en el código antes de ejecutar pruebas dinámicas.",
+    "Incorrecto: Los requerimientos se recopilan antes de escribir el código.",
+    "Incorrecto: Las pruebas de aceptación son dinámicas y ocurren al final del desarrollo."
+   ],
+   "pistas": [
+    "El análisis estático busca encontrar fallos lo más temprano posible.",
+    "No se espera a que la aplicación esté en producción.",
+    "Se revisa el código antes de ejecutarlo."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "TestLink",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué acción demuestra un uso correcto de TestLink para el seguimiento de la calidad?",
+   "opciones": [
+    "Medir la complejidad ciclomática de los métodos desarrollados en Java o C#.",
+    "Inspeccionar automáticamente las líneas de código duplicadas en un repositorio Git.",
+    "Registrar los resultados de la ejecución de los casos de prueba (exitosos o fallidos) para obtener reportes de estado.",
+    "Generar un reporte de cobertura de pruebas unitarias ejecutadas mediante JUnit."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: La complejidad ciclomática se analiza con herramientas estáticas de código.",
+    "Incorrecto: La inspección de líneas duplicadas es tarea de SonarQube.",
+    "Correcto: TestLink permite registrar la ejecución y los resultados de los casos de prueba.",
+    "Incorrecto: La cobertura de JUnit se mide con herramientas de cobertura de código integradas en el IDE o CI."
+   ],
+   "pistas": [
+    "Piensa en la relación entre TestLink y los resultados de las pruebas.",
+    "La herramienta registra qué pruebas pasaron y cuáles fallaron.",
+    "Sirve para registrar la ejecución manual o automatizada de los tests planificados."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "SonarQube",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para aplicar los estándares de calidad definidos por SonarQube en un proyecto, ¿qué debe hacer el equipo de desarrollo?",
+   "opciones": [
+    "Redactar los casos de prueba funcionales y asociarlos a los requerimientos del cliente.",
+    "Planificar las iteraciones y el backlog de la fase de desarrollo ágil.",
+    "Organizar las carpetas de documentación técnica y manuales de instalación del software.",
+    "Configurar Quality Gates (puertas de calidad) para bloquear la integración si el código no cumple con los umbrales establecidos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: La redacción de casos de prueba funcionales se realiza en TestLink.",
+    "Incorrecto: La planificación del backlog corresponde a metodologías ágiles, no a SonarQube.",
+    "Incorrecto: La organización de manuales no es el objetivo de SonarQube.",
+    "Correcto: Los Quality Gates en SonarQube permiten establecer criterios mínimos de calidad para aprobar el código."
+   ],
+   "pistas": [
+    "SonarQube utiliza umbrales para decidir si un código es aceptable o no.",
+    "Busca el término relacionado con reglas de aprobación en la herramienta.",
+    "Se relaciona con las 'puertas' o filtros de calidad."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "Análisis estático",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es un beneficio directo de aplicar herramientas de análisis estático en la etapa inicial del desarrollo?",
+   "opciones": [
+    "Detectar defectos y vulnerabilidades de forma temprana, reduciendo los costos de corrección.",
+    "Aumentar automáticamente la velocidad de los servidores donde se alojará el sistema.",
+    "Garantizar al 100% que el software no tendrá errores en la fase de producción.",
+    "Eliminar por completo la necesidad de realizar pruebas dinámicas y de aceptación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: Encontrar defectos temprano mediante análisis estático reduce significativamente el costo de corrección.",
+    "Incorrecto: El análisis estático revisa el código fuente, no optimiza la infraestructura de servidores.",
+    "Incorrecto: Ninguna herramienta estática garantiza cero errores en producción.",
+    "Incorrecto: El análisis estático complementa, pero no elimina, las pruebas dinámicas."
+   ],
+   "pistas": [
+    "Piensa en el impacto económico de encontrar errores al inicio frente al final.",
+    "El análisis estático ayuda a prevenir fallos antes de ejecutar la aplicación.",
+    "La detección temprana reduce costos de reparación."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

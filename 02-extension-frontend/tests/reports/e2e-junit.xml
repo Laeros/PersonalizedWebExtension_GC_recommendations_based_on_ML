@@ -1,0 +1,70 @@
+<testsuites id="" name="" tests="9" failures="0" skipped="0" errors="0" time="27.348062">
+<testsuite name="classroom.spec.ts" timestamp="2026-11-10T18:29:42.940Z" hostname="" tests="9" failures="0" skipped="0" time="18.771" errors="0">
+<testcase name="test_extension_injects_single_open_shadow_host_without_touching_native_dom" classname="classroom.spec.ts" time="0.876">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="test_navigation_telemetry_reaches_backend_and_opens_cold_start_modal" classname="classroom.spec.ts" time="0.146">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="test_cold_start_five_questions_unlock_panel_and_render_adaptive_cards" classname="classroom.spec.ts" time="1.02">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[Cold-start enviado -> tarjetas visibles en 297 ms (incluye acciones de Playwright)
+]]>
+</system-out>
+</testcase>
+<testcase name="test_clickstream_and_dwell_time_over_2s_are_recorded" classname="classroom.spec.ts" time="3.148">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="test_three_resources_trigger_risk_inference_and_update_bloom_and_cards" classname="classroom.spec.ts" time="8.821">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[Bloom REMEMBER -> UNDERSTAND | riesgo=true (p=0.5895) | ruta refuerzo-remember -> refuerzo-understand
+]]>
+</system-out>
+</testcase>
+<testcase name="test_cp_nf_01_client_latency_from_recommendations_request_to_shadow_dom_render_under_200ms" classname="classroom.spec.ts" time="2.642">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+<system-out>
+<![CDATA[CP-NF-01 cliente: {"n":20,"mean_ms":34.57,"p50_ms":31.5,"p95_ms":37.8,"max_ms":85.5,"limite_ms":200,"medicion":"performance.now() en la pagina: clic Abrir -> GET /api/v1/recommendations -> renderizado en Shadow DOM (+1 frame)"}
+]]>
+</system-out>
+</testcase>
+<testcase name="test_recommendation_card_click_opens_resource_and_registers_telemetry" classname="classroom.spec.ts" time="0.22">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="test_hostile_page_css_cannot_restyle_widget_and_widget_cannot_restyle_page" classname="classroom.spec.ts" time="0.272">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+<testcase name="test_spa_rerenders_and_host_removal_never_duplicate_or_lose_the_widget" classname="classroom.spec.ts" time="1.626">
+<properties>
+<property name="serial" value="">
+</property>
+</properties>
+</testcase>
+</testsuite>
+</testsuites>

@@ -1,0 +1,225 @@
+{
+ "tema": "t12",
+ "explicacion": "La arquitectura de capas es un patrón de diseño arquitectónico de software ampliamente utilizado para organizar sistemas complejos. Este enfoque divide una aplicación en grupos de componentes orientados a tareas específicas, conocidos como capas o niveles de abstracción. Cada capa tiene un rol y una responsabilidad definidos dentro del sistema, comunicándose principalmente con las capas adyacentes (inmediatamente superior o inferior). Por ejemplo, en una estructura por capas típica de tres niveles, encontramos la capa de presentación (interfaz de usuario), la capa de lógica de negocio (procesamiento de datos y reglas) y la capa de datos o persistencia (acceso a bases de datos). Esta separación permite aislar responsabilidades, promoviendo la modularidad, el mantenimiento continuo y la reutilización del código. Al aplicar el patrón en capas, los cambios realizados en el funcionamiento interno de una capa específica no afectan a las demás, siempre que su interfaz de comunicación se mantenga.",
+ "ejemplo": "Un sistema web bancario estructurado en tres capas: la Capa de Presentación muestra el formulario web para ingresar la solicitud de transferencia; la Capa de Lógica de Negocio verifica el saldo y aplica las reglas bancarias; la Capa de Persistencia actualiza los registros en la base de datos SQL.",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Patrón en capas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el objetivo principal del patrón de arquitectura en capas en el desarrollo de software?",
+   "opciones": [
+    "Eliminar la necesidad de escribir interfaces para la comunicación entre componentes.",
+    "Ejecutar el software en un único servidor físico para optimizar el rendimiento.",
+    "Organizar el sistema en módulos con responsabilidades aisladas orientadas a tareas específicas.",
+    "Permitir que todas las capas accedan libremente a la base de datos sin intermediarios."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Al contrario, las interfaces claras son esenciales para que las capas se comuniquen sin acoplarse.",
+    "Incorrecto. La arquitectura de capas es un patrón lógico de organización de software, no un esquema de despliegue físico.",
+    "Correcto. El patrón organiza el software dividiendo las responsabilidades en niveles independientes para facilitar el mantenimiento.",
+    "Incorrecto. Las capas suelen restringir el acceso directo a datos, obligando a pasar por capas intermedias."
+   ],
+   "pistas": [
+    "Piensa en la razón arquitectónica de separar el código en grupos con funciones distintas.",
+    "Recuerda que el beneficio central es dividir responsabilidades para no mezclar código.",
+    "Busca la opción que menciona la organización por responsabilidades independientes."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q2",
+   "concepto": "Niveles de abstracción",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En la arquitectura de capas, ¿a qué se refiere el concepto de 'nivel de abstracción'?",
+   "opciones": [
+    "Al grado de separación entre los detalles técnicos de implementación y las funciones del sistema.",
+    "Al número total de líneas de código escritas en un módulo específico.",
+    "A la velocidad con la que los datos se transmiten a través del hardware del servidor.",
+    "A la cantidad de usuarios simultáneos que la interfaz del software puede soportar."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Cada nivel de abstracción oculta los detalles de implementación de su capa inferior y ofrece servicios simplificados a la superior.",
+    "Incorrecto. La cantidad de código es una métrica de volumen, no una categoría conceptual de abstracción.",
+    "Incorrecto. La velocidad de transmisión de red es un aspecto físico/infraestructura, no un nivel de abstracción lógico.",
+    "Incorrecto. La capacidad de usuarios se refiere a la concurrencia o rendimiento, no a los niveles conceptuales de abstracción."
+   ],
+   "pistas": [
+    "Relaciona la palabra 'abstracción' con ocultar detalles de implementación.",
+    "Piensa en cómo una capa de nivel superior no necesita saber cómo funciona internamente la inferior.",
+    "La opción correcta menciona ocultar detalles técnicos mediante funciones bien delimitadas."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Estructura por capas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En una estructura típica de tres capas, ¿cuál es la función principal de la capa de presentación?",
+   "opciones": [
+    "Gestionar los permisos de red a nivel de sistema operativo.",
+    "Calcular las reglas financieras y de negocio complejas del sistema.",
+    "Interactuar con el usuario mostrando la interfaz y recibiendo sus entradas.",
+    "Almacenar directamente los registros en tablas de la base de datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La gestión de red a nivel de sistema operativo corresponde a la infraestructura.",
+    "Incorrecto. El procesamiento de reglas del negocio corresponde a la capa de lógica o dominio.",
+    "Correcto. La capa de presentación se encarga exclusivamente de la interfaz con el usuario y la recepción de datos de entrada.",
+    "Incorrecto. La persistencia o almacenamiento de datos corresponde a la capa de datos."
+   ],
+   "pistas": [
+    "Considera el término 'presentación' en el contexto visual o de interacción.",
+    "Identifica qué capa está en contacto directo con la pantalla y el usuario final.",
+    "Selecciona la opción que habla sobre mostrar la interfaz e interactuar con el usuario."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Patrón en capas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se comunican habitualmente las capas en el patrón tradicional de arquitectura en capas?",
+   "opciones": [
+    "Cada capa se comunica directamente con cualquier otra capa sin restricciones.",
+    "Una capa únicamente interactúa con sus capas adyacentes (superior o inferior).",
+    "Las capas solo pueden comunicarse saltando la capa inmediatamente adyacente.",
+    "Todas las capas envían peticiones únicamente a la base de datos centralizada."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La comunicación sin restricciones rompe el aislamiento y genera alto acoplamiento.",
+    "Correcto. La regla fundamental en capas estrictas es la comunicación exclusiva entre capas contiguas o adyacentes.",
+    "Incorrecto. Saltear capas adyacentes viola la jerarquía estándar del patrón.",
+    "Incorrecto. La base de datos está al final de la jerarquía; las capas superiores no acceden a ella de forma directa."
+   ],
+   "pistas": [
+    "Piensa en la regla de contigüidad que rige la relación entre niveles jerárquicos.",
+    "Recuerda que para mantener el desacoplamiento se prohíbe el acceso arbitrario a cualquier nivel.",
+    "Elige la opción que menciona el contacto exclusivo entre capas contiguas o adyacentes."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q5",
+   "concepto": "Estructura por capas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué capa se encarga de gestionar el almacenamiento permanente de los datos en una aplicación empresarial?",
+   "opciones": [
+    "Capa de Interfaz de Usuario.",
+    "Capa de Lógica de Negocio.",
+    "Capa de Presentación.",
+    "Capa de Persistencia o Datos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La interfaz de usuario es sinónimo de la capa de presentación.",
+    "Incorrecto. La capa de negocio gestiona reglas y procesos, no el almacenamiento físico.",
+    "Incorrecto. La capa de presentación maneja vistas e interacciones visuales.",
+    "Correcto. La capa de datos o persistencia gestiona la conexión y lectura/escritura en la base de datos."
+   ],
+   "pistas": [
+    "Asocia la palabra 'almacenamiento permanente' con guardar datos en base de datos.",
+    "Recuerda cuál es la capa responsable de comunicarse con los sistemas de almacenamiento.",
+    "La opción correcta lleva en su nombre el término referente a mantener datos en el tiempo."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q6",
+   "concepto": "Niveles de abstracción",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es un beneficio directo de definir niveles de abstracción claros dentro de una arquitectura en capas?",
+   "opciones": [
+    "Duplicar el código en cada nivel para asegurar alta disponibilidad.",
+    "Aumentar la dependencia directa entre el código de interfaz y la base de datos.",
+    "Garantizar que la aplicación no requiera pruebas de software.",
+    "Permitir modificar una capa sin alterar el resto, si la interfaz se mantiene."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Duplicar código es una mala práctica de diseño que atenta contra la mantenibilidad.",
+    "Incorrecto. La arquitectura en capas busca precisamente eliminar las dependencias directas de ese tipo.",
+    "Incorrecto. Todos los sistemas de software requieren pruebas sin importar su arquitectura.",
+    "Correcto. La independencia entre capas permite hacer cambios internos sin propagar efectos no deseados."
+   ],
+   "pistas": [
+    "Piensa en lo que sucede cuando modificas el código interno de un módulo bien aislado.",
+    "Recuerda la ventaja principal del desacoplamiento en el mantenimiento del software.",
+    "Busca la respuesta que menciona poder cambiar una capa sin afectar a las demás."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Patrón en capas",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes roles corresponde a la capa de lógica de negocio (o dominio)?",
+   "opciones": [
+    "Procesar las reglas, cálculos y validaciones operativas del sistema.",
+    "Ejecutar las consultas SQL directamente sobre las tablas físicas.",
+    "Diseñar la disposición visual de los botones y colores en la pantalla.",
+    "Configurar el hardware y las conexiones de red de los servidores."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La capa de negocio concentra los algoritmos, reglas del dominio y cálculos del sistema.",
+    "Incorrecto. La ejecución de consultas SQL es responsabilidad de la capa de datos/persistencia.",
+    "Incorrecto. La disposición visual es una tarea propia de la capa de presentación.",
+    "Incorrecto. Las conexiones de red y hardware corresponden a la infraestructura tecnológica."
+   ],
+   "pistas": [
+    "Asocia el término 'negocio' con las reglas operativas y los cálculos del dominio.",
+    "Esta capa no dibuja pantallas ni hace consultas SQL puras, sino que procesa información.",
+    "Elige la opción que menciona procesar las reglas, cálculos y validaciones."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 356
+}

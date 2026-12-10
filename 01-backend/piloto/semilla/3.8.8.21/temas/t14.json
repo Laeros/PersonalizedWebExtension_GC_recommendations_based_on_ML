@@ -1,0 +1,225 @@
+{
+ "tema": "t14",
+ "explicacion": "El enlazado de grafos RDF es el proceso mediante el cual se conectan diferentes conjuntos de datos distribuidos en la Web Semántica utilizando URIs. Para lograr esto, se emplean técnicas clave como el link discovery o descubrimiento de enlaces, el cual permite identificar automáticamente recursos que representan la misma entidad en distintas fuentes. Asimismo, se utilizan algoritmos de matching basados en similitud de cadenas de texto, propiedades o grafos para proponer conexiones precisas. Finalmente, la calidad de enlaces evalúa la precisión y relevancia de estas conexiones mediante métricas que evitan falsos positivos, asegurando que la integración de la información sea confiable y útil para las aplicaciones basadas en datos enlazados.",
+ "ejemplo": "Tenemos dos grafos RDF independientes. El grafo A contiene una entidad con URI para 'Universidad Nacional' y el grafo B contiene una entidad para 'Univ. Nacional'. Mediante algoritmos de matching basados en distancia de cadenas y la evaluación de la calidad de los enlaces (verificando que ambas compartan la misma ubicación geográfica), se genera un enlace owl:sameAs que conecta formalmente ambos nodos en un grafo unificado.",
+ "comprobar": [
+  {
+   "id": "t14-q1",
+   "concepto": "Link discovery",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué proceso define la creación de nuevos enlaces de tipo owl:sameAs entre recursos de diferentes grafos RDF?",
+   "opciones": [
+    "Link discovery",
+    "Consulta SPARQL",
+    "Razonamiento OWL",
+    "Serialización RDF"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Link discovery es el proceso automatizado para descubrir relaciones entre recursos de diferentes fuentes de datos.",
+    "Incorrecto. SPARQL es un lenguaje de consulta, no un proceso de descubrimiento de conexiones entre datasets.",
+    "Incorrecto. El razonamiento infiere nuevo conocimiento a partir de axiomas, pero no es el proceso específico de descubrimiento de enlaces.",
+    "Incorrecto. La serialización es la representación de un grafo en un formato sintáctico como Turtle o RDF/XML."
+   ],
+   "pistas": [
+    "Piensa en el término en inglés que describe la acción de buscar y encontrar conexiones.",
+    "Se relaciona directamente con el tema central de conectar grafos distribuidos.",
+    "Involucra descubrir relaciones entre datasets heterogéneos."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "Algoritmos de matching",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de los algoritmos de matching en el enlazado de grafos RDF?",
+   "opciones": [
+    "Traducir consultas SPARQL a código SQL",
+    "Generar esquemas de clases en OWL",
+    "Comparar propiedades y valores para determinar si dos recursos son equivalentes",
+    "Validar la sintaxis de un documento RDF/XML"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La traducción a SQL pertenece a sistemas de mapeo relacional como R2RML, no al matching de grafos.",
+    "Incorrecto. La generación de clases corresponde al diseño ontológico, no al matching de instancias.",
+    "Correcto. Los algoritmos de matching comparan atributos de los nodos para identificar similitudes y posibles equivalencias.",
+    "Incorrecto. La validación sintáctica la realizan parsers RDF, no los algoritmos de coincidencia."
+   ],
+   "pistas": [
+    "Analiza la palabra 'matching', que se traduce como coincidencia o pareo.",
+    "Sirven para evaluar similitudes entre entidades de distintas fuentes.",
+    "Comparan datos textuales o estructurales de los nodos."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q3",
+   "concepto": "Calidad de enlaces",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "¿Por qué es fundamental medir la calidad de los enlaces en el enlazado de grafos RDF?",
+   "opciones": [
+    "Para evitar la propagación de falsos positivos y asegurar la precisión de la integración",
+    "Para eliminar la necesidad de usar ontologías OWL",
+    "Para aumentar el tamaño del archivo RDF en megabytes",
+    "Para acelerar la ejecución de consultas SPARQL exclusivamente"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Medir la calidad garantiza que los enlaces creados sean correctos y eviten conectar entidades erróneas.",
+    "Incorrecto. Los enlaces no reemplazan a las ontologías OWL, son complementarios.",
+    "Incorrecto. El tamaño del archivo no es el objetivo principal de la calidad de enlaces.",
+    "Incorrecto. Aunque puede influir indirectamente, el propósito principal es la precisión semántica, no solo la velocidad."
+   ],
+   "pistas": [
+    "Piensa en qué ocurre si un enlace conecta dos entidades que en realidad son diferentes.",
+    "Se relaciona con la confiabilidad de los datos integrados.",
+    "Busca minimizar errores en las conexiones."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "Link discovery",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál de las siguientes acciones corresponde a la fase de Link discovery?",
+   "opciones": [
+    "Exportar un modelo de datos desde una base de datos relacional",
+    "Ejecutar herramientas para hallar correspondencias entre URIs de DBpedia y Wikidata",
+    "Definir jerarquías de clases usando subClassOf",
+    "Escribir una consulta para borrar triples RDF redundantes"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Exportar datos relacionales se realiza mediante Direct Mapping o R2RML.",
+    "Correcto. Encontrar correspondencias entre datasets abiertos como DBpedia y Wikidata es una tarea típica de link discovery.",
+    "Incorrecto. Definir jerarquías de clases es parte de la construcción de ontologías.",
+    "Incorrecto. Borrar triples es una operación de mantenimiento, no de descubrimiento de enlaces."
+   ],
+   "pistas": [
+    "Involucra conectar dos datasets externos y reconocidos de la Web Semántica.",
+    "Busca vincular nodos de grafos separados.",
+    "Utiliza herramientas de especificación de enlaces."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "Algoritmos de matching",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si se desea comparar los nombres de dos personas con pequeñas variaciones tipográficas en grafos distintos, ¿qué tipo de algoritmo de matching es el más adecuado?",
+   "opciones": [
+    "Algoritmo de cifrado simétrico AES",
+    "Algoritmo de ordenamiento numérico rápido",
+    "Algoritmo de compresión de datos ZIP",
+    "Algoritmo basado en distancia de strings (como Levenshtein)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. AES es un algoritmo de seguridad y cifrado, no compara similitud de textos.",
+    "Incorrecto. El ordenamiento organiza listas, pero no evalúa similitud semántica o tipográfica.",
+    "Incorrecto. La compresión reduce tamaño de archivos, no compara cadenas de texto.",
+    "Correcto. Las métricas de distancia de cadenas miden la similitud textual entre nombres con errores tipográficos."
+   ],
+   "pistas": [
+    "Piensa en cómo medir el número de cambios necesarios para convertir una palabra en otra.",
+    "Se enfoca en comparar texto y caracteres.",
+    "Evalúa la cercanía léxica entre nombres."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "Calidad de enlaces",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para diseñar una métrica que evalúe la calidad de un conjunto de enlaces generados, ¿qué factor principal se debe considerar?",
+   "opciones": [
+    "La cantidad de espacios en blanco en la sintaxis Turtle",
+    "El número de servidores físicos que almacenan el RDF",
+    "El color de la interfaz gráfica donde se visualiza el grafo",
+    "La precisión y la cobertura de los enlaces correctos frente a los erróneos"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los espacios en blanco no influyen en la validez semántica de los enlaces.",
+    "Incorrecto. La infraestructura de hardware es independiente de la calidad métrica del enlazado.",
+    "Incorrecto. La interfaz gráfica no afecta la calidad lógica de los enlaces semánticos.",
+    "Correcto. La precisión y la cobertura (recall) son las métricas estándar para evaluar la calidad de los enlaces."
+   ],
+   "pistas": [
+    "Recuerda las métricas clásicas de recuperación de información utilizadas en evaluación.",
+    "Miden cuántos enlaces son acertados y cuántos faltaron.",
+    "Involucra conceptos de precisión y exhaustividad."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "Link discovery",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué propiedad de OWL se utiliza comúnmente para expresar el resultado de un proceso exitoso de link discovery entre dos recursos?",
+   "opciones": [
+    "rdf:type",
+    "rdfs:subClassOf",
+    "owl:sameAs",
+    "rdfs:domain"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. rdf:type indica la pertenencia de una instancia a una clase.",
+    "Incorrecto. rdfs:subClassOf establece jerarquías entre clases, no equivalencia de instancias.",
+    "Correcto. owl:sameAs indica que dos URI distintas se refieren exactamente al mismo individuo o entidad.",
+    "Incorrecto. rdfs:domain define el dominio de una propiedad."
+   ],
+   "pistas": [
+    "Es una propiedad de identidad muy conocida en OWL.",
+    "Significa literalmente 'es el mismo que'.",
+    "Conecta dos recursos afirmando su completa equivalencia."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 24
+}

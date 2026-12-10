@@ -1,0 +1,459 @@
+{
+ "id": "calculo",
+ "codigo": "3.2.4.21",
+ "nombre": "Cálculo I",
+ "periodo": "2022-II",
+ "tipo": "procedimental",
+ "prerrequisitos": [
+  "Álgebra y Geometría"
+ ],
+ "competencias_previas": [
+  "Reconoce los conceptos y propiedades de álgebra elemental.",
+  "Resuelve ecuaciones e inecuaciones para hallar conjunto solución.",
+  "Aplica los conceptos de geometría y trigonometría en el desarrollo y resolución de problemas relacionados con su especialidad."
+ ],
+ "lectura": "Aguilar y Bravo, Matemáticas Simplificadas (2.ª ed.), Cálculo Diferencial, capítulos 2 y 3.",
+ "hash_texto": "7b81c356303be0744c41a12072e9c1f2f92a0e99995542e44e4c8865224de7d3",
+ "unidades": [
+  {
+   "numero": "I",
+   "nombre": "Funciones de variables reales",
+   "semanas": "Del 16 de agosto al 16 de septiembre",
+   "desempenos": [
+    "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana."
+   ],
+   "temas": [
+    {
+     "id": "t1",
+     "nombre": "Funciones, dominio, rango y gráfica",
+     "cita": "Funciones. Dominio, rango y gráfica de funciones.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "1",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Función",
+      "Dominio",
+      "Rango",
+      "Gráfica de funciones"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t2",
+     "nombre": "Funciones especiales",
+     "cita": "2 Funciones especiales.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Función constante",
+      "Función identidad",
+      "Función valor absoluto",
+      "Función escalón"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t3",
+     "nombre": "Operaciones y composición de funciones",
+     "cita": "Operaciones y composición de funciones.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Suma de funciones",
+      "Producto de funciones",
+      "Composición de funciones"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t4",
+     "nombre": "Funciones pares e impares",
+     "cita": "Funciones pares e impares.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Simetría axial",
+      "Función par",
+      "Función impar"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t5",
+     "nombre": "Funciones crecientes y decrecientes",
+     "cita": "Funciones creciente y decrecientes.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Monotonía",
+      "Función creciente",
+      "Función decreciente"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t6",
+     "nombre": "Funciones inyectivas y sobreyectivas",
+     "cita": "Funciones inyectivas y sobreyectivas.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Inyectividad",
+      "Sobreyectividad",
+      "Biyectividad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t7",
+     "nombre": "Funciones inversas y trascendentes",
+     "cita": "Funciones inversas y funciones transcendentes.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t6"
+     ],
+     "conceptos": [
+      "Función inversa",
+      "Función exponencial",
+      "Función logarítmica",
+      "Funciones trigonométricas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "II",
+   "nombre": "Límite y continuidad de funciones",
+   "semanas": "Del 19 de septiembre al 14 de octubre",
+   "desempenos": [
+    "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad."
+   ],
+   "temas": [
+    {
+     "id": "t8",
+     "nombre": "Límite de funciones y límites laterales",
+     "cita": "Límite de funciones. Limites laterales.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.",
+     "semana": "6",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Noción de límite",
+      "Límite por la izquierda",
+      "Límite por la derecha",
+      "Existencia del límite"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t9",
+     "nombre": "Propiedades para calcular límites",
+     "cita": "Propiedades para calcular límites.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t8"
+     ],
+     "conceptos": [
+      "Leyes de límites",
+      "Límite de suma y producto",
+      "Formas indeterminadas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t10",
+     "nombre": "Límites infinitos, al infinito y asíntotas",
+     "cita": "Límites infinitos, límites al infinito y asíntotas de una curva.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.",
+     "semana": "8",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Límite infinito",
+      "Límite al infinito",
+      "Asíntota vertical",
+      "Asíntota horizontal"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t11",
+     "nombre": "Continuidad de funciones y propiedades",
+     "cita": "Continuidad de funciones. Propiedades.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.",
+     "semana": "9",
+     "prerrequisitos": [
+      "t8",
+      "t9"
+     ],
+     "conceptos": [
+      "Continuidad en un punto",
+      "Discontinuidad",
+      "Propiedades de funciones continuas"
+     ],
+     "nivel_propuesto": "Analizar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "Derivada de funciones",
+   "semanas": "Del 17 de octubre al 11 de noviembre",
+   "desempenos": [
+    "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas."
+   ],
+   "temas": [
+    {
+     "id": "t12",
+     "nombre": "Derivada de funciones y derivadas laterales",
+     "cita": "Derivada de funciones. Derivadas laterales.",
+     "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.",
+     "semana": "10",
+     "prerrequisitos": [
+      "t8",
+      "t11"
+     ],
+     "conceptos": [
+      "Definición de derivada",
+      "Derivadas laterales",
+      "Diferenciabilidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t13",
+     "nombre": "Reglas de derivación y regla de la cadena",
+     "cita": "Reglas para calcular derivadas. Regla de la cadena.",
+     "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.",
+     "semana": "11",
+     "prerrequisitos": [
+      "t12"
+     ],
+     "conceptos": [
+      "Regla del producto",
+      "Regla del cociente",
+      "Regla de la cadena"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t14",
+     "nombre": "Derivadas implícitas y de orden superior",
+     "cita": "Derivadas implícitas. Derivadas de orden superior.",
+     "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.",
+     "semana": "12",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Derivación implícita",
+      "Segunda derivada",
+      "Derivadas n-ésimas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t15",
+     "nombre": "Derivada de funciones paramétricas",
+     "cita": "Derivada de funciones dada paramétricamente.",
+     "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.",
+     "semana": "13",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Ecuaciones paramétricas",
+      "Derivación de funciones paramétricas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    }
+   ]
+  },
+  {
+   "numero": "IV",
+   "nombre": "Aplicaciones de la derivada",
+   "semanas": "Del 14 de noviembre al 12 de diciembre",
+   "desempenos": [
+    "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función."
+   ],
+   "temas": [
+    {
+     "id": "t16",
+     "nombre": "Razón de cambio y la derivada",
+     "cita": "Razón de cambio, la derivada en el cálculo de derivadas",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Razón de cambio promedio",
+      "Razón de cambio instantánea",
+      "Interpretación física y geométrica"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t17",
+     "nombre": "Rectas tangentes, normales y ángulo entre curvas",
+     "cita": "Rectas tangentes y normales. Ángulo entre dos curvas.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.",
+     "semana": "15",
+     "prerrequisitos": [
+      "t12",
+      "t13"
+     ],
+     "conceptos": [
+      "Ecuación de recta tangente",
+      "Ecuación de recta normal",
+      "Ángulo de intersección entre curvas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t18",
+     "nombre": "Teoremas de Rolle y del Valor Medio",
+     "cita": "Teoremas de Rolle y de Valor Medio.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.",
+     "semana": "15",
+     "prerrequisitos": [
+      "t11",
+      "t12"
+     ],
+     "conceptos": [
+      "Teorema de Rolle",
+      "Teorema del Valor Medio"
+     ],
+     "nivel_propuesto": "Analizar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t19",
+     "nombre": "Extremos absolutos y relativos",
+     "cita": "Extremos absolutos y relativos.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.",
+     "semana": "16",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Puntos críticos",
+      "Máximos y mínimos relativos",
+      "Criterio de la primera derivada",
+      "Extremos absolutos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t20",
+     "nombre": "Concavidad y puntos de inflexión",
+     "cita": "Concavidad y puntos de inflexión.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.",
+     "semana": "16",
+     "prerrequisitos": [
+      "t14",
+      "t19"
+     ],
+     "conceptos": [
+      "Concavidad hacia arriba y hacia abajo",
+      "Punto de inflexión",
+      "Criterio de la segunda derivada"
+     ],
+     "nivel_propuesto": "Analizar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t21",
+     "nombre": "Aplicaciones diversas de la derivada",
+     "cita": "de actividades de aprendizaje. Aplicaciones diversas.",
+     "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.",
+     "semana": "16",
+     "prerrequisitos": [
+      "t16",
+      "t19",
+      "t20"
+     ],
+     "conceptos": [
+      "Problemas de optimización",
+      "Modelación de problemas reales"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  }
+ ],
+ "autocorreccion_estructura": {
+  "rondas": 0,
+  "problemas_por_ronda": [
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_estructura": "gemini-3.6-flash"
+}

@@ -1,0 +1,221 @@
+{
+ "id": "n1",
+ "titulo": "Repaso de Álgebra y Geometría",
+ "origen": "curso_prerrequisito",
+ "explicacion": "El repaso de algebra y geometria sienta las bases fundamentales para el calculo diferencial. En algebra elemental, es indispensable dominar las operaciones con polinomios, los productos notables y los metodos de factorizacion, ya que permiten simplificar expresiones complejas y resolver ecuaciones lineales y cuadraticas. Asimismo, la manipulacion algebraica rigurosa es esencial para despejar variables, calcular raices y evaluar expresiones con exactitud. Por otro lado, la geometria analitica y la trigonometria proporcionan la representacion visual y espacial de las relaciones matematicas en el plano cartesiano. Comprender conceptos basicos como la pendiente de una recta, la ecuacion lineal y las razones trigonometricas permite interpretar con claridad el comportamiento grafico de las funciones. Este dominio tecnico asegura la transicion exitosa hacia el estudio formal de limites y derivadas.",
+ "ejemplo": "Para resolver x^2 - x - 12 = 0 mediante factorizacion: 1) Buscamos dos numeros que multiplicados den -12 y sumados den -1, los cuales son -4 y 3. 2) Escribimos (x - 4)(x + 3) = 0. 3) Igualamos cada factor a cero: x - 4 = 0 o x + 3 = 0. 4) Despejamos x para obtener las soluciones exactas x = 4 y x = -3.",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "Factorizacion de trinomios",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determina las soluciones de la ecuacion cuadratica x² - 5x + 6 = 0 aplicando factorizacion.",
+   "opciones": [
+    "x = 2, x = 3",
+    "x = -1, x = -6",
+    "x = -2, x = -3",
+    "x = 1, x = 6"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Al factorizar x² - 5x + 6 se obtiene (x - 2)(x - 3) = 0, de donde x = 2 y x = 3.",
+    "Incorrecto. Estos valores no satisfacen la ecuacion original ni corresponden a la factorizacion del trinomio.",
+    "Incorrecto. Este resultado proviene de usar erroneamente los factores (x + 2)(x + 3) = 0.",
+    "Incorrecto. Aunque 1 por 6 es 6, su suma algebraica no produce el coeficiente lineal -5."
+   ],
+   "pistas": [
+    "Busca dos numeros enteros que multiplicados resulten en +6 y sumados den -5.",
+    "Escribe la ecuacion en la forma de producto de binomios (x - a)(x - b) = 0.",
+    "Los factores correctos son (x - 2) y (x - 3); iguala cada factor a cero para hallar x."
+   ],
+   "operacion": "resolver",
+   "expresion": "x**2 - 5*x + 6",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2, 3",
+    "-6, -1",
+    "-3, -2",
+    "1, 6"
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{2, 3}"
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "Ecuaciones lineales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Resuelve la ecuacion lineal 4(x - 2) = 2x + 6 para encontrar el valor de x.",
+   "opciones": [
+    "x = -7",
+    "x = 5",
+    "x = 7",
+    "x = 1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se origina al cometer un error de signo al transponer terminos, obteniendo 2x = -14.",
+    "Incorrecto. Resulta de restar incorrectamente 6 y 8 en lugar de sumarlos al despejar.",
+    "Correcto. Al aplicar la propiedad distributiva se obtiene 4x - 8 = 2x + 6, lo que reduce a 2x = 14 y por tanto x = 7.",
+    "Incorrecto. Ocurre si se olvida multiplicar el -2 por 4 al distribuir, quedando 4x - 2 = 2x + 6."
+   ],
+   "pistas": [
+    "Aplica la propiedad distributiva en el lado izquierdo para eliminar el parentesis.",
+    "Agrupa los terminos que contienen x en el miembro izquierdo y los terminos constantes en el derecho.",
+    "La ecuacion simplificada es 2x = 14; divide entre 2 para obtener el valor final."
+   ],
+   "operacion": "resolver",
+   "expresion": "4*(x - 2) - (2*x + 6)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-7",
+    "5",
+    "7",
+    "1"
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{7}"
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "Diferencia de cuadrados",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Encuentra el conjunto solucion de la ecuacion cuadratica 9x² - 36 = 0.",
+   "opciones": [
+    "x = -4, x = 4",
+    "x = 2",
+    "x = -2, x = 2",
+    "x = 4"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este error ocurre si no se extrae la raiz cuadrada del numero 4 al despejar x.",
+    "Incorrecto. Se considero unicamente la raiz principal positiva, omitiendo la solucion negativa.",
+    "Correcto. Al despejar se obtiene 9x² = 36, lo que equivale a x² = 4, con raices reales x = 2 y x = -2.",
+    "Incorrecto. Corresponde al valor intermedio de x² antes de extraer la raiz cuadrada."
+   ],
+   "pistas": [
+    "Divide toda la ecuacion entre 9 o despeja directamente el termino x².",
+    "Llegas a la expresion x² = 4; recuerda que existen dos valores que al cuadrado dan 4.",
+    "Extrae la raiz cuadrada considerando tanto el signo positivo como el negativo."
+   ],
+   "operacion": "resolver",
+   "expresion": "9*x**2 - 36",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-4, 4",
+    "2",
+    "-2, 2",
+    "4"
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-2, 2}"
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "Evaluacion de expresiones algebraicas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalua la expresion racional (x² - 3x + 2)/(x + 1) en el punto x = 3.",
+   "opciones": [
+    "1/2",
+    "2",
+    "-1/2",
+    "1"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Al evaluar x = 3, el numerador es 3² - 3(3) + 2 = 2 y el denominador es 3 + 1 = 4. La fraccion simplificada es 2/4 = 1/2.",
+    "Incorrecto. Representa solo el valor obtenido en el numerador sin dividir entre el denominador.",
+    "Incorrecto. Ocurre por un error de signos al operar los terminos del numerador.",
+    "Incorrecto. Resulta de un error aritmético al simplificar la fraccion 2/4."
+   ],
+   "pistas": [
+    "Sustituye el valor 3 en cada aparicion de la variable x.",
+    "Calcula por separado el resultado del numerador y el del denominador.",
+    "El cociente obtenido es 2 dividido entre 4; simplifica la fraccion."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(x**2 - 3*x + 2)/(x + 1)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1/2",
+    "2",
+    "-1/2",
+    "1"
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1/2"
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "Geometria analitica: Pendiente de la recta",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cual es la pendiente m de la recta que pasa por los puntos A(1, 3) y B(4, 9)?",
+   "opciones": [
+    "1/2",
+    "-2",
+    "2",
+    "3"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se invirtio la formula dividiendo el cambio horizontal entre el cambio vertical: 3/6 = 1/2.",
+    "Incorrecto. Se cometio un error en los signos durante las restas de las coordenadas.",
+    "Correcto. Aplicando la definicion m = (y₂ - y₁)/(x₂ - x₁), se tiene m = (9 - 3)/(4 - 1) = 6/3 = 2.",
+    "Incorrecto. Corresponde unicamente a la diferencia de las abscisas (4 - 1 = 3)."
+   ],
+   "pistas": [
+    "Recuerda que la pendiente representa la razon entre la variacion vertical y la variacion horizontal.",
+    "Usa la formula m = (y₂ - y₁)/(x₂ - x₁) con los puntos dados.",
+    "Calcula la diferencia 9 - 3 en el numerador y 4 - 1 en el denominador, y divide ambos resultados."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 95
+}

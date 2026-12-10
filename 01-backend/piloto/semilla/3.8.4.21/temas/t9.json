@@ -1,0 +1,225 @@
+{
+ "tema": "t9",
+ "explicacion": "La información del estado de la configuración del software registra y reporta qué modificaciones se han realizado en un sistema, quién las ejecutó y en qué fecha. Su propósito central es asegurar la visibilidad, trazabilidad y control de todos los artefactos a lo largo del ciclo de vida del proyecto. Esta práctica se sostiene sobre tres pilares fundamentales: el registro histórico de ítems, que conserva el detalle evolutivo de cada elemento de configuración; el estado de líneas base, que refleja la condición formal de un conjunto de elementos aprobados en un hito específico; y la auditoría de configuración, que valida formalmente que el software desarrollado cumpla los requisitos técnicos establecidos y que los cambios hayan sido autorizados debidamente. Gracias a esta información estructurada, los equipos evitan confusiones sobre versiones vigentes, facilitan la reconstrucción de versiones previas y sustentan la toma de decisiones técnicas informadas.",
+ "ejemplo": "En un sistema de facturación electrónica, se establece la Línea Base 1.0 para el módulo de emisión de comprobantes. El registro histórico documenta que el componente 'calculo_impuestos.py' avanzó de la versión 1.0 a la 1.1 tras aprobarse una solicitud formal por cambio de tasa impositiva. Tras incorporar el cambio, el estado de la línea base se actualiza a 'Aprobada v1.1'. Posteriormente, el equipo ejecuta una auditoría de configuración para comprobar que el código en el repositorio coincida exactamente con la especificación aprobada y cuente con sus pruebas unitarias exitosas antes de su distribución.",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Registro histórico de ítems",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de mantener un registro histórico de un ítem de configuración dentro de un proyecto de software?",
+   "opciones": [
+    "Reemplazar la necesidad de solicitar aprobaciones formales para incorporar cambios futuros en el código.",
+    "Documentar la cronología detallada de modificaciones, autores, versiones y justificaciones asociadas al ítem.",
+    "Ejecutar automáticamente pruebas de rendimiento cada vez que se compila el código fuente del sistema.",
+    "Eliminar periódicamente versiones previas del elemento para evitar el consumo excesivo de almacenamiento."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque el registro histórico documenta lo ocurrido pero nunca sustituye el proceso de aprobación y control de cambios.",
+    "Es correcta porque el registro histórico tiene como fin almacenar la trayectoria de cambios, quién los realizó y bajo qué versión para garantizar trazabilidad.",
+    "Es incorrecta porque la ejecución de pruebas de rendimiento corresponde a actividades de aseguramiento de calidad o integración continua, no al registro histórico.",
+    "Es incorrecta porque el propósito del registro histórico es precisamente preservar las versiones anteriores, no borrarlas."
+   ],
+   "pistas": [
+    "Piensa en el propósito de guardar evidencia a lo largo del tiempo sobre un archivo o componente.",
+    "Identifica qué elementos permiten saber quién hizo una modificación y por qué motivo.",
+    "Elige la opción que enfatiza la trazabilidad y la evolución secuencial del elemento."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q2",
+   "concepto": "Estado de líneas base",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo finaliza la especificación de requerimientos de un módulo y el comité formaliza su aprobación unánime. ¿Cómo debe catalogarse el estado de esta línea base en el reporte de configuración?",
+   "opciones": [
+    "Como 'Aprobada' o 'Congelada', estableciéndose como referencia oficial y controlada para las fases siguientes.",
+    "Como 'Descartada', dado que al iniciar la codificación las especificaciones iniciales pierden vigencia.",
+    "Como 'Auditada externamente', exigiendo una certificación legal obligatoria antes de escribir código.",
+    "Como 'Borrador editable', facilitando que cualquier programador modifique libremente los requisitos pactados."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque una vez revisada y avalada formalmente, la línea base adquiere un estado aprobado o congelado que impide cambios sin control previo.",
+    "Es incorrecta porque una línea base recién aprobada es la guía del desarrollo, no un elemento descartado.",
+    "Es incorrecta porque la aprobación interna del comité no implica una auditoría externa de naturaleza legal.",
+    "Es incorrecta porque catalogarla como borrador editable anula el propósito de estabilidad y control que define a una línea base."
+   ],
+   "pistas": [
+    "Considera qué ocurre con un conjunto de artefactos cuando un comité formal les da el visto bueno.",
+    "Recuerda que una línea base formalizada sirve como punto de partida fijo para la siguiente etapa.",
+    "Busca el término que refleja formalidad, cierre de revisión y protección frente a modificaciones directas."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "Auditoría de configuración",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la revisión previa al despliegue, el evaluador descubre que un componente modificado no cuenta con solicitud de cambio aprobada ni registro de pruebas. ¿Qué diagnóstico representa adecuadamente el resultado de esta auditoría de configuración?",
+   "opciones": [
+    "El estado es óptimo porque cualquier avance en el código es automáticamente beneficioso para el sistema.",
+    "La línea base se actualiza de inmediato para asumir que el componente no autorizado forma parte del estándar oficial.",
+    "Se debe omitir el hallazgo porque las auditorías de configuración solo revisan el diseño gráfico de las pantallas.",
+    "Existe una no conformidad grave en la configuración al integrarse modificaciones carentes de autorización y trazabilidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque incorporar cambios no autorizados vulnera el control de configuración, sin importar el contenido del código.",
+    "Es incorrecta porque una línea base no puede absorber elementos que no superaron el flujo de control formal.",
+    "Es incorrecta porque la auditoría de configuración evalúa la integridad y conformidad técnica del producto, no aspectos puramente cosméticos.",
+    "Es correcta porque la auditoría verifica la coherencia formal; la presencia de cambios sin autorización ni pruebas constituye una no conformidad directa."
+   ],
+   "pistas": [
+    "Analiza el impacto de introducir elementos al software saltándose los pasos de aprobación.",
+    "Recuerda que la función de una auditoría es contrastar la realidad del producto con las reglas y registros formales.",
+    "Elige la opción que señala la falta de cumplimiento en trazabilidad y gobernanza de cambios."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q4",
+   "concepto": "Registro histórico de ítems",
+   "nivel_bloom": "Crear",
+   "enunciado": "Vas a diseñar la estructura de una bitácora para el registro histórico de cambios de un módulo central. ¿Qué conjunto de atributos garantiza de forma óptima la trazabilidad del ítem?",
+   "opciones": [
+    "Presupuesto del departamento de mercadeo, lista de competidores comerciales y proyección de ingresos trimestrales.",
+    "Nombre del programador, salario base, horario de entrada y preferencias de entorno de desarrollo.",
+    "Dirección IP del servidor de pruebas, contraseña de acceso raíz y volumen de memoria RAM física del equipo local.",
+    "Identificador del ítem, versión resultante, identificador de la solicitud de cambio, autor, fecha y resumen de modificación."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque los presupuestos de mercadeo y análisis de competidores pertenecen al área comercial, no a la configuración del software.",
+    "Es incorrecta porque los salarios y datos personales laborales no forman parte de la gestión técnica de configuración.",
+    "Es incorrecta porque las contraseñas y especificaciones del hardware no representan el historial de cambios de un ítem de configuración.",
+    "Es correcta porque incluye los datos esenciales para relacionar el elemento, la causa del cambio, su responsable y la fecha precisa de evolución."
+   ],
+   "pistas": [
+    "Diseña pensando en qué preguntas debe responder un reporte técnico: ¿qué cambió?, ¿quién?, ¿cuándo? y ¿por qué?",
+    "Descarta atributos administrativos o comerciales que no aporten a la historia evolutiva del archivo.",
+    "Selecciona el grupo que enlaza la versión, el autor, la fecha y la justificación formal del cambio."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Estado de líneas base",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Un integrante del equipo propone prescindir del registro de estados de líneas base bajo el argumento de que el historial de commits en Git es suficiente. ¿Cuál es la valoración técnica más acertada sobre esta propuesta?",
+   "opciones": [
+    "Es acertada, puesto que cada commit individual en un repositorio equivale formalmente a una línea base institucional aprobada.",
+    "Es deficiente, porque las herramientas de control de versiones no permiten registrar el nombre del autor ni la fecha de los cambios.",
+    "Es acertada, porque los reportes de estado de líneas base son incompatibles con los sistemas modernos de control de versiones.",
+    "Es deficiente, ya que un commit no certifica por sí mismo la completitud, aprobación del comité ni el estado funcional formal del conjunto."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque los commits individuales reflejan guardados técnicos frecuentes que no necesariamente representan hitos formalmente validados.",
+    "Es incorrecta porque Git sí almacena autor y fecha; el problema radica en la falta de formalidad y alcance de aprobación.",
+    "Es incorrecta porque los reportes de estado y las herramientas de control de versiones se complementan estrechamente.",
+    "Es correcta porque una línea base implica una revisión holística, aprobación formal y estabilidad que un simple commit no garantiza por sí solo."
+   ],
+   "pistas": [
+    "Distingue entre un guardado técnico en el repositorio y un hito contractual o de entrega aprobado.",
+    "Evalúa si un desarrollador haciendo commit representa la voz de todo el comité o la validación integral del sistema.",
+    "La opción adecuada refuta la propuesta explicando que el commit carece del respaldo de validación formal que define a la línea base."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q6",
+   "concepto": "Auditoría de configuración",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué propósito específico define a una auditoría física de la configuración (PCA) en la ingeniería de software?",
+   "opciones": [
+    "Monitorear las interacciones de los usuarios en redes sociales durante el periodo de lanzamiento del software.",
+    "Evaluar el estilo de codificación personal de cada programador según sus años de experiencia laboral.",
+    "Comprobar que todos los elementos de configuración planificados existan físicamente, estén completos y reflejen la documentación aprobada.",
+    "Supervisar la temperatura, consumo energético y ergonomía del mobiliario en la sala de servidores."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta porque el impacto en redes sociales pertenece a mercadotecnia y no a la auditoría técnica de configuración.",
+    "Es incorrecta porque la evaluación de estilo personal de programación no es el objeto de verificación de la PCA.",
+    "Es correcta porque la PCA (Physical Configuration Audit) comprueba que los entregables definidos existan realmente y concuerden con su documentación técnica de diseño.",
+    "Es incorrecta porque la auditoría física de configuración trata sobre artefactos de software y documentación, no sobre infraestructura física de oficina."
+   ],
+   "pistas": [
+    "No te dejes confundir por la palabra 'física'; en software se refiere a la existencia tangible y completa de los componentes.",
+    "Recuerda que contrasta lo construido formalmente contra la lista de entregables comprometidos.",
+    "Busca la alternativa centrada en verificar la existencia real y correspondencia de los ítems con sus especificaciones."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Estado de líneas base",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar un esquema de ciclo de vida para el estado de una línea base en un proyecto formal, ¿cuál es la transición secuencial más coherente?",
+   "opciones": [
+    "Propuesta -> En elaboración -> Bajo revisión -> Aprobada.",
+    "Liberada -> En propuesta -> Obsoleta -> En desarrollo.",
+    "Rechazada -> Aprobada -> En definición -> Cancelada.",
+    "Aprobada -> Desconocida -> Archivada -> En pruebas preliminares."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque sigue el flujo lógico: se propone la línea base, se construyen sus ítems, se audita/revisa y finalmente se aprueba como punto de control.",
+    "Es incorrecta porque una línea base no puede estar liberada antes de ser propuesta y desarrollada.",
+    "Es incorrecta porque una línea base rechazada no se aprueba de inmediato sin un ciclo previo de corrección y revisión formal.",
+    "Es incorrecta porque no tiene sentido pasar de aprobada a un estado 'desconocido' para luego evaluar pruebas preliminares."
+   ],
+   "pistas": [
+    "Sigue el orden natural del trabajo de ingeniería: desde la concepción hasta el cierre formal.",
+    "Piensa en los momentos obligatorios: planear, construir los artefactos, evaluar la conformidad y formalizar.",
+    "La secuencia correcta inicia con una iniciativa o propuesta y concluye en la validación definitiva."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 154
+}

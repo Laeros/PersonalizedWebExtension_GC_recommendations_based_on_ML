@@ -1,0 +1,232 @@
+{
+ "tema": "t11",
+ "explicacion": "Los Principios de Datos Enlazados son un conjunto de buenas prácticas publicadas para compartir datos estructurados en la Web de manera interconectada. Estos principios permiten que las máquinas naveguen de un conjunto de datos a otro utilizando URIs como identificadores globales. Tim Berners-Lee estableció las bases de este enfoque para transformar la web de documentos en una web de datos. Para describir información sobre personas y sus relaciones se utiliza frecuentemente el vocabulario FOAF (Friend of a Friend). Por otro lado, Dublin Core provee un conjunto pequeño de elementos estándar para describir recursos bibliográficos y digitales, como títulos, autores y fechas. Finalmente, para consultar e interactuar con estos datos distribuidos en la web semántica se emplean los endpoints SPARQL, los cuales actúan como interfaces web que reciben y responden consultas estructuradas sobre grafos RDF.",
+ "ejemplo": "Un ejemplo básico de datos enlazados consiste en publicar la información de una persona usando una URI (ej. http://ejemplo.org/persona/ana), describirla mediante FOAF indicando su nombre, y enlazarla a un documento externo utilizando un vocabulario como Dublin Core para indicar quién creó el registro.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Tim Berners-Lee",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué acción refleja la aplicación práctica de los principios propuestos por Tim Berners-Lee para diseñar un nuevo conjunto de datos enlazados?",
+   "opciones": [
+    "Almacenar toda la información empresarial en una base de datos relacional tradicional sin conexión a internet.",
+    "Crear documentos de texto plano en formato PDF sin enlaces ni metadatos estructurados.",
+    "Publicar datos usando URIs HTTP para identificar las entidades y enlazarlas con URIs de otros conjuntos de datos.",
+    "Utilizar únicamente etiquetas HTML visuales para formatear texto en una página web estática."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las bases de datos relacionales tradicionales aisladas no cumplen con los principios de publicación web de datos enlazados.",
+    "Incorrecto. Los archivos PDF no estructurados no permiten que las máquinas naveguen entre entidades semánticas.",
+    "Correcto. Tim Berners-Lee estableció usar URIs HTTP para identificar cosas y permitir la conectividad mediante enlaces web.",
+    "Incorrecto. HTML visual solo da formato de presentación, no estructura datos semánticos interconectados."
+   ],
+   "pistas": [
+    "Piensa en cómo se identifican los recursos en la web.",
+    "El creador de la Web ideó reglas para conectar datos mediante enlaces.",
+    "La respuesta correcta involucra URIs HTTP y enlaces a otros datos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q3",
+   "concepto": "Dublin Core",
+   "nivel_bloom": "Crear",
+   "enunciado": "Vas a diseñar un repositorio digital universitario y necesitas metadatos estándar para describir la autoría y el título de los artículos. ¿Cómo aplicarías Dublin Core?",
+   "opciones": [
+    "Definiendo reglas de inferencia lógica descriptiva para validar la consistencia de ontologías complejas.",
+    "Configurando un servidor de nombres de dominio (DNS) para traducir direcciones IP.",
+    "Utilizando términos estándar como dc:title y dc:creator para etiquetar los atributos principales del recurso.",
+    "Creando un algoritmo de ordenamiento numérico para calcular promedios de calificaciones."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las reglas de inferencia pertenecen al razonamiento ontológico en OWL.",
+    "Incorrecto. El DNS es infraestructura de redes, no un vocabulario de metadatos.",
+    "Correcto. Dublin Core ofrece un vocabulario conciso de elementos como título y creador para describir recursos.",
+    "Incorrecto. Los algoritmos de ordenamiento numérico son de programación general, no de metadatos."
+   ],
+   "pistas": [
+    "Piensa en qué tipo de recursos describe este vocabulario clásico.",
+    "Se enfoca en documentos, libros y recursos digitales.",
+    "La opción correcta menciona etiquetas estándar para título y creador."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q4",
+   "concepto": "Endpoints SPARQL",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para permitir que una aplicación externa consulte en tiempo real un grafo RDF publicado en la nube de datos enlazados, ¿qué componente debes habilitar?",
+   "opciones": [
+    "Una hoja de estilo CSS para mejorar la apariencia visual de la interfaz de usuario.",
+    "Un script de Python que exporte toda la base de datos a un archivo comprimido ZIP diario.",
+    "Un endpoint SPARQL que reciba peticiones de consulta y devuelva resultados estructurados.",
+    "Una tabla de rutas estáticas en un enrutador de red local."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. CSS solo maneja estilos visuales y no permite realizar consultas semánticas.",
+    "Incorrecto. Exportar archivos ZIP diarios no permite consultas en tiempo real sobre grafos.",
+    "Correcto. Un endpoint SPARQL es la interfaz estándar para ejecutar consultas sobre datos RDF en la web.",
+    "Incorrecto. Las tablas de rutas pertenecen al nivel de red de comunicaciones."
+   ],
+   "pistas": [
+    "Recuerda el lenguaje estándar para consultar grafos RDF.",
+    "Es un punto de acceso web diseñado para recibir consultas estructuradas.",
+    "Busca el término 'endpoint' asociado al lenguaje de consulta."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q5",
+   "concepto": "Tim Berners-Lee",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito fundamental de las estrellas de valoración de datos enlazados propuestas por Tim Berners-Lee?",
+   "opciones": [
+    "Determinar el costo monetario de adquirir licencias de software privativo.",
+    "Evaluar la seguridad y el cifrado de contraseñas de usuarios en aplicaciones móviles.",
+    "Medir el grado de apertura, estructuración y conectividad de los datos publicados en la web.",
+    "Calcular la velocidad de procesamiento de los microprocesadores en los servidores web."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No evalúan costos de licencias comerciales.",
+    "Incorrecto. No están orientadas a la seguridad de contraseñas.",
+    "Correcto. Las 5 estrellas evalúan la calidad y apertura de los datos, desde simples archivos cerrados hasta datos enlazados abiertos.",
+    "Incorrecto. No miden el hardware de los servidores."
+   ],
+   "pistas": [
+    "Piensa en la escala de madurez para publicar datos abiertos.",
+    "Van de 1 a 5 estrellas según el formato y los enlaces.",
+    "Evalúan cuán accesibles y conectados están los datos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q6",
+   "concepto": "FOAF",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué característica principal define al vocabulario FOAF dentro de la arquitectura de datos enlazados?",
+   "opciones": [
+    "Define reglas matemáticas estrictas para calcular operaciones aritméticas complejas.",
+    "Estandariza exclusivamente la representación cartográfica de coordenadas geográficas.",
+    "Controla el protocolo de transferencia de hipertexto en las comunicaciones seguras.",
+    "Permite describir personas, sus características y las conexiones con otras personas u objetos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No realiza operaciones aritméticas complejas.",
+    "Incorrecto. Para geolocalización se usan otros vocabularios como WGS84.",
+    "Incorrecto. El protocolo HTTP controla la transferencia, no el vocabulario FOAF.",
+    "Correcto. FOAF describe perfiles de personas y sus redes de contactos de forma legible por máquinas."
+   ],
+   "pistas": [
+    "Revisa el significado de 'Friend of a Friend'.",
+    "Se enfoca en modelar identidades sociales.",
+    "Describe a individuos y sus vínculos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-q7",
+   "concepto": "Endpoints SPARQL",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cómo interactúa una aplicación cliente con un endpoint SPARQL para obtener información específica de un grafo RDF?",
+   "opciones": [
+    "Realizando operaciones de compresión de archivos multimedia para reducir el ancho de banda.",
+    "Compilando código fuente en C++ para ejecutarlo directamente en el navegador del usuario.",
+    "Enviando consultas estructuradas en el lenguaje SPARQL mediante peticiones HTTP para recibir respuestas en formatos como JSON o XML.",
+    "Actualizando los controladores de hardware de la tarjeta gráfica del servidor."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La compresión multimedia no tiene relación con consultas semánticas.",
+    "Incorrecto. SPARQL no requiere compilar código C++ en el navegador.",
+    "Correcto. El cliente envía consultas SPARQL vía HTTP al endpoint y procesa la respuesta estructurada.",
+    "Incorrecto. Los controladores de hardware operan a nivel físico del sistema."
+   ],
+   "pistas": [
+    "Piensa en cómo se comunican las aplicaciones web modernas con un servidor de datos.",
+    "Se utiliza un lenguaje de consulta específico y protocolos web.",
+    "Involucra enviar peticiones y recibir resultados estructurados."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-r1q1",
+   "concepto": "Endpoints SPARQL",
+   "nivel_bloom": "Crear",
+   "enunciado": "Estás desarrollando una arquitectura web donde múltiples sistemas externos necesitan consultar de forma dinámica y desatendida un conjunto de grafos RDF publicados bajo los principios de datos enlazados. ¿Qué solución técnica debes diseñar e implementar para satisfacer este requerimiento?",
+   "opciones": [
+    "Un punto de acceso HTTP que reciba consultas estructuradas y devuelva resultados en formatos semánticos normalizados.",
+    "Una base de datos relacional tradicional basada en tablas SQL para almacenar las URIs de los documentos.",
+    "Un script estático en JavaScript que descargue toda la web semántica en el navegador del cliente.",
+    "Un documento de texto plano que liste manualmente los enlaces web de cada autor utilizando FOAF."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un endpoint SPARQL es la interfaz web diseñada específicamente para recibir y procesar consultas estructuradas sobre grafos RDF.",
+    "Incorrecto. Las bases de datos relacionales tradicionales no están diseñadas nativamente para procesar el lenguaje de consultas de grafos semánticos ni para cumplir con la arquitectura de datos enlazados directamente.",
+    "Incorrecto. Descargar toda la web semántica en el navegador es ineficiente y no corresponde al propósito de un servicio de consulta en la nube.",
+    "Incorrecto. Un documento de texto plano no proporciona la funcionalidad interactiva ni procesable por máquinas que exige una consulta de datos enlazados."
+   ],
+   "pistas": [
+    "Piensa en el componente tecnológico especializado en procesar consultas sobre grafos.",
+    "El componente debe permitir que aplicaciones externas envíen peticiones para extraer datos específicos.",
+    "Busca la opción que menciona una interfaz web o punto de acceso para consultas estructuradas."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t11-q2",
+   "etapa": 4,
+   "motivo": "Hay un error tipográfico en la primera opción de respuesta: 'Defcribiendo' en lugar de 'Describiendo'."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 8,
+  "aceptadas_primera_ronda": 6,
+  "aceptadas": 7,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 22
+}

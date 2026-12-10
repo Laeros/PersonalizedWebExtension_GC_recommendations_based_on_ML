@@ -1,0 +1,225 @@
+{
+ "tema": "t3",
+ "explicacion": "Los Procesos de Aseguramiento de Calidad de Software (SQA) son un conjunto de actividades planificadas y sistemáticas diseñadas para garantizar que el producto informático cumpla con los requisitos especificados y los estándares establecidos. SQA no se limita a probar el software al final del desarrollo; por el contrario, implica una integración de calidad a lo largo de todo el ciclo de vida del software. Esto significa que desde las fases iniciales de análisis y diseño, hasta la codificación y el mantenimiento, se revisan los procesos para prevenir errores y asegurar que cada etapa del ciclo de vida del software mantenga un alto nivel de calidad. Al analizar cómo interactúan SQA y el ciclo de vida del software, las organizaciones pueden detectar desviaciones de manera temprana, reducir costos y entregar soluciones informáticas confiables que satisfagan las necesidades del cliente y apoyen los objetivos estratégicos de la institución.",
+ "ejemplo": "En un proyecto de desarrollo, el equipo implementa SQA integrando revisiones de código y auditorías de procesos en cada fase del ciclo de vida del software. Durante la fase de diseño, en lugar de esperar a que el producto esté terminado, se verifica que la documentación cumpla con los estándares. Si se detecta un error en esta etapa temprana, se corrige inmediatamente, evitando que se propague a la codificación y reduciendo el costo total del proyecto.",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "SQA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál es el propósito principal de analizar la implementación de los Procesos de Aseguramiento de Calidad de Software (SQA) en un proyecto?",
+   "opciones": [
+    "Reemplazar por completo al equipo de desarrollo de software.",
+    "Modificar los requerimientos iniciales del cliente sin previo aviso.",
+    "Ejecutar únicamente pruebas manuales al finalizar la codificación del sistema.",
+    "Verificar que los procesos y productos cumplan con los estándares y requisitos establecidos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. SQA evalúa y guía los procesos, pero no tiene como propósito reemplazar al equipo de desarrollo.",
+    "Incorrecto. SQA no busca modificar los requerimientos sin control, sino asegurar que lo implementado cumpla con lo acordado.",
+    "Incorrecto. SQA abarca mucho más que solo ejecutar pruebas al final; incluye la revisión de procesos y actividades durante todo el desarrollo.",
+    "Correcto. SQA se enfoca en asegurar que tanto los procesos como los productos finales cumplan con los estándares de calidad y los requisitos establecidos."
+   ],
+   "pistas": [
+    "Piensa en el significado general de aseguramiento en la ingeniería de software.",
+    "Relaciona el término con el cumplimiento de normas y estándares.",
+    "Recuerda que SQA vigila tanto las actividades del proceso como los entregables."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Ciclo de vida del software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la relación entre la calidad y el ciclo de vida del software, ¿en qué momento deben considerarse las actividades de aseguramiento?",
+   "opciones": [
+    "Exclusivamente en la fase de diseño técnico de la arquitectura.",
+    "Únicamente durante la fase de pruebas y liberación del sistema.",
+    "En todas las etapas del ciclo de vida, desde el análisis hasta el mantenimiento.",
+    "Solo al inicio cuando se redactan los requerimientos del cliente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El diseño es crucial, pero no es la única fase donde se aplica el aseguramiento.",
+    "Incorrecto. Limitar SQA solo a la fase de pruebas es un enfoque reactivo y tardío.",
+    "Correcto. La calidad debe integrarse de manera transversal en todas las fases del ciclo de vida del software.",
+    "Incorrecto. Aunque el inicio es importante, el aseguramiento debe continuar en las siguientes etapas."
+   ],
+   "pistas": [
+    "Piensa en cuánto dura el desarrollo de un sistema informático.",
+    "Analiza si los errores pueden aparecer solo al final o en cualquier momento.",
+    "Recuerda que la integración de calidad es un proceso continuo."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Integración de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué implica fundamentalmente analizar la integración de calidad dentro de un proceso de desarrollo?",
+   "opciones": [
+    "Agregar más cantidad de código fuente en menos tiempo.",
+    "Incorporar actividades de revisión y prevención en cada fase del desarrollo.",
+    "Contratar más personal solo para corregir errores al final del proyecto.",
+    "Eliminar la documentación para agilizar la entrega del producto."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La cantidad de código no es un indicador de calidad integrada.",
+    "Correcto. Integrar la calidad significa que las revisiones y acciones preventivas forman parte de cada fase del desarrollo.",
+    "Incorrecto. Dejar las correcciones para el final contradice el principio de integración temprana.",
+    "Incorrecto. La documentación es evidencia de calidad y no debe eliminarse."
+   ],
+   "pistas": [
+    "Relaciona la integración con la participación constante de la calidad.",
+    "Piensa en prevenir defectos en lugar de solo encontrarlos tarde.",
+    "Analiza qué opción promueve un flujo de trabajo estructurado."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "SQA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si una organización decide analizar la efectividad de sus actividades de SQA, ¿cuál de las siguientes situaciones demuestra una correcta aplicación?",
+   "opciones": [
+    "Se auditan los procesos de desarrollo para identificar desviaciones y aplicar mejoras.",
+    "Se ignora el proceso de diseño para avanzar directamente a la codificación rápida.",
+    "Se ocultan los defectos encontrados para cumplir con los plazos de entrega.",
+    "Se evalúa el software únicamente mediante la opinión subjetiva del programador."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Auditar procesos y buscar mejoras es una actividad fundamental de SQA.",
+    "Incorrecto. Ignorar fases del desarrollo va en contra de los principios de SQA.",
+    "Incorrecto. Ocultar defectos impide la mejora y degrada la calidad del software.",
+    "Incorrecto. SQA requiere métodos objetivos y estandarizados, no solo opiniones subjetivas."
+   ],
+   "pistas": [
+    "Busca la opción que hable de auditoría y mejora.",
+    "Descartas las acciones que ocultan problemas o saltan etapas.",
+    "Recuerda que SQA busca la conformidad con los estándares."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Ciclo de vida del software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la estructura del ciclo de vida del software, ¿por qué es crítico aplicar SQA desde las primeras fases del proyecto?",
+   "opciones": [
+    "Porque garantiza que no existirán errores de ningún tipo durante la codificación.",
+    "Porque reduce automáticamente el sueldo del personal de desarrollo.",
+    "Porque permite detectar y corregir errores antes de que se vuelvan más costosos en fases posteriores.",
+    "Porque elimina la necesidad de realizar cualquier tipo de prueba final."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. SQA reduce los defectos, pero ningún proceso garantiza cero errores absolutos.",
+    "Incorrecto. SQA no está relacionado con la reducción de salarios.",
+    "Correcto. Detectar errores temprano en el ciclo de vida reduce drásticamente los costos de corrección.",
+    "Incorrecto. Las pruebas al final siguen siendo necesarias como parte integral."
+   ],
+   "pistas": [
+    "Piensa en el impacto económico de corregir un error al inicio versus al final.",
+    "Relaciona la detección temprana con la prevención.",
+    "Recuerda los conceptos de costos de calidad."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Integración de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cómo se manifiesta la integración de calidad al comparar un proyecto tradicional sin SQA con uno que sí lo integra?",
+   "opciones": [
+    "El proyecto sin SQA utiliza mejores estándares internacionales de ingeniería.",
+    "El proyecto sin SQA siempre entrega productos con cero defectos de manera espontánea.",
+    "El proyecto con SQA incluye revisiones sistemáticas y evidencias en cada entregable.",
+    "El proyecto con SQA descarta los requerimientos del cliente por completo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Un proyecto sin SQA carece precisamente de la aplicación formal de estándares.",
+    "Incorrecto. Un proyecto sin SQA suele tener más defectos y fallas no controladas.",
+    "Correcto. La presencia de revisiones sistemáticas y evidencias distingue a un proyecto con SQA integrado.",
+    "Incorrecto. SQA valida que se cumplan los requerimientos del cliente, no los descarta."
+   ],
+   "pistas": [
+    "Identifica qué prácticas diferencian un trabajo ordenado de uno improvisado.",
+    "Piensa en la importancia de generar evidencias de calidad.",
+    "Analiza qué proyecto maneja mejor los estándares."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "SQA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar las responsabilidades dentro de la gestión de calidad, ¿cuál es el enfoque principal del Aseguramiento de Calidad de Software (SQA) en contraste con el control de calidad?",
+   "opciones": [
+    "SQA no tiene relación alguna con los estándares de ingeniería de software.",
+    "SQA es una tarea exclusiva de los clientes externos a la organización.",
+    "SQA solo se realiza cuando el cliente rechaza el software finalizado.",
+    "SQA se enfoca en los procesos para prevenir defectos, mientras que el control se enfoca en el producto para detectarlos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. SQA se basa firmemente en estándares y principios de ingeniería de software.",
+    "Incorrecto. SQA es una responsabilidad interna del equipo de ingeniería y gestión de calidad.",
+    "Incorrecto. SQA es proactivo y se aplica durante todo el ciclo de vida, no solo ante el rechazo.",
+    "Correcto. SQA se centra en los procesos y la prevención, guiando las actividades de desarrollo."
+   ],
+   "pistas": [
+    "Distingue entre revisar el proceso (aseguramiento) y revisar el producto (control).",
+    "Piensa en la prevención frente a la detección.",
+    "Recuerda que SQA guía la forma en que se construye el software."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t6",
+ "explicacion": "El Lenguaje OWL (Web Ontology Language) es un estándar de la W3C diseñado para representar conocimiento complejo en la Web Semántica mediante ontologías. Se divide en tres sublenguajes con diferentes niveles de expresividad y garantias computacionales: OWL Lite, pensado para taxonomías simples y restricciones sencillas; OWL DL (Description Logic), que ofrece la máxima expresividad manteniendo la decidibilidad computacional basada en lógicas descriptivas; y OWL Full, que permite la máxima libertad sintáctica sin restricciones estrictas, aunque la decidibilidad no está garantizada. Para estructurar este conocimiento, el lenguaje utiliza clases, propiedades e individuos. Los axiomas permiten declarar afirmaciones lógicas sobre estos elementos, como restricciones o equivalencias. Un concepto fundamental en OWL es la subsunción (subsumption), que define relaciones jerárquicas de generalización y especialización entre clases, permitiendo que un concepto más específico herede las propiedades de un concepto más general de manera automática mediante razonadores lógicos.",
+ "ejemplo": "Ejemplo de modelado básico en OWL: Se definen dos clases, 'Persona' y 'Estudiante'. Mediante un axioma de subsunción, se establece que 'Estudiante' es una subclase de 'Persona'. Si se declara al individuo 'Juan' como instancia de 'Estudiante', un razonador automático inferirá mediante el esquema OWL DL que 'Juan' también es una instancia de 'Persona', heredando todas las propiedades asociadas a ella.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "OWL Lite",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes acciones refleja adecuadamente la creación de una ontología básica utilizando OWL Lite?",
+   "opciones": [
+    "Construir una ontología completamente indecidible que mezcle metaclases e individuos libremente.",
+    "Diseñar una taxonomía simple con restricciones de cardinalidad limitadas a 0 o 1.",
+    "Aplicar constructos complejos de propiedades inversas y clases disjuntas avanzadas.",
+    "Utilizar toda la flexibilidad de la teoría de conjuntos sin restricciones sintácticas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. OWL Lite y OWL DL priorizan la decidibilidad computacional, evitando estructuras caóticas.",
+    "Correcto. OWL Lite está diseñado específicamente para taxonomías sencillas y restricciones de cardinalidad simples (0 o 1).",
+    "Incorrecto. Los constructos avanzados de propiedades y disjointas avanzadas corresponden a niveles superiores como OWL DL o constructos avanzados.",
+    "Incorrecto. Eso describe a OWL Full debido a su total flexibilidad sintáctica."
+   ],
+   "pistas": [
+    "Piensa en el sublenguaje más restrictivo de OWL.",
+    "Se enfoca en jerarquías sencillas y cardinalidades muy básicas.",
+    "Las cardinalidades permitidas en este sublenguaje suelen ser solo 0 o 1."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "OWL DL",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para diseñar una ontología que garantice la decidibilidad computacional utilizando lógicas descriptivas, ¿qué sublenguaje de OWL se debe seleccionar al crear el modelo?",
+   "opciones": [
+    "OWL Lite exclusivo sin clases",
+    "OWL Full",
+    "OWL DL",
+    "RDF Schema simple sin lógica"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. OWL Lite requiere clases y no excluye su uso.",
+    "Incorrecto. OWL Full no garantiza la decidibilidad debido a su alta expresividad sin restricciones.",
+    "Correcto. OWL DL está basado en Lógicas Descriptivas y garantiza la decidibilidad computacional.",
+    "Incorrecto. RDF Schema no pertenece propiamente a los sublenguajes avanzados de OWL con decidibilidad formal estricta de DL."
+   ],
+   "pistas": [
+    "Busca el acrónimo asociado a las Lógicas Descriptivas.",
+    "Es el sublenguaje preferido para equilibrar expresividad y razonamiento computacional.",
+    "Sus siglas significan Description Logic."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "OWL Full",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué característica principal debe considerar al crear una ontología bajo el perfil de OWL Full?",
+   "opciones": [
+    "La conversión automática y obligatoria a bases de datos relacionales SQL.",
+    "La prohibición absoluta de utilizar individuos o propiedades de datos.",
+    "La restricción estricta de usar únicamente cardinalidades 0 y 1.",
+    "La pérdida de la decidibilidad computacional garantizada a cambio de máxima expresividad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. OWL es un estándar de Web Semántica, no requiere conversión obligatoria a SQL.",
+    "Incorrecto. OWL Full permite usar individuos y propiedades libremente.",
+    "Incorrecto. Eso pertenece a OWL Lite.",
+    "Correcto. OWL Full ofrece máxima expresividad al tratar clases también como individuos, pero pierde la decidibilidad."
+   ],
+   "pistas": [
+    "Piensa en el nivel menos restrictivo del lenguaje.",
+    "Otorga total libertad sintáctica pero afecta al razonador.",
+    "La decidibilidad no está garantizada en este nivel."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Axiomas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al estructurar una nueva ontología en OWL, ¿cómo se definen formalmente las declaraciones que afirman que ciertos conceptos o individuos guardan una relación lógica específica?",
+   "opciones": [
+    "Mediante scripts de estilos CSS para la visualización web.",
+    "Mediante comentarios de texto plano ignorados por los razonadores.",
+    "Mediante consultas SPARQL de inserción directa en bases de datos.",
+    "Mediante axiomas que establecen afirmaciones aceptadas como verdaderas en el dominio."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. CSS es para diseño visual web, no para lógica ontológica.",
+    "Incorrecto. Los comentarios no tienen valor lógico formal para el razonador.",
+    "Incorrecto. SPARQL es un lenguaje de consulta, no el mecanismo de declaración de axiomas ontológicos en OWL.",
+    "Correcto. Los axiomas son las sentencias básicas en OWL que expresan información lógica sobre el dominio."
+   ],
+   "pistas": [
+    "Son declaraciones fundamentales en la representación del conocimiento.",
+    "Funcionan como las reglas o premisas lógicas dentro de la ontología.",
+    "Empieza por la letra 'A'."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q5",
+   "concepto": "Subsunción",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para construir una jerarquía de clases donde el concepto 'VehículoAcuático' sea una generalización de 'Submarino', ¿qué relación lógica de subsunción debe crear?",
+   "opciones": [
+    "Establecer que ambas clases son completamente disjuntas sin relación.",
+    "Definir 'Submarino' como una subclase (subsumida) de 'VehículoAcuático'.",
+    "Declarar a 'Submarino' como una propiedad de datos de tipo entero.",
+    "Definir 'VehículoAcuático' como una subclase de 'Submarino'."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Decir que son disjuntas contradice la relación jerárquica.",
+    "Correcto. La subsunción define que el concepto más específico ('Submarino') es subsumido por el más general ('VehículoAcuático').",
+    "Incorrecto. Un submarino es una clase, no una propiedad de datos.",
+    "Incorrecto invertiría la jerarquía de generalización."
+   ],
+   "pistas": [
+    "Piensa en cuál concepto es más general y cuál es más específico.",
+    "El concepto hijo hereda las características del concepto padre.",
+    "La clase específica se sitúa debajo de la clase general en la jerarquía."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q6",
+   "concepto": "OWL Lite",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si un proyecto requiere desarrollar una ontología muy sencilla centrada únicamente en jerarquías planas y valores de cardinalidad estrictamente binarios (0 o 1), ¿qué constructo metodológico de OWL es el más adecuado para iniciar su creación?",
+   "opciones": [
+    "Esquemas de bases de datos NoSQL distribuidas.",
+    "El perfil OWL Lite.",
+    "El perfil OWL Full con razonamiento completo no decidible.",
+    "Reglas de mapeo R2RML avanzadas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. NoSQL no es un perfil de OWL.",
+    "Correcto. OWL Lite soporta jerarquías simples y cardinalidades limitadas a 0 o 1.",
+    "Incorrecto. OWL Full excede por completo los requisitos simples de este escenario.",
+    "Incorrecto. R2RML es para alineación de bases de datos relacionales a RDF."
+   ],
+   "pistas": [
+    "Es el subnivel más ligero de OWL.",
+    "Ideal para aplicaciones que no requieren gran complejidad lógica.",
+    "Su nombre incluye la palabra 'Lite'."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Axiomas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al modelar un sistema en OWL, ¿cuál es el propósito de crear axiomas de equivalencia entre clases?",
+   "opciones": [
+    "Indicar que las clases nunca pueden compartir elementos en común.",
+    "Establecer formalmente que dos clases diferentes representan exactamente el mismo conjunto de individuos.",
+    "Convertir la ontología en un documento de texto plano sin semántica.",
+    "Eliminar todas las propiedades de objeto de la ontología."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Eso describe la disjointz, no la equivalencia.",
+    "Correcto. La equivalencia mediante axiomas indica que dos constructos son semánticamente idénticos.",
+    "Incorrecto. OWL mantiene la semántica formal.",
+    "Incorrecto. Los axiomas de equivalencia no eliminan propiedades."
+   ],
+   "pistas": [
+    "Relaciona el término con la igualdad de significado.",
+    "Permite decir que dos expresiones de clase son idénticas.",
+    "Utiliza operadores lógicos de equivalencia semántica."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t9",
+ "explicacion": "La aplicación de matemática en la programación 2D es fundamental para posicionar, mover y manipular elementos gráficos en una pantalla de computadora. Los videojuegos en dos dimensiones utilizan un sistema de coordenadas cartesianas (ejes X e Y) para ubicar cada objeto mediante un par ordenado (x, y). Para lograr que los personajes o elementos del juego interactúen de forma dinámica, se emplean las transformaciones geométricas básicas: la traslación, que permite desplazar un objeto sumando valores a sus coordenadas; la escala, que cambia su tamaño multiplicando sus dimensiones por un factor determinado; y la rotación, que cambia su orientación respecto a un punto de origen utilizando funciones trigonométricas como el seno y el coseno. Comprender estas operaciones matemáticas permite a los desarrolladores calcular distancias, detectar colisiones simples y animar los gráficos de manera eficiente, logrando que la experiencia interactiva del usuario sea fluida y realista dentro del entorno bidimensional del juego.",
+ "ejemplo": "Para mover un objeto (como un sprite o enemigo) en un plano cartesiano 2D desde la posición inicial (2, 3) aplicamos una traslación utilizando un vector de desplazamiento (dx = 4, dy = -1). Sumamos coordenada a coordenada: nueva_x = 2 + 4 = 6; nueva_y = 3 + (-1) = 2. Por lo tanto, la nueva posición del objeto en la pantalla será (6, 2).",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Matemáticas en 2D",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la nueva posición de un objeto ubicado en el punto (3, 5) si se le aplica una traslación utilizando el vector de desplazamiento (dx = 2, dy = 4)?",
+   "opciones": [
+    "(3, 20)",
+    "(1, 9)",
+    "(6, 20)",
+    "(5, 9)"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Modificaste únicamente la coordenada Y aplicando una multiplicación incorrecta.",
+    "Incorrecto. Restaste los valores del vector en lugar de sumarlos a las coordenadas originales.",
+    "Incorrecto. Multiplicaste las coordenadas en lugar de sumarlas, aplicando un error conceptual de escala.",
+    "Correcto. La traslación en 2D se realiza sumando el vector de desplazamiento a las coordenadas originales: x = 3 + 2 = 5 e y = 5 + 4 = 9."
+   ],
+   "pistas": [
+    "Piensa en cómo se relacionan las componentes de un vector de desplazamiento con un punto en el plano cartesiano.",
+    "La traslación implica una operación aritmética básica de adición con cada coordenada de manera independiente.",
+    "Suma el componente X del vector a la coordenada X, y el componente Y del vector a la coordenada Y."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q2",
+   "concepto": "Transformaciones geométricas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si deseas duplicar el tamaño (escala) de un objeto gráfico 2D cuyas coordenadas son (4, 6) respecto al origen (0,0), ¿cuáles serán sus nuevas coordenadas?",
+   "opciones": [
+    "(16, 36)",
+    "(2, 3)",
+    "(8, 12)",
+    "(6, 8)"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Elevaste al cuadrado las coordenadas en lugar de multiplicarlas por el factor de escala.",
+    "Incorrecto. Dividiste las coordenadas entre 2 en lugar de duplicarlas.",
+    "Correcto. La escala se aplica multiplicando cada coordenada por el factor de escala, en este caso 2: (4*2, 6*2) = (8, 12).",
+    "Incorrecto. Sumaste el número 2 a las coordenadas en lugar de multiplicar por el factor de escala."
+   ],
+   "pistas": [
+    "La transformación de escala modifica el tamaño multiplicando los valores.",
+    "Para duplicar un tamaño, el factor multiplicador es 2.",
+    "Multiplica tanto la coordenada X como la coordenada Y por el factor 2."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "Matemáticas en 2D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué representa principalmente el sistema de coordenadas cartesianas (X, Y) en la programación de videojuegos en 2D?",
+   "opciones": [
+    "El puntaje acumulado por el jugador durante una partida.",
+    "La velocidad máxima a la que se puede mover el procesador gráfico.",
+    "La ubicación exacta de los elementos gráficos dentro de la pantalla del juego.",
+    "La cantidad de memoria RAM que consume cada textura de los personajes."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El puntaje es una variable lógica del juego y no una posición espacial en la pantalla.",
+    "Incorrecto. La velocidad del procesador se mide en gigahercios o rendimiento de procesamiento, no en coordenadas espaciales.",
+    "Correcto. En 2D, el plano cartesiano con ejes X e Y se utiliza específicamente para posicionar y ubicar elementos gráficos en la pantalla.",
+    "Incorrecto. La memoria RAM se gestiona a nivel de recursos de software y hardware, no mediante coordenadas cartesianas."
+   ],
+   "pistas": [
+    "Piensa en para qué sirven los mapas y los planos en el espacio visual.",
+    "Las coordenadas bidimensionales sirven para saber dónde se dibuja algo.",
+    "Relaciona los ejes X e Y con la posición visual de los objetos en la interfaz."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q4",
+   "concepto": "Transformaciones geométricas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "De las siguientes opciones, ¿cuál describe correctamente el propósito de la transformación geométrica de rotación en 2D?",
+   "opciones": [
+    "Cambiar la orientación o ángulo de un objeto respecto a un punto de pivote.",
+    "Aumentar o disminuir las dimensiones físicas de un objeto en la pantalla.",
+    "Mover un objeto de un punto inicial a un punto final sumando coordenadas.",
+    "Invertir los colores de una textura para generar un efecto visual nocturno."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La rotación modifica el ángulo de inclinación o dirección en la que apunta un objeto bidimensional.",
+    "Incorrecto. Modificar dimensiones corresponde a la transformación de escala, no de rotación.",
+    "Incorrecto. Mover un objeto sumando coordenadas corresponde a la traslación.",
+    "Incorrecto. Invertir colores pertenece al procesamiento gráfico de imágenes o shaders, no a la geometría de transformación."
+   ],
+   "pistas": [
+    "Piensa en una rueda girando o en una nave espacial cambiando hacia dónde apunta su frente.",
+    "Esta transformación utiliza ángulos y funciones trigonométricas.",
+    "Su objetivo es cambiar la dirección visual del gráfico sin alterar su tamaño ni su posición base de origen."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Matemáticas en 2D",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un programador necesita calcular la distancia euclidiana entre dos objetos ubicados en las posiciones (x1, y1) y (x2, y2) para detectar una posible colisión circular, ¿qué teorema matemático básico debe aplicar?",
+   "opciones": [
+    "El teorema de Pitágoras.",
+    "El teorema fundamental del cálculo.",
+    "El teorema del binomio de Newton.",
+    "El teorema de los números primos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La distancia entre dos puntos en un plano cartesiano se deriva directamente del teorema de Pitágoras (a^2 + b^2 = c^2).",
+    "Incorrecto. El cálculo es para tasas de cambio e integrales, no para la distancia directa entre dos puntos 2D en este contexto básico.",
+    "Incorrecto. El binomio de Newton se usa para expansión algebraica, no para calcular distancias espaciales.",
+    "Incorrecto. Los números primos pertenecen a la teoría de números y no a la geometría espacial."
+   ],
+   "pistas": [
+    "Piensa en cómo calcular la hipotenusa de un triángulo rectángulo formado por las diferencias de X y de Y.",
+    "Es un teorema clásico de la geometría griega relacionado con los lados de un triángulo rectángulo.",
+    "La fórmula de la distancia utiliza las diferencias al cuadrado de las coordenadas."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q6",
+   "concepto": "Transformaciones geométricas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En la programación de un videojuego 2D, ¿qué sucede si se aplica una transformación de escala con un factor menor a 1 (por ejemplo, 0.5) a un sprite?",
+   "opciones": [
+    "El sprite se desplaza hacia la esquina superior izquierda.",
+    "El sprite rota 180 grados automáticamente.",
+    "El sprite aumenta su tamaño al doble en la pantalla.",
+    "El sprite reduce su tamaño a la mitad en la pantalla."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Reducir el tamaño no produce un cambio de posición por traslación.",
+    "Incorrecto. La escala no afecta la rotación ni el ángulo del objeto.",
+    "Incorrecto. Para aumentar el tamaño se requieren factores mayores a 1.",
+    "Correcto. Multiplicar las coordenadas por un factor decimal menor a 1 (como 0.5) contrae el objeto, reduciendo sus dimensiones."
+   ],
+   "pistas": [
+    "Multiplicar por un número decimal menor que 1 disminuye el valor resultante.",
+    "La escala afecta directamente las dimensiones del objeto.",
+    "Un factor de 0.5 significa la mitad de la medida original."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Matemáticas en 2D",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál de las siguientes operaciones representa una traslación válida para mover un personaje de un juego 2D desde el punto (5, 5) hasta la coordenada (10, 8)?",
+   "opciones": [
+    "Sumar el vector (5, 3) a las coordenadas actuales.",
+    "Restar el vector (10, 8) a las coordenadas actuales.",
+    "Multiplicar las coordenadas actuales por el factor (2, 1.6).",
+    "Dividir las coordenadas actuales entre (2, 2)."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Para llegar de (5, 5) a (10, 8), calculamos la diferencia: 10 - 5 = 5 y 8 - 5 = 3, lo cual da el vector de traslación (5, 3).",
+    "Incorrecto. Restar esos valores movería al personaje en dirección contraria, hacia coordenadas negativas.",
+    "Incorrecto. Multiplicar no es la operación matemática correcta para realizar una traslación pura.",
+    "Incorrecto. Dividir reduciría el valor de las coordenadas en lugar de trasladar el personaje a la posición deseada."
+   ],
+   "pistas": [
+    "Calcula cuánto debes sumar a la posición inicial para obtener la posición final.",
+    "Restá la coordenada final menos la coordenada inicial para cada eje.",
+    "Para el eje X: 10 menos 5; para el eje Y: 8 menos 5."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

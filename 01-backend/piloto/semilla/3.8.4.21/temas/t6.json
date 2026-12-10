@@ -1,0 +1,225 @@
+{
+ "tema": "t6",
+ "explicacion": "El seguimiento de incidencias es un proceso esencial dentro del control de la configuración del software destinado a registrar, analizar y resolver fallos o comportamientos no previstos. Se inicia mediante el reporte de defectos, documento formal que recopila la descripción del error, los pasos exactos para reproducirlo, los resultados esperados frente a los obtenidos y la versión afectada. Posteriormente, la incidencia transita por un ciclo de vida compuesto por estados sucesivos como Abierta, Asignada, En resolución, Resuelta y Cerrada, asegurando una atención ordenada y verificable. Para garantizar la consistencia del producto, se aplica la trazabilidad de incidencias, vinculando cada reporte con los elementos de configuración específicos: requisitos afectados, ramas y cambios en el código fuente, y pruebas de verificación ejecutadas. De este modo, el equipo técnico mantiene visibilidad total sobre qué se modificó, quién lo hizo, por qué razón y en qué versión del software se corrigió.",
+ "ejemplo": "En la versión 1.2.0 de una tienda virtual, un evaluador detecta que el botón 'Pagar' no responde. Registra el defecto INC-204 detallando los pasos de reproducción y el entorno. La incidencia entra en estado 'Abierta' y se asigna a un desarrollador, pasando a 'En resolución'. Tras corregir la función en el repositorio, el programador marca la incidencia como 'Resuelta', enlazando el identificador del commit. El equipo de pruebas valida la corrección en una nueva compilación y cambia el estado a 'Cerrada'. La trazabilidad permite comprobar que el cambio en el archivo de pasarela de pago responde directamente a INC-204.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "Reporte de defectos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un evaluador detecta que al ingresar un correo electrónico válido en el formulario de registro, el sistema muestra el mensaje 'Formato inválido'. Para documentar adecuadamente el reporte de defectos y facilitar su reproducción, ¿qué conjunto de datos debe registrar como mínimo?",
+   "opciones": [
+    "Aprobación formal del comité de cambios, contrato de desarrollo y copia de la base de datos de producción completa.",
+    "Opinión del usuario sobre la interfaz, nombres de los desarrolladores del módulo y fecha estimada de lanzamiento comercial.",
+    "Estimación del costo total del módulo, diagrama de clases del sistema y propuesta de refactorización del código.",
+    "Pasos detallados para reproducir el error, datos de prueba utilizados, resultado obtenido versus esperado y versión del software."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque la aprobación del comité de cambios y contratos pertenecen a la gobernanza contractual y no a los datos mínimos de un reporte de fallo.",
+    "Es incorrecta porque las opiniones subjetivas y los datos comerciales no aportan la evidencia técnica necesaria para diagnosticar y reproducir la falla.",
+    "Es incorrecta porque la estimación de costos y el rediseño técnico no forman parte de la información básica que describe la manifestación de un defecto.",
+    "Es correcta porque un reporte de defectos útil requiere la secuencia de pasos, los datos de entrada, la discrepancia observada y el elemento o versión de configuración afectado para que pueda ser replicado y solucionado."
+   ],
+   "pistas": [
+    "Piensa en qué información técnica necesita un programador en su entorno local para ver ocurrir el mismo error.",
+    "Identifica los elementos que describen la secuencia de acciones y las evidencias del comportamiento erróneo frente al comportamiento correcto.",
+    "Elige la opción que contiene pasos de reproducción, datos usados, comportamiento esperado versus obtenido y versión."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "Ciclo de vida de la incidencia",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un programador ha terminado de corregir el error reportado bajo el código INC-032 y ha subido el cambio al repositorio de integración. Dentro del ciclo de vida de la incidencia, ¿a qué estado debe transicionar este registro para que el equipo de pruebas proceda con la comprobación?",
+   "opciones": [
+    "Resuelta",
+    "Abierta",
+    "Rechazada",
+    "Cerrada"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque el estado 'Resuelta' indica que la corrección técnica ha sido implementada por desarrollo y está lista para ser verificada por el equipo de calidad.",
+    "Es incorrecta porque 'Abierta' es el estado inicial cuando el defecto recién se registra o aún no ha sido intervenido.",
+    "Es incorrecta porque 'Rechazada' se usa cuando la incidencia no constituye un fallo real o queda fuera del alcance pactado.",
+    "Es incorrecta porque el estado 'Cerrada' se establece únicamente después de que el equipo de pruebas ha verificado con éxito que la solución funciona y no genera regresiones."
+   ],
+   "pistas": [
+    "Considera la diferencia entre que el programador termine su trabajo y que el evaluador dé el visto bueno final.",
+    "Busca el estado que marca el fin del trabajo del desarrollador y habilita la etapa de verificación de calidad.",
+    "La incidencia no puede cerrarse todavía, pero ya no está pendiente de arreglo; indica que la solución fue aplicada."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "Trazabilidad de incidencias",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante una auditoría de configuración, se solicita verificar por qué se modificó la clase de autenticación en la versión 2.0. ¿Cómo se demuestra formalmente esta justificación mediante la trazabilidad de incidencias?",
+   "opciones": [
+    "Vinculando el identificador del defecto reportado con el commit específico del código y la prueba de verificación asociada.",
+    "Presentando un acta de reunión informal sin referencias a códigos de incidencia ni elementos de configuración.",
+    "Creando una nueva versión del software que revierta todas las modificaciones de seguridad aplicadas.",
+    "Mostrando el organigrama del equipo de desarrollo y el horario de trabajo del programador que hizo el cambio."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque la trazabilidad consiste en asociar bidireccionalmente el reporte del defecto con el cambio en el código fuente (commit) y su respectiva prueba de validación.",
+    "Es incorrecta porque los acuerdos informales carecen de enlaces directos a los elementos de configuración involucrados y no permiten auditoría técnica.",
+    "Es incorrecta porque revertir los cambios no justifica la modificación realizada ni aporta trazabilidad entre el problema y su solución.",
+    "Es incorrecta porque la estructura organizativa y los horarios no explican la causa técnica ni la justificación del cambio en los artefactos de software."
+   ],
+   "pistas": [
+    "Reflexiona sobre cómo conectar el problema original con los artefactos técnicos modificados.",
+    "La trazabilidad une el registro de la incidencia con los elementos de control de versiones y pruebas.",
+    "Busca la alternativa que relaciona el ID de la incidencia con el commit del código y las pruebas."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Reporte de defectos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un miembro del equipo reporta una incidencia escribiendo únicamente: 'La pantalla de reportes no carga'. El líder técnico devuelve el reporte solicitando mayor precisión. ¿Qué acción debe realizar el emisor para adecuar el reporte a las buenas prácticas?",
+   "opciones": [
+    "Modificar directamente el código de la base de datos en el servidor de producción para evitar el error.",
+    "Complementar el reporte indicando el navegador, los parámetros de consulta utilizados, el mensaje de error de consola y el resultado esperado.",
+    "Reescribir el requerimiento original del sistema para eliminar la pantalla de reportes de la línea base.",
+    "Aumentar la severidad del reporte a 'Bloqueante' para forzar a que el equipo lo investigue sin más datos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque realizar modificaciones directas en producción viola las reglas de control de cambios y no subsana el reporte defectuoso.",
+    "Es correcta porque provee el contexto técnico, las condiciones de ejecución, la evidencia del fallo y la expectativa funcional que permiten reproducir el problema.",
+    "Es incorrecta porque un defecto no debe motivar la supresión arbitraria de requerimientos aprobados en la línea base.",
+    "Es incorrecta porque elevar la severidad sin aportar información diagnóstica no resuelve la falta de claridad ni ayuda a reproducir el defecto."
+   ],
+   "pistas": [
+    "Determina qué detalles contextuales y técnicos hacen que un fallo sea comprensible y reproducible.",
+    "Revisa qué información objetiva del entorno y del comportamiento del sistema hace falta para diagnosticar.",
+    "Selecciona la opción que agrega parámetros de entrada, entorno, mensajes de consola y resultados esperados."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q5",
+   "concepto": "Ciclo de vida de la incidencia",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El equipo de control de calidad ejecuta las pruebas de regresión sobre la incidencia INC-050 marcada como 'Resuelta', pero comprueba que el error aún se reproduce exactamente igual. ¿Cuál es la transición de estado correcta que debe registrar el evaluador?",
+   "opciones": [
+    "De Resuelta a Descartada",
+    "De Resuelta a Cerrada",
+    "De Resuelta a En producción",
+    "De Resuelta a Reabierta"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque 'Descartada' significaría que el defecto no es válido, cuando en realidad el fallo persiste y es legítimo.",
+    "Es incorrecta porque pasar a 'Cerrada' indicaría erróneamente que la solución fue validada y aceptada.",
+    "Es incorrecta porque enviar a producción una incidencia cuya corrección falló compromete la integridad del sistema operativo.",
+    "Es correcta porque cuando una solución falla durante la verificación, la incidencia debe pasar al estado 'Reabierta' para que regrese al flujo de desarrollo."
+   ],
+   "pistas": [
+    "Analiza qué sucede en el flujo cuando la solución propuesta no supera la prueba de validación.",
+    "El defecto debe volver a ser atendido por los desarrolladores porque el problema sigue existiendo.",
+    "El término adecuado para reactivar una incidencia no resuelta satisfactoriamente es volver a abrirla."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q6",
+   "concepto": "Trazabilidad de incidencias",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un gestor de configuración prepara la liberación de la versión 3.1.0 y debe asegurar que una corrección crítica no introduzca efectos no deseados en otros módulos. ¿Cómo aplica la trazabilidad para verificar el alcance del cambio?",
+   "opciones": [
+    "Asignando nuevos identificadores aleatorios a todos los componentes de software de la versión.",
+    "Consultando la relación entre el número de incidencia, los archivos de código modificados en el repositorio y los casos de prueba de regresión correspondientes.",
+    "Borrando el historial de incidencias resueltas para acelerar el despliegue a los servidores.",
+    "Revisando el total de horas facturadas por el equipo de pruebas durante el último mes."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque cambiar identificadores de forma aleatoria rompe la correlación entre artefactos y genera descontrol en la configuración.",
+    "Es correcta porque mapear el defecto con los archivos modificados y las pruebas asociadas permite conocer con exactitud qué partes del sistema fueron impactadas.",
+    "Es incorrecta porque eliminar el historial destruye la trazabilidad e impide auditar las modificaciones introducidas.",
+    "Es incorrecta porque las horas facturadas son métricas de gestión del esfuerzo, no enlaces técnicos de impacto sobre la configuración del software."
+   ],
+   "pistas": [
+    "Identifica qué elementos permiten medir el impacto técnico de una corrección sobre el sistema.",
+    "La relación debe conectar la causa (incidencia), el cambio (archivos afectados) y la validación (pruebas).",
+    "Elige la opción que vincula el ID del defecto con los archivos alterados y las pruebas de regresión."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Ciclo de vida de la incidencia",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un usuario reporta la incidencia INC-095 afirmando que el sistema no calcula el interés compuesto según una regla financiera nueva. El analista revisa los requerimientos vigentes de la línea base y confirma que el sistema opera exactamente como fue especificado y aprobado. ¿Qué estado corresponde asignar a esta incidencia?",
+   "opciones": [
+    "Bloqueada",
+    "Rechazada (o No procede)",
+    "Resuelta",
+    "En progreso"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque 'Bloqueada' se utiliza cuando la resolución de un defecto legítimo depende de otra tarea previa que impide avanzar.",
+    "Es correcta porque el comportamiento coincide con la especificación aprobada; por tanto, no constituye un defecto del software y debe catalogarse como rechazada (pudiendo canalizarse luego como una solicitud de cambio).",
+    "Es incorrecta porque 'Resuelta' se aplica cuando se ha efectuado una corrección de código ante un defecto real.",
+    "Es incorrecta porque ponerla 'En progreso' implicaría que un desarrollador está modificando código para corregir un fallo que no existe como tal en la línea base actual."
+   ],
+   "pistas": [
+    "Evalúa si el comportamiento reportado viola o respeta la línea base de requisitos acordada.",
+    "Si el software hace lo que formalmente se le pidió, el reporte no clasifica como un defecto a corregir.",
+    "Busca el estado que desestima la incidencia por no ser una falla respecto a la especificación vigente."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 73
+}

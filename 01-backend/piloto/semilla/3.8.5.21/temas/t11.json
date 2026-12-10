@@ -1,0 +1,225 @@
+{
+ "tema": "t11",
+ "explicacion": "En el proceso de investigación científica, los objetivos y las hipótesis son elementos fundamentales que guían el estudio tras haber planteado el problema. Los objetivos de investigación señalan qué se busca conocer o lograr con el estudio; por lo general se dividen en generales y específicos, y se redactan utilizando verbos en infinitivo que indican acciones medibles y alcanzables. Por otro lado, las hipótesis son proposiciones tentativas acerca de las posibles relaciones entre dos o más variables, las cuales se anulan o se comprueban mediante la recolección y análisis de datos empíricos. Mientras que el objetivo plantea la meta o dirección del trabajo, la hipótesis ofrece una respuesta anticipada y fundamentada al problema de investigación planteado. Analizar adecuadamente ambos componentes asegura que el diseño metodológico sea coherente, permitiendo al investigador enfocar sus esfuerzos de manera estructurada y rigurosa en el ámbito de las ciencias.",
+ "ejemplo": "Problema: ¿De qué manera el uso de un algoritmo de optimización reduce el tiempo de respuesta en un sistema de software? Objetivo General: Analizar cómo el uso de un algoritmo de optimización reduce el tiempo de respuesta en un sistema de software. Hipótesis: El uso de un algoritmo de optimización reduce significativamente el tiempo de respuesta en el sistema de software.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Objetivos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice el siguiente enunciado: \"Determinar la eficiencia del algoritmo de ordenamiento en términos de consumo de memoria\". ¿A qué elemento de la investigación corresponde este enunciado?",
+   "opciones": [
+    "Hipótesis de investigación",
+    "Objetivo de investigación",
+    "Pregunta de investigación",
+    "Variable de estudio"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las hipótesis son proposiciones o afirmaciones tentativas sobre la relación entre variables, no metas redactadas con verbos en infinitivo.",
+    "Correcto. Inicia con un verbo en infinitivo (\"Determinar\") y establece una meta clara a alcanzar en el estudio, lo cual define un objetivo.",
+    "Incorrecto. Las preguntas de investigación se redactan utilizando signos de interrogación y plantean una incógnita, no una meta de acción.",
+    "Incorrecto. Las variables son las propiedades o características que se miden, no acciones a realizar para cumplir una meta."
+   ],
+   "pistas": [
+    "Piense en qué elemento de la investigación utiliza siempre un verbo en infinitivo al inicio.",
+    "Observe que el enunciado busca cumplir una meta o propósito específico dentro del estudio.",
+    "Este elemento define el 'para qué' se realiza la investigación sin ser una pregunta ni una respuesta tentativa."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q2",
+   "concepto": "Hipótesis",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice la siguiente proposición: \"A mayor uso de pruebas unitarias en el desarrollo de software, menor cantidad de errores en producción\". ¿Qué tipo de elemento metodológico representa?",
+   "opciones": [
+    "Una conclusión final del estudio",
+    "Una justificación del problema",
+    "Una hipótesis que relaciona dos variables",
+    "Un objetivo general de la investigación"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las conclusiones se redactan al finalizar el estudio tras analizar los datos, mientras que esta es una afirmación previa y tentativa.",
+    "Incorrecto. La justificación explica la importancia o conveniencia de realizar el estudio, no plantea una relación entre variables.",
+    "Correcto. Es una proposición afirmativa que relaciona dos variables (uso de pruebas unitarias y cantidad de errores) de manera tentativa.",
+    "Incorrecto. No utiliza un verbo en infinitivo ni expresa una meta u objetivo a cumplir."
+   ],
+   "pistas": [
+    "Identifique si el texto afirma una relación esperada entre dos elementos.",
+    "Considere que se trata de una suposición que aún debe comprobarse con datos.",
+    "Observe las palabras 'a mayor...' y 'menor...', típicas de una relación correlacional."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q3",
+   "concepto": "Objetivos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Dado un proyecto de desarrollo de software, analice cuál de los siguientes enunciados cumple correctamente con la estructura de un objetivo específico.",
+   "opciones": [
+    "¿Cómo influye la arquitectura de microservicios en la escalabilidad?",
+    "Identificar los requerimientos funcionales del nuevo módulo del sistema.",
+    "La falta de documentación retrasa el mantenimiento del software.",
+    "La arquitectura de microservicios mejora la escalabilidad del sistema."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esto corresponde a una pregunta de investigación por utilizar signos de interrogación.",
+    "Correcto. Comienza con un verbo en infinitivo (\"Identificar\") y plantea una acción concreta y alcanzable para una parte del estudio.",
+    "Incorrecto. Esto describe un problema o contexto, no una acción de investigación.",
+    "Incorrecto. Esto corresponde a una hipótesis porque afirma una relación entre variables."
+   ],
+   "pistas": [
+    "Busque la opción que comience con un verbo en infinitivo.",
+    "Descarte preguntas y afirmaciones categóricas sobre relaciones de variables.",
+    "Un objetivo específico representa una tarea o meta puntual dentro de la investigación."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q4",
+   "concepto": "Hipótesis",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la congruencia metodológica, ¿cuál de las siguientes características es indispensable para que una hipótesis sea considerada correcta en una investigación cuantitativa?",
+   "opciones": [
+    "Debe redactarse obligatoriamente utilizando un verbo en infinitivo al comienzo.",
+    "Debe proponer una relación entre variables que sea susceptible de comprobación empírica.",
+    "Debe explicar detalladamente los antecedentes históricos del problema.",
+    "Debe formularse siempre en forma de pregunta abierta para guiar al investigador."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los verbos en infinitivo se utilizan en los objetivos, no en las hipótesis.",
+    "Correcto. Toda hipótesis científica debe proponer una relación entre variables que pueda comprobarse o refutarse con datos reales.",
+    "Incorrecto. Los antecedentes forman parte de la revisión de literatura, no de la definición estructural de una hipótesis.",
+    "Incorrecto. Las hipótesis son afirmaciones o proposiciones, no preguntas."
+   ],
+   "pistas": [
+    "Piense en qué se hace con una hipótesis después de recolectar los datos.",
+    "Recuerde que una hipótesis no es una pregunta ni un objetivo.",
+    "La característica principal de una hipótesis es que sus afirmaciones deben poder medirse y probarse."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q5",
+   "concepto": "Objetivos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice el siguiente objetivo general: \"Demostrar que el nuevo framework reduce los costos de desarrollo\". ¿Qué error común o aspecto crítico se puede identificar en su redacción?",
+   "opciones": [
+    "Establece una relación de causalidad que corresponde exclusivamente a una hipótesis.",
+    "Utiliza un verbo (\"Demostrar\") que puede ser demasiado ambicioso para una sola investigación, sugiriendo un alcance complejo.",
+    "Utiliza un signo de interrogación al final, convirtiéndolo en una pregunta de investigación.",
+    "Carece de cualquier tipo de variable o concepto central del estudio."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aunque está redactado como objetivo, el uso de ciertos verbos fuertes es un tema de alcance y congruencia.",
+    "Correcto. Verbos como \"demostrar\" o \"probar\" suelen ser muy absolutos; en investigación académica muchas veces se prefieren verbos como \"analizar\", \"evaluar\" o \"determinar\".",
+    "Incorrecto. El objetivo no tiene signos de interrogación, es una oración imperativa afirmativa.",
+    "Incorrecto. Sí menciona variables y conceptos como el framework y los costos de desarrollo."
+   ],
+   "pistas": [
+    "Analice la fuerza del verbo utilizado al inicio del objetivo.",
+    "Piense si un estudio académico puede 'demostrar' de forma absoluta algo o si es mejor 'analizarlo' o 'evaluarlo'.",
+    "Observe que el enunciado no es una pregunta ni carece de tema central."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-q6",
+   "concepto": "Hipótesis",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice el siguiente escenario: Un investigador plantea que \"El tiempo de compilación depende del lenguaje de programación utilizado\". ¿Cómo se clasifica esta afirmación dentro del planteamiento metodológico?",
+   "opciones": [
+    "Marco operativo",
+    "Hipótesis de investigación",
+    "Objetivo general",
+    "Pregunta metodológica"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El marco operativo se refiere al diseño y técnicas de recopilación, no a una proposición sobre variables.",
+    "Correcto. Es una proposición que anticipa una relación entre dos variables (tiempo de compilación y lenguaje de programación), característica de una hipótesis.",
+    "Incorrecto. No es un objetivo porque no inicia con un verbo en infinitivo ni expresa una meta de acción.",
+    "Incorrecto. No está formulada como una interrogante."
+   ],
+   "pistas": [
+    "Observe que la frase establece una dependencia entre dos factores o variables.",
+    "No contiene verbos en infinitivo ni signos de interrogación.",
+    "Anticipa un posible resultado que deberá verificarse analizando datos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q7",
+   "concepto": "Objetivos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la relación entre los componentes del planteamiento de la investigación, ¿qué vinculación correcta existe entre la pregunta de investigación y los objetivos?",
+   "opciones": [
+    "Los objetivos deben ser exactamente idénticos en redacción a las hipótesis del estudio.",
+    "Los objetivos reemplazan por completo la necesidad de formular hipótesis o variables.",
+    "Los objetivos transforman las preguntas de investigación en acciones concretas a través de verbos en infinitivo.",
+    "La pregunta de investigación se redacta siempre después de finalizar la recolección de datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los objetivos y las hipótesis tienen naturalezas distintas (acciones vs. proposiciones tentativas).",
+    "Incorrecto. Los objetivos no reemplazan a las hipótesis ni a las variables; cada uno cumple un rol diferente y complementario.",
+    "Correcto. Metodológicamente, cada pregunta de investigación suele originar un objetivo que busca darle respuesta mediante acciones medibles.",
+    "Incorrecto. Las preguntas de investigación se plantean al inicio del proceso, no al finalizar la recolección de datos."
+   ],
+   "pistas": [
+    "Piense en cómo una duda expresada como incógnita se convierte en una meta de trabajo.",
+    "Recuerde que los objetivos operativizan las preguntas mediante acciones.",
+    "Analice que ambos elementos se estructuran en las primeras fases del diseño metodológico."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

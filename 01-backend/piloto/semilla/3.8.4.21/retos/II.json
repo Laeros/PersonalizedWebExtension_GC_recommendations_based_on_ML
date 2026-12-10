@@ -1,0 +1,106 @@
+{
+ "unidad": "II",
+ "caso": "Durante el desarrollo del sistema bancario PaySoft, un usuario reporta un fallo crítico en el módulo de transferencias (Reporte de defectos). El equipo de soporte documenta la falla creando un ticket formal para iniciar el Ciclo de vida de la incidencia y mantener la Trazabilidad de incidencias. Posteriormente, el líder técnico analiza la Evaluación de impacto en la base de datos y genera una Petición de cambio (RFC). El Comité de Control de Cambios (CCB) revisa la solicitud utilizando Criterios de evaluación de seguridad y costo, para luego emitir la Decisión y autorización del cambio. Finalmente, los desarrolladores ejecutan la Integración de modificaciones en el repositorio, seguida de la Verificación de cambios en ambiente de pruebas antes de la Actualización de versiones.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "Petición de cambio (RFC)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En el contexto de PaySoft, tras analizar el impacto del fallo en el módulo de transferencias, ¿cuál es la acción formal que debe realizar el líder técnico para proponer la modificación antes de alterar el sistema?",
+   "opciones": [
+    "Modificar directamente el código fuente en producción para solucionar el problema rápidamente.",
+    "Cerrar la incidencia en el sistema de tickets sin notificar al equipo de desarrollo.",
+    "Redactar y registrar formalmente una Petición de Cambio (RFC) con el detalle del cambio requerido.",
+    "Generar una nueva actualización de versión e instalarla inmediatamente en el servidor final."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Alterar producción directamente viola el control de configuración e impide la trazabilidad de los cambios.",
+    "Incorrecto. Cerrar la incidencia sin solucionar la falla ni tramitar la solicitud deja el problema abierto sin resolver.",
+    "Correcto. La Petición de Cambio (RFC) es el documento y procedimiento formal para solicitar formalmente una modificación en la configuración de software.",
+    "Incorrecto. Incrementar la versión sin evaluación, aprobación previa ni pruebas afecta la estabilidad de la línea base."
+   ],
+   "pistas": [
+    "Piensa en el mecanismo formal usado para solicitar una modificación antes de intervenir el software.",
+    "Identifica el documento estándar (RFC) necesario para registrar la propuesta de modificación.",
+    "La respuesta corresponde al registro estructurado de la solicitud para que sea evaluada antes de su aprobación."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q2",
+   "concepto": "Comité de Control de Cambios (CCB)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si el análisis en PaySoft demuestra un alto impacto en la seguridad del sistema, ¿qué entidad es responsable de evaluar la solicitud y emitir la decisión y autorización oficial del cambio?",
+   "opciones": [
+    "El usuario final que reportó el defecto en la plataforma de atención.",
+    "El desarrollador júnior de manera individual durante la jornada de trabajo.",
+    "El servidor de integración continua ejecutando un script automático de despliegue.",
+    "El Comité de Control de Cambios (CCB) evaluando riesgos, costos e impacto técnico."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El usuario final reporta el defecto, pero no tiene la autoridad ni la visión técnica para autorizar cambios en la configuración.",
+    "Incorrecto. Un desarrollador individual no debe autorizar solicitudes de cambio por sí solo sin la revisión del comité.",
+    "Incorrecto. Las herramientas automatizadas ejecutan tareas de integración, pero la decisión gerencial corresponde al comité.",
+    "Correcto. El Comité de Control de Cambios (CCB) tiene el rol de revisar, evaluar el impacto y otorgar la autorización de cambios."
+   ],
+   "pistas": [
+    "Considera el grupo multidisciplinario encargado del gobierno y aprobación de modificaciones.",
+    "Busca la sigla que identifica al comité responsable de analizar riesgos y costos de las RFC.",
+    "La respuesta involucra al órgano consultivo y decisor (CCB) del control de configuración."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Verificación de cambios",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una vez integradas las modificaciones en el repositorio de PaySoft, ¿qué actividad debe ejecutarse para garantizar que la solución funciona correctamente y no genera regresiones antes de actualizar la versión?",
+   "opciones": [
+    "Crear una nueva petición de cambio sin comprobar la modificación previa.",
+    "Desplegar directamente a producción omitiendo las pruebas para ganar tiempo.",
+    "Eliminar el historial de la incidencia del sistema de seguimiento.",
+    "Ejecutar la verificación de cambios en un entorno de pruebas controlado."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Abrir otra RFC sin probar la corrección actual invalida el flujo de gestión del cambio.",
+    "Incorrecto. Omitir pruebas en entorno controlado expone el sistema a fallos críticos en el ambiente real.",
+    "Incorrecto. Borrar el historial elimina la trazabilidad de la corrección y la transparencia del proceso.",
+    "Correcto. La verificación de cambios garantiza que la modificación cumpla el propósito esperado y no afecte la calidad antes de la liberación."
+   ],
+   "pistas": [
+    "Piensa en la etapa de pruebas necesaria antes de autorizar la liberación de la nueva versión.",
+    "Identifica el paso que valida que el cambio se implementó de forma correcta y segura.",
+    "La respuesta consiste en comprobar formalmente el comportamiento del software en un entorno de pruebas."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 21
+}

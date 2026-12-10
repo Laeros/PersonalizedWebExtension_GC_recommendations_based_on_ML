@@ -1,0 +1,167 @@
+{
+ "id": "n3",
+ "titulo": "Aplicar el enfoque sistémico en el análisis y resolución de problemas.",
+ "origen": "competencia_previa",
+ "explicacion": "El enfoque sistémico permite analizar y resolver problemas considerando un sistema como un conjunto de componentes interrelacionados que trabajan con un propósito común. En el desarrollo de software y la gestión de proyectos, este paradigma implica no examinar una falla o requerimiento de manera aislada, sino comprender cómo una modificación o incidente en un elemento impacta en las demás partes de la solución. Al aplicar este enfoque, el profesional identifica las causas raíz, analiza las interdependencias entre subsistemas, evalúa las entradas y salidas del entorno y prevé los efectos colaterales de cualquier intervención. De esta manera, el análisis no se limita a corregir un síntoma puntual, sino que diseña e implementa soluciones integrales que aseguran la estabilidad, calidad y correcto funcionamiento global de la arquitectura del software. En consecuencia, la resolución sistémica fortalece la toma de decisiones, minimiza riesgos en el ciclo de vida del proyecto y garantiza que las intervenciones satisfagan los objetivos de la organización.",
+ "ejemplo": "Un sistema de comercio electrónico presenta lentitud durante las compras. En lugar de cambiar únicamente el código del módulo de pagos, el analista aplica el enfoque sistémico examinando la interacción entre la base de datos, el servidor web y los servicios de terceros. Descubre que el problema principal es un cuello de botella en la sincronización del inventario. La solución sistémica consiste en optimizar las consultas a la base de datos y reconfigurar la cola de mensajes, resolviendo la falla de raíz sin alterar negativamente otros módulos.",
+ "comprobar": [
+  {
+   "id": "n3-q1",
+   "concepto": "Identificación de interdependencias en el enfoque sistémico",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de software detecta que la actualización de un módulo de autenticación causa fallas intermitentes en la generación de reportes. ¿Cómo debe proceder el analista aplicando el enfoque sistémico para resolver el problema?",
+   "opciones": [
+    "Reescribir por completo el sistema de reportes desde cero para adaptarlo a la nueva interfaz sin analizar el sistema integral.",
+    "Descartar la actualización del módulo de autenticación y volver permanentemente a la versión anterior sin investigar.",
+    "Analizar el flujo de datos e interacciones entre la autenticación, la base de datos y la generación de reportes para identificar el origen del impacto.",
+    "Modificar inmediatamente el código de reportes para ignorar los errores que envía el módulo de autenticación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Reescribir componentes sin evaluar las interdependencias sistémicas genera desperdicio de recursos y posibles nuevos fallos.",
+    "Incorrecto. Revertir cambios de forma permanente evita resolver el problema real y no analiza el sistema.",
+    "Correcto. El enfoque sistémico analiza la relación e interacción entre componentes para hallar la causa raíz y resolver el problema de manera integral.",
+    "Incorrecto. Ignorar los errores oculta el problema real y rompe la integridad del sistema."
+   ],
+   "pistas": [
+    "Considera cómo interactúan las distintas partes del software entre sí.",
+    "Busca la opción que examine las relaciones entre el módulo actualizado y los demás componentes.",
+    "Debes seleccionar la alternativa que propone evaluar el flujo de datos e interacciones entre los componentes afectados."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q2",
+   "concepto": "Análisis de causa raíz en la resolución de problemas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante una fase de pruebas, se observa que el consumo de memoria del sistema aumenta constantemente hasta colapsar la aplicación. ¿Qué acción demuestra la aplicación directa del enfoque sistémico?",
+   "opciones": [
+    "Reiniciar el servidor automáticamente cada dos horas mediante un script para liberar la memoria consumida.",
+    "Eliminar las funcionalidades más complejas del software hasta que el consumo de memoria disminuya.",
+    "Aumentar la capacidad de memoria RAM del servidor de forma indefinida para evitar que colapse.",
+    "Rastrear el ciclo de vida de los objetos e interacciones entre componentes para identificar y corregir la fuga de memoria."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Reiniciar el servidor es una medida paliativa temporal que no soluciona el fallo sistémico.",
+    "Incorrecto. Eliminar funcionalidades sin diagnóstico destruye el valor del software sin garantizar la solución del error.",
+    "Incorrecto. Aumentar recursos físicos enmascara el síntoma sin resolver la causa del problema en el software.",
+    "Correcto. Rastrear las interacciones y el ciclo de vida de componentes aborda la causa raíz y restaura la salud global del sistema."
+   ],
+   "pistas": [
+    "Diferencia entre tratar un síntoma y solucionar el problema estructural.",
+    "Identifica qué acción analiza el comportamiento interno del sistema y sus componentes.",
+    "Elige la respuesta que propone investigar la causa raíz siguiendo las interacciones de los componentes."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q3",
+   "concepto": "Evaluación de efectos colaterales en el entorno sistémico",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se requiere modificar la estructura de la base de datos principal para optimizar una consulta de inventarios. Al aplicar el enfoque sistémico, ¿cuál debe ser el primer paso del ingeniero antes de ejecutar el cambio?",
+   "opciones": [
+    "Cambiar solo los nombres de las tablas sin revisar las consultas de los demás servicios.",
+    "Notificar a los usuarios que el sistema estará fuera de servicio sin evaluar los componentes técnicos afectados.",
+    "Ejecutar la modificación directamente en el entorno de producción para validar la velocidad.",
+    "Evaluar el impacto y las dependencias que otros módulos del sistema tienen sobre la estructura de la base de datos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Renombrar tablas a ciegas rompería la integración de otros módulos dependientes.",
+    "Incorrecto. La notificación sin un análisis técnico previo no aborda la gestión de la solución sistémica.",
+    "Incorrecto. Aplicar cambios directamente en producción sin evaluación previa genera un alto riesgo de fallo en el sistema.",
+    "Correcto. El enfoque sistémico exige evaluar las dependencias e impactos en el resto del sistema antes de modificar un componente central."
+   ],
+   "pistas": [
+    "Pensar en un sistema implica recordar que sus partes están conectadas.",
+    "Observa cuál opción considera el impacto del cambio sobre las otras partes conectadas.",
+    "La respuesta correcta implica evaluar las dependencias de otros módulos con la base de datos antes de intervenir."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q4",
+   "concepto": "Definición de límites y entorno del sistema",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una aplicación móvil presenta demoras en las transacciones únicamente cuando se conecta a través de redes móviles con baja cobertura, pero funciona bien con Wi-Fi. Aplicando el enfoque sistémico, ¿cómo se aborda la resolución de esta situación?",
+   "opciones": [
+    "Analizar el sistema incluyendo las variables del entorno como latencia, tamaño de paquetes y tolerancia a fallas en la comunicación.",
+    "Reducir la calidad gráfica de la interfaz del usuario en la pantalla principal.",
+    "Concluir que el problema es exclusivamente del proveedor de telefonía y cerrar la incidencia.",
+    "Restringir el uso de la aplicación para que solo funcione conectada a redes Wi-Fi."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El enfoque sistémico contempla las entradas, salidas y el entorno para adaptar el comportamiento del sistema ante condiciones variables.",
+    "Incorrecto. Cambiar la interfaz gráfica no aborda la causa real de la latencia en las transacciones de red.",
+    "Incorrecto. Culpar a un elemento externo sin analizar cómo reacciona el sistema ante el entorno es una visión reduccionista.",
+    "Incorrecto. Limitar el uso del sistema esquiva el problema sin adaptar la solución al entorno operativo."
+   ],
+   "pistas": [
+    "Un sistema interactúa constantemente con su entorno de operación.",
+    "Identifica la opción que incluye los factores externos del entorno en el análisis técnico.",
+    "Busca la opción que analiza latencia, paquetes y tolerancia a fallas como parte del entorno del sistema."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q5",
+   "concepto": "Integración holística en la resolución de problemas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un software corporativo experimenta inconsistencias en los saldos contables tras incorporar un nuevo módulo de ventas. ¿Cómo se debe aplicar el enfoque sistémico para restaurar la consistencia de la información?",
+   "opciones": [
+    "Sancionar al equipo de desarrollo del módulo de ventas por introducir errores.",
+    "Desactivar la integración entre las ventas y la contabilidad y procesar los registros en hojas de cálculo externas.",
+    "Modelar y revisar el proceso global de integración, verificando cómo las transacciones de ventas transforman y transfieren la información contable.",
+    "Corregir manualmente los saldos contables directamente en la base de datos cada fin de mes."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Buscar culpables no es una técnica sistémica de resolución técnica de problemas.",
+    "Incorrecto. Separar los módulos destruye la integración sistémica y perjudica la eficiencia global.",
+    "Correcto. Exige examinar el proceso holístico de integración de datos entre subsistemas para asegurar la consistencia del conjunto.",
+    "Incorrecto. Las correcciones manuales no resuelven la falla del proceso automatizado e incrementan el riesgo de error humano."
+   ],
+   "pistas": [
+    "El enfoque sistémico busca soluciones holísticas y sostenibles en el tiempo.",
+    "Busca la opción que analiza el proceso completo de integración entre los módulos involucrados.",
+    "La respuesta adecuada propone modelar y verificar el flujo de transacciones e información entre ventas y contabilidad."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 26
+}

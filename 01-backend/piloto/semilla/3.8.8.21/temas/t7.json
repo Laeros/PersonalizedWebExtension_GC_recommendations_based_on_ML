@@ -1,0 +1,225 @@
+{
+ "tema": "t7",
+ "explicacion": "En el lenguaje OWL, los constructos avanzados permiten modelar relaciones y restricciones complejas más allá de las jerarquías simples. Las restricciones cardinales limitan el número de conexiones que una clase puede tener con otras, indicando un mínimo o máximo. Las clases enumeradas permiten definir una clase listando explícitamente todos sus individuos permitidos. Por su parte, las propiedades inversas relacionan dos propiedades que operan en direcciones opuestas, como 'esPadreDe' e 'hijoDe'. Finalmente, las propiedades transitivas permiten que si un individuo A se relaciona con B, y B con C a través de la misma propiedad, automáticamente A se relacione con C. Estos elementos enriquecen la semántica y potencian la capacidad de inferencia automática en una ontología.",
+ "ejemplo": "Si definimos la propiedad 'esAntepasadoDe' como transitiva, y decimos que Juan es antepasado de Pedro, y Pedro es antepasado de Luis, el razonador inferirá automáticamente que Juan es antepasado de Luis.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "Restricciones cardinales",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo se modela correctamente que un estudiante debe estar inscrito exactamente en un curso usando restricciones cardinales en OWL?",
+   "opciones": [
+    "Estudiante subClassOf tieneInscripcion some Curso",
+    "Estudiante disjointWith Curso",
+    "Estudiante subClassOf tieneInscripcion min 1 Curso y tieneInscripcion max 1 Curso",
+    "Estudiante equivalentTo tieneInscripcion value Curso"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. 'some' solo indica al menos uno, pero no limita un máximo.",
+    "Incorrecta. 'disjointWith' indica que las clases son disjuntas, lo cual no tiene relación con inscripciones.",
+    "Correcta. Para obligar a que sea exactamente uno, se combina un mínimo de 1 y un máximo de 1.",
+    "Incorrecta. 'value' se refiere a un individuo específico, no a una restricción de cardinalidad numérica."
+   ],
+   "pistas": [
+    "Piensa en cómo combinar un límite inferior y uno superior.",
+    "Necesitas usar tanto la palabra clave para mínimo como para máximo.",
+    "La combinación de 'min 1' y 'max 1' logra la cardinalidad exacta."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "Clases enumeradas",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué estructura en OWL permite definir la clase 'DiaSemana' conteniendo exactamente y solo a los individuos lunes, martes, miercoles, jueves, viernes, sabado y domingo?",
+   "opciones": [
+    "DiaSemana equivalentTo {lunes, martes, miercoles, jueves, viernes, sabado, domingo}",
+    "DiaSemana disjointWith FinDeSemana",
+    "DiaSemana subClassOf Semana",
+    "DiaSemana equivalentTo Dia min 7 Dia"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Una clase enumerada se define listando sus miembros entre llaves usando equivalencia.",
+    "Incorrecta. Define disyunción y no una enumeración cerrada.",
+    "Incorrecta. Esto crea una jerarquía simple pero no enumera los individuos exactos.",
+    "Incorrecta. Utiliza restricciones cardinales en lugar de listar los individuos."
+   ],
+   "pistas": [
+    "Las clases enumeradas listan explícitamente sus miembros.",
+    "Se utilizan llaves para agrupar los individuos en la definición.",
+    "La equivalencia con una enumeración cerrada define exactamente ese conjunto de individuos."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "Propiedades inversas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si deseas modelar que la propiedad 'tieneProfesor' es la inversa de 'esProfesorDe', ¿cómo debes declararlo en OWL?",
+   "opciones": [
+    "tieneProfesor disjointWith esProfesorDe",
+    "tieneProfesor owl:inverseOf esProfesorDe",
+    "tieneProfesor equivalentProperty esProfesorDe",
+    "tieneProfesor subPropertyOf esProfesorDe"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Disyunción indica que no pueden aplicarse juntas de la misma forma.",
+    "Correcta. 'owl:inverseOf' es el constructo exacto para declarar propiedades inversas.",
+    "Incorrecta. Equivalencia significa que son la misma propiedad.",
+    "Incorrecta. Subpropiedad indica jerarquía, no inversión."
+   ],
+   "pistas": [
+    "Busca el término que relacione la inversión de una propiedad.",
+    "El vocabulario de OWL incluye un axioma específico para el inverso.",
+    "Se utiliza la propiedad owl:inverseOf."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Propiedades transitivas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para modelar que la relación 'esParteDe' se propaga automáticamente (si A es parte de B, y B es parte de C, entonces A es parte de C), ¿qué tipo de propiedad debes declarar?",
+   "opciones": [
+    "Una propiedad simétrica (SymmetricProperty)",
+    "Una propiedad funcional (FunctionalProperty)",
+    "Una propiedad transitiva (TransitiveProperty)",
+    "Una propiedad inversa (InverseFunctionalProperty)"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La simetría implica que si A se relaciona con B, B se relaciona con A.",
+    "Incorrecta. La propiedad funcional limita el rango a un único valor por dominio.",
+    "Correcta. Las propiedades transitivas propagan la relación a través de cadenas de individuos.",
+    "Incorrecta. Esto se relaciona con la unicidad inversa, no con la transitividad."
+   ],
+   "pistas": [
+    "Piensa en cómo se propaga una relación jerárquica o de contención.",
+    "El concepto matemático y lógico de pasar a través de elementos intermediarios.",
+    "Se declara como TransitiveProperty."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "Restricciones cardinales",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo se define en OWL que una persona puede tener cero o más hijos utilizando una restricción cardinal?",
+   "opciones": [
+    "Persona disjointWith tieneHijo",
+    "Persona subClassOf tieneHijo min 0",
+    "Persona subClassOf tieneHijo exactly 1",
+    "Persona subClassOf tieneHijo max 0"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. No aplica para definir cardinalidad.",
+    "Correcta. Un mínimo de 0 permite cualquier cantidad de hijos, incluyendo ninguno.",
+    "Incorrecta. Exáctamente 1 obliga a tener un solo hijo.",
+    "Incorrecta. Máximo 0 significa que no puede tener hijos."
+   ],
+   "pistas": [
+    "Cero o más significa que no hay un límite inferior restrictivo mayor a cero.",
+    "El valor mínimo permitido debe ser cero.",
+    "Se usa min 0."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "Clases enumeradas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al crear una clase para representar los estados de un pedido que solo pueden ser 'Pendiente', 'Enviado' o 'Entregado', ¿cuál es el enfoque adecuado?",
+   "opciones": [
+    "Crear una jerarquía de subcategorías independientes sin individuos",
+    "Definir una clase enumerada con esos tres individuos específicos",
+    "Establecer una propiedad funcional inversa",
+    "Definir una propiedad transitiva entre los estados"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Las subcategorías no restringen los individuos de la misma manera que una enumeración.",
+    "Correcta. Las clases enumeradas son ideales para dominios con un conjunto finito y cerrado de valores.",
+    "Incorrecta. No corresponde al modelado de un conjunto cerrado de valores discretos.",
+    "Incorrecta. Los estados de un pedido no forman una relación transitiva en este contexto."
+   ],
+   "pistas": [
+    "Cuando los valores posibles son un conjunto cerrado y conocido, se enumeran.",
+    "Se listan los individuos dentro de la definición de la clase.",
+    "Se usa una clase equivalente a una lista de individuos."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "Propiedades inversas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si defines que la propiedad 'tieneAutor' conecta un libro con su autor, y quieres que el razonador entienda automáticamente la relación contraria utilizando propiedades inversas, ¿qué debes hacer?",
+   "opciones": [
+    "Declarar 'tieneAutor' como una clase enumerada",
+    "Hacer que 'tieneAutor' sea una propiedad transitiva",
+    "Definir 'esAutorDe' y establecer que 'esAutorDe owl:inverseOf tieneAutor'",
+    "Establecer una restricción cardinal de max 1 en 'tieneAutor'"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Una clase enumerada no define propiedades inversas.",
+    "Incorrecta. La transitividad no genera la inversión de roles.",
+    "Correcta. Se crea la propiedad inversa y se vincula mediante owl:inverseOf.",
+    "Incorrecta. Las restricciones cardinales limitan cantidad, no invierten roles."
+   ],
+   "pistas": [
+    "Necesitas otra propiedad para el sentido contrario.",
+    "Se vinculan ambas propiedades mediante una relación de inversión.",
+    "Se utiliza el axioma owl:inverseOf."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

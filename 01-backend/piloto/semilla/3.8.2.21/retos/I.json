@@ -1,0 +1,106 @@
+{
+ "unidad": "I",
+ "caso": "Una empresa de desarrollo de software está implementando un sistema de gestión bancaria. Durante la fase inicial, el equipo redacta la especificación de requerimientos utilizando el estándar IEEE.Std 830. Sin embargo, un error humano en la interpretación de los requisitos genera un defecto oculto en el diseño. Este defecto no se detecta a tiempo y provoca una falla crítica en producción, generando un alto costo de la no calidad debido a la corrección de emergencia y la insatisfacción del cliente. El director de proyectos decide revisar los atributos de diseño y la estrategia de calidad para evitar futuros impactos financieros.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Defectos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "A partir del caso, ¿qué relación existe entre un error humano, un defecto y una falla en el sistema de gestión bancaria?",
+   "opciones": [
+    "El defecto es una consecuencia económica que se mide exclusivamente como un costo de la no calidad.",
+    "El error humano genera un defecto latente en el diseño que posteriormente se manifiesta como una falla en producción.",
+    "La falla en producción es la causa directa del error humano cometido durante la especificación.",
+    "El estándar IEEE.Std 830 elimina por completo la posibilidad de que ocurran errores y defectos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Aunque genera costos, el defecto es una imperfección en el producto de software, no una medida económica.",
+    "Correcta. Un error humano en el diseño produce una anomalía o defecto estático que, al ser ejecutado en producción, se convierte en una falla visible.",
+    "Incorrecta. La falla es el efecto observable, no la causa del error humano.",
+    "Incorrecta. Los estándares guían la documentación, pero no eliminan totalmente los errores humanos."
+   ],
+   "pistas": [
+    "Piensa en la secuencia temporal de los eventos descritos en el caso.",
+    "Distingue entre lo que se introduce, lo que permanece oculto y lo que el usuario final experimenta.",
+    "Relaciona la acción inicial del equipo con el comportamiento posterior del software."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "IEEE.Std 830",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Por qué es relevante el uso del estándar IEEE.Std 830 en la fase inicial del proyecto descrito en el caso?",
+   "opciones": [
+    "Porque automatiza la ejecución de pruebas unitarias en el código fuente del banco.",
+    "Porque calcula de manera exacta los costos de la no calidad en el ciclo de vida.",
+    "Porque define los atributos de diseño y las clases de nivel superior de la arquitectura.",
+    "Porque permite estructurar formalmente la especificación de requerimientos para reducir ambigüedades."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. El estándar se enfoca en requerimientos, no en la automatización de pruebas de código.",
+    "Incorrecta. La estimación de costos económicos pertenece a la gestión financiera de calidad, no a este estándar de requerimientos.",
+    "Incorrecta. Los atributos de diseño corresponden a etapas posteriores de la ingeniería de software.",
+    "Correcta. El estándar IEEE.Std 830 proporciona una estructura recomendada para la Especificación de Requisitos de Software (SRS), ayudando a clarificar necesidades."
+   ],
+   "pistas": [
+    "Identifica qué actividad se realiza al inicio del proyecto según el caso.",
+    "Busca el propósito principal de los estándares orientados a requerimientos.",
+    "Descartar las opciones relacionadas con código, pruebas o costos económicos."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Costo de la no calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En el contexto del proyecto bancario, ¿cómo se interpretan los costos generados por la falla crítica en producción?",
+   "opciones": [
+    "Como un costo de prevención asociado al uso del estándar IEEE.Std 830.",
+    "Como un beneficio económico obtenido por la satisfacción del cliente.",
+    "Como un costo de la no calidad, derivado de corregir errores que no se previnieron a tiempo.",
+    "Como una inversión directa en la estrategia de calidad para mejorar la documentación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Los costos de prevención ocurren antes para evitar defectos, no después de una falla en producción.",
+    "Incorrecta. La insatisfacción del cliente y las correcciones de emergencia generan pérdidas, no beneficios.",
+    "Correcta. Los costos de la no calidad surgen cuando las fallas se detectan tarde, requiriendo correcciones costosas y afectando al cliente.",
+    "Incorrecta. Corregir fallas en producción no es una inversión, sino un desperdicio por falta de calidad."
+   ],
+   "pistas": [
+    "Analiza el impacto financiero que produce una falla cuando el software ya está operando.",
+    "Distingue entre el dinero invertido para prevenir y el dinero gastado por fallar.",
+    "Recuerda que la corrección de errores en fases tardías incrementa significativamente los gastos."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 9
+}

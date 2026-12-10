@@ -1,0 +1,225 @@
+{
+ "tema": "t15",
+ "explicacion": "El consumo de datos enlazados permite que las aplicaciones web modernas interactúen directamente con la Web Semántica. Mediante el uso de interfaces de programación de aplicaciones (APIs) y puntos de acceso o endpoints SPARQL, es posible enviar consultas estructuradas para extraer información distribuida en formato RDF. Posteriormente, estos datos recuperados pueden integrarse en interfaces de usuario y representarse visualmente a través de técnicas de visualización de grafos, facilitando al usuario la comprensión de las relaciones complejas entre los recursos. En este nivel, aprenderás a conectar tus soluciones de software con fuentes de datos semánticos globales, creando aplicaciones más ricas e interoperables.",
+ "ejemplo": "Una aplicación web desarrollada con JavaScript realiza una petición HTTP a un endpoint SPARQL público (como Wikidata) para obtener información sobre monumentos históricos. La consulta recupera los datos en formato JSON, y mediante una biblioteca de visualización de grafos, se genera un diagrama interactivo en el navegador que muestra las conexiones entre los monumentos y sus ubicaciones geográficas.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "APIs",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué rol principal cumplen las APIs en el consumo de datos enlazados para aplicaciones web?",
+   "opciones": [
+    "Representan lenguajes de estilo visual encargados exclusivamente de dar diseño y color a las páginas web.",
+    "Son bases de datos relacionales tradicionales que almacenan tablas de SQL sin metadatos semánticos.",
+    "Funcionan como motores de razonamiento lógico para detectar inconsistencias en ontologías OWL.",
+    "Actúan como intermediarias que permiten a las aplicaciones comunicarse y solicitar datos estructurados a servidores externos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El diseño visual y de estilo corresponde a tecnologías como CSS, no a las APIs.",
+    "Incorrecto. Las APIs no son bases de datos relacionales, sino interfaces de comunicación.",
+    "Incorrecto. Los motores de razonamiento lógico operan sobre ontologías, no son la función principal de una API.",
+    "Correcto. Las APIs facilitan la comunicación y el intercambio de datos entre sistemas de forma estandarizada."
+   ],
+   "pistas": [
+    "Piensa en cómo se conectan dos sistemas de software diferentes.",
+    "La palabra interfaz indica un punto de contacto o puente de comunicación.",
+    "Permiten realizar peticiones y recibir respuestas estructuradas desde la web."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "Endpoints SPARQL",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si deseas consultar datos almacenados en un grafo RDF utilizando el lenguaje SPARQL desde una aplicación externa, ¿a qué elemento debes enviar tu consulta?",
+   "opciones": [
+    "A una hoja de estilos CSS para aplicar formato visual directo al grafo.",
+    "A un archivo de texto plano con sintaxis exclusiva de HTML.",
+    "A un endpoint SPARQL configurado para recibir peticiones y devolver resultados semánticos.",
+    "A un compilador de código fuente en lenguaje C++."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. CSS solo maneja estilos visuales y no procesa consultas semánticas.",
+    "Incorrecto. HTML es un lenguaje de marcado para la web, no un procesador de consultas semánticas.",
+    "Correcto. Los endpoints SPARQL son las interfaces web especializadas que procesan consultas SPARQL sobre grafos RDF.",
+    "Incorrecto. Los compiladores de C++ no están diseñados para interpretar consultas SPARQL."
+   ],
+   "pistas": [
+    "Busca el término específico asociado al lenguaje de consultas que estás utilizando.",
+    "Es un punto de acceso web diseñado específicamente para este protocolo.",
+    "Contiene el nombre del lenguaje de consulta en su propia denominación."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Aplicaciones web",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes opciones describe el diseño básico para construir una aplicación web que consuma datos enlazados?",
+   "opciones": [
+    "Una interfaz interactiva que realiza peticiones asíncronas a un endpoint SPARQL y procesa la respuesta JSON para mostrarla al usuario.",
+    "Un documento estático en HTML sin scripts ni capacidad de conectarse a fuentes externas de datos.",
+    "Una hoja de cálculo local que almacena datos de ventas de forma completamente desconectada.",
+    "Un script de base de datos relacional que solo ejecuta consultas SQL de selección básica."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Integra la interfaz de usuario con la capacidad dinámica de consultar y procesar datos semánticos en la web.",
+    "Incorrecto. Un documento estático no puede consumir datos enlazados dinámicamente.",
+    "Incorrecto. Las hojas de cálculo locales no representan aplicaciones web conectadas a datos enlazados.",
+    "Incorrecto. Las bases de datos relacionales con SQL no gestionan directamente grafos semánticos distribuidos."
+   ],
+   "pistas": [
+    "Piensa en una solución que combine interfaz de usuario y conectividad de red.",
+    "Debe ser capaz de interactuar con fuentes de datos externas en tiempo de ejecución.",
+    "Utiliza tecnologías web modernas para procesar respuestas de servidores semánticos."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Visualización de grafos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Por qué es útil la visualización de grafos al desarrollar aplicaciones que consumen datos enlazados?",
+   "opciones": [
+    "Porque optimiza el rendimiento del hardware del servidor eliminando el uso de memoria RAM.",
+    "Porque reemplaza por completo la necesidad de utilizar consultas SPARQL en el servidor.",
+    "Porque convierte automáticamente cualquier archivo de texto en código ejecutable de JavaScript.",
+    "Porque permite representar gráficamente las conexiones y relaciones complejas entre múltiples entidades semánticas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La visualización es una tarea de interfaz de usuario y no afecta directamente la optimización del hardware del servidor.",
+    "Incorrecto. La visualización solo muestra los datos; las consultas SPARQL siguen siendo necesarias para extraerlos.",
+    "Incorrecto. La visualización no transforma texto plano en código ejecutable.",
+    "Correcto. Los grafos están formados por nodos y aristas, ideales para mostrar relaciones semánticas complejas visualmente."
+   ],
+   "pistas": [
+    "Relaciona la palabra 'grafo' con su estructura de nodos y aristas.",
+    "Piensa en cómo un usuario final puede comprender mejor la interconexión de los datos.",
+    "Ayuda a visualizar redes de información en lugar de tablas planas."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "APIs",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Evalúa la siguiente afirmación: 'Para integrar datos de la Web Semántica en una aplicación web moderna, siempre es obligatorio escribir código de bajo nivel para manipular sockets de red directamente, sin usar APIs'.",
+   "opciones": [
+    "Falsa, pero solo porque la única tecnología permitida es el lenguaje ensamblador.",
+    "Falsa, ya que las APIs y librerías de alto nivel simplifican enormemente la comunicación y el consumo de datos enlazados.",
+    "Verdadera, ya que las aplicaciones web actuales no pueden procesar formatos como JSON o XML.",
+    "Verdadera, porque la Web Semántica prohíbe el uso de interfaces de programación estandarizadas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El lenguaje ensamblador no se utiliza para este propósito en aplicaciones web.",
+    "Correcto. Las APIs abstraen la complejidad de la red y permiten consumir datos de forma rápida y estructurada.",
+    "Incorrecto. Las aplicaciones web actuales procesan perfectamente formatos estructurados como JSON.",
+    "Incorrecto. La Web Semántica fomenta el uso de estándares abiertos y APIs web."
+   ],
+   "pistas": [
+    "Analiza si hoy en día se programan sockets desde cero para cada sitio web.",
+    "Las APIs existen justamente para facilitar el trabajo del desarrollador.",
+    "El reuso de interfaces facilita la integración de datos."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Endpoints SPARQL",
+   "nivel_bloom": "Crear",
+   "enunciado": "Diseñas una nueva funcionalidad para tu aplicación web que requiere enviar una consulta SPARQL personalizada. ¿Cuál es el formato de respuesta más común y eficiente que solicitas al endpoint SPARQL para ser consumido por JavaScript?",
+   "opciones": [
+    "Un archivo ejecutable binario cifrado sin documentación.",
+    "Una imagen estática en formato mapa de bits (BMP).",
+    "Un documento de procesamiento de textos sin estructurar.",
+    "JSON (JavaScript Object Notation) adaptado para resultados SPARQL."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los binarios cifrados no son formatos estándar para intercambio de datos web semánticos.",
+    "Incorrecto. Una imagen BMP no contiene datos estructurados consultables.",
+    "Incorrecto. Los documentos sin estructura no permiten procesar variables y valores de forma eficiente.",
+    "Correcto. SPARQL JSON es el formato estándar interoperable ideal para ser interpretado directamente por aplicaciones web."
+   ],
+   "pistas": [
+    "Piensa en el formato de intercambio de datos más popular en la web y JavaScript.",
+    "Contiene las palabras Object Notation.",
+    "Es el formato estándar devuelto por la mayoría de servicios web y endpoints."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Visualización de grafos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al construir una aplicación web para explorar datos enlazados de una ontología turística, obtienes los datos mediante SPARQL. ¿Cómo aplicas una técnica de visualización de grafos en el cliente?",
+   "opciones": [
+    "Guardando los datos en un archivo de compresión ZIP sin interfaz gráfica.",
+    "Utilizando una biblioteca de JavaScript especializada en grafos (como D3.js o Vis.js) para renderizar nodos y relaciones en el navegador.",
+    "Ejecutando un comando de apagado del sistema operativo.",
+    "Imprimiendo los resultados en una impresora matricial de matriz de puntos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Un archivo ZIP comprimido no muestra gráficos en la interfaz de usuario.",
+    "Correcto. Las bibliotecas de JavaScript en el lado del cliente permiten renderizar grafos interactivos de manera eficiente.",
+    "Incorrecto. Apagar el sistema operativo interrumpe la ejecución de la aplicación.",
+    "Incorrecto. Las impresoras físicas no son herramientas interactivas de visualización web."
+   ],
+   "pistas": [
+    "Busca herramientas basadas en JavaScript para el navegador.",
+    "Los nodos y las aristas se dibujan típicamente usando librerías gráficas web.",
+    "Bibliotecas interactivas facilitan la representación visual de redes."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

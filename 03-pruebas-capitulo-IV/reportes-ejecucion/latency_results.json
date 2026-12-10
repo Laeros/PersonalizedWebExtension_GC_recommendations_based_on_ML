@@ -1,0 +1,32 @@
+{
+  "recomendaciones_http_e2e": {
+    "n": 100,
+    "mean_ms": 3.352,
+    "p50_ms": 2.346,
+    "p95_ms": 3.304,
+    "p99_ms": 7.962,
+    "max_ms": 91.526
+  },
+  "_entorno": {
+    "python": "3.12.3",
+    "so": "Linux-6.18.44-fc-v242-x86_64-with-glibc2.39",
+    "cpu": "x86_64",
+    "nucleos": 1
+  },
+  "ingesta_http_e2e": {
+    "n": 100,
+    "mean_ms": 4.004,
+    "p50_ms": 3.98,
+    "p95_ms": 4.405,
+    "p99_ms": 4.535,
+    "max_ms": 4.766
+  },
+  "ranking_top_n_1000_materiales": {
+    "n": 100,
+    "mean_ms": 1.238,
+    "p50_ms": 1.207,
+    "p95_ms": 1.443,
+    "p99_ms": 1.585,
+    "max_ms": 1.624
+  }
+}

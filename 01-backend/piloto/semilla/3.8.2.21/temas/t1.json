@@ -1,0 +1,225 @@
+{
+ "tema": "t1",
+ "explicacion": "La calidad de software se refiere al grado en que un sistema, componente o proceso cumple con los requisitos especificados y las necesidades o expectativas del cliente. En el ámbito de la ingeniería de software, los principios de calidad guían la construcción sistemática de soluciones informáticas fiables mediante la aplicación de estándares y metodologías formales. La ingeniería de software proporciona el marco disciplinado para diseñar, desarrollar y mantener productos que no solo funcionen correctamente, sino que también sean mantenibles, eficientes y seguros. Al analizar estos conceptos, es fundamental comprender que la calidad no es un añadido final, sino un atributo inherente que se construye a lo largo de todo el ciclo de vida del desarrollo. Los principios permiten identificar la diferencia entre un proceso bien estructurado y uno deficiente, asegurando que las decisiones técnicas respalden los objetivos estratégicos y reduzcan los riesgos operativos y económicos en las organizaciones.",
+ "ejemplo": "Un equipo de desarrollo aplica los principios de la ingeniería de software estableciendo revisiones formales de código y estándares de codificación antes de liberar un módulo. Gracias a esto, detectan fallas lógicas de manera temprana, logrando que el producto final cumpla con los requisitos del cliente y minimice los defectos en producción.",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Calidad de software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Una empresa de desarrollo de software entrega una aplicación que cumple exactamente con todas las funciones solicitadas por el cliente, pero el sistema se bloquea frecuentemente al recibir más de cincuenta usuarios simultáneos. Desde la perspectiva del análisis de la calidad de software, ¿cómo se interpreta esta situación?",
+   "opciones": [
+    "El software tiene calidad perfecta porque cumple con todas las funciones del documento de requisitos.",
+    "El software carece por completo de cualquier tipo de calidad ya que no se puede ejecutar.",
+    "La calidad del software solo depende de la cantidad de código implementado sin importar el uso.",
+    "El software posee alta calidad funcional, pero falla en atributos de calidad no funcionales como la concurrencia."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Cumplir solo los requisitos funcionales no garantiza calidad global si el sistema falla bajo carga.",
+    "Incorrecto. El software sí se ejecuta y cumple funciones, por lo que no carece de calidad en absoluto, sino que tiene deficiencias específicas.",
+    "Incorrecto. La calidad no se mide por el volumen de código, sino por la satisfacción de las necesidades y atributos especificados.",
+    "Correcto. La calidad del software abarca tanto los requisitos funcionales como los no funcionales, como el rendimiento y la estabilidad ante la concurrencia."
+   ],
+   "pistas": [
+    "Piensa en la diferencia entre lo que el software hace y cómo se comporta bajo presión.",
+    "Examina si los requisitos funcionales son los únicos que definen el éxito de un sistema.",
+    "Considera que el rendimiento y la estabilidad son atributos de calidad no funcionales esenciales."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Principios de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de ingenieros decide implementar revisiones continuas en cada fase del desarrollo en lugar de buscar errores únicamente al finalizar la programación. Al analizar esta decisión bajo los principios de calidad, ¿qué beneficio estratégico se obtiene?",
+   "opciones": [
+    "Se elimina por completo la necesidad de realizar pruebas de software en las etapas posteriores.",
+    "Se traslada la responsabilidad de la calidad exclusivamente hacia el cliente final.",
+    "Se incrementa de manera innecesaria el tiempo de entrega sin aportar valor real al producto final.",
+    "Se asegura que la calidad se construya de forma preventiva y se reduzcan los costos de corrección tardía."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las revisiones tempranas complementan, pero no eliminan, la necesidad de ejecutar pruebas formales en fases posteriores.",
+    "Incorrecto. La responsabilidad de la calidad recae en el equipo de ingeniería y desarrollo, no solo en el cliente.",
+    "Incorrecto. Las revisiones continuas previenen errores costosos y aportan un gran valor al asegurar la robustez del producto.",
+    "Correcto. La prevención y la detección temprana de defectos son principios fundamentales que reducen costos y mejoran la calidad."
+   ],
+   "pistas": [
+    "Analiza el momento en que se detectan los errores y su impacto económico.",
+    "Relaciona la revisión continua con la prevención en lugar de la corrección tardía.",
+    "Recuerda que los principios de calidad buscan la mejora continua y la eficiencia en el ciclo de vida."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q3",
+   "concepto": "Ingeniería de software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Una organización desarrolla sistemas informáticos escribiendo código de manera inmediata sin realizar análisis de requisitos, diseño previo ni documentación, obteniendo aplicaciones difíciles de mantener. Al analizar este escenario desde la ingeniería de software, ¿cuál es la causa principal del problema?",
+   "opciones": [
+    "La utilización excesiva de estándares internacionales de calidad en las fases iniciales.",
+    "El exceso de documentación que impide la escritura rápida de código funcional.",
+    "La falta de herramientas automáticas de pruebas de rendimiento en el servidor.",
+    "La ausencia de un enfoque disciplinado, metódico y basado en principios de ingeniería para el desarrollo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El escenario indica precisamente que no se aplicaron estándares ni procesos formales.",
+    "Incorrecto. El problema surge por la falta de diseño y análisis, no por un exceso de documentación.",
+    "Incorrecto. Si bien las herramientas son útiles, la causa raíz es la falta de un proceso de ingeniería metódico.",
+    "Correcto. La ingeniería de software requiere métodos, procesos y principios estructurados; su ausencia genera software frágil y costoso de mantener."
+   ],
+   "pistas": [
+    "Identifica qué disciplina se encarga de dar orden y método al desarrollo de sistemas.",
+    "Piensa en las consecuencias de programar sin planificar ni diseñar previamente.",
+    "Relaciona la mantenibilidad del software con la aplicación de métodos formales de ingeniería."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Calidad de software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Se evalúan dos sistemas informáticos. El Sistema A tiene una interfaz compleja pero nunca presenta errores de procesamiento. El Sistema B tiene una interfaz muy atractiva pero falla constantemente al guardar los datos. Analizando ambos casos bajo el concepto de calidad de software, ¿cuál conclusión es la más acertada?",
+   "opciones": [
+    "Ambos sistemas tienen exactamente el mismo nivel de calidad porque cumplen con tener código fuente.",
+    "Ninguno de los dos sistemas puede considerarse software debido a sus fallas de diseño.",
+    "El Sistema B es superior porque la estética de la interfaz es el único indicador real de calidad.",
+    "El Sistema A demuestra mayor calidad en su dimensión de fiabilidad y procesamiento de datos que el Sistema B."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La presencia de código no determina por sí sola la calidad ni la igualdad entre sistemas con diferente comportamiento.",
+    "Incorrecto. Ambos son sistemas de software, aunque presenten diferencias significativas en sus atributos de calidad.",
+    "Incorrecto. La estética visual no compensa la falta de fiabilidad y los fallos al almacenar información crítica.",
+    "Correcto. La fiabilidad es un pilar crítico de la calidad de software; un sistema que procesa datos sin errores supera en este aspecto a uno inestable."
+   ],
+   "pistas": [
+    "Compara la importancia de la estabilidad frente a la apariencia visual.",
+    "Recuerda que la fiabilidad es un atributo central de la calidad del producto.",
+    "Analiza qué sistema cumple mejor con la integridad de los datos procesados."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Principios de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un director de proyectos afirma que para garantizar la calidad del software basta con contratar a programadores expertos, sin necesidad de establecer métricas ni procesos de control. Analizando esta afirmación según los principios de calidad, ¿por qué es incorrecta?",
+   "opciones": [
+    "Porque la calidad requiere procesos sistemáticos, métricas y control continuo, y no depende únicamente de la habilidad individual.",
+    "Porque las métricas de calidad reemplazan por completo la necesidad de escribir código fuente.",
+    "Porque los programadores expertos nunca cometen errores de sintaxis ni de lógica en sus códigos.",
+    "Porque la habilidad de los desarrolladores es el único factor que determina el éxito de un proyecto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los principios de calidad establecen que se requieren procesos formales, medición y mejora continua, más allá del talento individual.",
+    "Incorrecto. Las métricas evalúan el proceso y el producto, pero no sustituyen la implementación del código.",
+    "Incorrecto. Incluso los expertos cometen errores; por ello se necesitan procesos de aseguramiento de calidad.",
+    "Incorrecto. El éxito depende de múltiples factores organizacionales, metodológicos y de gestión, no solo de los programadores."
+   ],
+   "pistas": [
+    "Piensa si el talento humano por sí solo puede controlar todos los riesgos de un proyecto complejo.",
+    "Considera el rol de los procesos y las métricas en la ingeniería de calidad.",
+    "Recuerda que la calidad es sistémica y requiere directrices estandarizadas."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q6",
+   "concepto": "Ingeniería de software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la construcción de un sistema grande, los desarrolladores modifican el código directamente sin actualizar los diagramas de diseño ni la especificación de requerimientos. Al analizar esta práctica desde los fundamentos de la ingeniería de software, ¿qué consecuencia negativa se genera?",
+   "opciones": [
+    "Se acelera de forma definitiva el desarrollo y se garantiza un producto altamente mantenible a largo plazo.",
+    "Se produce una desalineación entre el producto real y su documentación, dificultando la trazabilidad y el mantenimiento futuro.",
+    "Se mejora automáticamente la calidad del software gracias a la flexibilidad de la programación sin restricciones.",
+    "Se eliminan por completo los costos asociados al mantenimiento evolutivo del sistema."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aunque parezca más rápido al inicio, la falta de actualización genera deuda técnica y dificulta el mantenimiento.",
+    "Correcto. La falta de consistencia entre código y diseño rompe la trazabilidad, complicando enormemente el mantenimiento y la evolución del sistema.",
+    "Incorrecto. Programar sin restricciones y sin actualizar la documentación degrada la calidad y la estructura del software.",
+    "Incorrecto. Los costos de mantenimiento aumentan debido a la dificultad para comprender un sistema desactualizado."
+   ],
+   "pistas": [
+    "Observa la relación entre el código fuente y los artefactos de diseño o requerimientos.",
+    "Piensa en lo que ocurre cuando un nuevo desarrollador intenta modificar un sistema mal documentado.",
+    "Relaciona la trazabilidad con la integridad de los productos de software asociados."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Calidad de software",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Una aplicación informática pasa todas las pruebas técnicas en el entorno de desarrollo del equipo de programación, pero al instalarla en los equipos del usuario final presenta fallas graves de compatibilidad. Analizando esta situación a través del concepto de calidad de software, ¿qué aspecto falló en la validación?",
+   "opciones": [
+    "La velocidad del procesador utilizado exclusivamente por los programadores.",
+    "La verificación del cumplimiento de los requisitos del entorno operativo real y las expectativas del usuario.",
+    "La elección del lenguaje de programación utilizado para el desarrollo de la interfaz.",
+    "La cantidad de líneas de código escritas por cada desarrollador durante la fase inicial."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El rendimiento del equipo del programador no determina la compatibilidad en el entorno final.",
+    "Correcto. La calidad del software evalúa el funcionamiento en el entorno real del usuario y no solo en condiciones controladas de laboratorio.",
+    "Incorrecto. El lenguaje en sí no causa la falla de compatibilidad si se validan adecuadamente las restricciones del entorno.",
+    "Incorrecto. El volumen de código no explica los problemas de compatibilidad en el entorno del usuario."
+   ],
+   "pistas": [
+    "Compara las condiciones del entorno de desarrollo frente al entorno real de producción.",
+    "Piensa en la importancia de validar el software donde realmente operará el cliente.",
+    "Recuerda que la calidad implica satisfacer las necesidades operativas del usuario final."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 16
+}

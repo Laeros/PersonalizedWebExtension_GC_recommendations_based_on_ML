@@ -1,0 +1,225 @@
+{
+ "tema": "t5",
+ "explicacion": "La busqueda de informacion en bases de datos indexadas es un proceso fundamental para la revision de la literatura en la investigacion cientifica. Las bases de datos son repositorios digitales que almacenan grandes cantidades de publicaciones academicas rigurosamente seleccionadas. La indexacion es el proceso mediante el cual estos documentos son organizados y catalogados utilizando palabras clave, metadatos y descriptores, lo que facilita su recuperacion sistematica. Para aprovechar estos recursos, los investigadores deben aplicar estrategias de busqueda efectivas que consisten en la combinacion logica de terminos mediante operadores booleanos como AND, OR y NOT. A nivel basico, el estudiante debe ser capaz de identificar las fuentes confiables, comprender como funciona la catalogacion automatizada y construir cadenas de consulta precisas para recopilar antecedentes relevantes que sustenten su trabajo de investigacion en ingenieria de software u otras disciplinas, garantizando asi la rigurosidad metodologica desde las primeras etapas del estudio.",
+ "ejemplo": "Para buscar articulos sobre ingenieria de software en IEEE Xplore, el investigador define las palabras clave 'software engineering' y 'methodology'. Utiliza la estrategia de busqueda combinando los terminos con el operador booleano: 'software engineering' AND 'methodology'. Esto permite obtener un listado filtrado de articulos indexados que abordan exactamente ambos conceptos.",
+ "comprobar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Bases de datos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un investigador necesita encontrar articulos academicos revisados por pares sobre algoritmos de ordenamiento. ¿Cual de las siguientes acciones representa la aplicacion correcta de una base de datos indexada?",
+   "opciones": [
+    "Revisar un blog personal que discute programacion basica sin fuentes bibliograficas.",
+    "Ingresar a IEEE Xplore o Scopus y utilizar su motor de busqueda interno para localizar articulos formales.",
+    "Preguntar en un foro de redes sociales la opinion de otros usuarios sobre los algoritmos.",
+    "Buscar la definicion del algoritmo en una enciclopedia general de internet sin referencias formales."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Un blog personal carece de los procesos formales de indexacion y revision propios de las bases cientificas.",
+    "Correcto. IEEE Xplore y Scopus son bases de datos indexadas disenadas especificamente para la recuperacion de literatura cientifica.",
+    "Incorrecto. Las redes sociales no constituyen una base de datos academica ni garantizan informacion indexada.",
+    "Incorrecto. Una enciclopedia general no es una base de datos indexada de literatura cientifica revisada por pares."
+   ],
+   "pistas": [
+    "Piensa en que tipo de plataforma almacena articulos cientificos formales.",
+    "Busca una opcion que mencione un repositorio academico reconocido.",
+    "La respuesta correcta involucra el uso de plataformas como Scopus o IEEE Xplore."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q2",
+   "concepto": "Indexación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Cuando se afirma que una base de datos cientifica realiza un proceso de indexacion de los documentos, ¿a que se refiere principalmente?",
+   "opciones": [
+    "A eliminar los articulos que tienen mas de tres autores sin excepcion.",
+    "A traducir automaticamente todos los articulos a un solo idioma de forma aleatoria.",
+    "A organizar y catalogar metadatos y palabras clave para facilitar su recuperacion sistematica.",
+    "A imprimir en fisico todas las publicaciones para guardarlas en una biblioteca."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La cantidad de autores no es un criterio de indexacion.",
+    "Incorrecto. La traduccion automatica no es el proposito principal de la indexacion en bases de datos.",
+    "Correcto. La indexacion clasifica y organiza la informacion mediante metadatos y descriptores para hacerla localizable.",
+    "Incorrecto. La indexacion ocurre en entornos digitales y no se relaciona con la impresion fisica."
+   ],
+   "pistas": [
+    "Relaciona el termino con la organizacion de la informacion.",
+    "Piensa en como los sistemas encuentran rapidamente un documento por sus palabras clave.",
+    "La indexacion facilita la busqueda estructurada mediante metadatos."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Estrategias de búsqueda",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para un estudio sobre metodologias agiles, un estudiante requiere acotar sus resultados combinando dos terminos clave. ¿Que estrategia debe aplicar?",
+   "opciones": [
+    "Dejar el buscador vacio para que la base de datos seleccione cualquier documento al azar.",
+    "Emplear operadores booleanos como AND para conectar 'agile methodologies' y 'software development'.",
+    "Buscar exclusivamente usando nombres propios de autores sin especificar el tema.",
+    "Escribir un parrafo completo con opiniones personales en el buscador de la base de datos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Dejar el buscador vacio no constituye una estrategia de busqueda orientada a resultados especificos.",
+    "Correcto. El uso de operadores booleanos como AND es una estrategia clave para combinar terminos de busqueda de forma precisa.",
+    "Incorrecto. Buscar solo por nombres de autores sin el tema no delimita la literatura requerida.",
+    "Incorrecto. Los buscadores academicos requieren terminos clave y operadores, no parrafos de opinion."
+   ],
+   "pistas": [
+    "Piensa en que elementos logicos conectan palabras clave en una consulta.",
+    "Recuerda el uso de operadores como AND.",
+    "La estrategia correcta une conceptos especificos mediante conectores logicos."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Bases de datos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Cual de las siguientes caracteristicas distingue a una base de datos indexada frente a un buscador web convencional:",
+   "opciones": [
+    "Contiene literatura cientifica y academica sometida a procesos de revision y catalogacion formal.",
+    "No requiere palabras clave ni criterios de busqueda estructurados.",
+    "Almacena informacion personal de los usuarios de manera publica.",
+    "Muestra unicamente videos de entretenimiento y redes sociales populares."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las bases de datos indexadas albergan literatura cientifica revisada por pares y estructurada.",
+    "Incorrecto. Todas las bases de datos requieren criterios y palabras clave para operar con eficiencia.",
+    "Incorrecto. Su proposito es almacenar produccion academica, no datos personales publicos.",
+    "Incorrecto. Los videos de entretenimiento pertenecen a plataformas multimedia, no a bases academicas."
+   ],
+   "pistas": [
+    "Piensa en el tipo de contenido que busca un investigador universitario.",
+    "Distingue entre un sitio web comun y un repositorio cientifico.",
+    "La clave es la presencia de literatura academica revisada."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Indexación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si un articulo cientifico es rechazado por una revista porque no cumple con los descriptores estandarizados de la base de datos, ¿que aspecto del proceso fallo?",
+   "opciones": [
+    "La correcta asignacion de terminos de indexacion y palabras clave normalizadas.",
+    "La seleccion del estilo bibliografico como APA o IEEE.",
+    "La traduccion del resumen al idioma ingles exclusivamente.",
+    "El calculo matematico de la muestra poblacional de la investigacion."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los descriptores y palabras clave normalizadas son esenciales para que la base de datos pueda indexar el documento.",
+    "Incorrecto. Los estilos bibliográficos se aplican a las referencias, no a la indexacion inicial de descriptores.",
+    "Incorrecto. Aunque el ingles es comun, el fallo se atribuye a los descriptores estandarizados.",
+    "Incorrecto. La muestra poblacional pertenece al diseño metodologico, no a la indexacion de la revista."
+   ],
+   "pistas": [
+    "Analiza el problema relacionado con los descriptores de la base de datos.",
+    "Recuerda que la indexacion depende de palabras clave estandarizadas.",
+    "El fallo recae en la forma en que se catalogaron los terminos del articulo."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q6",
+   "concepto": "Estrategias de búsqueda",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Dentro de las estrategias de busqueda en bases de datos indexadas, ¿para que se utiliza el operador booleano OR?",
+   "opciones": [
+    "Para limitar estrictamente los resultados a la interseccion exacta de dos palabras.",
+    "Para excluir por completo un termino especifico que no interesa en la busqueda.",
+    "Para ampliar los resultados incluyendo sinonimos o terminos alternativos relacionados.",
+    "Para ordenar los articulos unicamente por orden alfabetico de los autores."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Para buscar la interseccion estricta se utiliza el operador AND.",
+    "Incorrecto. Para excluir terminos se utiliza el operador NOT.",
+    "Correcto. El operador OR permite ampliar la busqueda al recuperar registros que contengan cualquiera de los terminos alternativos.",
+    "Incorrecto. El ordenamiento por orden alfabetico es una funcion de visualizacion de la base, no del operador OR."
+   ],
+   "pistas": [
+    "Piensa en que significa 'o' en terminos de conjuntos de informacion.",
+    "Ayuda a juntar sinonimos para obtener mas resultados.",
+    "Su objetivo principal es expandir el alcance de la consulta."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Bases de datos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un estudiante de ingenieria de software esta preparando su revision de literatura. ¿Cual es el procedimiento correcto para iniciar su busqueda en una base de datos indexada?",
+   "opciones": [
+    "Inventar articulos academicos basados en opiniones personales sin consultar fuentes.",
+    "Escribir una pregunta informal en un buscador generico y copiar el primer resultado disponible.",
+    "Descargar todos los libros de la biblioteca general sin importar el tema central.",
+    "Definir palabras clave, seleccionar la base de datos adecuada, aplicar operadores booleanos y filtrar resultados."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Inventar articulos viola los principios de la revision de literatura cientifica.",
+    "Incorrecto. Los buscadores genericos sin filtros no garantizan rigor academico.",
+    "Incorrecto. Descargar libros al azar no representa una busqueda sistematica en bases indexadas.",
+    "Correcto. Este es el procedimiento metodologico sistematico para realizar busquedas efectivas en bases de datos indexadas."
+   ],
+   "pistas": [
+    "Sigue los pasos logicos desde la definicion de terminos hasta el filtrado.",
+    "Combina la seleccion de la base con el uso de palabras clave.",
+    "La respuesta describe el flujo completo de busqueda bibliografica."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 36
+}

@@ -1,0 +1,167 @@
+{
+ "id": "n2",
+ "titulo": "Aplicar fundamentos matemáticos, principios algorítmicos y teorías de Ciencias de la Computación en la modelación y diseño de soluciones informáticas.",
+ "origen": "competencia_previa",
+ "explicacion": "En el contexto de la ingeniería de software y las ciencias de la computación, los fundamentos matemáticos, los principios algorítmicos y las teorías computacionales sirven como base lógica y formal para abordar problemas complejos. Estos conocimientos previos permiten modelar sistemas y diseñar soluciones informáticas robustas, estructuradas y eficientes. Al enfrentarnos a un problema de ingeniería, no basta con escribir código; es necesario comprender la estructura subyacente mediante modelos matemáticos y abstracciones algorítmicas que garanticen la viabilidad, el rendimiento y la correcta funcionalidad del sistema propuesto. Esta modelación actúa como puente entre la teoría abstracta y la implementación práctica de soluciones tecnológicas.",
+ "ejemplo": "Para diseñar un sistema de rutas eficientes en una aplicación de entrega, se aplican principios algorítmicos y teorías de grafos (fundamentos matemáticos). Se modela la ciudad como un grafo donde las esquinas son vértices y las calles son aristas con pesos (distancias), aplicando un algoritmo de búsqueda para hallar la ruta óptima.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "Fundamentos matemáticos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo necesita calcular la complejidad temporal teórica de un algoritmo recursivo para una solución informática. ¿Qué área de los conocimientos previos deben aplicar?",
+   "opciones": [
+    "Diseño del marco operativo de una tesis",
+    "Técnicas de recopilación de datos cualitativos",
+    "Fundamentos matemáticos y álgebra",
+    "Estilos bibliográficos y redacción APA"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El marco operativo pertenece a la fase de diseño metodológico de la investigación, no al análisis matemático inicial.",
+    "Incorrecto. Las técnicas de recopilación cualitativa pertenecen a metodologías de investigación social, no al análisis de complejidad algorítmica.",
+    "Correcto. Los fundamentos matemáticos y el álgebra son esenciales para resolver relaciones de recurrencia y calcular la complejidad temporal.",
+    "Incorrecto. Los estilos bibliográficos se usan para citar fuentes, no para calcular la eficiencia de algoritmos."
+   ],
+   "pistas": [
+    "Piense en qué disciplina se ocupa de resolver ecuaciones y relaciones numéricas.",
+    "Busque la opción que involucre números, cálculos y relaciones formales.",
+    "Relacione la complejidad temporal con herramientas de cálculo y álgebra."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "Principios algorítmicos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al diseñar una solución informática para ordenar un gran volumen de registros en una base de datos, se requiere seleccionar una secuencia lógica de pasos finitos y bien definidos. ¿Qué concepto se está aplicando?",
+   "opciones": [
+    "Formulación de hipótesis estadísticas",
+    "Definición de variables operativas",
+    "Estrategias de búsqueda en literatura gris",
+    "Principios algorítmicos"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las hipótesis estadísticas corresponden a la fase de tratamiento de datos cuantitativos, no al diseño lógico del código.",
+    "Incorrecto. Las variables definen elementos de estudio en la investigación, no secuencias de pasos de procesamiento.",
+    "Incorrecto. Las estrategias de búsqueda sirven para hallar literatura científica previa, no para ordenar registros informáticos.",
+    "Correcto. Los principios algorítmicos establecen secuencias lógicas y finitas de pasos para resolver problemas computacionales."
+   ],
+   "pistas": [
+    "Piense en un conjunto ordenado de instrucciones paso a paso.",
+    "Recuerde el concepto informático asociado a resolver un problema mediante una secuencia lógica.",
+    "Seleccione la opción que hace referencia directa a algoritmos."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q3",
+   "concepto": "Teorías de Ciencias de la Computación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para modelar cómo un sistema informático procesa lenguajes formales y gramáticas en un compilador, ¿qué teorías de la computación debe aplicar el ingeniero de software?",
+   "opciones": [
+    "Teoría fundamentada en investigación cualitativa",
+    "Teoría de la entrevista semiestructurada",
+    "Teoría de autómatas y lenguajes formales",
+    "Teoría de muestreo probabilístico por conglomerados"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La teoría fundamentada es un método de análisis cualitativo, no un modelo computacional de procesamiento de lenguajes.",
+    "Incorrecto. La entrevista semiestructurada es una técnica de investigación social y cualitativa.",
+    "Correcto. La teoría de autómatas y lenguajes formales es el pilar teórico de las ciencias de la computación para el diseño de compiladores.",
+    "Incorrecto. El muestreo probabilístico pertenece a la metodología estadística para selección de muestras poblacionales."
+   ],
+   "pistas": [
+    "Piense en modelos matemáticos que explican máquinas de estado y lenguajes.",
+    "Busque términos relacionados con ciencias de la computación teórica.",
+    "Descarte las opciones asociadas a metodologías de investigación social."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q4",
+   "concepto": "Modelación de soluciones informáticas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un estudiante de ingeniería de software necesita representar gráficamente las clases, atributos y métodos antes de programar un módulo. ¿Cómo se denomina esta actividad en la modelación de soluciones?",
+   "opciones": [
+    "Modelación orientada a objetos usando abstracciones teóricas",
+    "Elaboración del marco operativo y cronograma",
+    "Definición de los objetivos generales de la investigación",
+    "Redacción de la discusión de resultados bibliográficos"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La modelación orientada a objetos utiliza abstracciones para estructurar el software antes de su implementación.",
+    "Incorrecto. El marco operativo gestiona los recursos y tiempos del proyecto de investigación.",
+    "Incorrecto. Los objetivos de investigación guían el trabajo científico, no la estructura de clases del software.",
+    "Incorrecto. La discusión de resultados se redacta al finalizar la ejecución del estudio."
+   ],
+   "pistas": [
+    "Piense en diagramas que representan entidades de software.",
+    "Relacione el diseño preliminar del código con la abstracción y modelación.",
+    "Elija la opción que menciona clases, atributos y métodos."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "Diseño de soluciones informáticas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al integrar los fundamentos matemáticos y algorítmicos para construir una arquitectura de software escalable, ¿en qué fase del desarrollo informático se materializa dicha aplicación?",
+   "opciones": [
+    "En la selección de la muestra poblacional del estudio",
+    "En la aplicación de normas de estilo bibliográfico",
+    "En el diseño y construcción de la solución informática",
+    "En la formulación del problema de investigación teórica"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La selección de la muestra es un proceso metodológico de recolección de datos.",
+    "Incorrecto. Las normas de estilo solo formatean las referencias bibliográficas del documento.",
+    "Correcto. La integración de estos fundamentos se materializa directamente en el diseño y construcción de la solución informática.",
+    "Incorrecto. La formulación del problema es la etapa inicial para definir qué se va a investigar, no la construcción técnica."
+   ],
+   "pistas": [
+    "Piense en el momento en que la teoría y los algoritmos se transforman en arquitectura de software.",
+    "Busque la opción que hable de construir o diseñar una solución.",
+    "Descarte las opciones puramente metodológicas o de redacción."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

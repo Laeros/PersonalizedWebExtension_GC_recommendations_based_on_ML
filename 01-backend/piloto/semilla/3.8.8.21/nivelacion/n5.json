@@ -1,0 +1,167 @@
+{
+ "id": "n5",
+ "titulo": "Experiencia con herramientas de desarrollo de software y entornos de programación.",
+ "origen": "competencia_previa",
+ "explicacion": "Las herramientas de desarrollo de software y los entornos de programación son fundamentales para escribir, depurar y gestionar código de manera eficiente. En el contexto de la ingeniería de software y el desarrollo web, contar con experiencia en estos entornos permite utilizar editores de código avanzados, sistemas de control de versiones y consolas de comandos para automatizar tareas y organizar proyectos. Un entorno de programación adecuado facilita la integración de librerías, la detección temprana de errores mediante depuradores visuales y la ejecución de pruebas unitarias. A nivel básico, saber configurar un espacio de trabajo, instalar extensiones útiles y gestionar archivos de configuración es un requisito indispensable antes de abordar tecnologías más avanzadas como las herramientas de construcción de ontologías o los editores de grafos semánticos. Estas competencias previas aseguran que el estudiante pueda adaptarse con mayor rapidez a los softwares especializados requeridos durante el curso, optimizando sus flujos de trabajo diarios.",
+ "ejemplo": "Utilizar Visual Studio Code para abrir un proyecto web, crear una carpeta organizada con archivos HTML y CSS, y utilizar la terminal integrada para inicializar un repositorio de control de versiones con Git.",
+ "comprobar": [
+  {
+   "id": "n5-q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál de las siguientes acciones representa de mejor manera el uso práctico de un entorno de programación moderno en un proyecto básico de desarrollo?",
+   "opciones": [
+    "Diseñar la base de datos relacional utilizando únicamente esquemas dibujados a mano en una pizarra física.",
+    "Imprimir el código en papel para realizar la depuración manual de errores sintácticos línea por línea.",
+    "Configurar un editor de código con extensiones y usar la terminal integrada para gestionar archivos y dependencias.",
+    "Redactar todo el código fuente en un documento de texto plano sin extensiones ni herramientas de ayuda visual."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. El diseño en pizarra es una fase de modelado, pero no el uso práctico de un entorno de programación.",
+    "Incorrecta. La depuración manual en papel no corresponde al uso práctico de un entorno de software digital.",
+    "Correcta. Los entornos de programación actuales integran editores configurables y terminales para agilizar el desarrollo.",
+    "Incorrecta. El uso de texto plano sin herramientas desaprovecha las ventajas de los entornos modernos de desarrollo."
+   ],
+   "pistas": [
+    "Piensa en las características que hacen que un editor de código sea útil para escribir software.",
+    "Un entorno moderno suele incluir herramientas auxiliares y una interfaz para comandos de consola.",
+    "La opción correcta menciona el uso de extensiones y la terminal integrada."
+   ],
+   "tema": "n5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n5-q2",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si necesitas identificar errores de sintaxis en tu código mientras lo escribes, ¿qué funcionalidad de un entorno de programación debes aprovechar?",
+   "opciones": [
+    "La impresión física del documento completo para lectura nocturna.",
+    "La exportación del archivo a un formato de imagen para compartirlo en redes sociales.",
+    "El cambio manual del fondo de pantalla del sistema operativo para mejorar la vista.",
+    "El resaltado de sintaxis y la revisión en tiempo real proporcionados por el editor."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Imprimir el código no ofrece retroalimentación interactiva en tiempo real.",
+    "Incorrecta. Una imagen no permite analizar ni corregir errores de sintaxis en el código fuente.",
+    "Incorrecta. La personalización visual del sistema operativo no afecta la detección de errores de programación.",
+    "Correcta. Los editores modernos resaltan la sintaxis y detectan errores de forma inmediata mientras se escribe."
+   ],
+   "pistas": [
+    "Busca una herramienta visual dentro del mismo programa donde escribes el código.",
+    "Los entornos avisan visualmente cuando hay fallas tipográficas.",
+    "Se relaciona con la ayuda interactiva del resaltado de sintaxis."
+   ],
+   "tema": "n5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n5-q3",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo aplicas el concepto de control de versiones básico al trabajar en un entorno de desarrollo?",
+   "opciones": [
+    "Guardando múltiples copias duplicadas de archivos con nombres como 'copia1', 'copia2' y 'final_final'.",
+    "Borrando todo el proyecto cada vez que se agrega una nueva línea de código para empezar de cero.",
+    "Enviando el código por correo electrónico a uno mismo al final de cada semana.",
+    "Registrando cambios y creando puntos de control con un sistema como Git para respaldar el progreso."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Duplicar archivos manualmente es una mala práctica propensa a confusiones y pérdida de datos.",
+    "Incorrecta. Eliminar el proyecto destruye el progreso en lugar de controlarlo.",
+    "Incorrecta. Usar el correo como respaldo carece de control de cambios estructurado.",
+    "Correcta. Git es la herramienta estándar en entornos de desarrollo para registrar cambios de forma ordenada."
+   ],
+   "pistas": [
+    "Piensa en la herramienta estándar de la industria para rastrear modificaciones en el código.",
+    "Permite volver a versiones anteriores de manera segura sin duplicar carpetas manualmente.",
+    "El sistema clave se llama Git."
+   ],
+   "tema": "n5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n5-q4",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al configurar un nuevo espacio de trabajo para un proyecto de programación, ¿qué tarea resulta esencial para organizar los recursos?",
+   "opciones": [
+    "Estructurar los directorios y archivos del proyecto de forma lógica y modular.",
+    "Almacenar todo el código en un único archivo de texto kilométrico sin separación.",
+    "Instalar juegos en segundo plano para probar el rendimiento gráfico del computador.",
+    "Desactivar todas las herramientas de autocompletado para escribir con mayor lentitud."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Una estructura modular de directorios facilita el mantenimiento y la comprensión del proyecto.",
+    "Incorrecta. Unificar todo en un archivo dificulta la lectura y escalabilidad.",
+    "Incorrecta. Los juegos no forman parte de la organización de recursos de desarrollo.",
+    "Incorrecta. Desactivar el autocompletado reduce la eficiencia al programar."
+   ],
+   "pistas": [
+    "Piensa en cómo se deben ordenar las carpetas y archivos en el disco.",
+    "Una buena estructura separa componentes lógicos en archivos distintos.",
+    "Se trata de mantener una organización modular y limpia."
+   ],
+   "tema": "n5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n5-q5",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si un programa presenta un comportamiento inesperado durante su ejecución, ¿qué herramienta del entorno de desarrollo debes aplicar para solucionarlo?",
+   "opciones": [
+    "Un programa de edición de vectores gráficos para modificar el logotipo de la aplicación.",
+    "Un reproductor multimedia para verificar la tarjeta de audio del equipo.",
+    "Un navegador web para cambiar la página de inicio predeterminada.",
+    "Un depurador (debugger) para pausar la ejecución e inspeccionar el valor de las variables paso a paso."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Los editores gráficos no analizan la lógica de ejecución del código.",
+    "Incorrecta. La reproducción de audio no tiene relación con la lógica interna del software.",
+    "Incorrecta. Cambiar la página de inicio no soluciona errores lógicos de programación.",
+    "Correcta. El depurador permite analizar el estado interno del programa en tiempo de ejecución para hallar fallos."
+   ],
+   "pistas": [
+    "Busca una herramienta especializada en buscar 'bugs' o errores lógicos.",
+    "Permite detener la ejecución del programa línea por línea.",
+    "Su nombre técnico en inglés es debugger."
+   ],
+   "tema": "n5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

@@ -1,0 +1,229 @@
+{
+ "id": "n2",
+ "titulo": "Reconoce los conceptos y propiedades de álgebra elemental.",
+ "origen": "competencia_previa",
+ "explicacion": "El álgebra elemental estudia las operaciones aritméticas básicas usando variables y constantes para representar relaciones matemáticas generalizadas. Entre sus propiedades fundamentales destacan la propiedad distributiva, la regla de los signos, las propiedades de la potenciación (como el producto de bases iguales) y las técnicas de factorización (como la diferencia de cuadrados o el trinomio cuadrado perfecto). El dominio de estas reglas es indispensable para manipular expresiones algebraicas, resolver ecuaciones e inecuaciones, y simplificar fracciones algebraicas antes de estudiar el cálculo diferencial. Al aplicar estas propiedades, siempre se debe mantener la jerarquía de las operaciones: resolver primero los paréntesis y exponentes, continuar con multiplicaciones o divisiones, y finalizar con sumas o restas. Asimismo, se debe tener cuidado con los signos al sustraer expresiones compuestas para evitar errores procedurales en la resolución.",
+ "ejemplo": "Evalúa la expresión f(x) = 3x² - 2x + 5 para x = 2. Paso 1: Sustituye x por 2 en la expresión: f(2) = 3(2)² - 2(2) + 5. Paso 2: Eleva al cuadrado el número 2: f(2) = 3(4) - 2(2) + 5. Paso 3: Realiza las multiplicaciones: f(2) = 12 - 4 + 5. Paso 4: Suma y resta de izquierda a derecha: 12 - 4 = 8, luego 8 + 5 = 13. Por lo tanto, f(2) = 13.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la expresión f(x) = 2x² - 3x + 1 para x = 3.",
+   "opciones": [
+    "10",
+    "16",
+    "8",
+    "28"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Al sustituir x = 3 se obtiene 2(3)² - 3(3) + 1 = 2(9) - 9 + 1 = 18 - 9 + 1 = 10.",
+    "Incorrecto. Ocurre si multiplicas 2 por 3 antes de elevar al cuadrado, calculando (2·3)² = 36.",
+    "Incorrecto. Ocurre si restas 1 en lugar de sumar 1 al final del procedimiento.",
+    "Incorrecto. Ocurre si calculas (2·3)² - 3(3) + 1 = 36 - 9 + 1 = 28."
+   ],
+   "pistas": [
+    "Sustituye el valor numérico dado en cada posición donde aparece la variable x.",
+    "Calcula primero las potencias antes de realizar las multiplicaciones.",
+    "Obtén 2(9) - 3(3) + 1 y efectúa las operaciones indicadas."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*x**2 - 3*x + 1",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "10",
+    "16",
+    "8",
+    "28"
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "10"
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Resuelve la ecuación cuadrática x² - 9 = 0.",
+   "opciones": [
+    "x = 0",
+    "x = -9, x = 9",
+    "x = -3, x = 3",
+    "x = 3"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El número 0 no satisface 0² - 9 = 0.",
+    "Incorrecto. Olvidaste aplicar la raíz cuadrada al despejar x².",
+    "Correcto. Al despejar se obtiene x² = 9, de donde x = ±√9, por lo tanto x = -3 y x = 3.",
+    "Incorrecto. Omitiste la raíz cuadrada negativa que también satisface la ecuación."
+   ],
+   "pistas": [
+    "Despeja la variable elevando al exponente adecuado o factoriza como una diferencia de cuadrados.",
+    "Recuerda que tomar la raíz cuadrada de un número positivo genera dos soluciones de distinto signo.",
+    "Resuelve x = ±√9 para encontrar el par de valores."
+   ],
+   "operacion": "resolver",
+   "expresion": "x**2 - 9",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "--9, 9",
+    "-3, 3",
+    "3"
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-3, 3}"
+   }
+  },
+  {
+   "id": "n2-q3",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la expresión racional f(x) = (x² - 4)/(x + 2) en x = 4.",
+   "opciones": [
+    "4",
+    "6",
+    "2",
+    "0"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Resulta de simplificar incorrectamente restando exponentes sin evaluar adecuadamente.",
+    "Incorrecto. Se obtiene 6 si sumas los términos del numerador en lugar de restarlos.",
+    "Correcto. Al evaluar x = 4 se obtiene (4² - 4)/(4 + 2) = (16 - 4)/6 = 12/6 = 2.",
+    "Incorrecto. El numerador es 16 - 4 = 12, por lo que el resultado no es cero."
+   ],
+   "pistas": [
+    "Reemplaza x por 4 tanto en el numerador como en el denominador.",
+    "Calcula el numerador (16 - 4) y el denominador (4 + 2) por separado.",
+    "Divide 12 entre 6 para obtener el resultado final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(x**2 - 4)/(x + 2)",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "6",
+    "2",
+    "0"
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la expresión f(x) = (2x + 1)² para x = 2.",
+   "opciones": [
+    "25",
+    "21",
+    "9",
+    "17"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Al reemplazar x = 2 se obtiene (2(2) + 1)² = (4 + 1)² = 5² = 25.",
+    "Incorrecto. Ocurre si multiplicas 5 por 4 más 1 en lugar de elevar 5 al cuadrado.",
+    "Incorrecto. Resulta de no multiplicar x por 2 dentro del paréntesis.",
+    "Incorrecto. Se obtiene al elevar cada término individualmente como (2·2)² + 1² = 16 + 1 = 17."
+   ],
+   "pistas": [
+    "Primero realiza las operaciones dentro del paréntesis antes de elevar al cuadrado.",
+    "Multiplica 2 por 2 y suma 1 dentro del paréntesis.",
+    "Eleva 5 al cuadrado."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(2*x + 1)**2",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "25",
+    "21",
+    "9",
+    "17"
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "25"
+   }
+  },
+  {
+   "id": "n2-r1q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúa la expresión f(x) = 3x² - 4x - 5 para x = -2.",
+   "opciones": [
+    "-1",
+    "-25",
+    "25",
+    "15"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Este resultado se obtiene si se comete un error con el signo de la multiplicación (-4)(-2) calculándolo como -8 en lugar de +8.",
+    "Incorrecto. Ocurre si se considera erróneamente que (-2)² es -4, resultando en 3(-4) - 8 - 5 = -25.",
+    "Incorrecto. Este resultado proviene de sumar los términos sin considerar los signos negativos correspondientes.",
+    "¡Correcto! Al evaluar en x = -2 se obtiene: f(-2) = 3(-2)² - 4(-2) - 5 = 3(4) + 8 - 5 = 12 + 8 - 5 = 15."
+   ],
+   "pistas": [
+    "Reemplaza cada ocurrencia de x por el valor -2 en la expresión dada.",
+    "Calcula primero la potencia (-2)² y luego efectúa las multiplicaciones 3(4) y (-4)(-2).",
+    "Realiza la suma y resta final con los valores resultantes: 12 + 8 - 5."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3*x**2 - 4*x - 5",
+   "punto": "-2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-1",
+    "-25",
+    "25",
+    "15"
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "15"
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "n2-q4",
+   "etapa": 3,
+   "motivo": "SymPy: el distractor ['--12'] también es correcto"
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 6,
+  "aceptadas_primera_ronda": 4,
+  "aceptadas": 5,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.6-flash",
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 137
+}

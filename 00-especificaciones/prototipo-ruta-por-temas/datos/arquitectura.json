@@ -1,0 +1,451 @@
+{
+ "metadatos": {
+  "codigo": "3.5.1.21",
+  "periodo": "2024-I",
+  "nombre_curso": "ARQUITECTURA DE SOFTWARE",
+  "prerrequisito_declarado": "Fundamentos de diseño de software",
+  "area_formacion": "Ingeniería de software",
+  "competencias_previas": [
+   "El estudiante debe conocer los mecanismos del enfoque orientado a objetos.",
+   "El estudiante debe elaborar diagramas de UML de diseño."
+  ],
+  "unidades": [
+   "I",
+   "II",
+   "III",
+   "IV"
+  ]
+ },
+ "tipo": "conceptual",
+ "modelo": "gemini-3.6-flash",
+ "segundos": 744,
+ "estructura": {
+  "unidades": [
+   {
+    "numero": "I",
+    "nombre": "Decisiones de diseño arquitectónico.",
+    "semanas": "1-4",
+    "desempenos": [
+     "Entender la importancia de las decisiones de diseño arquitectónico.",
+     "Elaborar vistas arquitectónicas.",
+     "Conocer la naturaleza de mecanismos de reutilización de software."
+    ],
+    "temas": [
+     {
+      "id": "t1",
+      "nombre": "Decisiones de diseño arquitectónico",
+      "cita": "Decisiones de diseño arquitectónico.",
+      "desempeno": "Entender la importancia de las decisiones de diseño arquitectónico.",
+      "semana": "1-4",
+      "prerrequisitos": [],
+      "conceptos": [
+       "Decisiones arquitectónicas",
+       "Criterios de diseño",
+       "Importancia del diseño"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Comprender",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t2",
+      "nombre": "Vistas arquitectónicas",
+      "cita": "Decisiones de diseño arquitectónico. Vistas arquitectónicas.",
+      "desempeno": "Elaborar vistas arquitectónicas.",
+      "semana": "1-4",
+      "prerrequisitos": [
+       "t1"
+      ],
+      "conceptos": [
+       "Vistas de software",
+       "Representación arquitectónica",
+       "Modelado de vistas"
+      ],
+      "nivel_propuesto": "Aplicar",
+      "nivel_esperado": "Crear",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t3",
+      "nombre": "Diseño orientado a objetos con UML",
+      "cita": "Diseño orientado a objetos con UML.",
+      "desempeno": "Elaborar vistas arquitectónicas.",
+      "semana": "1-4",
+      "prerrequisitos": [
+       "t2"
+      ],
+      "conceptos": [
+       "Diagramas UML",
+       "Diseño orientado a objetos",
+       "Modelado UML"
+      ],
+      "nivel_propuesto": "Aplicar",
+      "nivel_esperado": "Crear",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t4",
+      "nombre": "Panorama de la reutilización de software",
+      "cita": "Panorama de la reutilización de software.",
+      "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.",
+      "semana": "1-4",
+      "prerrequisitos": [],
+      "conceptos": [
+       "Reutilización de software",
+       "Mecanismos de reuso",
+       "Estrategias de software"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t5",
+      "nombre": "Frameworks de aplicaciones",
+      "cita": "Frameworks de aplicaciones.",
+      "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.",
+      "semana": "1-4",
+      "prerrequisitos": [
+       "t4"
+      ],
+      "conceptos": [
+       "Frameworks",
+       "Estructura de aplicaciones",
+       "Reuso de componentes"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t6",
+      "nombre": "Líneas de productos de software",
+      "cita": "Líneas de productos de software.",
+      "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.",
+      "semana": "1-4",
+      "prerrequisitos": [
+       "t4"
+      ],
+      "conceptos": [
+       "Líneas de productos",
+       "Familias de software",
+       "Variabilidad de software"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t7",
+      "nombre": "COTS",
+      "cita": "Líneas de productos de software. COTS.",
+      "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.",
+      "semana": "1-4",
+      "prerrequisitos": [
+       "t4"
+      ],
+      "conceptos": [
+       "Componentes COTS",
+       "Software comercial",
+       "Integración de componentes"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     }
+    ]
+   },
+   {
+    "numero": "II",
+    "nombre": "Estructuras arquitectónicas y puntos de vista.",
+    "semanas": "5-8",
+    "desempenos": [
+     "Conocer las principales categorías de puntos de vista.",
+     "Distinguir los diversos estilos arquitectónicos de software."
+    ],
+    "temas": [
+     {
+      "id": "t8",
+      "nombre": "Estilos arquitectónicos y puntos de vista",
+      "cita": "Introducción a los estilos arquitectónicos y puntos de vista",
+      "desempeno": "Conocer las principales categorías de puntos de vista.",
+      "semana": "5-8",
+      "prerrequisitos": [
+       "t2"
+      ],
+      "conceptos": [
+       "Puntos de vista",
+       "Viewpoints",
+       "Estilos arquitectónicos"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t9",
+      "nombre": "Vistas y estilos de módulos",
+      "cita": "Vistas de módulos. Estilos de módulos.",
+      "desempeno": "Distinguir los diversos estilos arquitectónicos de software.",
+      "semana": "5-8",
+      "prerrequisitos": [
+       "t8"
+      ],
+      "conceptos": [
+       "Vistas de módulos",
+       "Estilos de módulos",
+       "Estructura modular"
+      ],
+      "nivel_propuesto": "Analizar",
+      "nivel_esperado": "Analizar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t10",
+      "nombre": "Vistas y estilos de componente-conector",
+      "cita": "Vistas de componente-conector. Estilos de componente-conector.",
+      "desempeno": "Distinguir los diversos estilos arquitectónicos de software.",
+      "semana": "5-8",
+      "prerrequisitos": [
+       "t8"
+      ],
+      "conceptos": [
+       "Componentes",
+       "Conectores",
+       "Estilos de componente-conector"
+      ],
+      "nivel_propuesto": "Analizar",
+      "nivel_esperado": "Analizar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t11",
+      "nombre": "Vistas y estilos de asignación",
+      "cita": "Vistas de asignación. Estilos de asignación.",
+      "desempeno": "Distinguir los diversos estilos arquitectónicos de software.",
+      "semana": "5-8",
+      "prerrequisitos": [
+       "t8"
+      ],
+      "conceptos": [
+       "Vistas de asignación",
+       "Estilos de asignación",
+       "Mapeo de arquitectura"
+      ],
+      "nivel_propuesto": "Analizar",
+      "nivel_esperado": "Analizar",
+      "fuente_nivel": "verbo"
+     }
+    ]
+   },
+   {
+    "numero": "III",
+    "nombre": "Patrones de arquitectura de software.",
+    "semanas": "9-12",
+    "desempenos": [
+     "Conocer la estructura y/o propiedades de los principales patrones de arquitectura de software.",
+     "Identificar el uso de los principales patrones de arquitectura de software."
+    ],
+    "temas": [
+     {
+      "id": "t12",
+      "nombre": "Arquitectura de capas",
+      "cita": "Arquitectura de capas.",
+      "desempeno": "Conocer la estructura y/o propiedades de los principales patrones de arquitectura de software.",
+      "semana": "9-12",
+      "prerrequisitos": [
+       "t8"
+      ],
+      "conceptos": [
+       "Patrón en capas",
+       "Niveles de abstracción",
+       "Estructura por capas"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t13",
+      "nombre": "Modelo-Vista-Controlador",
+      "cita": "Modelo-Vista-Controlador. Arquitectura orientada a servicios.",
+      "desempeno": "Identificar el uso de los principales patrones de arquitectura de software.",
+      "semana": "9-12",
+      "prerrequisitos": [
+       "t12"
+      ],
+      "conceptos": [
+       "Patrón MVC",
+       "Modelo",
+       "Vista",
+       "Controlador"
+      ],
+      "nivel_propuesto": "Aplicar",
+      "nivel_esperado": "Analizar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t14",
+      "nombre": "Arquitectura orientada a servicios",
+      "cita": "Arquitectura orientada a servicios.",
+      "desempeno": "Identificar el uso de los principales patrones de arquitectura de software.",
+      "semana": "9-12",
+      "prerrequisitos": [
+       "t12"
+      ],
+      "conceptos": [
+       "SOA",
+       "Servicios web",
+       "Orquestación de servicios"
+      ],
+      "nivel_propuesto": "Aplicar",
+      "nivel_esperado": "Analizar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t15",
+      "nombre": "Modelo-Vista-VistaModelo",
+      "cita": "Modelo-Vista-VistaModelo. Persistencia de datos.",
+      "desempeno": "Identificar el uso de los principales patrones de arquitectura de software.",
+      "semana": "9-12",
+      "prerrequisitos": [
+       "t13"
+      ],
+      "conceptos": [
+       "Patrón MVVM",
+       "Data binding",
+       "VistaModelo"
+      ],
+      "nivel_propuesto": "Aplicar",
+      "nivel_esperado": "Analizar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t16",
+      "nombre": "Persistencia de datos",
+      "cita": "Persistencia de datos.",
+      "desempeno": "Conocer la estructura y/o propiedades de los principales patrones de arquitectura de software.",
+      "semana": "9-12",
+      "prerrequisitos": [
+       "t12"
+      ],
+      "conceptos": [
+       "Persistencia",
+       "Almacenamiento de datos",
+       "Mapeo de datos"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     }
+    ]
+   },
+   {
+    "numero": "IV",
+    "nombre": "Análisis de la calidad del diseño de software y evaluación",
+    "semanas": "13-16",
+    "desempenos": [
+     "Conocer los principales atributos de calidad considerados en reconocidos modelos.",
+     "Conocer la medición de algunos atributos de calidad relevantes."
+    ],
+    "temas": [
+     {
+      "id": "t17",
+      "nombre": "Atributos de calidad",
+      "cita": "Atributos de calidad",
+      "desempeno": "Conocer los principales atributos de calidad considerados en reconocidos modelos.",
+      "semana": "13-16",
+      "prerrequisitos": [
+       "t1"
+      ],
+      "conceptos": [
+       "Atributos de calidad",
+       "Modelos de calidad",
+       "Requisitos no funcionales"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t18",
+      "nombre": "Análisis de código fuente",
+      "cita": "Análisis de código fuente",
+      "desempeno": "Conocer la medición de algunos atributos de calidad relevantes.",
+      "semana": "13-16",
+      "prerrequisitos": [
+       "t17"
+      ],
+      "conceptos": [
+       "Análisis de código",
+       "Revisión de calidad",
+       "Métricas de código"
+      ],
+      "nivel_propuesto": "Analizar",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     },
+     {
+      "id": "t19",
+      "nombre": "Medición de atributos de calidad",
+      "cita": "Medición de atributos de calidad",
+      "desempeno": "Conocer la medición de algunos atributos de calidad relevantes.",
+      "semana": "13-16",
+      "prerrequisitos": [
+       "t17"
+      ],
+      "conceptos": [
+       "Medición de calidad",
+       "Métricas de arquitectura",
+       "Evaluación de calidad"
+      ],
+      "nivel_propuesto": "Comprender",
+      "nivel_esperado": "Recordar",
+      "fuente_nivel": "verbo"
+     }
+    ]
+   }
+  ]
+ },
+ "registro": {
+  "rondas": 2,
+  "problemas_por_ronda": [
+   1,
+   0,
+   1,
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": [
+     {
+      "item": "t13",
+      "regla": "cita_no_literal",
+      "detalle": "La cita no aparece literalmente en el sílabo o es demasiado corta."
+     }
+    ]
+   },
+   {
+    "ronda": 1,
+    "problemas": []
+   },
+   {
+    "ronda": 0,
+    "problemas": [
+     {
+      "item": "t13",
+      "regla": "cita_repetida",
+      "detalle": "La cita es la misma que la del tema t12; debe nombrar este tema."
+     }
+    ]
+   },
+   {
+    "ronda": 1,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_reparacion": "gemini-3.6-flash"
+}

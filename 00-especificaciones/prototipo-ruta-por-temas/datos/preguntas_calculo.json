@@ -1,0 +1,369 @@
+{
+ "lote": {
+  "explicacion": "El límite de una función f(x) cuando x se aproxima a un valor c describe el valor al cual se acercan las imágenes f(x), sin importar necesariamente lo que ocurre exactamente en x = c. Para comprender este comportamiento, analizamos los límites laterales. El límite por la izquierda representa el valor al que tiende f(x) cuando x toma valores menores que c (aproximándose desde valores inferiores). El límite por la derecha describe la tendencia de f(x) cuando x toma valores mayores que c (aproximándose desde valores superiores). El teorema fundamental de existencia del límite establece que el límite bilateral existe si y solo si ambos límites laterales existen y son exactamente iguales entre sí. Si los límites laterales difieren o alguno no existe, el límite de la función en dicho punto no existe. Este análisis permite estudiar funciones definidas por tramos y discontinuidades.",
+  "ejemplo": "Consideremos la función f(x) = (x² - 9)/(x - 3). Si intentamos evaluar directamente en x = 3, obtenemos la indeterminación 0/0. Para valores cercanos a 3 pero distintos de 3, podemos factorizar el numerador: (x - 3)(x + 3)/(x - 3) = x + 3. Al evaluar el comportamiento conforme x se aproxima a 3, tanto por la izquierda como por la derecha, f(x) tiende a 3 + 3 = 6. Como ambos límites laterales coinciden, se concluye que lim (x→3) f(x) = 6.",
+  "preguntas": [
+   {
+    "id": "lim_001",
+    "concepto": "Noción de límite",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Calcule el límite: lim (x→2) (x² - 4)/(x - 2).",
+    "opciones": [
+     "2",
+     "4",
+     "No existe",
+     "0"
+    ],
+    "correcta": 1,
+    "explicaciones": [
+     "Incorrecto. Se sustituyó el valor x = 2 de forma errónea o incompleta.",
+     "Correcto. Factorizando el numerador se tiene (x - 2)(x + 2)/(x - 2) = x + 2, y al evaluar en x = 2 el resultado es 4.",
+     "Incorrecto. Aunque hay una indeterminación 0/0 inicial, el límite sí existe tras simplificar la expresión.",
+     "Incorrecto. Resulta de suponer que el numerador se anula sin considerar la simplificación de la indeterminación."
+    ],
+    "operacion": "limite",
+    "expresion": "(x**2 - 4)/(x - 2)",
+    "punto": "2",
+    "lado": "+-",
+    "opciones_sympy": [
+     "2",
+     "4",
+     "no_existe",
+     "0"
+    ],
+    "tema": "t8",
+    "verificacion": {
+     "metodo": "sympy",
+     "resultado": "ok",
+     "esperado": "4"
+    }
+   },
+   {
+    "id": "lim_002",
+    "concepto": "Límite por la izquierda",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Calcule el límite lateral por la izquierda: lim (x→1⁻) (x - 1)/|x - 1|.",
+    "opciones": [
+     "-1",
+     "1",
+     "0",
+     "No existe"
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. Cuando x se aproxima a 1 por la izquierda (x < 1), x - 1 es negativo, por lo que |x - 1| = -(x - 1). Así, (x - 1)/(-(x - 1)) = -1.",
+     "Incorrecto. Este corresponde al límite por la derecha donde x > 1.",
+     "Incorrecto. La división de una cantidad no nula sobre su valor absoluto nunca produce 0.",
+     "Incorrecto. El límite unilateral por la izquierda sí existe y es un valor constante igual a -1."
+    ],
+    "operacion": "limite",
+    "expresion": "(x - 1)/Abs(x - 1)",
+    "punto": "1",
+    "lado": "- ",
+    "opciones_sympy": [
+     "-1",
+     "1",
+     "0",
+     "no_existe"
+    ],
+    "tema": "t8",
+    "verificacion": {
+     "metodo": "sympy",
+     "resultado": "la respuesta no coincide",
+     "esperado": "no_existe"
+    }
+   },
+   {
+    "id": "lim_003",
+    "concepto": "Límite por la derecha",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Calcule el límite lateral por la derecha: lim (x→0⁺) |x|/x + 2x.",
+    "opciones": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "correcta": 1,
+    "explicaciones": [
+     "Incorrecto. Se evaluó directamente sustituyendo x = 0 en el numerador sin simplificar el cociente primero.",
+     "Correcto. Para x > 0, |x| = x, por lo que |x|/x = 1. Luego, lim (x→0⁺) (1 + 2x) = 1 + 0 = 1.",
+     "Incorrecto. Se tomó erróneamente |x| = -x para valores positivos de x.",
+     "Incorrecto. Se sumó incorrectamente el coeficiente de x al resultado del cociente."
+    ],
+    "operacion": "limite",
+    "expresion": "Abs(x)/x + 2*x",
+    "punto": "0",
+    "lado": "+",
+    "opciones_sympy": [
+     "0",
+     "1",
+     "-1",
+     "2"
+    ],
+    "tema": "t8",
+    "verificacion": {
+     "metodo": "sympy",
+     "resultado": "ok",
+     "esperado": "1"
+    }
+   },
+   {
+    "id": "lim_004",
+    "concepto": "Existencia del límite",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Determine el valor de lim (x→3) |x - 3|/(x - 3).",
+    "opciones": [
+     "0",
+     "-1",
+     "1",
+     "No existe"
+    ],
+    "correcta": 3,
+    "explicaciones": [
+     "Incorrecto. La expresión no se anula al aproximarse a 3.",
+     "Incorrecto. Corresponde solo al límite lateral por la izquierda.",
+     "Incorrecto. Corresponde solo al límite lateral por la derecha.",
+     "Correcto. El límite por la izquierda es -1 y por la derecha es 1; al ser diferentes los límites laterales, el límite no existe."
+    ],
+    "operacion": "limite",
+    "expresion": "Abs(x - 3)/(x - 3)",
+    "punto": "3",
+    "lado": "+-",
+    "opciones_sympy": [
+     "0",
+     "-1",
+     "1",
+     "no_existe"
+    ],
+    "tema": "t8",
+    "verificacion": {
+     "metodo": "sympy",
+     "resultado": "ok",
+     "esperado": "no_existe"
+    }
+   },
+   {
+    "id": "lim_005",
+    "concepto": "Existencia del límite",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Determine el valor de lim (x→0) (x² + 3x)/x.",
+    "opciones": [
+     "0",
+     "3",
+     "∞",
+     "No existe"
+    ],
+    "correcta": 1,
+    "explicaciones": [
+     "Incorrecto. Resulta de evaluar x = 0 en el numerador sin cancelar el factor común en el denominador.",
+     "Correcto. Factorizando se obtiene x(x + 3)/x = x + 3 para x ≠ 0; tanto por izquierda como por derecha tiende a 3, por lo que el límite existe y es 3.",
+     "Incorrecto. La división entre un valor que tiende a cero no genera infinito si el factor problemático se cancela algebraicamente.",
+     "Incorrecto. El límite bilateral sí existe porque ambos límites laterales son iguales a 3."
+    ],
+    "operacion": "limite",
+    "expresion": "(x**2 + 3*x)/x",
+    "punto": "0",
+    "lado": "+-",
+    "opciones_sympy": [
+     "0",
+     "3",
+     "oo",
+     "no_existe"
+    ],
+    "tema": "t8",
+    "verificacion": {
+     "metodo": "sympy",
+     "resultado": "ok",
+     "esperado": "3"
+    }
+   }
+  ]
+ },
+ "aceptadas": [
+  {
+   "id": "lim_001",
+   "concepto": "Noción de límite",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite: lim (x→2) (x² - 4)/(x - 2).",
+   "opciones": [
+    "4",
+    "No existe",
+    "0",
+    "2"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Factorizando el numerador se tiene (x - 2)(x + 2)/(x - 2) = x + 2, y al evaluar en x = 2 el resultado es 4.",
+    "Incorrecto. Aunque hay una indeterminación 0/0 inicial, el límite sí existe tras simplificar la expresión.",
+    "Incorrecto. Resulta de suponer que el numerador se anula sin considerar la simplificación de la indeterminación.",
+    "Incorrecto. Se sustituyó el valor x = 2 de forma errónea o incompleta."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 - 4)/(x - 2)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "no_existe",
+    "0",
+    "2"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4"
+   }
+  },
+  {
+   "id": "lim_002",
+   "concepto": "Límite por la izquierda",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite lateral por la izquierda: lim (x→1⁻) (x - 1)/|x - 1|.",
+   "opciones": [
+    "No existe",
+    "1",
+    "-1",
+    "0"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El límite unilateral por la izquierda sí existe y es un valor constante igual a -1.",
+    "Incorrecto. Este corresponde al límite por la derecha donde x > 1.",
+    "Correcto. Cuando x se aproxima a 1 por la izquierda (x < 1), x - 1 es negativo, por lo que |x - 1| = -(x - 1). Así, (x - 1)/(-(x - 1)) = -1.",
+    "Incorrecto. La división de una cantidad no nula sobre su valor absoluto nunca produce 0."
+   ],
+   "operacion": "limite",
+   "expresion": "(x - 1)/Abs(x - 1)",
+   "punto": "1",
+   "lado": "- ",
+   "opciones_sympy": [
+    "no_existe",
+    "1",
+    "-1",
+    "0"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1"
+   }
+  },
+  {
+   "id": "lim_003",
+   "concepto": "Límite por la derecha",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite lateral por la derecha: lim (x→0⁺) |x|/x + 2x.",
+   "opciones": [
+    "1",
+    "-1",
+    "0",
+    "2"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Para x > 0, |x| = x, por lo que |x|/x = 1. Luego, lim (x→0⁺) (1 + 2x) = 1 + 0 = 1.",
+    "Incorrecto. Se tomó erróneamente |x| = -x para valores positivos de x.",
+    "Incorrecto. Se evaluó directamente sustituyendo x = 0 en el numerador sin simplificar el cociente primero.",
+    "Incorrecto. Se sumó incorrectamente el coeficiente de x al resultado del cociente."
+   ],
+   "operacion": "limite",
+   "expresion": "Abs(x)/x + 2*x",
+   "punto": "0",
+   "lado": "+",
+   "opciones_sympy": [
+    "1",
+    "-1",
+    "0",
+    "2"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1"
+   }
+  },
+  {
+   "id": "lim_004",
+   "concepto": "Existencia del límite",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor de lim (x→3) |x - 3|/(x - 3).",
+   "opciones": [
+    "1",
+    "-1",
+    "0",
+    "No existe"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Corresponde solo al límite lateral por la derecha.",
+    "Incorrecto. Corresponde solo al límite lateral por la izquierda.",
+    "Incorrecto. La expresión no se anula al aproximarse a 3.",
+    "Correcto. El límite por la izquierda es -1 y por la derecha es 1; al ser diferentes los límites laterales, el límite no existe."
+   ],
+   "operacion": "limite",
+   "expresion": "Abs(x - 3)/(x - 3)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "-1",
+    "0",
+    "no_existe"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "no_existe"
+   }
+  },
+  {
+   "id": "lim_005",
+   "concepto": "Existencia del límite",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor de lim (x→0) (x² + 3x)/x.",
+   "opciones": [
+    "0",
+    "3",
+    "∞",
+    "No existe"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Resulta de evaluar x = 0 en el numerador sin cancelar el factor común en el denominador.",
+    "Correcto. Factorizando se obtiene x(x + 3)/x = x + 3 para x ≠ 0; tanto por izquierda como por derecha tiende a 3, por lo que el límite existe y es 3.",
+    "Incorrecto. La división entre un valor que tiende a cero no genera infinito si el factor problemático se cancela algebraicamente.",
+    "Incorrecto. El límite bilateral sí existe porque ambos límites laterales son iguales a 3."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 + 3*x)/x",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "3",
+    "oo",
+    "no_existe"
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "modelo": "gemini-3.8-flash",
+ "rechazadas_por_error_del_verificador": [
+  {
+   "id": "lim_002",
+   "etapa": 3,
+   "motivo": "SymPy: la respuesta no coincide"
+  }
+ ]
+}

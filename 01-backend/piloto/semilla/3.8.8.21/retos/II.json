@@ -1,0 +1,113 @@
+{
+ "unidad": "II",
+ "caso": "En el desarrollo de una plataforma de software para la gestión hospitalaria, un equipo de ingeniería debe modelar el conocimiento clínico utilizando Protégé. Durante el proceso, configuran la interfaz gráfica y reutilizan vocabularios externos mediante la importación de archivos RDF/OWL, exportando posteriormente los resultados consolidados. Definen reglas estrictas de dominio y rango mediante axiomas, establecen clases enumeradas para los estados posibles de una cita médica y configuran propiedades inversas para relacionar médicos y pacientes. Al ejecutar un motor de inferencia como HermiT, el sistema detecta múltiples inconsistencias lógicas debido a restricciones contradictorias entre OWL DL y OWL Full.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "Axiomas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar la ontología del sistema hospitalario en Protégé, el equipo de ingeniería de software necesita establecer afirmaciones formales que declaren subconjuntos y restricciones obligatorias entre las clases de pacientes y tratamientos. ¿Qué elemento estructural de OWL deben definir para cumplir con este propósito?",
+   "opciones": [
+    "Un mecanismo de importación de código fuente en lenguaje Java.",
+    "Una interfaz gráfica exclusiva para la visualización de grafos sin lógica.",
+    "Axiomas que especifican relaciones lógicas y restricciones formales entre entidades.",
+    "Una clase enumerada que liste únicamente los nombres de los programadores."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: La importación en ontologías gestiona vocabularios OWL/RDF, no código fuente de programación tradicional.",
+    "Incorrecto: La interfaz sirve para la interacción visual pero no define las reglas lógicas del dominio.",
+    "Correcto: Los axiomas permiten establecer restricciones y afirmaciones formales sobre las clases y propiedades en OWL.",
+    "Incorrecto: Las clases enumeradas se usan para valores específicos del dominio, no para definir a los desarrolladores."
+   ],
+   "pistas": [
+    "Piense en los elementos lógicos fundamentales que definen las reglas del dominio.",
+    "Se relacionan directamente con la declaración formal de lo que es verdadero en la ontología.",
+    "Son afirmaciones lógicas básicas que el razonador utiliza para validar la estructura."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Inconsistencias",
+   "nivel_bloom": "Crear",
+   "enunciado": "Durante la validación del modelo con un razonador, la herramienta emite alertas indicando que ciertas clases se han vuelto insatisfactibles debido a contradicciones lógicas en las restricciones añadidas. ¿Qué fenómeno se ha detectado en el proceso de desarrollo ontológico?",
+   "opciones": [
+    "La activación de propiedades inversas automáticas sin conflictos.",
+    "Inconsistencias derivadas de contradicciones en los axiomas y restricciones modeladas.",
+    "Una correcta exportación de archivos hacia formatos relacionales tabulares.",
+    "La creación exitosa de una clase enumerada sin restricciones."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto: Las propiedades inversas por sí solas no provocan fallos si están modeladas coherentemente.",
+    "Correcto: Las inconsistencias ocurren cuando el modelo contiene contradicciones lógicas que impiden que las clases tengan instancias válidas.",
+    "Incorrecto: La exportación es un proceso de guardado y conversión, no genera alertas de contradicción lógica.",
+    "Incorrecto: Una clase enumerada sin restricciones no causa automáticamente fallos de satisfactibilidad."
+   ],
+   "pistas": [
+    "Se relaciona con errores lógicos que impiden que el modelo sea coherente.",
+    "Ocurre cuando el razonador encuentra que una clase no puede tener elementos debido a reglas opuestas.",
+    "Es el estado donde el conocimiento modelado se contradice a sí mismo."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-r1q1",
+   "concepto": "Pellet",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al finalizar la construcción de una ontología de gestión académica en Protégé que incluye restricciones complejas y clases enumeradas, el equipo desarrollador requiere verificar la corrección lógica y extraer inferencias automáticas basadas en la semántica OWL DL. ¿Qué herramienta de razonamiento deben integrar y ejecutar sobre el modelo?",
+   "opciones": [
+    "La función de exportación rápida para generar archivos planos sin validación semántica.",
+    "El motor de razonamiento Pellet para validar la consistencia y calcular inferencias lógicas.",
+    "La interfaz de importación para duplicar clases base sin verificar axiomas.",
+    "El sublenguaje OWL Full para deshabilitar las restricciones de decidibilidad."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La exportación solo guarda el archivo en un formato específico, pero no ejecuta inferencias ni valida la consistencia lógica.",
+    "Correcto. Pellet es un razonador de descripción lógica diseñado para inferir conocimiento automático y validar la consistencia en ontologías OWL.",
+    "Incorrecto. La importación reutiliza ontologías externas pero no cumple la función de validar el modelo ni calcular inferencias automáticas.",
+    "Incorrecto. OWL Full maximiza la libertad sintáctica pero destruye la decidibilidad computacional, además de no ser un motor de razonamiento."
+   ],
+   "pistas": [
+    "Piensa en los motores especializados mencionados en el sílabo para realizar inferencias automáticas.",
+    "Busca un componente analítico capaz de procesar lógicas descriptivas y comprobar la consistencia del modelo.",
+    "La opción correcta corresponde a uno de los razonadores automáticos más utilizados en entornos de ontologías."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "uII-q2",
+   "etapa": 4,
+   "motivo": "El concepto evaluado 'Interfaz' es demasiado general y básico para estudiantes universitarios avanzados en el contexto de ontologías y OWL."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 4,
+  "aceptadas_primera_ronda": 2,
+  "aceptadas": 3,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 31
+}

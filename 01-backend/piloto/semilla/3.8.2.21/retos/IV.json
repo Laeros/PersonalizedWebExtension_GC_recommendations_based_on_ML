@@ -1,0 +1,106 @@
+{
+ "unidad": "IV",
+ "caso": "Una startup de desarrollo de software enfrenta retrasos recurrentes en sus entregas y fallas críticas en producción. Para solucionar esto, el equipo implementa el ciclo PDCA estructurando un plan de mejora continua alineado con ISO 9001. Primero, realizan auditorías internas y utilizan diagramas de causas raíz para identificar que los errores provienen de cambios no controlados en los repositorios. Para estabilizar el proceso, introducen una estricta gestión de configuración y gestión del cambio, además de definir KPIs operativos para medir la densidad de defectos. Finalmente, aplican principios de Kaizen y PSP para optimizar el rendimiento individual de los desarrolladores.",
+ "preguntas": [
+  {
+   "id": "uIV-q1",
+   "concepto": "PDCA",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué fase del ciclo PDCA debe ejecutar la startup tras identificar que los cambios no controlados en los repositorios causan las fallas en producción?",
+   "opciones": [
+    "La fase de Verificar (Check), sin implementar ninguna solución correctiva.",
+    "La fase de Actuar (Act), para estandarizar y ajustar el nuevo proceso de control de cambios.",
+    "La fase de Hacer (Do), eliminando toda documentación de desarrollo.",
+    "La fase de Planificar (Plan), ignorando los hallazgos anteriores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Verificar es medir, pero la acción correctiva pertenece a Actuar.",
+    "Correcto. La fase de Actuar busca estandarizar las mejoras y corregir las desviaciones encontradas.",
+    "Incorrecto. Hacer implica ejecutar el plan, pero se necesita cerrar el ciclo ajustando el proceso.",
+    "Incorrecto. Planificar se realiza al inicio, no después de hallar la causa raíz."
+   ],
+   "pistas": [
+    "Piensa en la última etapa del ciclo de mejora continua.",
+    "Esta fase sirve para ajustar y estandarizar tras detectar el problema.",
+    "Corresponde a la letra 'A' del acrónimo PDCA."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q2",
+   "concepto": "Causas raíz",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para diseñar una solución efectiva a las fallas críticas en producción reportadas en el caso, ¿qué herramienta o enfoque debe priorizar el equipo de ingeniería?",
+   "opciones": [
+    "Sancionar económicamente a los desarrolladores junior sin investigar.",
+    "Aumentar el número de horas extras sin cambiar el proceso.",
+    "Identificar la causa raíz para evitar que el problema fundamental se repita.",
+    "Ocultar los errores en los reportes semanales a la gerencia."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las sanciones sin análisis no mejoran el proceso de desarrollo.",
+    "Incorrecto. Las horas extras sin cambios en los procesos generan mayor fatiga y defectos.",
+    "Correcto. Analizar la causa raíz permite diseñar una solución definitiva y estructurada.",
+    "Incorrecto. Ocultar los errores viola los principios de transparencia y calidad."
+   ],
+   "pistas": [
+    "Busca la opción que ataca el origen del problema y no solo los síntomas.",
+    "El análisis profundo evita soluciones superficiales.",
+    "Se relaciona con encontrar el motivo fundamental de las fallas."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "ISO 9001",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo contribuye la adopción de un estándar como ISO 9001 a la mejora continua descrita en la startup?",
+   "opciones": [
+    "Sustituyendo la gestión del cambio por un modelo totalmente informal.",
+    "Proporcionando un marco estructurado para gestionar la calidad y estandarizar los procesos.",
+    "Garantizando que el software nunca tenga bugs ni excepciones.",
+    "Eliminando por completo la necesidad de realizar pruebas de software."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. ISO 9001 exige formalidad y control, no informalidad.",
+    "Correcto. ISO 9001 provee directrices y un marco para asegurar la gestión y mejora de procesos.",
+    "Incorrecto. El cero defectos absoluto es una meta inalcanzable, la norma gestiona la calidad.",
+    "Incorrecto. Ningún estándar elimina la necesidad de realizar pruebas."
+   ],
+   "pistas": [
+    "Piensa en el propósito principal de las normas internacionales de calidad.",
+    "Se enfoca en estructurar y estandarizar procesos organizacionales.",
+    "Ayuda a establecer directrices formales de calidad."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 9
+}

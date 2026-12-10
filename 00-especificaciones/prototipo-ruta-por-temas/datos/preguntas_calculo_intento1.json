@@ -1,0 +1,147 @@
+{
+ "lote": {
+  "explicacion": "El concepto de límite de una función estudia el comportamiento de la función f(x) cuando la variable x se aproxima a un determinado valor c, sin necesidad de evaluar la función exactamente en dicho punto. Para comprender plenamente este comportamiento, analizamos los límites laterales. El límite por la izquierda evalúa los valores a los que se acerca f(x) cuando x se aproxima a c mediante valores menores que c. Por otro lado, el límite por la derecha examina la tendencia de f(x) cuando x se aproxima a c mediante valores mayores que c. El principio fundamental de la existencia del límite establece que el límite bilateral existe si y solo si ambos límites laterales existen y son exactamente iguales. Si los límites laterales difieren o alguno de ellos no existe, se concluye que el límite bilateral no existe. Esta herramienta matemática es esencial para estudiar la continuidad y el comportamiento local de las funciones en el cálculo.",
+  "ejemplo": "Dada la función f(x) = (x² - 4)/(x - 2), determine lim_{x -> 2} f(x). Solución: Al evaluar directamente x = 2 se obtiene la indeterminación 0/0. Factorizando el numerador se tiene x² - 4 = (x - 2)(x + 2). Para x ≠ 2, la función se simplifica a f(x) = x + 2. Calculando el límite: lim_{x -> 2} (x + 2) = 2 + 2 = 4.",
+  "preguntas": [
+   {
+    "id": "p1",
+    "concepto": "Noción de límite",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Calcule el límite: lim_{x -> 3} (x² - 9)/(x - 3)",
+    "opciones": [
+     "6",
+     "0",
+     "3",
+     "No existe"
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. Al factorizar x² - 9 como (x - 3)(x + 3) y simplificar con el denominador, la expresión resulta en x + 3, cuya evaluación en x = 3 da 6.",
+     "Incorrecto. Se evaluó solo el numerador obteniendo 0, ignorando la indeterminación 0/0 que requiere simplificación.",
+     "Incorrecto. Se asumió erróneamente que el límite es igual al valor al cual tiende la variable x.",
+     "Incorrecto. El límite sí existe, ya que la indeterminación 0/0 es evitable mediante factorización."
+    ],
+    "operacion": "limite",
+    "punto": "3",
+    "tema": "t8"
+   },
+   {
+    "id": "p2",
+    "concepto": "Límite por la izquierda",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Determine el límite por la izquierda: lim_{x -> 2⁻} (|x - 2|)/(x - 2)",
+    "opciones": [
+     "-1",
+     "1",
+     "0",
+     "No existe"
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. Cuando x < 2, por definición de valor absoluto |x - 2| = -(x - 2), por lo tanto el cociente -(x - 2)/(x - 2) es constante e igual a -1.",
+     "Incorrecto. El valor 1 corresponde al límite por la derecha, cuando x > 2 y |x - 2| = x - 2.",
+     "Incorrecto. El cociente de la función es -1 para todo x < 2, no cero.",
+     "Incorrecto. El límite lateral izquierdo existe y su valor es -1."
+    ],
+    "operacion": "limite",
+    "punto": "2",
+    "tema": "t8"
+   },
+   {
+    "id": "p3",
+    "concepto": "Límite por la derecha",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Determine el límite por la derecha: lim_{x -> 0⁺} (x + |x|)/x",
+    "opciones": [
+     "2",
+     "0",
+     "1",
+     "No existe"
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. Para valores x > 0 se cumple que |x| = x, reduciendo la expresión a (x + x)/x = 2x/x = 2.",
+     "Incorrecto. Este valor corresponde al límite por la izquierda, donde |x| = -x y la expresión se vuelve 0.",
+     "Incorrecto. Se simplificó x/x antes de sumar el término |x| del numerador.",
+     "Incorrecto. El límite lateral por la derecha existe y es un valor determinado de 2."
+    ],
+    "operacion": "limite",
+    "punto": "0",
+    "tema": "t8"
+   },
+   {
+    "id": "p4",
+    "concepto": "Existencia del límite",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Determine el límite bilateral: lim_{x -> 1} (|x - 1|)/(x - 1)",
+    "opciones": [
+     "No existe",
+     "1",
+     "-1",
+     "0"
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. El límite por la izquierda es -1 y el límite por la derecha es 1. Dado que ambos límites laterales son distintos, el límite bilateral no existe.",
+     "Incorrecto. Este resultado representa únicamente el límite por la derecha (x -> 1⁺).",
+     "Incorrecto. Este resultado representa únicamente el límite por la izquierda (x -> 1⁻).",
+     "Incorrecto. El límite no es 0; no existe porque los límites laterales difieren."
+    ],
+    "operacion": "limite",
+    "punto": "1",
+    "tema": "t8"
+   },
+   {
+    "id": "p5",
+    "concepto": "Noción de límite",
+    "nivel_bloom": "Aplicar",
+    "enunciado": "Calcule el límite: lim_{x -> 4} (√x - 2)/(x - 4)",
+    "opciones": [
+     "1/4",
+     "1/2",
+     "0",
+     "4"
+    ],
+    "correcta": 0,
+    "explicaciones": [
+     "Correcto. Multiplicando numerador y denominador por el conjugado (√x + 2) se obtiene 1/(√x + 2), cuyo límite al evaluar en x = 4 es 1/(2 + 2) = 1/4.",
+     "Incorrecto. Se cometió un error aritmético al evaluar √4 + 2 en el denominador.",
+     "Incorrecto. Se asumió que al dar la forma indeterminada 0/0 el resultado del límite es cero.",
+     "Incorrecto. Se tomó el punto c = 4 al que tiende x como respuesta del límite."
+    ],
+    "operacion": "limite",
+    "punto": "4",
+    "tema": "t8"
+   }
+  ]
+ },
+ "aceptadas": [],
+ "rechazadas": [
+  {
+   "id": "p1",
+   "etapa": 3,
+   "motivo": "sin especificación verificable"
+  },
+  {
+   "id": "p2",
+   "etapa": 3,
+   "motivo": "sin especificación verificable"
+  },
+  {
+   "id": "p3",
+   "etapa": 3,
+   "motivo": "sin especificación verificable"
+  },
+  {
+   "id": "p4",
+   "etapa": 3,
+   "motivo": "sin especificación verificable"
+  },
+  {
+   "id": "p5",
+   "etapa": 3,
+   "motivo": "sin especificación verificable"
+  }
+ ],
+ "modelo": "gemini-3.6-flash"
+}

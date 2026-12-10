@@ -1,0 +1,225 @@
+{
+ "tema": "t18",
+ "explicacion": "La gestión de la calidad según la norma ISO 9001 aplicada al software permite a las organizaciones establecer procesos estandarizados para cumplir con los requisitos de los clientes y mejorar continuamente. Para lograrlo, es fundamental implementar una sólida planificación de mejoras que identifique brechas en el desarrollo de software y proponga acciones correctivas o preventivas. Asimismo, se emplean indicadores clave de rendimiento (KPIs) para medir cuantitativamente el éxito de los procesos y la eficacia del sistema de gestión de calidad. Al aplicar estos elementos, los equipos de ingeniería de software pueden diseñar, evaluar y optimizar sus productos de manera estructurada, garantizando la satisfacción del usuario final y la eficiencia operativa dentro de la organización.",
+ "ejemplo": "Una empresa de desarrollo de software implementa la norma ISO 9001 definiendo un KPI para medir la densidad de defectos por cada mil líneas de código. Al notar que este indicador supera el límite aceptable en la planificación de mejoras, establecen una nueva política de revisiones de código obligatorias antes de pasar a la fase de pruebas, logrando reducir los fallos en producción en un 25% en el siguiente trimestre.",
+ "comprobar": [
+  {
+   "id": "t18-q1",
+   "concepto": "ISO 9001",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes propuestas representa mejor el diseño de un sistema de gestión de calidad basado en ISO 9001 para un nuevo equipo de desarrollo de software?",
+   "opciones": [
+    "Crear un manual de calidad que documente los procesos del ciclo de vida del software, estableciendo políticas y responsabilidades orientadas al cliente.",
+    "Comprar herramientas automáticas de pruebas de rendimiento sin definir procesos ni documentación previa.",
+    "Establecer únicamente los objetivos financieros de la empresa sin involucrar al equipo técnico.",
+    "Eliminar todas las fases de revisión para acelerar la entrega del producto final al mercado."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La norma ISO 9001 requiere documentar procesos, políticas y responsabilidades orientadas a la satisfacción del cliente en el desarrollo de software.",
+    "Incorrecto. Comprar herramientas sin definir procesos no cumple con la estructura requerida por un sistema de gestión de calidad.",
+    "Incorrecto. ISO 9001 se enfoca en la calidad de los procesos y la satisfacción del cliente, no solo en los aspectos financieros.",
+    "Incorrecto. Eliminar las revisiones va en contra del principio de mejora continua y control que promueve la norma ISO 9001."
+   ],
+   "pistas": [
+    "Piensa en los requisitos fundamentales que exige la norma sobre la documentación y los procesos.",
+    "La gestión de la calidad busca estructurar la organización y sus procesos orientados al cliente.",
+    "Busca la opción que incluye la documentación de procesos y políticas de calidad."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q2",
+   "concepto": "Planificación de mejoras",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para diseñar una adecuada planificación de mejoras en un proyecto de software bajo el enfoque de calidad, ¿qué acción se debe realizar inicialmente?",
+   "opciones": [
+    "Contratar más desarrolladores sin evaluar el estado actual de los procesos.",
+    "Identificar las desviaciones y oportunidades de mejora actuales en los procesos de desarrollo mediante una auditoría o diagnóstico.",
+    "Modificar el código fuente de la aplicación de manera aleatoria hasta que funcione.",
+    "Ignorar los comentarios de los usuarios y centrarse solo en la opinión de los programadores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aumentar el personal no soluciona problemas de procesos si no se identifican las causas raíz.",
+    "Correcto. Toda planificación de mejoras parte de un diagnóstico o auditoría para identificar las desviaciones reales en los procesos.",
+    "Incorrecto. Modificar código aleatoriamente genera más defectos en lugar de mejorar el proceso.",
+    "Incorrecto. La gestión de calidad exige tomar en cuenta las necesidades y la retroalimentación del cliente."
+   ],
+   "pistas": [
+    "Toda mejora requiere saber primero dónde estamos parados.",
+    "Piensa en la etapa inicial de diagnóstico antes de planificar cambios.",
+    "Busca la opción que habla de identificar desviaciones y diagnóstico."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q3",
+   "concepto": "KPIs",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si deseas proponer un conjunto de KPIs para evaluar la eficacia del proceso de pruebas de software bajo la norma ISO 9001, ¿cuál de las siguientes opciones es la más adecuada?",
+   "opciones": [
+    "Cantidad de café consumido por la oficina de recursos humanos.",
+    "Porcentaje de defectos encontrados en producción frente a los encontrados en la fase de pruebas.",
+    "Número de computadoras compradas durante el año fiscal.",
+    "Número de horas que los desarrolladores pasan navegando en internet."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Es un dato administrativo irrelevante para la calidad del software.",
+    "Correcto. Este KPI mide directamente la efectividad del proceso de pruebas para detectar fallos antes de que lleguen al cliente.",
+    "Incorrecto. Mide aspectos de infraestructura general, pero no la calidad técnica del software.",
+    "Incorrecto. No mide la calidad del software ni la eficacia del proceso de desarrollo."
+   ],
+   "pistas": [
+    "Un indicador clave de rendimiento (KPI) debe medir aspectos relacionados directamente con el objetivo del proceso.",
+    "Piensa en métricas que evalúen la calidad y la efectividad de las pruebas.",
+    "Busca la opción que relaciona los defectos en producción con la fase de pruebas."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q4",
+   "concepto": "ISO 9001",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo diseñarías la aplicación del enfoque basado en procesos de la norma ISO 9001 para un equipo que desarrolla aplicaciones móviles?",
+   "opciones": [
+    "Dejar que cada programador use su propio método sin seguir ningún estándar.",
+    "Aplicar controles de calidad únicamente el último día antes de entregar la aplicación a la tienda.",
+    "Omitir la fase de diseño para acelerar la codificación de las pantallas.",
+    "Definir, interconectar y gestionar los procesos de análisis, diseño, codificación, pruebas y despliegue como un sistema coherente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La falta de estándares impide la gestión y la mejora de la calidad.",
+    "Incorrecto. La calidad debe integrarse en todo el ciclo de vida y no dejarse solo para el final.",
+    "Incorrecto. Omitir el diseño incrementa los errores estructurales en el software.",
+    "Correcto. El enfoque basado en procesos de ISO 9001 requiere definir e interconectar todas las fases del ciclo de vida como un sistema."
+   ],
+   "pistas": [
+    "El enfoque basado en procesos conecta las diferentes etapas de trabajo.",
+    "Piensa en cómo se relacionan las fases del desarrollo de software.",
+    "Busca la opción que define e interconecta todas las fases del ciclo de vida."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q5",
+   "concepto": "Planificación de mejoras",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar un plan de acción para corregir retrasos recurrentes en las entregas de software, ¿cuál es el paso fundamental que debe incluir tu planificación?",
+   "opciones": [
+    "Culpar públicamente al equipo de desarrollo por la falta de compromiso.",
+    "Definir acciones correctivas específicas con responsables, plazos y recursos para eliminar la causa raíz del retraso.",
+    "Aumentar las horas de trabajo diarias indefinidamente sin revisar los procesos.",
+    "Ocultar los retrasos a la gerencia para evitar auditorías."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Buscar culpables no soluciona las fallas sistémicas del proceso.",
+    "Correcto. Una planificación de mejoras estructurada requiere asignar responsables, plazos y recursos enfocados en la causa raíz.",
+    "Incorrecto. Aumentar horas sin analizar el proceso genera desgaste y más errores.",
+    "Incorrecto. Ocultar problemas viola los principios de transparencia de la gestión de calidad."
+   ],
+   "pistas": [
+    "Un plan formal requiere organización, tiempos y responsables.",
+    "Piensa en cómo se estructuran las acciones para solucionar un problema raíz.",
+    "Busca la opción que menciona acciones correctivas con responsables y plazos."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t18-q6",
+   "concepto": "KPIs",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué criterio debes considerar al crear un nuevo KPI para medir la satisfacción del cliente en un proyecto de software certificado con ISO 9001?",
+   "opciones": [
+    "Que cambie de fórmula cada semana para confundir a la auditoría.",
+    "Que sea imposible de alcanzar para presionar al equipo de desarrollo.",
+    "Que se base únicamente en suposiciones del equipo técnico sin consultar al usuario.",
+    "Que sea medible, relevante, esté alineado con los objetivos de calidad y refleje la percepción real del usuario."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los indicadores deben ser consistentes para permitir el seguimiento y la comparabilidad.",
+    "Incorrecto. Las metas imposibles desmotivan y no reflejan una gestión orientada a la mejora.",
+    "Incorrecto. La satisfacción del cliente debe medirse en función del usuario real, no de suposiciones.",
+    "Correcto. Los KPIs deben ser métricas válidas, medibles y alineadas con la calidad y la satisfacción del cliente."
+   ],
+   "pistas": [
+    "Un buen indicador debe ser útil, claro y enfocado en el objetivo que persigue.",
+    "Piensa en las características de una métrica de calidad efectiva.",
+    "Busca la opción que indica que debe ser medible, relevante y reflejar la percepción del usuario."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q7",
+   "concepto": "ISO 9001",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para integrar el principio de 'Mejora Continua' de la norma ISO 9001 en un equipo de desarrollo ágil, ¿qué propuesta diseñarías?",
+   "opciones": [
+    "Prohibir que el equipo sugiera cambios en la forma de trabajar.",
+    "Mantener los mismos errores en cada iteración sin realizar ningún cambio metodológico.",
+    "Establecer revisiones periódicas (retrospectivas) para analizar fallos de los procesos y aplicar acciones de mejora en el siguiente ciclo.",
+    "Cambiar totalmente de metodología cada dos días sin evaluar resultados."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La participación del equipo es vital para detectar oportunidades de mejora.",
+    "Incorrecto. No realizar cambios va en contra del concepto de mejora continua.",
+    "Correcto. Las retrospectivas y revisiones periódicas permiten identificar áreas de mejora y ajustar los procesos continuamente.",
+    "Incorrecto. Cambiar radicalmente sin análisis desestabiliza los procesos de calidad."
+   ],
+   "pistas": [
+    "La mejora continua implica reflexionar sobre el trabajo realizado y ajustar los procesos.",
+    "Piensa en espacios donde el equipo analiza qué salió mal y cómo corregirlo.",
+    "Busca la opción que menciona revisiones periódicas para aplicar mejoras en el siguiente ciclo."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 34
+}

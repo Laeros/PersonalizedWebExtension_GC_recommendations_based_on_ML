@@ -1,0 +1,453 @@
+<title>Ruta por temas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: explicación del flujo a la izquierda, maqueta de Classroom con el panel real a la derecha, temas generados debajo */
+:root {
+  /* Paleta sugerida: periwinkle #8FA8FF con texto #0F1420 en encabezado y botones; opciones elevadas con borde sutil */
+  --bg: #f4f6fb; --surface: #ffffff; --sunken: #eef1f7; --line: #d5dbe8;
+  --fg: #1e2433; --muted: #5a6478; --faint: #8a93a8;
+  --accent: #8fa8ff; --accent-fg: #0f1420; --accent-soft: #e8edff; --accent-ink: #3e52c9;
+  --ok: #15803d; --ok-soft: #e3f4e8; --warn: #a16207; --warn-soft: #fbf1d9; --lock: #a3acc0;
+  --opt-bg: #f6f8fc; --opt-fg: #1e2433;
+  --head-bg: #5266c4; --head-fg: #eef2ff;
+  --page-mock: #e8ebf3; --mock-block: #d8dde9;
+  --f-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --f-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --shadow: 0 18px 50px -18px rgba(30, 27, 75, .35);
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #131722; --surface: #1e2433; --sunken: #283044; --line: #384259;
+  --fg: #f1f5f9; --muted: #a9b4c8; --faint: #7b86a0;
+  --accent: #8fa8ff; --accent-fg: #0f1420; --accent-soft: #2a3354; --accent-ink: #b9c8ff;
+  --ok: #4ade80; --ok-soft: #173326; --warn: #facc15; --warn-soft: #3a3115; --lock: #4f5a75;
+  --opt-bg: #283044; --opt-fg: #e2e8f0;
+  --head-bg: #4a5bb0; --head-fg: #eef2ff;
+  --page-mock: #171b28; --mock-block: #242b3d; --shadow: 0 18px 50px -18px rgba(0,0,0,.7); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #131722; --surface: #1e2433; --sunken: #283044; --line: #384259;
+  --fg: #f1f5f9; --muted: #a9b4c8; --faint: #7b86a0;
+  --accent: #8fa8ff; --accent-fg: #0f1420; --accent-soft: #2a3354; --accent-ink: #b9c8ff;
+  --ok: #4ade80; --ok-soft: #173326; --warn: #facc15; --warn-soft: #3a3115; --lock: #4f5a75;
+  --opt-bg: #283044; --opt-fg: #e2e8f0;
+  --head-bg: #4a5bb0; --head-fg: #eef2ff;
+  --page-mock: #171b28; --mock-block: #242b3d; --shadow: 0 18px 50px -18px rgba(0,0,0,.7); color-scheme: dark }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -.01em; }
+h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+h2 { font-size: 1.25rem; }
+.lead { color: var(--muted); max-width: 68ch; margin: 8px 0 0; }
+.eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.top { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: end; justify-content: space-between; }
+.course-switch { display: inline-flex; background: var(--sunken); border-radius: 10px; padding: 3px; gap: 2px; }
+.course-switch button { border: 0; background: transparent; padding: 7px 14px; border-radius: 8px; font-weight: 600; font-size: .88rem; color: var(--muted); }
+.course-switch button[aria-pressed="true"] { background: var(--surface); color: var(--fg); box-shadow: 0 1px 3px rgba(0,0,0,.12); }
+
+.stepper { display: flex; flex-wrap: wrap; gap: 6px; margin: 22px 0 18px; }
+.stepper button { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 6px 12px 6px 6px;
+  display: inline-flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 500; }
+.stepper .n { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: var(--sunken);
+  font-size: .75rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stepper button[aria-current="step"] { border-color: var(--accent); color: var(--accent-ink); background: var(--accent-soft); }
+.stepper button[aria-current="step"] .n { background: var(--accent); color: var(--accent-fg); }
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 28px; align-items: start; }
+@media (max-width: 900px) { .stage { grid-template-columns: 1fr; } }
+
+/* Columna de explicación */
+.how { display: grid; gap: 14px; }
+.how-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+.how-card h2 { margin-bottom: 6px; }
+.how-card p { margin: 0; color: var(--muted); }
+.lanes { display: grid; gap: 10px; margin-top: 14px; }
+.lane { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 10px; font-size: .9rem; }
+.lane .who { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--faint); padding-top: 2px; }
+.lane .what { min-width: 0; }
+.chip { display: inline-block; font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--sunken); color: var(--muted); }
+.chip.ai { background: var(--warn-soft); color: var(--warn); }
+.chip.local { background: var(--ok-soft); color: var(--ok); }
+.note { font-size: .82rem; color: var(--faint); }
+
+/* Maqueta de Classroom */
+.mock { position: relative; background: var(--page-mock); border-radius: 18px; min-height: 640px; overflow: hidden; border: 1px solid var(--line); }
+.mock-bar { height: 52px; display: flex; align-items: center; gap: 12px; padding: 0 18px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.mock-bar .dot { width: 28px; height: 28px; border-radius: 8px; background: var(--mock-block); }
+.mock-bar .label { font-size: .8rem; color: var(--faint); }
+.mock-body { padding: 22px; display: grid; gap: 14px; max-width: 52%; }
+.mock-body .blk { background: var(--mock-block); border-radius: 10px; height: 74px; }
+.mock-body .blk.s { height: 40px; width: 70%; }
+@media (max-width: 900px) { .mock-body { max-width: 100%; opacity: .5; } }
+
+.panel { position: absolute; right: 16px; bottom: 16px; top: 68px; width: 340px; max-width: calc(100% - 32px);
+  background: var(--surface); border-radius: 18px; box-shadow: var(--shadow); border: 1px solid var(--line);
+  display: flex; flex-direction: column; overflow: hidden; }
+@media (max-width: 520px) { .panel { position: relative; right: auto; bottom: auto; top: auto; margin: 12px; width: auto; max-width: none; min-height: 560px; } .mock-body { display: none; } }
+/* El panel siempre usa la paleta clara (tonos blancos), aunque la página esté en modo oscuro: así encaja con Classroom. */
+.panel { --surface: #ffffff; --sunken: #eef1f7; --line: #d5dbe8; --fg: #1e2433; --muted: #5a6478; --faint: #8a93a8;
+  --accent-soft: #eef2ff; --accent-ink: #3e52c9; --ok: #15803d; --ok-soft: #e3f4e8; --warn: #a16207; --warn-soft: #fbf1d9;
+  --lock: #a3acc0; --opt-bg: #f6f8fc; --opt-fg: #1e2433; --head-bg: #5266c4; --head-fg: #eef2ff; color: var(--fg); color-scheme: light; }
+.p-head { background: var(--head-bg); color: var(--head-fg); padding: 12px 16px; display: flex; align-items: center; gap: 10px; }
+.p-head .back { border: 0; background: transparent; color: inherit; padding: 2px 6px; border-radius: 6px; font-size: 1.05rem; line-height: 1; }
+.p-head .back[hidden] { display: none; }
+.p-head .t { font-weight: 700; font-size: .92rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.p-head .sub { font-size: .72rem; opacity: .85; }
+.p-body { flex: 1; overflow-y: auto; padding: 16px; display: grid; gap: 14px; align-content: start; font-size: .88rem; line-height: 1.5; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+.legend span { display: inline-flex; align-items: center; gap: 4px; }
+.legend .ico { width: 14px; height: 14px; font-size: .55rem; margin: 0; }
+details.more summary { cursor: pointer; color: var(--accent-ink); font-weight: 600; font-size: .82rem; }
+details.more[open] summary { margin-bottom: 6px; }
+.p-label { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--faint); font-weight: 700; }
+.btn { border: 0; border-radius: 10px; padding: 9px 12px; font-weight: 600; font-size: .85rem; background: var(--accent); color: var(--accent-fg); text-align: center; }
+.btn.ghost { background: var(--sunken); color: var(--fg); }
+.btn.link { background: transparent; color: var(--accent-ink); padding: 4px 0; text-align: left; text-decoration: underline; text-underline-offset: 3px; }
+.box { border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: grid; gap: 8px; }
+.box.hero { background: var(--accent-soft); border-color: #d6defc; }
+.row { display: flex; gap: 10px; align-items: center; }
+.row > .grow { flex: 1; min-width: 0; }
+.muted { color: var(--muted); }
+.small { font-size: .78rem; }
+.check { width: 18px; height: 18px; accent-color: var(--accent); flex: none; }
+.status { font-size: .72rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.status.ok { background: var(--ok-soft); color: var(--ok); }
+.status.wait { background: var(--sunken); color: var(--muted); }
+.bar { height: 6px; border-radius: 999px; background: var(--sunken); overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 5px 9px; font-size: .78rem; font-weight: 500; }
+.seg button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
+
+.unit h3 { font-size: .82rem; font-family: var(--f-body); font-weight: 700; margin-bottom: 6px; display: flex; justify-content: space-between; gap: 8px; }
+.topic { display: flex; gap: 10px; align-items: flex-start; padding: 7px 4px; border-radius: 8px; width: 100%; border: 0; background: transparent; text-align: left; }
+.topic:hover:not(:disabled) { background: var(--sunken); }
+.topic:disabled { cursor: default; color: var(--faint); }
+.ico { width: 20px; height: 20px; border-radius: 50%; flex: none; display: grid; place-items: center; font-size: .7rem; font-weight: 700; margin-top: 1px; }
+.ico.done { background: var(--ok); color: var(--surface); }
+.ico.skip { background: var(--ok-soft); color: var(--ok); border: 1px dashed var(--ok); }
+.ico.now { background: var(--accent); color: var(--accent-fg); }
+.ico.open { border: 2px solid var(--accent); }
+.ico.lock { border: 2px solid var(--lock); color: var(--lock); }
+.ico.lvl { background: var(--warn-soft); color: var(--warn); }
+
+.steps { display: grid; gap: 6px; }
+.step { display: grid; grid-template-columns: 24px minmax(0,1fr); gap: 10px; align-items: start; padding: 8px; border-radius: 10px; }
+.step.cur { background: var(--accent-soft); }
+.step .k { font-weight: 700; font-size: .78rem; color: var(--muted); }
+.quote { border-left: 3px solid var(--accent); padding: 4px 0 4px 10px; color: var(--muted); font-size: .82rem; }
+
+.opt { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--opt-bg); color: var(--opt-fg); border-radius: 10px; padding: 11px 13px; font-size: .86rem; line-height: 1.45; transition: border-color .15s; }
+.opt:hover:not(:disabled), .opt:focus-visible { border-color: var(--accent); }
+.opt.right { border-color: var(--ok); background: var(--ok-soft); }
+.opt.wrong { border-color: var(--warn); background: var(--warn-soft); }
+.opt:disabled { cursor: default; }
+.expl { font-size: .82rem; padding: 10px; border-radius: 10px; background: var(--sunken); }
+.dots { display: flex; gap: 5px; }
+.dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--sunken); }
+.dots i.ok { background: var(--ok); } .dots i.bad { background: var(--warn); } .dots i.cur { background: var(--accent); }
+.verif { font-size: .72rem; color: var(--ok); font-weight: 600; }
+
+.levels { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; align-items: center; }
+.ladder { display: flex; gap: 3px; }
+.ladder i { flex: 1; height: 8px; border-radius: 3px; background: var(--sunken); }
+.ladder i.on { background: var(--accent); }
+.ladder i.exp { outline: 2px solid var(--fg); outline-offset: 1px; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { font-size: .76rem; padding: 2px 8px; border-radius: 6px; background: var(--ok-soft); color: var(--ok); }
+.tag.w { background: var(--warn-soft); color: var(--warn); }
+
+/* Temas generados */
+.generated { margin-top: 40px; display: grid; gap: 16px; }
+.gen-head { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; }
+.fact { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; font-size: .82rem; }
+.fact b { font-family: var(--f-display); font-size: 1.05rem; display: block; font-variant-numeric: tabular-nums; }
+.units { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; }
+.ucard { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; display: grid; gap: 10px; align-content: start; }
+.ucard h3 { font-size: 1rem; }
+.trow { display: grid; gap: 3px; padding-top: 10px; border-top: 1px solid var(--line); }
+.trow .tn { font-weight: 600; font-size: .9rem; }
+.trow .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .75rem; color: var(--muted); }
+.trow .cq { font-size: .8rem; color: var(--muted); font-style: italic; }
+details.log { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; font-size: .85rem; }
+details.log summary { cursor: pointer; font-weight: 600; }
+details.log ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .p-body > * { animation: in .18s ease-out; } @keyframes in { from { opacity: .4; transform: translateY(3px); } } }
+</style>
+
+<div class="wrap">
+  <div class="top">
+    <div>
+      <div class="eyebrow">Prototipo del panel · datos generados con Gemini a partir de los sílabos reales</div>
+      <h1>Así vería el estudiante su ruta por temas</h1>
+      <p class="lead">Recorre las pantallas en orden o toca dentro del panel. A la izquierda se explica qué hace el sistema en cada paso. Los temas, las citas y las preguntas son la salida real del pipeline con autocorrección; el progreso del estudiante es de ejemplo.</p>
+    </div>
+    <div class="course-switch" role="group" aria-label="Curso de ejemplo" id="courseSwitch"></div>
+  </div>
+
+  <nav class="stepper" id="stepper" aria-label="Pantallas"></nav>
+
+  <div class="stage">
+    <div class="how" id="how"></div>
+    <div class="mock" aria-label="Classroom con el panel de la extensión">
+      <div class="mock-bar"><span class="dot"></span><span class="label">Classroom · vista simplificada</span></div>
+      <div class="mock-body" aria-hidden="true"><div class="blk s"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div></div>
+      <section class="panel" aria-live="polite">
+        <div class="p-head"><button class="back" id="back" aria-label="Volver" hidden>←</button><div class="grow" style="min-width:0"><div class="t" id="pTitle"></div><div class="sub" id="pSub"></div></div></div>
+        <div class="p-body" id="pBody"></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="generated" id="generated"></section>
+</div>
+
+<script>
+const DATA = {"cursos": [{"id": "arquitectura", "nombre": "Arquitectura de Software", "codigo": "3.5.1.21", "periodo": "2024-I", "tipo": "conceptual", "prerrequisito": "Fundamentos de Diseño de Software", "competencias_previas": ["El estudiante debe conocer los mecanismos del enfoque orientado a objetos.", "El estudiante debe elaborar diagramas de UML de diseño."], "unidades": [{"numero": "I", "nombre": "Decisiones de diseño arquitectónico.", "semanas": "1-4", "desempenos": ["Entender la importancia de las decisiones de diseño arquitectónico.", "Elaborar vistas arquitectónicas.", "Conocer la naturaleza de mecanismos de reutilización de software."], "temas": [{"id": "t1", "nombre": "Decisiones de diseño arquitectónico", "cita": "Decisiones de diseño arquitectónico.", "desempeno": "Entender la importancia de las decisiones de diseño arquitectónico.", "semana": "1-4", "prerrequisitos": [], "conceptos": ["Decisiones arquitectónicas", "Criterios de diseño", "Importancia del diseño"], "nivel_propuesto": "Comprender", "nivel_esperado": "Comprender", "fuente_nivel": "verbo"}, {"id": "t2", "nombre": "Vistas arquitectónicas", "cita": "Decisiones de diseño arquitectónico. Vistas arquitectónicas.", "desempeno": "Elaborar vistas arquitectónicas.", "semana": "1-4", "prerrequisitos": ["t1"], "conceptos": ["Vistas de software", "Representación arquitectónica", "Modelado de vistas"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Crear", "fuente_nivel": "verbo"}, {"id": "t3", "nombre": "Diseño orientado a objetos con UML", "cita": "Diseño orientado a objetos con UML.", "desempeno": "Elaborar vistas arquitectónicas.", "semana": "1-4", "prerrequisitos": ["t2"], "conceptos": ["Diagramas UML", "Diseño orientado a objetos", "Modelado UML"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Crear", "fuente_nivel": "verbo"}, {"id": "t4", "nombre": "Panorama de la reutilización de software", "cita": "Panorama de la reutilización de software.", "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.", "semana": "1-4", "prerrequisitos": [], "conceptos": ["Reutilización de software", "Mecanismos de reuso", "Estrategias de software"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t5", "nombre": "Frameworks de aplicaciones", "cita": "Frameworks de aplicaciones.", "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.", "semana": "1-4", "prerrequisitos": ["t4"], "conceptos": ["Frameworks", "Estructura de aplicaciones", "Reuso de componentes"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t6", "nombre": "Líneas de productos de software", "cita": "Líneas de productos de software.", "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.", "semana": "1-4", "prerrequisitos": ["t4"], "conceptos": ["Líneas de productos", "Familias de software", "Variabilidad de software"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t7", "nombre": "COTS", "cita": "Líneas de productos de software. COTS.", "desempeno": "Conocer la naturaleza de mecanismos de reutilización de software.", "semana": "1-4", "prerrequisitos": ["t4"], "conceptos": ["Componentes COTS", "Software comercial", "Integración de componentes"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}]}, {"numero": "II", "nombre": "Estructuras arquitectónicas y puntos de vista.", "semanas": "5-8", "desempenos": ["Conocer las principales categorías de puntos de vista.", "Distinguir los diversos estilos arquitectónicos de software."], "temas": [{"id": "t8", "nombre": "Estilos arquitectónicos y puntos de vista", "cita": "Introducción a los estilos arquitectónicos y puntos de vista", "desempeno": "Conocer las principales categorías de puntos de vista.", "semana": "5-8", "prerrequisitos": ["t2"], "conceptos": ["Puntos de vista", "Viewpoints", "Estilos arquitectónicos"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t9", "nombre": "Vistas y estilos de módulos", "cita": "Vistas de módulos. Estilos de módulos.", "desempeno": "Distinguir los diversos estilos arquitectónicos de software.", "semana": "5-8", "prerrequisitos": ["t8"], "conceptos": ["Vistas de módulos", "Estilos de módulos", "Estructura modular"], "nivel_propuesto": "Analizar", "nivel_esperado": "Analizar", "fuente_nivel": "verbo"}, {"id": "t10", "nombre": "Vistas y estilos de componente-conector", "cita": "Vistas de componente-conector. Estilos de componente-conector.", "desempeno": "Distinguir los diversos estilos arquitectónicos de software.", "semana": "5-8", "prerrequisitos": ["t8"], "conceptos": ["Componentes", "Conectores", "Estilos de componente-conector"], "nivel_propuesto": "Analizar", "nivel_esperado": "Analizar", "fuente_nivel": "verbo"}, {"id": "t11", "nombre": "Vistas y estilos de asignación", "cita": "Vistas de asignación. Estilos de asignación.", "desempeno": "Distinguir los diversos estilos arquitectónicos de software.", "semana": "5-8", "prerrequisitos": ["t8"], "conceptos": ["Vistas de asignación", "Estilos de asignación", "Mapeo de arquitectura"], "nivel_propuesto": "Analizar", "nivel_esperado": "Analizar", "fuente_nivel": "verbo"}]}, {"numero": "III", "nombre": "Patrones de arquitectura de software.", "semanas": "9-12", "desempenos": ["Conocer la estructura y/o propiedades de los principales patrones de arquitectura de software.", "Identificar el uso de los principales patrones de arquitectura de software."], "temas": [{"id": "t12", "nombre": "Arquitectura de capas", "cita": "Arquitectura de capas.", "desempeno": "Conocer la estructura y/o propiedades de los principales patrones de arquitectura de software.", "semana": "9-12", "prerrequisitos": ["t8"], "conceptos": ["Patrón en capas", "Niveles de abstracción", "Estructura por capas"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t13", "nombre": "Modelo-Vista-Controlador", "cita": "Modelo-Vista-Controlador. Arquitectura orientada a servicios.", "desempeno": "Identificar el uso de los principales patrones de arquitectura de software.", "semana": "9-12", "prerrequisitos": ["t12"], "conceptos": ["Patrón MVC", "Modelo", "Vista", "Controlador"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Analizar", "fuente_nivel": "verbo"}, {"id": "t14", "nombre": "Arquitectura orientada a servicios", "cita": "Arquitectura orientada a servicios.", "desempeno": "Identificar el uso de los principales patrones de arquitectura de software.", "semana": "9-12", "prerrequisitos": ["t12"], "conceptos": ["SOA", "Servicios web", "Orquestación de servicios"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Analizar", "fuente_nivel": "verbo"}, {"id": "t15", "nombre": "Modelo-Vista-VistaModelo", "cita": "Modelo-Vista-VistaModelo. Persistencia de datos.", "desempeno": "Identificar el uso de los principales patrones de arquitectura de software.", "semana": "9-12", "prerrequisitos": ["t13"], "conceptos": ["Patrón MVVM", "Data binding", "VistaModelo"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Analizar", "fuente_nivel": "verbo"}, {"id": "t16", "nombre": "Persistencia de datos", "cita": "Persistencia de datos.", "desempeno": "Conocer la estructura y/o propiedades de los principales patrones de arquitectura de software.", "semana": "9-12", "prerrequisitos": ["t12"], "conceptos": ["Persistencia", "Almacenamiento de datos", "Mapeo de datos"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}]}, {"numero": "IV", "nombre": "Análisis de la calidad del diseño de software y evaluación", "semanas": "13-16", "desempenos": ["Conocer los principales atributos de calidad considerados en reconocidos modelos.", "Conocer la medición de algunos atributos de calidad relevantes."], "temas": [{"id": "t17", "nombre": "Atributos de calidad", "cita": "Atributos de calidad", "desempeno": "Conocer los principales atributos de calidad considerados en reconocidos modelos.", "semana": "13-16", "prerrequisitos": ["t1"], "conceptos": ["Atributos de calidad", "Modelos de calidad", "Requisitos no funcionales"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t18", "nombre": "Análisis de código fuente", "cita": "Análisis de código fuente", "desempeno": "Conocer la medición de algunos atributos de calidad relevantes.", "semana": "13-16", "prerrequisitos": ["t17"], "conceptos": ["Análisis de código", "Revisión de calidad", "Métricas de código"], "nivel_propuesto": "Analizar", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}, {"id": "t19", "nombre": "Medición de atributos de calidad", "cita": "Medición de atributos de calidad", "desempeno": "Conocer la medición de algunos atributos de calidad relevantes.", "semana": "13-16", "prerrequisitos": ["t17"], "conceptos": ["Medición de calidad", "Métricas de arquitectura", "Evaluación de calidad"], "nivel_propuesto": "Comprender", "nivel_esperado": "Recordar", "fuente_nivel": "verbo"}]}], "total_temas": 19, "nombres": {"t1": "Decisiones de diseño arquitectónico", "t2": "Vistas arquitectónicas", "t3": "Diseño orientado a objetos con UML", "t4": "Panorama de la reutilización de software", "t5": "Frameworks de aplicaciones", "t6": "Líneas de productos de software", "t7": "COTS", "t8": "Estilos arquitectónicos y puntos de vista", "t9": "Vistas y estilos de módulos", "t10": "Vistas y estilos de componente-conector", "t11": "Vistas y estilos de asignación", "t12": "Arquitectura de capas", "t13": "Modelo-Vista-Controlador", "t14": "Arquitectura orientada a servicios", "t15": "Modelo-Vista-VistaModelo", "t16": "Persistencia de datos", "t17": "Atributos de calidad", "t18": "Análisis de código fuente", "t19": "Medición de atributos de calidad"}, "demo_tema": "t13", "lectura": "Clements et al., Documenting Software Architectures (2.ª ed.), sección 2.4; Ingeno, Software Architect's Handbook, secciones 7.2 a 7.8.", "aprendizaje": {"explicacion": "El patrón Modelo-Vista-Controlador (MVC) es una arquitectura de software que separa una aplicación en tres componentes principales para organizar mejor el código y facilitar su mantenimiento. El Modelo se encarga de gestionar los datos y aplicar las reglas de negocio de la aplicación. La Vista representa la interfaz de usuario y muestra los datos de forma visual al cliente. El Controlador actúa como intermediario entre la Vista y el Modelo, procesando las entradas del usuario y coordinando las acciones correspondientes. Esta separación de responsabilidades permite modificar la interfaz de usuario sin alterar la lógica de negocio, o cambiar la gestión de almacenamiento sin afectar la forma en que se presentan los datos en pantalla, mejorando la reutilización del código y la escalabilidad del sistema.", "ejemplo": "En un sistema de registro de usuarios, cuando una persona ingresa sus datos y hace clic en 'Registrar', la Vista captura el evento y lo envía al Controlador. El Controlador recibe la solicitud, solicita al Modelo que valide e inserte la información en la base de datos, y finalmente indica a la Vista que muestre una pantalla con el mensaje de registro exitoso."}, "preguntas": [{"id": "1", "concepto": "Patrón MVC", "nivel_bloom": "Analizar", "enunciado": "En un sistema web, se requiere actualizar el diseño visual de los formularios sin alterar las reglas de cálculo financieras ni la estructura de los datos. ¿Cómo ayuda la arquitectura MVC a resolver esta necesidad?", "opciones": ["Permite modificar únicamente el componente Vista sin alterar las reglas de negocio contenidas en el Modelo.", "Permite cambiar la lógica del Controlador sin necesidad de utilizar componentes visuales en la aplicación.", "Obliga a redistribuir las funciones de cálculo dentro de la Vista para acelerar la interfaz gráfica.", "Elimina la necesidad de conectar la base de datos con la interfaz de usuario durante el desarrollo."], "correcta": 0, "explicaciones": ["Correcto. La separación entre Vista y Modelo en MVC permite modificar la interfaz gráfica sin afectar la lógica de negocio.", "Incorrecto. El requerimiento solicita cambiar el diseño visual (Vista), no la lógica de coordinación del Controlador.", "Incorrecto. Las reglas de cálculo pertenecen al Modelo; moverlas a la Vista viola el principio de separación de responsabilidades.", "Incorrecto. MVC organiza la comunicación entre componentes, pero no elimina la interacción con la base de datos."], "tema": "t13", "verificacion": {"metodo": "resolucion_a_ciegas", "coincide": true}}, {"id": "2", "concepto": "Modelo", "nivel_bloom": "Analizar", "enunciado": "Analice la siguiente situación: un desarrollador coloca la consulta SQL de inserción y la validación de impuestos directamente dentro del archivo HTML que dibuja la pantalla. ¿Qué componente del patrón MVC está siendo mal utilizado al no separar sus responsabilidades?", "opciones": ["La Vista, porque los archivos HTML no forman parte de la arquitectura MVC.", "El Modelo, ya que su lógica de negocio y acceso a datos fueron indebidamente mezclados dentro de la Vista.", "El Controlador, porque las consultas SQL siempre deben ejecutarse dentro de la interfaz gráfica.", "La interfaz de usuario, porque centraliza de forma adecuada las consultas SQL y el diseño gráfico."], "correcta": 1, "explicaciones": ["Incorrecto. El archivo HTML representa la Vista dentro de MVC, por lo que sí forma parte del patrón.", "Correcto. La lógica de negocio y el acceso a datos corresponden al Modelo y deben estar desacoplados de la Vista.", "Incorrecto. El error principal es incluir responsabilidades del Modelo en la Vista; las consultas SQL nunca van en la interfaz visual.", "Incorrecto. Centralizar el acceso a datos en la interfaz gráfica viola los principios del patrón MVC."], "tema": "t13", "verificacion": {"metodo": "resolucion_a_ciegas", "coincide": true}}, {"id": "3", "concepto": "Vista", "nivel_bloom": "Analizar", "enunciado": "Un componente de software recibe datos procesados y genera la estructura visual en pantalla para desplegarlos al usuario, sin realizar cálculos de negocio ni persistir información. ¿A qué componente del patrón MVC corresponde esta descripción?", "opciones": ["Al Controlador, porque procesa la información antes de enviarla a la pantalla.", "Al Modelo, porque almacena los datos que el usuario requiere observar.", "A la Vista, porque su responsabilidad exclusiva es la representación visual de la información.", "A la Base de Datos, porque define la estructura final de presentación al usuario."], "correcta": 2, "explicaciones": ["Incorrecto. El Controlador coordina las peticiones e interacciones, pero no construye la representación visual.", "Incorrecto. El Modelo gestiona la lógica de negocio y los datos, no la forma en que se presentan en la interfaz.", "Correcto. La Vista tiene el rol exclusivo de presentar la información y la interfaz gráfica al usuario.", "Incorrecto. La base de datos es un sistema de almacenamiento y no gestiona el renderizado de la interfaz."], "tema": "t13", "verificacion": {"metodo": "resolucion_a_ciegas", "coincide": true}}, {"id": "4", "concepto": "Controlador", "nivel_bloom": "Analizar", "enunciado": "Un usuario presiona el botón 'Guardar' en una aplicación. El sistema recibe la petición HTTP, lee los parámetros del formulario y decide qué método del Modelo llamar y qué página mostrar a continuación. ¿Qué componente realiza esta función de coordinación?", "opciones": ["El Modelo.", "La Vista.", "El Controlador.", "La Base de Datos."], "correcta": 2, "explicaciones": ["Incorrecto. El Modelo ejecuta la lógica de negocio y persiste datos, pero no gestiona directamente las peticiones HTTP.", "Incorrecto. La Vista captura la interacción inicial pero no coordina la lógica de flujo de la aplicación.", "Correcto. El Controlador intercepta las peticiones del usuario, procesa los datos de entrada y coordina al Modelo y la Vista.", "Incorrecto. La base de datos solo almacena información y no atiende ni coordina eventos de la interfaz."], "tema": "t13", "verificacion": {"metodo": "resolucion_a_ciegas", "coincide": true}}, {"id": "5", "concepto": "Patrón MVC", "nivel_bloom": "Analizar", "enunciado": "En un sistema desarrollado con MVC, se requiere cambiar el motor de base de datos relacional por un repositorio de archivos en la nube. ¿Por qué razón arquitectónica este cambio no exige rehacer las pantallas de la interfaz de usuario?", "opciones": ["Porque el Controlador ejecuta las consultas SQL directamente sobre la interfaz gráfica.", "Porque el Modelo está desacoplado de la Vista, aislando los cambios de almacenamiento de la presentación.", "Porque la Vista contiene la lógica necesaria para adaptarse automáticamente a cualquier origen de datos.", "Porque el patrón MVC elimina la necesidad de transferir información entre componentes."], "correcta": 1, "explicaciones": ["Incorrecto. El Controlador no maneja SQL ni reside en la interfaz gráfica.", "Correcto. El desacoplamiento entre Modelo y Vista permite modificar el origen de los datos sin alterar la interfaz visual.", "Incorrecto. La Vista no debe contener lógica de adaptación a servicios ni acceso a datos.", "Incorrecto. MVC organiza y facilita la transferencia de información entre sus tres componentes principales."], "tema": "t13", "verificacion": {"metodo": "resolucion_a_ciegas", "coincide": true}}], "rechazadas": [], "autocorreccion": {"problemas_por_ronda": [1, 0, 1, 0], "descartados": [], "resumen": "1 problema corregido por la autocorrección", "eventos": ["Borrador generado con gemini-3.6-flash en 744 s (incluye las rondas de reparación).", "Ronda 0: el validador encontró 1 cita que no aparece literalmente en el sílabo.", "Ronda 1: el validador no encontró problemas.", "Revalidación con la regla nueva de citas repetidas:", "Ronda 0: el validador encontró 1 cita repetida de otro tema.", "Ronda 1: el validador no encontró problemas.", "Nivel esperado: 19 de 19 temas por la tabla de verbos; el resto, propuesto por Gemini.", "Preguntas del tema «Modelo-Vista-Controlador»: 5 generadas, 5 aceptadas."]}}, {"id": "calculo", "nombre": "Cálculo I", "codigo": "3.2.4.21", "periodo": "2022-II", "tipo": "procedimental", "prerrequisito": "Álgebra y Geometría", "competencias_previas": ["Reconoce los conceptos y propiedades de álgebra elemental.", "Resuelve ecuaciones e inecuaciones para hallar conjunto solución.", "Aplica los conceptos de geometría y trigonometría en el desarrollo y resolución de problemas relacionados con su especialidad."], "unidades": [{"numero": "I", "nombre": "Funciones de variables reales", "semanas": "Del 16 de agosto al 16 de septiembre", "desempenos": ["Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana."], "temas": [{"id": "t1", "nombre": "Funciones, dominio, rango y gráfica", "cita": "Funciones. Dominio, rango y gráfica de funciones.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "1", "prerrequisitos": [], "conceptos": ["Función", "Dominio", "Rango", "Gráfica de funciones"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t2", "nombre": "Funciones especiales", "cita": "2 Funciones especiales.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "2", "prerrequisitos": ["t1"], "conceptos": ["Función constante", "Función identidad", "Función valor absoluto", "Función escalón"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t3", "nombre": "Operaciones y composición de funciones", "cita": "Operaciones y composición de funciones.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "3", "prerrequisitos": ["t1"], "conceptos": ["Suma de funciones", "Producto de funciones", "Composición de funciones"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t4", "nombre": "Funciones pares e impares", "cita": "Funciones pares e impares.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "3", "prerrequisitos": ["t1"], "conceptos": ["Simetría axial", "Función par", "Función impar"], "nivel_propuesto": "Comprender", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t5", "nombre": "Funciones crecientes y decrecientes", "cita": "Funciones creciente y decrecientes.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "4", "prerrequisitos": ["t1"], "conceptos": ["Monotonía", "Función creciente", "Función decreciente"], "nivel_propuesto": "Comprender", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t6", "nombre": "Funciones inyectivas y sobreyectivas", "cita": "Funciones inyectivas y sobreyectivas.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "4", "prerrequisitos": ["t1"], "conceptos": ["Inyectividad", "Sobreyectividad", "Biyectividad"], "nivel_propuesto": "Comprender", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t7", "nombre": "Funciones inversas y trascendentes", "cita": "Funciones inversas y funciones transcendentes.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar las funciones a la vida cotidiana.", "semana": "5", "prerrequisitos": ["t6"], "conceptos": ["Función inversa", "Función exponencial", "Función logarítmica", "Funciones trigonométricas"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}]}, {"numero": "II", "nombre": "Límite y continuidad de funciones", "semanas": "Del 19 de septiembre al 14 de octubre", "desempenos": ["Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad."], "temas": [{"id": "t8", "nombre": "Límite de funciones y límites laterales", "cita": "Límite de funciones. Limites laterales.", "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.", "semana": "6", "prerrequisitos": ["t1"], "conceptos": ["Noción de límite", "Límite por la izquierda", "Límite por la derecha", "Existencia del límite"], "nivel_propuesto": "Comprender", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t9", "nombre": "Propiedades para calcular límites", "cita": "Propiedades para calcular límites.", "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.", "semana": "7", "prerrequisitos": ["t8"], "conceptos": ["Leyes de límites", "Límite de suma y producto", "Formas indeterminadas"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t10", "nombre": "Límites infinitos, al infinito y asíntotas", "cita": "Límites infinitos, límites al infinito y asíntotas de una curva.", "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.", "semana": "8", "prerrequisitos": ["t9"], "conceptos": ["Límite infinito", "Límite al infinito", "Asíntota vertical", "Asíntota horizontal"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t11", "nombre": "Continuidad de funciones y propiedades", "cita": "Continuidad de funciones. Propiedades.", "desempeno": "Desarrollar en el estudiante, habilidades para resolver problemas de aplicación sobre límites y continuidad.", "semana": "9", "prerrequisitos": ["t8", "t9"], "conceptos": ["Continuidad en un punto", "Discontinuidad", "Propiedades de funciones continuas"], "nivel_propuesto": "Analizar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}]}, {"numero": "III", "nombre": "Derivada de funciones", "semanas": "Del 17 de octubre al 11 de noviembre", "desempenos": ["Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas."], "temas": [{"id": "t12", "nombre": "Derivada de funciones y derivadas laterales", "cita": "Derivada de funciones. Derivadas laterales.", "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.", "semana": "10", "prerrequisitos": ["t8", "t11"], "conceptos": ["Definición de derivada", "Derivadas laterales", "Diferenciabilidad"], "nivel_propuesto": "Comprender", "nivel_esperado": "Comprender", "fuente_nivel": "ia"}, {"id": "t13", "nombre": "Reglas de derivación y regla de la cadena", "cita": "Reglas para calcular derivadas. Regla de la cadena.", "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.", "semana": "11", "prerrequisitos": ["t12"], "conceptos": ["Regla del producto", "Regla del cociente", "Regla de la cadena"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "ia"}, {"id": "t14", "nombre": "Derivadas implícitas y de orden superior", "cita": "Derivadas implícitas. Derivadas de orden superior.", "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.", "semana": "12", "prerrequisitos": ["t13"], "conceptos": ["Derivación implícita", "Segunda derivada", "Derivadas n-ésimas"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "ia"}, {"id": "t15", "nombre": "Derivada de funciones paramétricas", "cita": "Derivada de funciones dada paramétricamente.", "desempeno": "Desarrollar en el estudiante, técnicas y uso de la derivada en la modelación y diseño de soluciones informáticas.", "semana": "13", "prerrequisitos": ["t13"], "conceptos": ["Ecuaciones paramétricas", "Derivación de funciones paramétricas"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "ia"}]}, {"numero": "IV", "nombre": "Aplicaciones de la derivada", "semanas": "Del 14 de noviembre al 12 de diciembre", "desempenos": ["Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función."], "temas": [{"id": "t16", "nombre": "Razón de cambio y la derivada", "cita": "Razón de cambio, la derivada en el cálculo de derivadas", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.", "semana": "14", "prerrequisitos": ["t13"], "conceptos": ["Razón de cambio promedio", "Razón de cambio instantánea", "Interpretación física y geométrica"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t17", "nombre": "Rectas tangentes, normales y ángulo entre curvas", "cita": "Rectas tangentes y normales. Ángulo entre dos curvas.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.", "semana": "15", "prerrequisitos": ["t12", "t13"], "conceptos": ["Ecuación de recta tangente", "Ecuación de recta normal", "Ángulo de intersección entre curvas"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t18", "nombre": "Teoremas de Rolle y del Valor Medio", "cita": "Teoremas de Rolle y de Valor Medio.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.", "semana": "15", "prerrequisitos": ["t11", "t12"], "conceptos": ["Teorema de Rolle", "Teorema del Valor Medio"], "nivel_propuesto": "Analizar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t19", "nombre": "Extremos absolutos y relativos", "cita": "Extremos absolutos y relativos.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.", "semana": "16", "prerrequisitos": ["t13"], "conceptos": ["Puntos críticos", "Máximos y mínimos relativos", "Criterio de la primera derivada", "Extremos absolutos"], "nivel_propuesto": "Aplicar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t20", "nombre": "Concavidad y puntos de inflexión", "cita": "Concavidad y puntos de inflexión.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.", "semana": "16", "prerrequisitos": ["t14", "t19"], "conceptos": ["Concavidad hacia arriba y hacia abajo", "Punto de inflexión", "Criterio de la segunda derivada"], "nivel_propuesto": "Analizar", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}, {"id": "t21", "nombre": "Aplicaciones diversas de la derivada", "cita": "de actividades de aprendizaje. Aplicaciones diversas.", "desempeno": "Desarrollar en el estudiante, habilidades para aplicar la derivada para hallar los extremos relativos de una función.", "semana": "16", "prerrequisitos": ["t16", "t19", "t20"], "conceptos": ["Problemas de optimización", "Modelación de problemas reales"], "nivel_propuesto": "Crear", "nivel_esperado": "Aplicar", "fuente_nivel": "verbo"}]}], "total_temas": 21, "nombres": {"t1": "Funciones, dominio, rango y gráfica", "t2": "Funciones especiales", "t3": "Operaciones y composición de funciones", "t4": "Funciones pares e impares", "t5": "Funciones crecientes y decrecientes", "t6": "Funciones inyectivas y sobreyectivas", "t7": "Funciones inversas y trascendentes", "t8": "Límite de funciones y límites laterales", "t9": "Propiedades para calcular límites", "t10": "Límites infinitos, al infinito y asíntotas", "t11": "Continuidad de funciones y propiedades", "t12": "Derivada de funciones y derivadas laterales", "t13": "Reglas de derivación y regla de la cadena", "t14": "Derivadas implícitas y de orden superior", "t15": "Derivada de funciones paramétricas", "t16": "Razón de cambio y la derivada", "t17": "Rectas tangentes, normales y ángulo entre curvas", "t18": "Teoremas de Rolle y del Valor Medio", "t19": "Extremos absolutos y relativos", "t20": "Concavidad y puntos de inflexión", "t21": "Aplicaciones diversas de la derivada"}, "demo_tema": "t8", "lectura": "Aguilar y Bravo, Matemáticas Simplificadas (2.ª ed.), Cálculo Diferencial, capítulos 2 y 3, páginas 1162 a 1206.", "aprendizaje": {"explicacion": "El límite de una función f(x) cuando x se aproxima a un valor c describe el valor al cual se acercan las imágenes f(x), sin importar necesariamente lo que ocurre exactamente en x = c. Para comprender este comportamiento, analizamos los límites laterales. El límite por la izquierda representa el valor al que tiende f(x) cuando x toma valores menores que c (aproximándose desde valores inferiores). El límite por la derecha describe la tendencia de f(x) cuando x toma valores mayores que c (aproximándose desde valores superiores). El teorema fundamental de existencia del límite establece que el límite bilateral existe si y solo si ambos límites laterales existen y son exactamente iguales entre sí. Si los límites laterales difieren o alguno no existe, el límite de la función en dicho punto no existe. Este análisis permite estudiar funciones definidas por tramos y discontinuidades.", "ejemplo": "Consideremos la función f(x) = (x² - 9)/(x - 3). Si intentamos evaluar directamente en x = 3, obtenemos la indeterminación 0/0. Para valores cercanos a 3 pero distintos de 3, podemos factorizar el numerador: (x - 3)(x + 3)/(x - 3) = x + 3. Al evaluar el comportamiento conforme x se aproxima a 3, tanto por la izquierda como por la derecha, f(x) tiende a 3 + 3 = 6. Como ambos límites laterales coinciden, se concluye que lim (x→3) f(x) = 6."}, "preguntas": [{"id": "lim_001", "concepto": "Noción de límite", "nivel_bloom": "Aplicar", "enunciado": "Calcule el límite: lim (x→2) (x² - 4)/(x - 2).", "opciones": ["4", "No existe", "0", "2"], "correcta": 0, "explicaciones": ["Correcto. Factorizando el numerador se tiene (x - 2)(x + 2)/(x - 2) = x + 2, y al evaluar en x = 2 el resultado es 4.", "Incorrecto. Aunque hay una indeterminación 0/0 inicial, el límite sí existe tras simplificar la expresión.", "Incorrecto. Resulta de suponer que el numerador se anula sin considerar la simplificación de la indeterminación.", "Incorrecto. Se sustituyó el valor x = 2 de forma errónea o incompleta."], "operacion": "limite", "expresion": "(x**2 - 4)/(x - 2)", "punto": "2", "lado": "+-", "opciones_sympy": ["4", "no_existe", "0", "2"], "tema": "t8", "verificacion": {"metodo": "sympy", "resultado": "ok", "esperado": "4"}}, {"id": "lim_002", "concepto": "Límite por la izquierda", "nivel_bloom": "Aplicar", "enunciado": "Calcule el límite lateral por la izquierda: lim (x→1⁻) (x - 1)/|x - 1|.", "opciones": ["No existe", "1", "-1", "0"], "correcta": 2, "explicaciones": ["Incorrecto. El límite unilateral por la izquierda sí existe y es un valor constante igual a -1.", "Incorrecto. Este corresponde al límite por la derecha donde x > 1.", "Correcto. Cuando x se aproxima a 1 por la izquierda (x < 1), x - 1 es negativo, por lo que |x - 1| = -(x - 1). Así, (x - 1)/(-(x - 1)) = -1.", "Incorrecto. La división de una cantidad no nula sobre su valor absoluto nunca produce 0."], "operacion": "limite", "expresion": "(x - 1)/Abs(x - 1)", "punto": "1", "lado": "- ", "opciones_sympy": ["no_existe", "1", "-1", "0"], "tema": "t8", "verificacion": {"metodo": "sympy", "resultado": "ok", "esperado": "-1"}}, {"id": "lim_003", "concepto": "Límite por la derecha", "nivel_bloom": "Aplicar", "enunciado": "Calcule el límite lateral por la derecha: lim (x→0⁺) |x|/x + 2x.", "opciones": ["1", "-1", "0", "2"], "correcta": 0, "explicaciones": ["Correcto. Para x > 0, |x| = x, por lo que |x|/x = 1. Luego, lim (x→0⁺) (1 + 2x) = 1 + 0 = 1.", "Incorrecto. Se tomó erróneamente |x| = -x para valores positivos de x.", "Incorrecto. Se evaluó directamente sustituyendo x = 0 en el numerador sin simplificar el cociente primero.", "Incorrecto. Se sumó incorrectamente el coeficiente de x al resultado del cociente."], "operacion": "limite", "expresion": "Abs(x)/x + 2*x", "punto": "0", "lado": "+", "opciones_sympy": ["1", "-1", "0", "2"], "tema": "t8", "verificacion": {"metodo": "sympy", "resultado": "ok", "esperado": "1"}}, {"id": "lim_004", "concepto": "Existencia del límite", "nivel_bloom": "Aplicar", "enunciado": "Determine el valor de lim (x→3) |x - 3|/(x - 3).", "opciones": ["1", "-1", "0", "No existe"], "correcta": 3, "explicaciones": ["Incorrecto. Corresponde solo al límite lateral por la derecha.", "Incorrecto. Corresponde solo al límite lateral por la izquierda.", "Incorrecto. La expresión no se anula al aproximarse a 3.", "Correcto. El límite por la izquierda es -1 y por la derecha es 1; al ser diferentes los límites laterales, el límite no existe."], "operacion": "limite", "expresion": "Abs(x - 3)/(x - 3)", "punto": "3", "lado": "+-", "opciones_sympy": ["1", "-1", "0", "no_existe"], "tema": "t8", "verificacion": {"metodo": "sympy", "resultado": "ok", "esperado": "no_existe"}}, {"id": "lim_005", "concepto": "Existencia del límite", "nivel_bloom": "Aplicar", "enunciado": "Determine el valor de lim (x→0) (x² + 3x)/x.", "opciones": ["0", "3", "∞", "No existe"], "correcta": 1, "explicaciones": ["Incorrecto. Resulta de evaluar x = 0 en el numerador sin cancelar el factor común en el denominador.", "Correcto. Factorizando se obtiene x(x + 3)/x = x + 3 para x ≠ 0; tanto por izquierda como por derecha tiende a 3, por lo que el límite existe y es 3.", "Incorrecto. La división entre un valor que tiende a cero no genera infinito si el factor problemático se cancela algebraicamente.", "Incorrecto. El límite bilateral sí existe porque ambos límites laterales son iguales a 3."], "operacion": "limite", "expresion": "(x**2 + 3*x)/x", "punto": "0", "lado": "+-", "opciones_sympy": ["0", "3", "oo", "no_existe"], "tema": "t8", "verificacion": {"metodo": "sympy", "resultado": "ok", "esperado": "3"}}], "rechazadas": [], "autocorreccion": {"problemas_por_ronda": [0], "descartados": [], "resumen": "sin correcciones", "eventos": ["Borrador generado con gemini-3.6-flash en 661 s (incluye las rondas de reparación).", "Ronda 0: el validador no encontró problemas.", "Nivel esperado: 17 de 21 temas por la tabla de verbos; el resto, propuesto por Gemini.", "Primer lote de preguntas: las 5 se rechazaron porque no traían la expresión que SymPy necesita para verificar. Se hizo obligatoria en el esquema y se generó un lote nuevo.", "La pregunta lim_002 se había rechazado por un error del verificador (no aceptaba «- » con espacio como lado del límite). Se corrigió el verificador y la pregunta pasó.", "Preguntas del tema «Límite de funciones y límites laterales»: 5 generadas, 5 aceptadas."]}}]};
+const NIVELES = ["Recordar", "Comprender", "Aplicar", "Analizar", "Evaluar", "Crear"];
+const SCREENS = [
+  ["cursos", "Mis cursos"], ["nivelacion", "Nivelación"], ["ruta", "Mi ruta"],
+  ["tema", "Tema"], ["quiz", "Comprobar"], ["cierre", "Cierre de tema"]
+];
+const HOW = {
+  cursos: { t: "Registrar cursos desde Classroom", d: "El estudiante marca los cursos de su semestre. Cada curso necesita el sílabo de su periodo.",
+    lanes: [["Extensión", "Lee el nombre y la sección de las tarjetas de Classroom. No lee al docente."],
+            ["Backend", "Empareja el curso con la malla por código o por nombre y busca el sílabo en la caché por institución, código, periodo y hash del texto."],
+            ["Gemini", "Solo si el sílabo no está en caché: genera la ruta y la pasa por la autocorrección. Ocurre una vez por sílabo, no por estudiante."]],
+    chip: ["ai", "IA solo la primera vez"] },
+  nivelacion: { t: "Nivelación opcional", d: "Estar matriculado implica haber aprobado los prerrequisitos. Si el estudiante duda de algo anterior, puede agregar temas de nivelación.",
+    lanes: [["Backend", "Toma el prerrequisito que declara el sílabo, lo cruza con la malla y lista las competencias previas."],
+            ["Estudiante", "Elige «Lo tengo claro», «Quiero repasar» o «Comprobarlo» (5 preguntas). Nada bloquea los temas del curso."]],
+    chip: ["local", "Sin IA en este paso"] },
+  ruta: { t: "Mi ruta", d: "Arriba, lo siguiente que conviene hacer. Debajo, los temas del sílabo con su estado.",
+    lanes: [["Backend", "Sirve el grafo de temas validado: cada tema tiene su cita literal del sílabo y sus prerrequisitos."],
+            ["Ruta", "Un tema se desbloquea cuando sus prerrequisitos están completos o saltados por suficiencia."]],
+    chip: ["local", "Sin IA, < 200 ms"] },
+  tema: { t: "Un tema, cuatro pasos", d: "Aprender, Comprobar y Practicar en cada tema; Demostrar al cerrar la unidad.",
+    lanes: [["Contenido", "Explicación en la variante del nivel del estudiante, más la lectura que cita el sílabo."],
+            ["TF-IDF", "Elige el material más cercano a los conceptos que el estudiante falló."]],
+    chip: ["local", "Contenido ya generado y en caché"] },
+  quiz: { t: "Comprobar", d: "Una pregunta a la vez, con la explicación de la opción elegida. Cada respuesta se guarda para la retroalimentación.",
+    lanes: [["Verificación", "Antes de llegar aquí, cada pregunta pasó por validación de formato, verificación (SymPy en cursos procedimentales o resolución a ciegas en conceptuales) y una crítica con rúbrica."],
+            ["Estudiante", "Puede reportar una pregunta. Con varios reportes o una tasa de error anómala, se retira sola."]],
+    chip: ["local", "Se registra QUIZ_ANSWERED"] },
+  cierre: { t: "Cierre de tema", d: "En lugar de una etiqueta de riesgo, el estudiante ve el nivel que alcanzó frente al que espera el sílabo.",
+    lanes: [["Random Forest", "Decide si el repaso aparece como recomendación principal o secundaria. Nunca se muestra como «riesgo»."],
+            ["Estudiante", "Siempre decide: puede repasar o seguir. Cada decisión se registra."]],
+    chip: ["local", "Umbrales provisionales"] }
+};
+
+const state = { course: 0, screen: "cursos", q: 0, answers: [], nivel: {}, checked: {}, showWhy: false, yaLoSe: false };
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const C = () => DATA.cursos[state.course];
+const allTopics = c => c.unidades.flatMap(u => u.temas.map(t => ({ ...t, unidad: u.numero })));
+
+function progress(c) {
+  // Progreso de ejemplo: los temas anteriores al tema de demostración ya están hechos.
+  const ts = allTopics(c), idx = ts.findIndex(t => t.id === c.demo_tema);
+  const st = {};
+  ts.forEach((t, i) => {
+    if (i < idx) st[t.id] = i === 1 ? "skip" : "done";
+    else if (i === idx) st[t.id] = "now";
+  });
+  ts.forEach(t => {
+    if (st[t.id]) return;
+    const ok = (t.prerrequisitos || []).every(p => st[p] === "done" || st[p] === "skip");
+    st[t.id] = ok ? "open" : "lock";
+  });
+  return { ts, st, idx };
+}
+
+function render() {
+  const c = C();
+  $("#courseSwitch").innerHTML = DATA.cursos.map((x, i) =>
+    `<button aria-pressed="${i === state.course}" data-course="${i}">${esc(x.nombre)}</button>`).join("");
+  $("#stepper").innerHTML = SCREENS.map(([id, name], i) =>
+    `<button data-go="${id}" ${state.screen === id ? 'aria-current="step"' : ""}><span class="n">${i + 1}</span>${name}</button>`).join("");
+  const h = HOW[state.screen];
+  $("#how").innerHTML = `<div class="how-card"><div class="eyebrow">Qué pasa por detrás</div><h2>${h.t}</h2><p>${h.d}</p>
+    <div class="lanes">${h.lanes.map(([w, x]) => `<div class="lane"><div class="who">${w}</div><div class="what">${x}</div></div>`).join("")}</div>
+    <div style="margin-top:14px"><span class="chip ${h.chip[0]}">${h.chip[1]}</span></div></div>
+    <div class="how-card"><div class="eyebrow">Este curso</div><p>${esc(c.nombre)} · ${esc(c.codigo)} · ${esc(c.periodo)} · curso ${esc(c.tipo)}.
+    Prerrequisito: ${esc(c.prerrequisito)}. ${c.total_temas} temas en ${c.unidades.length} unidades.</p></div>`;
+  $("#back").hidden = state.screen === "cursos";
+  ({ cursos, nivelacion, ruta, tema, quiz, cierre })[state.screen](c);
+  renderGenerated(c);
+}
+
+function head(t, s) { $("#pTitle").textContent = t; $("#pSub").textContent = s || ""; }
+function body(html) { $("#pBody").innerHTML = html; }
+
+function cursos() {
+  head("Mis cursos", "Elige los de tu semestre actual");
+  const rows = DATA.cursos.map((x, i) => {
+    const on = state.checked[i] ?? true;
+    return `<label class="box row" style="cursor:pointer"><input type="checkbox" class="check" data-check="${i}" ${on ? "checked" : ""}>
+      <div class="grow"><div style="font-weight:600">${esc(x.nombre)}</div><div class="small muted">${esc(x.codigo)} · ${esc(x.periodo)}</div>
+      ${on ? `<div class="small muted">${x.total_temas} temas · ${x.unidades.length} unidades</div>` : ""}</div>
+      ${on ? `<span class="status ${i === 0 ? "ok" : "ok"}">${i === 0 ? "En caché" : "Generado"}</span>` : ""}</label>`;
+  }).join("");
+  body(`<div class="p-label">Cursos en tu Classroom</div>${rows}
+    <label class="box row" style="cursor:pointer"><input type="checkbox" class="check" disabled>
+      <div class="grow"><div style="font-weight:600;color:var(--faint)">Curso de un semestre pasado</div></div></label>
+    <div class="box"><div class="row"><div class="grow small muted">¿Curso sin sílabo cargado?</div><span class="status wait">Sube el sílabo</span></div>
+      <div class="small muted">La primera vez tarda unos minutos; luego queda listo para todos.</div></div>
+    <button class="btn" data-go="nivelacion">Continuar con ${esc(C().nombre)}</button>`);
+}
+
+function nivelacion(c) {
+  head("Antes de empezar", c.nombre);
+  const items = [{ k: "pre", t: c.prerrequisito, s: "Curso prerrequisito (sílabo y malla)" },
+    ...c.competencias_previas.map((x, i) => ({ k: "c" + i, t: x, s: "Competencia previa del sílabo" }))];
+  body(`<div class="small muted">Opcional: marca lo que quieras repasar antes de empezar.</div>
+    ${items.map(it => {
+      const v = state.nivel[it.k] || "claro";
+      return `<div class="box"><div class="p-label">${it.s}</div><div>${esc(it.t)}</div>
+      <div class="seg">${[["claro", "Lo tengo claro"], ["repasar", "Quiero repasar"], ["comprobar", "Comprobarlo"]].map(([id, l]) =>
+        `<button data-nivel="${it.k}" data-v="${id}" aria-pressed="${v === id}">${l}</button>`).join("")}</div>
+      ${v === "comprobar" ? `<div class="small muted">5 preguntas cortas. Si fallas varias, te sugerimos el tema de nivelación.</div>` : ""}</div>`;
+    }).join("")}
+    <button class="btn" data-go="ruta">Ver mi ruta</button>`);
+}
+
+function ruta(c) {
+  const { ts, st, idx } = progress(c);
+  const cur = ts[idx], hechos = ts.filter(t => st[t.id] === "done" || st[t.id] === "skip").length;
+  const extra = Object.entries(state.nivel).filter(([, v]) => v === "repasar").length;
+  head("Mi ruta", `${c.nombre} · semana ${esc(cur.semana || "—")}`);
+  const ico = { done: ["done", "✓"], skip: ["skip", "»"], now: ["now", "▸"], open: ["open", ""], lock: ["lock", ""] };
+  const lbl = { done: "Completado", skip: "Saltado: ya lo sabías", now: "En curso", open: "Disponible", lock: "Requiere temas anteriores" };
+  body(`<div class="box hero"><div class="p-label">Siguiente paso</div><div style="font-weight:700">${esc(cur.nombre)}</div>
+      <div class="small muted">Paso 2 de 3 · Comprobar · ${c.preguntas.length} preguntas</div>
+      <button class="btn" data-go="tema">Continuar</button></div>
+    <div class="row small"><div class="grow"><div class="bar"><i style="width:${Math.round(100 * hechos / ts.length)}%"></i></div></div><span class="muted" style="font-variant-numeric:tabular-nums">${hechos} de ${ts.length}</span></div>
+    <div class="legend small muted"><span><span class="ico done">✓</span>hecho</span><span><span class="ico skip">»</span>ya lo sabías</span><span><span class="ico open"></span>disponible</span><span><span class="ico lock"></span>bloqueado</span></div>
+    ${extra ? `<div class="unit"><h3><span>Nivelación</span><span class="muted small">opcional</span></h3>
+      <button class="topic"><span class="ico lvl">N</span><span>${extra} tema${extra > 1 ? "s" : ""} de repaso que elegiste</span></button></div>` : ""}
+    ${c.unidades.map(u => `<div class="unit"><h3><span>Unidad ${esc(u.numero)} · ${esc(u.nombre)}</span></h3>
+      ${u.temas.map(t => { const s = st[t.id]; return `<button class="topic" ${s === "lock" ? "disabled" : `data-go="tema"`} title="${lbl[s]}">
+        <span class="ico ${ico[s][0]}">${ico[s][1]}</span><span>${esc(t.nombre)}${s === "now" ? ` <span class="small" style="color:var(--accent-ink);font-weight:600">· en curso</span>` : ""}</span></button>`; }).join("")}</div>`).join("")}`);
+}
+
+function tema(c) {
+  const t = allTopics(c).find(x => x.id === c.demo_tema);
+  head(t.nombre, `Unidad ${t.unidad} · nivel esperado: ${t.nivel_esperado}`);
+  if (state.yaLoSe) {
+    body(`<div class="box hero"><div class="p-label">Prueba de suficiencia</div>
+      <div>5 preguntas del nivel esperado (${esc(t.nivel_esperado)}). Si alcanzas ese nivel, el tema queda como «Saltado: ya lo sabías» y se desbloquean los que dependen de él.</div>
+      <button class="btn" data-go="quiz">Empezar prueba</button><button class="btn ghost" data-yaLoSe="0">Mejor estudio el tema</button></div>`);
+    return;
+  }
+  // Solo las dos primeras oraciones a la vista; el resto y el ejemplo, plegados.
+  const oraciones = c.aprendizaje.explicacion.split(/(?<=\.)\s+/);
+  const resto = oraciones.slice(2).join(" ");
+  body(`<div class="steps">
+      <div class="step"><span class="ico done">✓</span><div style="font-weight:600">Aprender</div></div>
+      <div class="step cur"><span class="ico now">2</span><div><div style="font-weight:600">Comprobar</div><div class="small muted">${c.preguntas.length} preguntas, una a la vez</div></div></div>
+      <div class="step"><span class="ico open"></span><div style="font-weight:600">Practicar</div></div>
+      <div class="step"><span class="ico lock"></span><div style="font-weight:600;color:var(--faint)">Demostrar · fin de la unidad ${esc(t.unidad)}</div></div></div>
+    <button class="btn" data-go="quiz">Comprobar lo aprendido</button>
+    <div class="p-label">Paso 1 · Aprender</div>
+    <div>${esc(oraciones.slice(0, 2).join(" "))}</div>
+    ${resto ? `<details class="more"><summary>Seguir leyendo</summary><div>${esc(resto)}</div></details>` : ""}
+    <details class="more"><summary>Ver un ejemplo</summary><div class="box">${esc(c.aprendizaje.ejemplo)}</div></details>
+    <div class="quote">Del sílabo: «${esc(t.cita)}»${c.lectura ? `<div class="small" style="margin-top:4px">Lectura: ${esc(c.lectura)}</div>` : ""}</div>
+    <button class="btn link" data-yaLoSe="1">Ya lo sé: saltar este tema</button>`);
+}
+
+function quiz(c) {
+  const t = allTopics(c).find(x => x.id === c.demo_tema);
+  if (!c.preguntas.length) { head("Comprobar", t.nombre); body(`<div class="box"><div class="p-label">Contenido limitado</div><div>Ninguna pregunta de este tema pasó la autocorrección, así que por ahora solo se muestra el material. El sistema generará un lote nuevo.</div><button class="btn" data-go="tema">Volver al tema</button></div>`); return; }
+  const qs = c.preguntas, i = Math.min(state.q, qs.length - 1), q = qs[i], a = state.answers[i];
+  head("Comprobar", `${t.nombre} · pregunta ${i + 1} de ${qs.length}`);
+  const dots = qs.map((_, k) => `<i class="${state.answers[k] == null ? (k === i ? "cur" : "") : (state.answers[k] === qs[k].correcta ? "ok" : "bad")}"></i>`).join("");
+  const sympy = q.verificacion?.metodo === "sympy";
+  const verif = sympy ? "Verificada con SymPy" : "Verificada a ciegas";
+  const verifLargo = sympy ? "La respuesta se comprobó de forma exacta con SymPy" : "Otro modelo la resolvió sin ver la clave y pasó una rúbrica";
+  body(`<div class="row"><div class="dots grow">${dots}</div><span class="verif" title="${verifLargo}">✓ ${verif}</span></div>
+    <div style="font-weight:600">${esc(q.enunciado)}</div>
+    <div style="display:grid;gap:7px">${q.opciones.map((o, k) => {
+      const cls = a == null ? "" : k === q.correcta ? "right" : k === a ? "wrong" : "";
+      return `<button class="opt ${cls}" data-ans="${k}" ${a != null ? "disabled" : ""}>${esc(o)}</button>`; }).join("")}</div>
+    ${a != null ? `<div class="expl"><b>${a === q.correcta ? "Correcto." : "No es correcta."}</b> ${esc(q.explicaciones[a])}
+      ${a !== q.correcta ? `<div style="margin-top:6px"><b>La correcta:</b> ${esc(q.explicaciones[q.correcta])}</div>` : ""}</div>
+      <div class="row"><button class="btn link small grow" data-report="1">Reportar pregunta</button>
+      ${i < qs.length - 1 ? `<button class="btn" data-next="1">Siguiente</button>` : `<button class="btn" data-go="cierre">Ver resultado</button>`}</div>`
+      : `<div class="small muted">Concepto: ${esc(q.concepto)}</div>`}`);
+}
+
+function cierre(c) {
+  const t = allTopics(c).find(x => x.id === c.demo_tema);
+  const qs = c.preguntas;
+  if (!qs.length) { head(`Tema: ${t.nombre}`, "Contenido limitado"); body(`<div class="box">Sin preguntas válidas todavía: no hay resultado que mostrar.</div>`); return; }
+  // Si no respondió, se usa un resultado de ejemplo con una pregunta fallada.
+  const ans = qs.map((q, k) => state.answers[k] ?? (k === 1 ? (q.correcta + 1) % 4 : q.correcta));
+  const ok = ans.filter((a, k) => a === qs[k].correcta).length, f = ok / qs.length;
+  const esp = NIVELES.indexOf(t.nivel_esperado);
+  const alc = Math.max(0, f >= .8 ? esp : f >= .5 ? esp - 1 : esp - 2);
+  const domina = [...new Set(qs.filter((q, k) => ans[k] === q.correcta).map(q => q.concepto))];
+  const reforzar = [...new Set(qs.filter((q, k) => ans[k] !== q.correcta).map(q => q.concepto))];
+  const { ts, idx } = progress(c), sig = ts[idx + 1];
+  const ladder = n => `<div class="ladder">${NIVELES.map((_, k) => `<i class="${k <= n ? "on" : ""} ${k === esp ? "exp" : ""}"></i>`).join("")}</div>`;
+  head(`Terminaste: ${t.nombre}`, `${ok} de ${qs.length} respuestas correctas`);
+  body(`<div class="box"><div class="levels">
+      <span class="small muted">Nivel esperado</span><b>${NIVELES[esp]}</b>
+      <span class="small muted">Nivel alcanzado</span><b>${NIVELES[alc]}</b></div>${ladder(alc)}
+      <div class="small muted">El recuadro marca el nivel que pide el sílabo.</div></div>
+    ${domina.length ? `<div><div class="p-label">Dominas</div><div class="tags">${domina.map(x => `<span class="tag">${esc(x)}</span>`).join("")}</div></div>` : ""}
+    ${reforzar.length ? `<div><div class="p-label">Por reforzar</div><div class="tags">${reforzar.map(x => `<span class="tag w">${esc(x)}</span>`).join("")}</div></div>` : ""}
+    ${reforzar.length ? `<button class="btn">Repasar ${esc(reforzar[0])} · 10 min</button>
+      <button class="btn ghost">Continuar${sig ? ` a ${esc(sig.nombre)}` : ""}</button>
+      <button class="btn link small" data-why="1">¿Por qué me sugieren repasar?</button>
+      ${state.showWhy ? `<div class="expl">Fallaste ${qs.length - ok} pregunta${qs.length - ok > 1 ? "s" : ""} sobre ${esc(reforzar.join(", "))}.
+        ${sig ? `El siguiente tema, ${esc(sig.nombre)}, se apoya en lo que viste aquí.` : ""} El repaso usa material distinto al que ya viste.
+        Puedes seguir sin repasar; tu ruta no se bloquea.</div>` : ""}`
+      : `<button class="btn">Continuar${sig ? ` a ${esc(sig.nombre)}` : ""}</button>`}`);
+}
+
+function renderGenerated(c) {
+  const a = c.autocorreccion;
+  $("#generated").innerHTML = `<div class="gen-head"><div><div class="eyebrow">Salida del pipeline</div><h2>Temas generados para ${esc(c.nombre)}</h2>
+      <p class="lead">Cada tema lleva una cita que el validador encontró literalmente en el sílabo. El nivel viene del verbo del desempeño cuando lo hay; si no, lo propuso Gemini.</p></div>
+    <div class="facts"><div class="fact"><b>${c.total_temas}</b>temas</div><div class="fact"><b>${a.problemas_por_ronda.join(" → ")}</b>problemas por ronda</div>
+      <div class="fact"><b>${a.descartados.length}</b>temas descartados</div><div class="fact"><b>${c.preguntas.length}/${c.preguntas.length + c.rechazadas.length}</b>preguntas aceptadas</div></div></div>
+    <div class="units">${c.unidades.map(u => `<div class="ucard"><div class="eyebrow">Unidad ${esc(u.numero)} · semanas ${esc(u.semanas)}</div><h3>${esc(u.nombre)}</h3>
+      ${u.temas.map(t => `<div class="trow"><div class="tn">${esc(t.nombre)}</div>
+        <div class="meta"><span class="chip">${esc(t.nivel_esperado)}</span><span>${t.fuente_nivel === "verbo" ? "nivel por verbo" : "nivel propuesto por IA"}</span>
+        ${t.prerrequisitos.length ? `<span>· requiere ${t.prerrequisitos.map(p => esc(c.nombres[p] || p)).join(", ")}</span>` : ""}</div>
+        <div class="cq">«${esc(t.cita)}»</div></div>`).join("")}</div>`).join("")}</div>
+    <details class="log"><summary>Registro de autocorrección</summary><ul>${a.eventos.map(e => `<li>${esc(e)}</li>`).join("")}</ul></details>`;
+}
+
+document.addEventListener("click", e => {
+  const el = e.target.closest("button, input");
+  if (!el) return;
+  const d = el.dataset;
+  if (d.course != null) { state.course = +d.course; state.q = 0; state.answers = []; state.nivel = {}; state.showWhy = false; state.yaLoSe = false; }
+  else if (d.go) { if (d.go === "quiz" && state.screen !== "quiz") { state.q = 0; state.answers = []; } state.screen = d.go; state.showWhy = false; if (d.go !== "tema") state.yaLoSe = false; }
+  else if (d.nivel) state.nivel[d.nivel] = d.v;
+  else if (d.ans != null) state.answers[state.q] = +d.ans;
+  else if (d.next) state.q++;
+  else if (d.why) state.showWhy = !state.showWhy;
+  else if (d.yalose != null) state.yaLoSe = d.yalose === "1";
+  else if (d.report) { el.textContent = "Gracias: la revisaremos con otros reportes"; el.disabled = true; return; }
+  else if (d.check != null) { state.checked[d.check] = el.checked; }
+  else return;
+  render();
+  if (d.go || d.next || d.course) $("#pBody").scrollTop = 0;
+});
+$("#back").addEventListener("click", () => {
+  const order = SCREENS.map(s => s[0]), i = order.indexOf(state.screen);
+  state.screen = order[Math.max(0, i - 1)]; state.yaLoSe = false; render();
+});
+render();
+</script>

@@ -1,0 +1,225 @@
+{
+ "tema": "t7",
+ "explicacion": "La presentación y discusión de la literatura en la investigación científica consiste en organizar, sintetizar y contrastar los antecedentes bibliográficos recopilados sobre un problema de estudio. En el nivel universitario básico, la literatura comprende artículos científicos, libros y tesis que abordan el tema de interés. La presentación de esta literatura implica exponer de forma clara y estructurada los hallazgos previos de otros autores, utilizando tablas, síntesis temáticas o resúmenes cronológicos. Por su parte, la discusión requiere que el estudiante analice cómo los resultados o posturas de esos autores se relacionan entre sí, identificando similitudes, contradicciones, vacíos de conocimiento o cómo apoyan la investigación propia. Aplicar este proceso permite fundamentar teóricamente el trabajo y demostrar el dominio del contexto académico del problema planteado, evitando la simple acumulación de resúmenes aislados y fomentando el pensamiento crítico frente a las fuentes consultadas.",
+ "ejemplo": "Ejemplo: Al investigar sobre la adopción de metodologías ágiles en ingeniería de software, un estudiante presenta la literatura agrupándola por dos posturas: autores que afirman que aumentan la productividad un 40% y autores que señalan limitaciones en equipos distribuidos. En la discusión, el estudiante contrasta ambos grupos y concluye que la diferencia radica en el tamaño de la organización, justificando así la necesidad de su propia investigación.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "Literatura",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un estudiante de ingeniería de software necesita incluir antecedentes para su investigación sobre seguridad en aplicaciones web. ¿Cuál de las siguientes acciones aplica correctamente el concepto de literatura científica?",
+   "opciones": [
+    "Seleccionar artículos indexados recientes de bases de datos reconocidas que aborden vulnerabilidades en aplicaciones web.",
+    "Redactar conclusiones propias basadas exclusivamente en su intuición sin consultar fuentes externas.",
+    "Utilizar novelas de ciencia ficción que mencionen ciberseguridad para inspirar la introducción del trabajo.",
+    "Copiar opiniones de foros de programación y blogs personales sin referencias bibliográficas formales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Los artículos indexados y formales forman parte de la literatura científica válida para fundamentar una investigación.",
+    "Incorrecta. Omitir fuentes externas y basarse solo en la intuición contradice el principio de revisión de la literatura.",
+    "Incorrecta. Las novelas de ciencia ficción pertenecen a la literatura artística, no a la científica o académica.",
+    "Incorrecta. Los foros informales y blogs no constituyen literatura científica validada por pares."
+   ],
+   "pistas": [
+    "Piensa en qué tipo de fuentes tienen validez académica y científica.",
+    "Busca la opción que mencione bases de datos y artículos formales.",
+    "La literatura científica requiere revisión por pares y fuentes indexadas."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "Presentación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al momento de mostrar los antecedentes recopilados sobre algoritmos de machine learning, ¿cómo debe realizarse la presentación de la literatura en el informe?",
+   "opciones": [
+    "Pegar los resúmenes completos (abstracts) de veinte artículos seguidos sin ninguna conexión ni orden.",
+    "Inventar nombres de autores prestigiosos para que la presentación se vea más atractiva.",
+    "Organizar los estudios de manera estructurada, destacando autores, objetivos y principales hallazgos de forma lógica.",
+    "Traducir los títulos de los libros al azar y mencionarlos en una sola línea al final del documento."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Presentar abstracts sueltos sin conexión constituye un rejunte desorganizado y no una presentación analítica.",
+    "Incorrecta. Inventar autores constituye una falta ética grave en la investigación.",
+    "Correcta. Presentar la literatura de forma estructurada facilita la lectura y muestra con claridad los aportes de cada autor.",
+    "Incorrecta. Traducir al azar y listar sin orden carece de rigor metodológico."
+   ],
+   "pistas": [
+    "Una buena presentación requiere orden y síntesis.",
+    "Se deben destacar los aspectos relevantes de cada estudio de forma lógica.",
+    "Evita el uso de bloques de texto sin conexión o información falsa."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "Discusión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Tienes dos estudios con resultados opuestos sobre la eficiencia de bases de datos NoSQL. ¿Cómo se aplica la discusión de la literatura ante este escenario?",
+   "opciones": [
+    "Contrastar ambos estudios, analizar sus metodologías y explicar por qué podrían diferir sus resultados en función del contexto.",
+    "Copiar textualmente los párrafos de ambos estudios en la conclusión sin analizarlos.",
+    "Afirmar que ambos autores están equivocados sin revisar sus métodos de medición.",
+    "Descartar el estudio que no coincida con tu opinión personal y fingir que nunca existió."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. La discusión implica contrastar, analizar y buscar explicaciones lógicas a las diferencias entre los estudios previos.",
+    "Incorrecta. Copiar texto sin analizarlo no cumple con el propósito de discutir los hallazgos.",
+    "Incorrecta. Rechazar autores sin argumentación metodológica no es un análisis crítico.",
+    "Incorrecta. Descartar evidencia por conveniencia personal invalida el rigor científico."
+   ],
+   "pistas": [
+    "La discusión busca interpretar y comparar los hallazgos.",
+    "Debes analizar las posibles razones de las diferencias entre autores.",
+    "Involucra pensamiento crítico frente a las fuentes encontradas."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Literatura",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para fundamentar un trabajo de investigación sobre ingeniería de software, un estudiante debe seleccionar adecuadamente sus fuentes bibliográficas. ¿Qué conjunto de fuentes aplica mejor el concepto de revisión de literatura?",
+   "opciones": [
+    "Artículos de revistas indexadas, actas de congresos científicos y libros especializados en la materia.",
+    "Apuntes personales de clases pasadas y libretas de apuntes escolares.",
+    "Publicaciones de redes sociales, comentarios de YouTube y revistas de entretenimiento.",
+    "Diccionarios generales de la lengua española y enciclopedias infantiles."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Revistas indexadas, actas de congresos y libros especializados conforman la literatura científica estándar.",
+    "Incorrecta. Los apuntes personales son fuentes primarias informales, no literatura científica revisada.",
+    "Incorrecta. Las redes sociales y revistas de entretenimiento carecen de validación metodológica.",
+    "Incorrecta. Los diccionarios generales son útiles para definiciones básicas, pero no para la revisión de literatura especializada."
+   ],
+   "pistas": [
+    "Piensa en dónde se publica la investigación científica formal.",
+    "Busca fuentes que hayan pasado por un proceso de revisión riguroso.",
+    "Se priorizan congresos, revistas indexadas y libros académicos."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "Presentación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar la sección de antecedentes de un proyecto de software, ¿de qué manera se aplica una correcta presentación temática de la literatura?",
+   "opciones": [
+    "Presentar los artículos ordenados estrictamente por el número de páginas de menor a mayor.",
+    "Exponer todos los antecedentes en un solo párrafo kilométrico sin diferenciar a los autores.",
+    "Mencionar los antecedentes únicamente mediante viñetas sin redactar párrafos explicativos.",
+    "Agrupar los antecedentes por variables o subtemas clave que guarden relación directa con el problema de investigación."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. El número de páginas de un artículo no es un criterio metodológico para presentar literatura.",
+    "Incorrecta. Un párrafo sin diferenciar autores confunde las contribuciones individuales.",
+    "Incorrecta. Las viñetas sin redacción explicativa no permiten desarrollar los argumentos de los autores.",
+    "Correcta. Agrupar por variables o subtemas permite una presentación temática coherente y fácil de seguir."
+   ],
+   "pistas": [
+    "La organización temática facilita la lectura y comprensión.",
+    "Agrupa los estudios según los conceptos o variables que abordan.",
+    "Evita criterios superficiales como la extensión de los documentos."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "Discusión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un investigador observa que los hallazgos de la literatura reciente contradicen su hipótesis preliminar. ¿Cómo debe aplicar la discusión ante este hallazgo?",
+   "opciones": [
+    "Atacar personalmente a los autores de los estudios previos en el documento académico.",
+    "Examinar objetivamente las razones de la contradicción y reflexionar sobre las limitaciones de su propia postura inicial.",
+    "Modificar los datos de la literatura previa para que coincidan con lo que el investigador desea demostrar.",
+    "Ocultar los antecedentes que contradicen su postura en la sección de discusión del informe."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Los ataques personales no tienen cabida en la discusión académica.",
+    "Correcta. La actitud científica exige objetividad ante la contradicción, analizándola críticamente.",
+    "Incorrecta. Modificar datos de fuentes bibliográficas altera la integridad científica.",
+    "Incorrecta. Ocultar literatura relevante genera sesgo de confirmación."
+   ],
+   "pistas": [
+    "La objetividad es fundamental ante resultados opuestos.",
+    "Analiza por qué la literatura difiere de tu hipótesis inicial.",
+    "No alteres ni ocultes información para favorecer tu perspectiva."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "Literatura",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para realizar una búsqueda efectiva de literatura en bases de datos científicas sobre ingeniería de software, ¿qué estrategia debe aplicar el estudiante?",
+   "opciones": [
+    "Buscar únicamente en el primer resultado que aparezca sin evaluar al autor ni la fuente.",
+    "Emplear palabras clave y operadores booleanos (AND, OR) alineados con las variables de estudio.",
+    "Abrir páginas web al azar hasta encontrar un texto que parezca interesante.",
+    "Escribir oraciones completas y preguntas cotidianas en un buscador web general."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Tomar el primer resultado sin evaluar la fuente fomenta la desinformación.",
+    "Correcta. El uso de palabras clave y operadores booleanos es la estrategia estándar para buscar literatura científica.",
+    "Incorrecta. Buscar al azar carece de método y planificación.",
+    "Incorrecta. Las preguntas cotidianas en buscadores generales no garantizan literatura científica indexada."
+   ],
+   "pistas": [
+    "Piensa en los términos y operadores lógicos utilizados en bases de datos.",
+    "La búsqueda estructurada utiliza palabras clave precisas.",
+    "Evita búsquedas informales o basadas en la suerte."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 30
+}

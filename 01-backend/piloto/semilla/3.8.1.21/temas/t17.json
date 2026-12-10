@@ -1,0 +1,225 @@
+{
+ "tema": "t17",
+ "explicacion": "En el desarrollo de videojuegos, la interacción de game objects y niveles del juego permite dar vida al entorno virtual donde se desarrolla la acción. Los game objects son todos los elementos individuales dentro de una escena, como personajes, enemigos, coleccionables y obstáculos. El diseño de niveles estructura cómo estos objetos se distribuyen y se relacionan entre sí a lo largo del espacio tridimensional. Al aplicar estos conceptos, un desarrollador define reglas de comportamiento, disparadores (triggers) y eventos que ocurren cuando un jugador interactúa con los objetos, por ejemplo, al abrir una puerta al recolectar una llave o al activar una trampa al pisar una zona específica. Esto genera una experiencia de juego fluida y coherente, donde cada nivel presenta retos estructurados mediante la correcta disposición e interacción de los elementos 3D del escenario.",
+ "ejemplo": "Para implementar la apertura de una puerta mediante un game object interactivo, se configura un disparador (trigger collider) alrededor de una llave 3D. Cuando el personaje del jugador entra en contacto con la llave, se ejecuta un script que destruye el objeto de la llave, suma un punto al inventario y cambia el estado de la puerta de bloqueada a desbloqueada, permitiendo el acceso al siguiente nivel.",
+ "comprobar": [
+  {
+   "id": "t17-q1",
+   "concepto": "Game objects",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si estás desarrollando un nivel y necesitas colocar un objeto coleccionable que el jugador pueda recoger, ¿cuál de las siguientes acciones representa la aplicación correcta de un game object en el entorno?",
+   "opciones": [
+    "Crear un objeto 3D con un componente de colisión en modo trigger para detectar la cercanía del jugador.",
+    "Modificar el código fuente principal del motor gráfico para cambiar la resolución de la pantalla.",
+    "Aumentar el brillo global de la iluminación direccional del mapa sin agregar ningún objeto nuevo.",
+    "Diseñar un documento de texto detallando la historia del personaje principal sin elementos visuales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un game object coleccionable requiere geometría y un colisionador en modo trigger para interactuar cuando el jugador pasa por ahí.",
+    "Incorrecto. Cambiar la resolución de la pantalla afecta la visualización general, no la creación específica de un objeto coleccionable en el nivel.",
+    "Incorrecto. Modificar la iluminación cambia la estética general, pero no añade un game object coleccionable interactivo.",
+    "Incorrecto. Un documento de texto no es un game object interactivo dentro de la escena del juego."
+   ],
+   "pistas": [
+    "Piensa en qué elementos forman parte visual y funcionalmente de una escena en 3D.",
+    "El objeto debe ser capaz de detectar la presencia del jugador cuando este se acerque.",
+    "Busca la opción que mencione la creación de un objeto físico con propiedades de detección."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q2",
+   "concepto": "Diseño de niveles",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la estructuración de un nivel de juego, deseas guiar al jugador hacia la salida mediante la correcta disposición espacial. ¿Cómo aplicarías los principios de diseño de niveles?",
+   "opciones": [
+    "Organizar estratégicamente obstáculos y elementos visuales para trazar un recorrido intuitivo hacia la meta.",
+    "Colocar enemigos de manera aleatoria en cada esquina sin importar la dificultad progresiva.",
+    "Eliminar todos los game objects del escenario para que el jugador camine libremente sin ningún rumbo fijo.",
+    "Reducir la cantidad de texturas aplicadas a los muros para optimizar la memoria RAM del sistema."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El diseño de niveles implica organizar el espacio y los elementos para guiar la progresión y experiencia del jugador.",
+    "Colocar enemigos de forma totalmente aleatoria sin control genera un balance deficiente y frustración.",
+    "Eliminar los objetos deja el nivel vacío, lo cual arruina la experiencia de juego y el diseño espacial.",
+    "Optimizar texturas es una tarea técnica de rendimiento, no una decisión directa de diseño de niveles orientada al recorrido del jugador."
+   ],
+   "pistas": [
+    "El diseño de niveles se encarga de cómo se experimenta el espacio.",
+    "El objetivo es ayudar al usuario a entender hacia dónde debe dirigirse.",
+    "Selecciona la opción que hable de organizar elementos para guiar el recorrido."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q3",
+   "concepto": "Interacciones 3D",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Necesitas que al presionar un botón 3D en la pared, se active una plataforma móvil en el nivel. ¿Qué acción debes programar para lograr esta interacción 3D?",
+   "opciones": [
+    "Aumentar la velocidad general de fotogramas por segundo del motor de juego.",
+    "Vincular un evento de colisión o interacción del botón para que cambie el estado de movimiento de la plataforma.",
+    "Cambiar el color del cielo del skybox cada vez que el usuario mueva la cámara hacia la plataforma.",
+    "Modificar las coordenadas globales del mapa para que el jugador aparezca en la meta final."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Los fotogramas por segundo miden el rendimiento técnico, no establecen reglas de interacción entre objetos.",
+    "Correcto. La interacción 3D entre objetos requiere que una acción en un game object (el botón) desencadene un cambio en otro (la plataforma).",
+    "Modificar el skybox solo cambia el fondo visual del nivel y no genera ninguna relación funcional entre el botón y la plataforma.",
+    "Teletransportar al jugador altera la posición directamente, pero no simula la interacción mecánica entre el botón y la plataforma."
+   ],
+   "pistas": [
+    "La interacción involucra a dos game objects diferentes en el espacio tridimensional.",
+    "Uno de los objetos actúa como activador y el otro como receptor del cambio.",
+    "Piensa en conectar la acción de presionar el botón con el movimiento del otro objeto."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q4",
+   "concepto": "Game objects",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Vas a poblar un escenario con árboles, rocas y edificaciones. Desde la perspectiva de la gestión de game objects, ¿cómo debes proceder al colocarlos en el nivel?",
+   "opciones": [
+    "Instanciar cada elemento como un game object independiente con su respectiva malla 3D y posición espacial.",
+    "Configurar los parámetros de audio 3D para la música ambiental del nivel.",
+    "Modificar la interfaz de menús principales del juego antes de iniciar la partida.",
+    "Escribir un script de inteligencia artificial que controle las decisiones del personaje principal."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los elementos del escenario se gestionan como game objects individuales que poseen componentes de renderizado y transformaciones espaciales.",
+    "El audio ambiental gestiona el sonido, pero no construye la estructura física ni visual de los elementos del escenario.",
+    "Los menús principales pertenecen a la interfaz de usuario y no a la composición espacial del nivel de juego.",
+    "La inteligencia artificial controla comportamientos de personajes, no la colocación estática de elementos del escenario."
+   ],
+   "pistas": [
+    "Los elementos del escenario físico son entidades dentro de la escena.",
+    "Cada árbol o roca necesita una representación en el espacio tridimensional.",
+    "Piensa en cómo se añaden entidades físicas y visuales al entorno."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q5",
+   "concepto": "Diseño de niveles",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al diseñar un nuevo nivel, notas que los jugadores se pierden constantemente y no encuentran la salida. ¿Qué técnica de diseño de niveles debes aplicar para resolver este problema?",
+   "opciones": [
+    "Utilizar iluminación focalizada y elementos visuales de guía para dirigir la atención del jugador hacia el camino correcto.",
+    "Aumentar la complejidad de las fórmulas matemáticas para la representación de mallas 3D.",
+    "Desactivar por completo las colisiones físicas de todas las paredes del escenario.",
+    "Incrementar el número total de enemigos en todas las esquinas del mapa de forma uniforme."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La iluminación y las señales visuales son herramientas fundamentales del diseño de niveles para dirigir la atención del usuario.",
+    "Las fórmulas matemáticas de mallas corresponden al procesamiento técnico de gráficos, no al diseño de la experiencia de orientación del nivel.",
+    "Desactivar las colisiones permitiría atravesar paredes, empeorando la estructura y el flujo del nivel.",
+    "Añadir más enemigos solo incrementa la dificultad o frustración, pero no soluciona el problema de orientación espacial."
+   ],
+   "pistas": [
+    "El problema es que el jugador no sabe por dónde ir.",
+    "Necesitas usar elementos visuales en el escenario que comuniquen direcciones.",
+    "Piensa en cómo guiar la vista del jugador mediante luces o señalización."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t17-q6",
+   "concepto": "Interacciones 3D",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Deseas que un objeto en forma de cofre se abra únicamente cuando el jugador se encuentre a menos de dos metros y presione la tecla de interacción. ¿Cómo aplicas esta lógica en el entorno 3D?",
+   "opciones": [
+    "Modificando la resolución nativa de renderizado del motor de videojuegos.",
+    "Mediante un área de proximidad (trigger) combinada con la lectura de entrada del teclado orientada al objeto cofre.",
+    "Cambiando los parámetros de compresión de los archivos de audio del juego.",
+    "Aumentando la cantidad de polígonos que componen la malla del cofre."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "La resolución afecta la nitidez visual, no la lógica de interacción con un objeto.",
+    "Correcto. Se requiere detectar la distancia mediante un área de proximidad y verificar el input del usuario para desencadenar la animación del cofre.",
+    "La compresión de audio afecta los sonidos, no el comportamiento interactivo del objeto.",
+    "Aumentar los polígonos mejora el detalle visual del cofre, pero no añade la lógica de interacción."
+   ],
+   "pistas": [
+    "Se deben cumplir dos condiciones: cercanía espacial y acción del usuario.",
+    "Busca la opción que relacione el área espacial con la entrada de controles.",
+    "La interacción combina proximidad física y un comando de entrada."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t17-q7",
+   "concepto": "Game objects",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para añadir un enemigo patrullaje dentro de un nivel 3D, ¿qué configuración mínima requiere este game object para funcionar correctamente en el escenario?",
+   "opciones": [
+    "Un componente de renderizado visual, una posición en el espacio 3D y un colisionador para interactuar con el entorno.",
+    "Un sistema de compresión de texturas para optimizar el almacenamiento en disco.",
+    "Un archivo de texto plano con la historia narrativa completa del antagonista.",
+    "Una configuración de menús principales y botones de selección de nivel."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Todo game object en un nivel 3D necesita al menos una posición espacial, representación visual y un colisionador para interactuar.",
+    "La compresión de texturas es un proceso de optimización de assets, no un requisito funcional del objeto en el nivel.",
+    "La narrativa es parte del diseño de la historia, no un componente técnico del game object en la escena.",
+    "Los menús principales forman parte de la interfaz de usuario, independiente de los personajes dentro de los niveles."
+   ],
+   "pistas": [
+    "Piensa en qué necesita cualquier objeto para existir y tener presencia física en una escena 3D.",
+    "Debe verse, estar ubicado en un lugar y poder interactuar físicamente.",
+    "Selecciona la opción que mencione representación visual, posición y colisión."
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

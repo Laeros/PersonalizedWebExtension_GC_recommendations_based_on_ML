@@ -1,0 +1,225 @@
+{
+ "tema": "t13",
+ "explicacion": "El patrón de arquitectura Modelo-Vista-Controlador (MVC) es un estilo estructural utilizado para separar las responsabilidades de una aplicación en tres componentes independientes pero interconectados: el Modelo, la Vista y el Controlador. El Modelo representa la lógica de negocio y gestiona la estructura, las reglas y los datos de la aplicación. La Vista es la interfaz de usuario responsable de presentar la información y capturar las interacciones del usuario. El Controlador actúa como intermediario: recibe las solicitudes de la Vista, procesa los datos llamando al Modelo y selecciona la respuesta que debe presentarse. Esta separación de responsabilidades facilita el mantenimiento, la reutilización de código y las pruebas del software, ya que las modificaciones en la interfaz gráfica no afectan directamente la lógica de datos, ni los cambios en las reglas de negocio distorsionan la capa de presentación. Analizar este patrón permite entender cómo fluye la información y dónde debe ubicarse cada responsabilidad en una aplicación bien estructurada.",
+ "ejemplo": "Un usuario hace clic en el botón 'Actualizar Perfil' de una aplicación web. El Controlador recibe la petición con el nuevo correo electrónico, valida los datos de la solicitud y ordena al Modelo actualizar el registro en la base de datos. Una vez que el Modelo confirma el cambio, el Controlador selecciona y renderiza la Vista de perfil actualizado con el mensaje de éxito para el usuario.",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Patrón MVC",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema de gestión académica, si los desarrolladores necesitan rediseñar por completo la interfaz visual para dispositivos móviles sin modificar las reglas de cálculo de promedios ni la base de datos, ¿cómo ayuda el patrón MVC en esta situación?",
+   "opciones": [
+    "Obliga a que el Controlador reescriba la lógica del Modelo para adaptarla a pantallas pequeñas.",
+    "Permite modificar la Vista sin alterar el Modelo, manteniendo intacta la lógica de negocio.",
+    "Fusiona el Modelo y la Vista para acelerar la carga gráfica en dispositivos móviles.",
+    "Elimina la necesidad de usar un Controlador al trabajar con aplicaciones móviles."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El Controlador coordina las peticiones pero no reescribe ni reemplaza la lógica encapsulada en el Modelo.",
+    "Correcto. MVC desacopla la representación visual (Vista) de la lógica de negocio y datos (Modelo), permitiendo cambiar la interfaz sin tocar la lógica.",
+    "Incorrecto. MVC busca separar componentes, no fusionar el Modelo y la Vista.",
+    "Incorrecto. El Controlador sigue siendo indispensable para gestionar las peticiones y actualizar la Vista y el Modelo."
+   ],
+   "pistas": [
+    "Piensa en cuál es el objetivo principal de separar responsabilidades en MVC.",
+    "Identifica qué componente gestiona la interfaz gráfica y cuál gestiona los datos y cálculos.",
+    "Compara cómo la independencia de la Vista respecto al Modelo facilita cambios exclusivamente visuales."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "Modelo",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al realizar una auditoría de código en una aplicación e-commerce, se observa que la clase encargada del cálculo de impuestos y stock también genera etiquetas HTML para la interfaz. ¿Por qué esto viola el principio del componente Modelo en MVC?",
+   "opciones": [
+    "Porque el Modelo no puede realizar cálculos de impuestos ni manejar stock.",
+    "Porque el Modelo debe encargarse únicamente de interceptar las peticiones HTTP del navegador.",
+    "Porque el Modelo solo debe contener la lógica de negocio y gestión de datos, sin incluir código de presentación.",
+    "Porque la generación de HTML es responsabilidad exclusiva del Controlador."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El Modelo precisamente es el encargado de gestionar los datos y la lógica de negocio como impuestos y stock.",
+    "Incorrecto. Interceptar peticiones HTTP es función del Controlador, no del Modelo.",
+    "Correcto. El Modelo debe estar libre de código de interfaz de usuario; mezclar HTML en el Modelo rompe la separación de responsabilidades.",
+    "Incorrecto. La generación de elementos de interfaz visual es responsabilidad de la Vista, no del Controlador ni del Modelo."
+   ],
+   "pistas": [
+    "Recuerda cuál es la responsabilidad única del Modelo en la arquitectura MVC.",
+    "Diferencia entre manejar datos/reglas de negocio y construir la interfaz gráfica.",
+    "Observa que mezclar marcas de presentación (HTML) dentro de la lógica de datos viola la independencia del Modelo."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Vista",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de desarrollo reporta que la pantalla de reporte de ventas se traba porque directamente realiza consultas extensas a la base de datos SQL antes de mostrar la gráfica. ¿Qué problema arquitectónico relacionado con la Vista explica esta falla?",
+   "opciones": [
+    "La Vista no está desacoplada de las hojas de estilo CSS de la aplicación.",
+    "La Vista está asumiendo responsabilidades del Modelo al acceder directamente a la base de datos.",
+    "El Modelo está forzando a la Vista a actuar como un Controlador de peticiones web.",
+    "La Vista debería ejecutar el cálculo de ventas dentro del Controlador antes de pintar la pantalla."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El desacoplamiento CSS no tiene relación con realizar consultas a la base de datos desde la Vista.",
+    "Correcto. La Vista no debe consultar ni gestionar bases de datos; eso le corresponde al Modelo. Asumir esa tarea satura la presentación e invalida el patrón.",
+    "Incorrecto. El problema radica en que la Vista accede a la base de datos directamente, no en que actúe como Controlador.",
+    "Incorrecto. Los cálculos pesados de negocio y acceso a datos corresponden al Modelo, no al Controlador ni a la Vista."
+   ],
+   "pistas": [
+    "Analiza qué componente de MVC debe interactuar directamente con la base de datos y la persistencia.",
+    "Determina si la capa encargada de mostrar la información al usuario debería realizar consultas SQL.",
+    "Concluye qué componente está invadiendo el dominio de datos de la aplicación."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Controlador",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice el siguiente flujo: un usuario presiona el botón 'Cancelar Suscripción'. La aplicación valida la autenticación del usuario, consulta sus reglas de contrato, guarda la cancelación y muestra la confirmación. ¿Cuál es el rol específico del Controlador en este flujo?",
+   "opciones": [
+    "Ejecutar los algoritmos de cálculo de penalización por cancelación de contrato.",
+    "Recibir la solicitud del evento, invocar la lógica del Modelo y seleccionar la Vista adecuada para la respuesta.",
+    "Almacenar el estado de la suscripción directamente en la tabla de la base de datos.",
+    "Renderizar los botones y formularios con los estilos visuales del tema web."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los algoritmos de reglas de negocio corresponden al Modelo.",
+    "Correcto. El Controlador gestiona la interacción, delega la lógica de datos al Modelo y elige la Vista resultante.",
+    "Incorrecto. El almacenamiento en la base de datos es responsabilidad del Modelo.",
+    "Incorrecto. Renderizar botones y estilos corresponde a la Vista."
+   ],
+   "pistas": [
+    "Identifica el componente que actúa como puente o intermediario en la arquitectura MVC.",
+    "Diferencia la orquestación del flujo de eventos frente a la ejecución de reglas de negocio o renderizado visual.",
+    "Busca la opción que describe el papel de coordinación y flujo de solicitudes del Controlador."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Patrón MVC",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un sistema requiere cambiar la tecnología de almacenamiento (pasar de una base de datos relacional a una NoSQL) sin alterar la interfaz gráfica ni los enlaces de navegación, ¿cómo se evidencia la fortaleza del patrón MVC?",
+   "opciones": [
+    "Requiere rehacer completamente la Vista para adecuarla al formato de documentos NoSQL.",
+    "MVC no permite cambiar tecnologías de persistencia de datos sin reprogramar las tres capas.",
+    "El Controlador debe convertirse en la nueva base de datos para amortiguar el impacto.",
+    "El cambio se limita al Modelo, manteniendo intactas la Vista y las rutas manejadas por el Controlador."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La Vista solo muestra datos y no le importa la tecnología de base de datos subyacente.",
+    "Incorrecto. Precisamente la mayor ventaja de MVC es desacoplar las capas para permitir cambios internos en una sin reescribir las demás.",
+    "Incorrecto. El Controlador no almacena datos ni sustituye una base de datos.",
+    "Correcto. La separación de MVC aísla los detalles de persistencia en el Modelo, impidiendo que afecten a la Vista ni al Controlador."
+   ],
+   "pistas": [
+    "Piensa en qué capa de MVC gestiona la interacción con la base de datos.",
+    "Analiza el impacto de cambiar el almacenamiento sobre la interfaz de usuario.",
+    "Evalúa la capacidad de mantenimiento y desacoplamiento que ofrece MVC."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "Modelo",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema bancario que aplica MVC, se detecta que al cambiar la tasa de interés de un préstamo, se actualizan automáticamente las proyecciones financieras pero la interfaz no responde a peticiones HTTP directamente. ¿Qué caracteriza al Modelo en esta situación?",
+   "opciones": [
+    "Depende del Controlador para realizar cualquier tipo de operación matemática básica.",
+    "Encapsula las reglas de cálculo y el estado de las proyecciones, manteniéndose independiente de la capa de transporte HTTP.",
+    "Construye las plantillas visuales con los resultados para ser mostradas en pantalla.",
+    "Se encarga de procesar las rutas HTTP enviadas por los clientes desde el navegador web."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El Modelo contiene y ejecuta sus propias reglas de negocio e imponen la lógica independientemente del Controlador.",
+    "Correcto. El Modelo encapsula las reglas de negocio e información del dominio, de manera completamente desacoplada de la capa web o peticiones HTTP.",
+    "Incorrecto. La construcción de plantillas visuales corresponde a la Vista.",
+    "Incorrecto. El procesamiento de rutas y peticiones HTTP es tarea del Controlador."
+   ],
+   "pistas": [
+    "Considera dónde deben residir las fórmulas financieras y reglas de negocio.",
+    "Distingue entre el procesamiento de tráfico HTTP y el cálculo del dominio de la aplicación.",
+    "Recuerda que el Modelo opera sobre datos e independientemente de los protocolos de comunicación de la interfaz."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Controlador",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante una revisión arquitectónica, se advierte el antipatrón 'Controlador Graso' (Fat Controller), donde los controladores contienen miles de líneas con consultas SQL y cálculos contables. ¿Cómo afecta esto a la arquitectura MVC del sistema?",
+   "opciones": [
+    "Transfiere la carga de trabajo de la Vista hacia la base de datos de manera eficiente.",
+    "Es la forma correcta de implementar MVC para evitar crear demasiadas clases de Modelo.",
+    "Mejora el rendimiento general del sistema al eliminar la comunicación entre el Modelo y la Vista.",
+    "Debilita la separación de responsabilidades al sobrecargar al Controlador con lógica de negocio que debería estar en el Modelo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El antipatrón concentra la lógica en el Controlador, no transfiriéndola a la base de datos ni respetando a la Vista.",
+    "Incorrecto. Asumir lógica de datos en el Controlador es un antipatrón, no la práctica correcta de MVC.",
+    "Incorrecto. Cargar de responsabilidades al Controlador degrada la mantenibilidad y rompe la arquitectura MVC sin aportar mejoras de rendimiento.",
+    "Correcto. Un 'Controlador Graso' viola MVC al asumir la lógica de negocio y de datos que le corresponden estrictamente al Modelo."
+   ],
+   "pistas": [
+    "Recuerda cuál es la responsabilidad primaria del Controlador (orquestación y recepción de eventos).",
+    "Piensa qué componente debería alojar las consultas y cálculos contables pesados.",
+    "Identifica la consecuencia negativa de romper la división de capas en la arquitectura."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 80
+}

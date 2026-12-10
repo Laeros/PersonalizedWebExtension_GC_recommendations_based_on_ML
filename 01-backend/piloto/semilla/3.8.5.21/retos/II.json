@@ -1,0 +1,106 @@
+{
+ "unidad": "II",
+ "caso": "Un equipo de estudiantes de Ingeniería de Software investiga sobre arquitecturas de microservicios. Para fundamentar su proyecto, diseñan estrategias de búsqueda utilizando operadores booleanos en bases de datos académicas indexadas. Tras recuperar numerosos estudios previos, aplican criterios de inclusión para la selección de artículos relevantes. Realizan un análisis crítico de la literatura y redactan el estado del arte integrando los hallazgos mediante un estilo bibliográfico formal, para finalmente estructurar una discusión coherente con el problema planteado.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "Estrategias de búsqueda",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para iniciar la revisión sobre microservicios en bases de datos indexadas, ¿qué acción debe realizar primero el equipo de Ingeniería de Software?",
+   "opciones": [
+    "Aplicar el formato APA a la bibliografía completa.",
+    "Redactar las conclusiones finales del proyecto de software.",
+    "Definir palabras clave y operadores booleanos para recuperar artículos relevantes.",
+    "Desarrollar el código fuente del microservicio."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los estilos bibliográficos se aplican al citar y referenciar, no al plantear la búsqueda inicial.",
+    "Incorrecto. Las conclusiones se elaboran al final de la investigación, no al iniciar la búsqueda.",
+    "Correcto. Las estrategias de búsqueda implican definir términos y operadores para una recuperación efectiva en bases de datos.",
+    "Incorrecto. El desarrollo de software corresponde a fases prácticas posteriores, no a la revisión de literatura."
+   ],
+   "pistas": [
+    "Piensa en cómo interactúas con un motor de búsqueda académico.",
+    "El paso inicial requiere combinar términos técnicos y conectores lógicos.",
+    "La acción se relaciona con la formulación de la consulta para las bases de datos."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q2",
+   "concepto": "Selección",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Tras obtener cincuenta artículos de las bases de datos sobre arquitecturas de microservicios, el equipo necesita filtrar cuáles utilizar. ¿Cómo deben proceder?",
+   "opciones": [
+    "Incluir todos los artículos encontrados sin importar su año de publicación.",
+    "Aplicar criterios de inclusión y exclusión basados en el título, resumen y pertinencia temática.",
+    "Traducir todos los artículos al español antes de evaluarlos.",
+    "Seleccionar únicamente los documentos que no tengan referencias bibliográficas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Incluir todo sin filtrar no constituye un proceso riguroso de selección de literatura.",
+    "Correcto. La selección de literatura requiere filtros metodológicos claros como criterios de inclusión y exclusión.",
+    "Incorrecto. La traducción no es un criterio válido para seleccionar la pertinencia del estudio previo.",
+    "Incorrecto. La ausencia de referencias es un indicador de baja calidad académica."
+   ],
+   "pistas": [
+    "Considere que no toda la literatura encontrada es útil para el estudio.",
+    "Se deben establecer filtros basados en normas de pertinencia.",
+    "El proceso ayuda a descartar aquello que no aporta al tema específico."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Discusión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar el apartado donde contrastan los hallazgos de los diversos autores sobre microservicios con su propia perspectiva, ¿qué sección están elaborando?",
+   "opciones": [
+    "Discusión de la literatura.",
+    "Estrategia de búsqueda.",
+    "Definición de variables.",
+    "Indexación de revistas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La discusión implica contrastar, interpretar y argumentar a partir de la literatura revisada.",
+    "Incorrecto. La estrategia de búsqueda ocurre antes de encontrar los artículos.",
+    "Incorrecto. La definición de variables pertenece al planteamiento de la investigación, no a la revisión de literatura.",
+    "Incorrecto. La indexación es una característica de las bases de datos o revistas, no una sección de redacción."
+   ],
+   "pistas": [
+    "Es la sección donde se interpretan y contrastan los resultados de las fuentes.",
+    "Relaciona los hallazgos previos con la postura crítica del investigador.",
+    "Se encuentra dentro de los contenidos específicos de la Unidad II dedicados a la literatura."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 8
+}

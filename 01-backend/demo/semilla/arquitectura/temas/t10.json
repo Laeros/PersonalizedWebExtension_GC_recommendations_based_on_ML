@@ -1,0 +1,225 @@
+{
+ "tema": "t10",
+ "explicacion": "Las vistas de componente-conector representan la arquitectura de un sistema de software durante su ejecución runtime. A diferencia de las vistas de módulos que muestran el código fuente organizado estáticamente, estas vistas enfocan cómo la estructura en tiempo de ejecución interactúa mediante entidades activas y vías de comunicación. Los elementos principales de estas vistas son dos: los componentes y los conectores. Los componentes representan las unidades principales de cómputo o almacenamiento de datos, como servicios web, clientes o bases de datos. Por su parte, los conectores definen los mecanismos que regulan la interacción, comunicación y transferencia de datos entre dichos componentes, tales como llamadas a procedimientos remotos, tuberías de datos o protocolos HTTP. Finalmente, los estilos de componente-conector establecen reglas de diseño, restricciones topológicas y tipos de elementos permitidos para estructurar patrones reconocibles como cliente-servidor o tuberías y filtros, optimizando atributos de calidad específicos durante la ejecución.",
+ "ejemplo": "En un sistema bancario web, el navegador del usuario actúa como un componente cliente y el servidor backend actúa como un componente servidor. La comunicación entre ellos se realiza a través de un conector HTTPS. El estilo de componente-conector utilizado es cliente-servidor, el cual impone que el cliente inicie las peticiones y el servidor responda.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "Componentes",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo analiza un sistema donde un microservicio procesa pagos y un almacén de datos guarda transacciones en ejecución. ¿Cómo deben clasificarse estos elementos en una vista de componente-conector?",
+   "opciones": [
+    "Como módulos, ya que representan archivos de código fuente organizados en paquetes.",
+    "Como componentes, pues son entidades que realizan cómputo o almacenan datos en tiempo de ejecución.",
+    "Como nodos de asignación, porque indican el hardware físico donde se despliega el software.",
+    "Como conectores, porque permiten el flujo de información entre el usuario y la base de datos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los módulos corresponden a la estructura estática del código, no a elementos en ejecución.",
+    "Correcto. En las vistas de componente-conector, las unidades de procesamiento y almacenamiento activas en tiempo de ejecución se clasifican como componentes.",
+    "Incorrecto. Las vistas de asignación muestran la correspondencia con hardware, no la vista de componente-conector.",
+    "Incorrecto. Los conectores son los mecanismos de interacción o comunicación, no las entidades de procesamiento o almacenamiento."
+   ],
+   "pistas": [
+    "Piensa en la función principal que cumplen el microservicio y el almacén de datos mientras el sistema está ejecutándose.",
+    "Identifica si estos elementos realizan cómputo y almacenamiento activo o si son únicamente los medios de transporte de mensajes.",
+    "Recuerda que las unidades en ejecución que procesan o guardan datos son la definición directa de la primera categoría de esta vista."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "Conectores",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema de mensajería en tiempo real, los componentes se comunican mediante un bus de eventos pub/sub que gestiona el enrutamiento de mensajes. ¿Qué función cumple este bus en la vista de componente-conector?",
+   "opciones": [
+    "Actúa como un componente de cálculo distribuido de alta disponibilidad.",
+    "Funciona como un conector que rige la interacción y transferencia de mensajes entre componentes.",
+    "Representa un módulo de infraestructura dentro de la jerarquía de código fuente.",
+    "Es un nodo de despliegue que describe la ubicación física de los servidores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aunque ejecute lógica interna, su rol arquitectónico principal en esta vista es mediar la comunicación.",
+    "Correcto. Los conectores son las entidades arquitectónicas responsables de gestionar las interacciones y el paso de mensajes entre componentes.",
+    "Incorrecto. Esta vista analiza el tiempo de ejecución (runtime), no la organización estática de archivos o clases.",
+    "Incorrecto. Los nodos de despliegue pertenecen a las vistas de asignación."
+   ],
+   "pistas": [
+    "Revisa el rol que cumple el bus al unir y transferir datos entre los diferentes componentes del sistema.",
+    "Distingue entre la entidad que genera o consume información y el mecanismo que coordina la comunicación entre ellas.",
+    "El elemento descrito actúa mediante el paso de mensajes entre partes, lo que corresponde al tipo encargado de las interacciones."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "Estilos de componente-conector",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un diseñador debe elegir una estructura en tiempo de ejecución donde el procesamiento se realice en etapas secuenciales y los datos fluyan de un filtro a otro. ¿Qué estilo de componente-conector es el adecuado para este análisis?",
+   "opciones": [
+    "Estilo cliente-servidor.",
+    "Estilo de capas estáticas.",
+    "Estilo de tuberías y filtros (Pipes and Filters).",
+    "Estilo de datos compartidos o repositorio."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El estilo cliente-servidor se basa en peticiones y respuestas entre clientes y un servidor central.",
+    "Incorrecto. Las capas estáticas son una vista de módulos, no un estilo de componente-conector en tiempo de ejecución.",
+    "Correcto. El estilo de tuberías y filtros transforma datos de forma secuencial mediante componentes (filtros) conectados por tuberías (conectores).",
+    "Incorrecto. El estilo repositorio centra la interacción en la lectura y escritura sobre un almacén centralizado."
+   ],
+   "pistas": [
+    "Observa el patrón de flujo de datos descrito, caracterizado por una transformación continua por etapas.",
+    "Asocia los términos 'filtro' para procesamiento y 'tubería' para el transporte de flujo de datos.",
+    "El nombre del estilo combina los dos términos que representan los componentes transformadores y sus conectores secuenciales."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Componentes",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar una vista de componente-conector de una aplicación web, un estudiante confunde un paquete de clases Java (.jar) con una instancia de servicio ejecutándose en Tomcat. ¿Cuál es la distinción correcta para la vista de componente-conector?",
+   "opciones": [
+    "Ambos son componentes de componente-conector, sin diferencia alguna.",
+    "La instancia en ejecución en Tomcat es el componente, ya que existe en runtime.",
+    "Ninguno es un componente; ambos son conectores de la arquitectura.",
+    "El paquete .jar es el componente de esta vista porque contiene la lógica principal."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Existe una clara diferencia entre la estructura estática de código y las entidades vivas en runtime.",
+    "Correcto. Las vistas de componente-conector se enfocan exclusivamente en entidades existentes en tiempo de ejecución (runtime).",
+    "Incorrecto. No son conectores, ya que no son mecanismos de interacción sino unidades de ejecución/código.",
+    "Incorrecto. El paquete .jar es un elemento de la vista de módulos (código estático)."
+   ],
+   "pistas": [
+    "Considera la diferencia entre el código fuente almacenado en disco y el proceso activo en memoria.",
+    "Recuerda que las vistas de componente-conector se enfocan únicamente en la perspectiva en tiempo de ejecución.",
+    "La opción correcta identifica como componente a la entidad que está activa durante la ejecución del sistema."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "Conectores",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En una arquitectura, dos servicios REST se comunican a través del protocolo HTTP. ¿Qué representa el enlace HTTP en el diagrama de la vista de componente-conector?",
+   "opciones": [
+    "Un estilo arquitectónico completo.",
+    "Un componente de servicio REST.",
+    "Una relación de dependencia entre módulos de código.",
+    "Un conector que define el protocolo y tipo de interacción entre los servicios."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. HTTP es un mecanismo/protocolo específico, no un estilo arquitectónico general.",
+    "Incorrecto. Los servicios REST son los componentes que efectúan el cómputo, no el protocolo de enlace.",
+    "Incorrecto. Las relaciones entre módulos corresponden a la vista de módulos, no a la vista de componente-conector.",
+    "Correcto. HTTP actúa como el conector que especifica la manera y reglas de comunicación entre los componentes."
+   ],
+   "pistas": [
+    "Evalúa la función de HTTP en el intercambio de solicitudes y respuestas entre los servicios.",
+    "Distingue entre la aplicación que ofrece la función y el protocolo que transporta los mensajes.",
+    "Los enlaces que establecen protocolos de comunicación entre partes activas son clasificados como conectores."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "Estilos de componente-conector",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un sistema requiere que múltiples componentes independientes lean y modifiquen un estado común centralizado de manera asíncrona. ¿Qué estilo de componente-conector satisface mejor estas restricciones?",
+   "opciones": [
+    "Estilo de tuberías y filtros.",
+    "Estilo de invocación explícita cliente-servidor.",
+    "Estilo de descomposición en módulos.",
+    "Estilo de datos compartidos (Pizarrón / Repositorio)."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Tuberías y filtros envía datos en secuencia a través de una cadena, sin un estado central.",
+    "Incorrecto. Cliente-servidor se basa en solicitudes dirigidas a un servidor, no necesariamente en un repositorio compartido asíncrono.",
+    "Incorrecto. La descomposición en módulos es una vista de módulos, no un estilo de componente-conector.",
+    "Correcto. El estilo de datos compartidos o repositorio utiliza un componente central de datos accedido por múltiples componentes independientes."
+   ],
+   "pistas": [
+    "Piensa en el patrón de arquitectura donde el elemento principal es una base de datos o estado central accesible por todos.",
+    "Identifica qué estilo basa la interacción en el acceso a un almacén centralizado de información.",
+    "La respuesta hace referencia directa al almacenamiento compartido accesible por múltiples clientes o agentes."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Estilos de componente-conector",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un analista evalúa dos propuestas de arquitectura: una usa llamadas síncronas RPC y otra utiliza un bus de mensajes de publicación/suscripción. ¿Qué diferencia principal existe al analizar sus estilos de componente-conector?",
+   "opciones": [
+    "RPC es un estilo de módulos y pub/sub es un estilo de asignación.",
+    "RPC solo utiliza componentes de almacenamiento y pub/sub solo componentes de cálculo.",
+    "Ambas propuestas comparten exactamente los mismos tipos de conectores y restricciones topológicas.",
+    "RPC usa conectores de acoplamiento fuerte y síncrono, mientras que pub/sub usa conectores desacoplados e impulsados por eventos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ambos son estilos dentro de la vista de componente-conector.",
+    "Incorrecto. Ambos pueden usar componentes de cálculo y almacenamiento; la diferencia radica en los conectores e interacción.",
+    "Incorrecto. Poseen mecanismos de interacción y restricciones topológicas sustancialmente diferentes.",
+    "Correcto. Los estilos se diferencian según el tipo de conectores (síncronos/asíncronos) y el nivel de acoplamiento que imponen a las interacciones."
+   ],
+   "pistas": [
+    "Compara la forma en que el emisor de un mensaje interactúa con el receptor en RPC frente a Pub/Sub.",
+    "Revisa el tipo de acoplamiento temporal y directo que exige una llamada remota directa frente a un bus indirecto.",
+    "La alternativa correcta resalta el contraste entre sincronismo y acoplamiento directo versus eventos asíncronos y desacoplados."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 367
+}

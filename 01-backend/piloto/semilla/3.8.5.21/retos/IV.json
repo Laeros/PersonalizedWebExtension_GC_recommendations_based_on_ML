@@ -1,0 +1,106 @@
+{
+ "unidad": "IV",
+ "caso": "Un equipo de estudiantes de Ingeniería de Software investiga el rendimiento de una nueva arquitectura de microservicios en la plataforma e-commerce de la universidad. Para ello, definen su marco operativo estableciendo los servidores de prueba, seleccionan una muestra de 50 transacciones concurrentes de la población total de pagos diarios, y aplican un script automatizado como instrumento de recopilación de datos. Tras procesar los registros en una hoja de cálculo para el análisis de datos, redactan la discusión de resultados contrastándola con la literatura previa, formulan las conclusiones del impacto en la latencia, y preparan la exposición final del informe de investigación.",
+ "preguntas": [
+  {
+   "id": "uIV-q1",
+   "concepto": "Muestra",
+   "nivel_bloom": "Crear",
+   "enunciado": "A partir del caso integrador de Ingeniería de Software, ¿cómo se define correctamente la muestra seleccionada para evaluar el rendimiento de la plataforma?",
+   "opciones": [
+    "El informe de investigación presentado en la exposición final.",
+    "El script automatizado utilizado como instrumento de recopilación de datos.",
+    "Todos los pagos diarios realizados en la plataforma de e-commerce de la universidad.",
+    "Las 50 transacciones concurrentes extraídas de la población total de pagos diarios."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El informe es el documento final del estudio, no la muestra de datos.",
+    "Incorrecto. Esto es un instrumento de recopilación de datos, no la muestra.",
+    "Incorrecto. Esto corresponde a la población total, no a la muestra seleccionada.",
+    "Correcto. Representa el subconjunto representativo de la población total analizada en el estudio."
+   ],
+   "pistas": [
+    "Piensa en la parte del total de datos que el equipo decidió aislar y procesar.",
+    "Revisa la cantidad numérica específica de transacciones evaluadas en el sistema.",
+    "La muestra es un subconjunto extraído de la población total de pagos diarios."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q2",
+   "concepto": "Instrumentos",
+   "nivel_bloom": "Crear",
+   "enunciado": "De acuerdo con las actividades descritas en el caso del sistema e-commerce, ¿qué elemento actúa directamente como el instrumento de recopilación de datos?",
+   "opciones": [
+    "La exposición de los resultados ante el jurado.",
+    "La arquitectura de microservicios de la plataforma.",
+    "Las conclusiones sobre el impacto en la latencia.",
+    "Un script automatizado para medir las transacciones concurrentes."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La exposición es la fase de divulgación de la investigación.",
+    "Incorrecto. La arquitectura es el objeto de estudio, no el instrumento de medición.",
+    "Incorrecto. Las conclusiones son deducciones finales, no herramientas de recolección.",
+    "Correcto. El script automatizado es la herramienta operativa para recopilar la métrica del sistema."
+   ],
+   "pistas": [
+    "Busca el elemento tecnológico que permite capturar la información de las pruebas.",
+    "Se trata de un recurso programado para medir el comportamiento de los pagos.",
+    "Es el mecanismo operativo que ejecuta la captura de datos en el servidor."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "Conclusiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "Considerando el flujo metodológico del caso planteado, ¿en qué consisten las conclusiones que el equipo debe redactar para finalizar su investigación?",
+   "opciones": [
+    "La búsqueda de literatura previa realizada en las primeras semanas.",
+    "La lista de las 50 transacciones concurrentes recopiladas por el script.",
+    "Las deducciones finales obtenidas tras contrastar el análisis de datos y los objetivos planteados.",
+    "La selección inicial de los servidores de prueba y el marco operativo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La búsqueda de literatura pertenece a la fase de revisión bibliográfica.",
+    "Incorrecto. Esto corresponde a la recopilación de datos y a la muestra.",
+    "Correcto. Las conclusiones sintetizan los hallazgos principales respondiendo al problema de investigación.",
+    "Incorrecto. Eso forma parte del diseño del marco operativo inicial."
+   ],
+   "pistas": [
+    "Piensa en el cierre lógico del documento de investigación.",
+    "Son afirmaciones que responden directamente a si se cumplieron las metas del estudio.",
+    "Se redactan después de analizar los datos y discutir los resultados obtenidos."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 24
+}

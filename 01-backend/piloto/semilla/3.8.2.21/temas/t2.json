@@ -1,0 +1,225 @@
+{
+ "tema": "t2",
+ "explicacion": "En la ingeniería de software, la importancia estratégica de la calidad no se limita a corregir errores al final del desarrollo, sino a integrarla como un pilar fundamental para el éxito empresarial y la satisfacción del cliente. Para gestionar la calidad de forma adecuada, es vital diferenciar tres conceptos interconectados: el error, el defecto y la falla. Un error es una equivocación humana cometida por el desarrollador al escribir código o interpretar un requisito. Si ese error permanece oculto, se convierte en un defecto o bug dentro del artefacto de software. Finalmente, cuando el usuario ejecuta el sistema y el defecto se manifiesta provocando un comportamiento incorrecto o una interrupción, ocurre una falla visible en operación. Analizar cómo evoluciona un error humano hasta convertirse en una falla operativa permite a los equipos establecer estrategias preventivas y correctivas en el ciclo de vida del software, optimizando costos y asegurando la confiabilidad del producto final entregado a la organización.",
+ "ejemplo": "Un programador olvida validar que un campo de entrada sea numérico (esto es un Error). Como consecuencia, el código contiene una sentencia mal estructurada que no maneja texto (esto es un Defecto). Al desplegar la aplicación, un usuario ingresa letras en dicho campo, causando que el sistema colapse y se cierre inesperadamente (esta es la Falla).",
+ "comprobar": [
+  {
+   "id": "t2-q1",
+   "concepto": "Estrategia de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Por qué se considera que la calidad del software tiene un valor estratégico en una organización según la ingeniería de software?",
+   "opciones": [
+    "Porque elimina por completo la necesidad de realizar pruebas al final de cada sprint de desarrollo.",
+    "Porque permite alinear el desarrollo con los objetivos del negocio, reduciendo costos y garantizando la satisfacción del cliente.",
+    "Porque incrementa la cantidad de líneas de código escritas por semana por cada programador junior.",
+    "Porque evita que los clientes utilicen la documentación técnica provista por los analistas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Ninguna estrategia elimina las pruebas; al contrario, las organiza y distribuye en el ciclo de vida.",
+    "Correcta. La estrategia de calidad busca alinear el software con los objetivos organizacionales mediante la reducción de costos y la mejora continua.",
+    "Incorrecta. Las líneas de código no son una métrica de calidad ni forman parte de la estrategia de calidad.",
+    "Incorrecta. La documentación es un pilar de la calidad y los clientes no suelen usarla directamente como guía de usuario."
+   ],
+   "pistas": [
+    "Piensa en cómo la calidad apoya los objetivos generales de una empresa.",
+    "Relaciona la calidad con el impacto financiero y la satisfacción de quien compra o usa el sistema.",
+    "Descartas las opciones que hablan de eliminar pruebas o medir líneas de código."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q2",
+   "concepto": "Errores",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En el contexto del desarrollo de software, ¿cuál de las siguientes situaciones representa analíticamente un 'error'?",
+   "opciones": [
+    "Un desarrollador malinterpreta la especificación de requerimientos al diseñar la interfaz de usuario.",
+    "El sistema se congela cuando tres usuarios intentan generar un reporte simultáneamente en producción.",
+    "El cliente rechaza el software porque no cumple con la normativa de seguridad descrita en el contrato.",
+    "Una línea de código contiene una variable mal escrita que no compila en el entorno de desarrollo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Un error es una acción humana incorrecta, como la mala interpretación mental o conceptual de un requisito.",
+    "Incorrecta. Esto describe una falla operativa manifestada en el entorno de producción.",
+    "Incorrecta. Esto refleja un incumplimiento general del producto frente al contrato, no la acción mental errónea inicial.",
+    "Incorrecta. Esto es un defecto estático en el código fuente, resultado de un error previo."
+   ],
+   "pistas": [
+    "Recuerda que el error proviene directamente del factor humano.",
+    "Busca la opción donde una persona comete una equivocación conceptual o de interpretación.",
+    "Distingue entre la acción mental del creador y el resultado físico en el código o sistema."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q3",
+   "concepto": "Defectos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cómo se define y analiza correctamente un 'defecto' dentro de los productos de software?",
+   "opciones": [
+    "Es la equivocación mental que comete el analista al conversar con el cliente por primera vez.",
+    "Es una anomalía estática o imperfección presente en el código o en la documentación causada por un error humano.",
+    "Es el colapso total del servidor debido a un corte de energía eléctrico externo.",
+    "Es la insatisfacción general del cliente con el precio acordado para el desarrollo del sistema."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Esto corresponde a la definición de error humano, no al defecto en el artefacto.",
+    "Correcta. El defecto es la manifestación física o documental del error dentro del producto de software.",
+    "Incorrecta. Un corte de energía es un factor ambiental externo, no un defecto del software.",
+    "Incorrecta. El precio es un aspecto comercial, no un defecto técnico o de artefacto."
+   ],
+   "pistas": [
+    "Piensa en dónde se aloja el defecto una vez que el desarrollador comete una equivocación.",
+    "El defecto reside en los artefactos creados, como el código o los diseños.",
+    "No lo confundas con el error humano ni con una falla en ejecución."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q4",
+   "concepto": "Fallas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si analizamos el comportamiento operacional de un sistema, ¿cuándo podemos afirmar que ha ocurrido una 'falla'?",
+   "opciones": [
+    "Cuando el arquitecto de software olvida documentar los diagramas de clases en la fase inicial.",
+    "Cuando el jefe de proyecto calcula mal el presupuesto estimado para el mantenimiento correctivo.",
+    "Cuando el software se ejecuta y se aparta de su comportamiento esperado, afectando al usuario final.",
+    "Cuando el equipo de desarrollo detecta una variable mal escrita antes de compilar el programa."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La falta de documentación es un defecto en los artefactos, no una falla operativa.",
+    "Incorrecta. Un error de presupuesto es un problema de gestión, no una falla de ejecución del software.",
+    "Correcta. La falla ocurre estrictamente en tiempo de ejecución cuando el software muestra un comportamiento incorrecto ante el usuario.",
+    "Incorrecta. Detectar algo antes de compilar es hallar un defecto o prevenir un error, no una falla en ejecución."
+   ],
+   "pistas": [
+    "La falla solo se hace visible cuando el sistema está en funcionamiento.",
+    "Piensa en el momento en que el usuario interactúa y el sistema le falla.",
+    "Distingue la ejecución dinámica de los errores estáticos de diseño."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q5",
+   "concepto": "Estrategia de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la integración del aseguramiento de calidad en las organizaciones de ingeniería de software, ¿cuál es el propósito principal de una estrategia de calidad?",
+   "opciones": [
+    "Eliminar la necesidad de interactuar con el cliente durante todo el ciclo de vida del proyecto.",
+    "Sancionar a los desarrolladores cada vez que introduzcan un defecto en el repositorio de código.",
+    "Prevenir la introducción de errores y detectar defectos tempranamente antes de que se conviertan en fallas.",
+    "Aumentar artificialmente las horas facturadas al cliente mediante la repetición de procesos burocráticos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. El cliente y sus requerimientos son fundamentales en cualquier estrategia de calidad moderna.",
+    "Incorrecta. La calidad busca mejorar los procesos, no implementar sanciones punitivas al personal.",
+    "Correcta. Una estrategia de calidad se enfoca en la prevención y en la detección temprana para mitigar impactos negativos.",
+    "Incorrecta. La calidad busca optimizar costos, no generar burocracia innecesaria o cobros artificiales."
+   ],
+   "pistas": [
+    "Enfócate en la prevención versus la corrección tardía.",
+    "Una buena estrategia actúa antes de que los problemas lleguen a producción.",
+    "Descartas las opciones basadas en castigos o burocracia."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t2-q6",
+   "concepto": "Errores",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué relación analítica existe entre la capacitación del personal técnico y la ocurrencia de errores en ingeniería de software?",
+   "opciones": [
+    "Los errores ocurren únicamente por fallas en el hardware, por lo que la capacitación del personal es irrelevante.",
+    "Capacitar al personal elimina los defectos ya existentes en el código heredado de otros proyectos.",
+    "Una adecuada formación técnica reduce la probabilidad de que los desarrolladores cometan errores conceptuales o de codificación.",
+    "La capacitación técnica incrementa directamente el número de fallas operativas en los sistemas desplegados."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Los errores se originan en la mente humana y en los procesos, no solo en el hardware.",
+    "Incorrecta. Capacitar previene nuevos errores, pero corregir código heredado requiere refactorización y pruebas.",
+    "Correcta. Al mejorar las habilidades y conocimientos del equipo, se mitiga el origen humano de los errores.",
+    "Incorrecta. La capacitación busca reducir fallas, no aumentarlas."
+   ],
+   "pistas": [
+    "Piensa en el origen humano del error.",
+    "¿Cómo afecta el conocimiento y la habilidad a la hora de diseñar o programar?",
+    "Relaciona la formación del equipo con la prevención de equivocaciones."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q7",
+   "concepto": "Defectos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la relación causal en un proyecto, ¿qué sucede si un defecto permanece oculto a lo largo de las revisiones y pruebas del ciclo de vida?",
+   "opciones": [
+    "Desaparece por sí solo gracias a los mecanismos de auto-reparación de los lenguajes de programación modernos.",
+    "Se transforma en un error humano reversible en la mente del cliente.",
+    "Tiene una alta probabilidad de manifestarse como una falla cuando el software sea ejecutado por el usuario final.",
+    "Se convierte automáticamente en una estrategia de calidad exitosa para la organización."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. El software no se auto-repara por sí solo; los defectos permanecen hasta que se corrigen.",
+    "Incorrecta. El defecto no puede modificar el pensamiento del cliente de manera retroactiva.",
+    "Correcta. Un defecto no detectado en fases tempranas suele avanzar y convertirse en una falla en producción.",
+    "Incorrecta. Un defecto nunca es una estrategia exitosa."
+   ],
+   "pistas": [
+    "Sigue el flujo lógico: Error -> Defecto -> Falla.",
+    "Si un defecto no se atrapa a tiempo en las pruebas, ¿dónde terminará afectando?",
+    "Piensa en el impacto final sobre el sistema en operación."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

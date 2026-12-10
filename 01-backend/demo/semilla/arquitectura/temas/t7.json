@@ -1,0 +1,225 @@
+{
+ "tema": "t7",
+ "explicacion": "COTS significa Commercial Off-The-Shelf y se refiere a componentes o productos de software comercial listos para usar que se adquieren de proveedores externos en lugar de desarrollarse internamente desde cero. En la arquitectura de software y las estrategias de reutilización, los componentes COTS permiten a las organizaciones reducir costos y acelerar los tiempos de entrega al integrar soluciones ya probadas en el mercado, tales como sistemas de bases de datos, pasarelas de pago o motores de reportes. Sin embargo, su adopción requiere un proceso riguroso de integración de componentes, dado que el equipo de desarrollo no posee el código fuente ni el control absoluto sobre su evolución interna. Por esta razón, los arquitectos deben diseñar interfaces, adaptadores o conectores que permitan comunicar el software comercial con el resto de la aplicación, garantizando interoperabilidad y compatibilidad sin comprometer los requerimientos arquitectónicos globales del sistema informático en desarrollo.",
+ "ejemplo": "Una empresa que construye una tienda virtual decide no programar un motor de procesamiento de tarjetas desde cero; en su lugar, adquiere e integra una pasarela de pagos COTS ya certificada mediante conectores API estándar.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "Componentes COTS",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué significan las siglas COTS en el contexto de la reutilización y arquitectura de software?",
+   "opciones": [
+    "Commercial Off-The-Shelf",
+    "Customized Object Technical Software",
+    "Component Oriented Technical Standard",
+    "Centralized Operational Testing System"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque COTS corresponde a Commercial Off-The-Shelf, que describe productos comerciales estándar disponibles en el mercado.",
+    "Es incorrecta porque no existe esa terminología en los modelos de reúso arquitectónico.",
+    "Es incorrecta porque confunde el término con conceptos de programación orientada a componentes.",
+    "Es incorrecta porque COTS no alude a sistemas de prueba ni a operaciones centralizadas."
+   ],
+   "pistas": [
+    "Se trata de un acrónimo en inglés asociado a productos comerciales ya listos.",
+    "La primera palabra alude a su naturaleza comercial de venta al público.",
+    "La frase en inglés se traduce como componentes comerciales listos para ser bajados del estante."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "Componentes COTS",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es una característica fundamental que identifica a un componente COTS?",
+   "opciones": [
+    "Haber sido diseñado sin interfaces estándar para evitar el acoplamiento con otros sistemas.",
+    "Incluir obligatoriamente la entrega del código fuente completo para su modificación interna.",
+    "Haber sido desarrollado a la medida de forma exclusiva por el equipo interno de la empresa.",
+    "Estar disponible comercialmente para ser adquirido y utilizado de inmediato por múltiples clientes."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque los COTS requieren interfaces estandarizadas precisamente para permitir su conexión.",
+    "Es incorrecta porque la gran mayoría de los COTS son cajas negras que no suministran código fuente.",
+    "Es incorrecta porque el software a medida es lo opuesto a un producto COTS.",
+    "Es correcta porque los COTS se caracterizan por ser piezas comerciales prefabricadas y empaquetadas para su venta o licenciamiento."
+   ],
+   "pistas": [
+    "Recuerda que este tipo de componente no se crea desde cero para un solo cliente.",
+    "Piensa en el significado de 'off-the-shelf' o producto empaquetado de venta directa.",
+    "Busca la opción que describe disponibilidad inmediata en el mercado comercial para diversos compradores."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "Software comercial",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es una limitación habitual que enfrentan los desarrolladores al adquirir software comercial de terceros?",
+   "opciones": [
+    "La obligación de programar desde cero todas las interfaces gráficas y de comunicación.",
+    "Imposibilidad de ejecutar el software en sistemas operativos convencionales o comerciales.",
+    "Falta de acceso al código fuente y nulo control directo sobre el ciclo de vida del producto.",
+    "La incompatibilidad absoluta y permanente con cualquier mecanismo de integración por conectores."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta porque muchos productos comerciales ya incluyen interfaces de usuario o componentes listos.",
+    "Es incorrecta porque el software comercial se diseña típicamente para ser compatible con plataformas populares.",
+    "Es correcta porque el comprador depende del proveedor externo para mantenimientos, parches y evolución, careciendo del código fuente.",
+    "Es incorrecta porque el software comercial puede integrarse mediante adaptadores y conectores estándar."
+   ],
+   "pistas": [
+    "Analiza qué sucede cuando una empresa compra un producto de caja negra frente a hacerlo en casa.",
+    "Considera quién es el dueño del código y quién decide cuándo actualizar la solución.",
+    "La restricción más común tiene que ver con no poder alterar la implementación interna ni modificar libremente el código."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Software comercial",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el beneficio primordial por el que se elige incorporar software comercial en una arquitectura de software?",
+   "opciones": [
+    "Reducir los tiempos de desarrollo y costos aprovechando capacidades preexistentes del mercado.",
+    "Garantizar que no existirán fallas ni vulnerabilidades de seguridad en el sistema final.",
+    "Eliminar por completo la necesidad de pruebas de calidad en todo el sistema receptor.",
+    "Asegurar que el sistema final no requiera ningún tipo de mantenimiento posterior."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque adquirir un software comercial probado evita el gasto de inventar la rueda y acelera la salida a producción.",
+    "Es incorrecta porque ningún software, comercial o propio, garantiza la ausencia total de errores o fallos.",
+    "Es incorrecta porque siempre es mandatorio realizar pruebas de integración y aceptación.",
+    "Es incorrecta porque todo sistema integrado continúa requiriendo mantenimiento y soporte."
+   ],
+   "pistas": [
+    "Piensa en las razones por las que una empresa prefiere comprar un producto en lugar de fabricarlo.",
+    "Relaciona la adquisición de software listo con el cronograma y el presupuesto del proyecto.",
+    "El beneficio clave es el ahorro de tiempo de programación y menor costo de desarrollo inicial."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "Integración de componentes",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En la integración de componentes COTS, ¿qué elemento de software se utiliza frecuentemente para mediar entre interfaces incompatibles?",
+   "opciones": [
+    "Un esquema de base de datos relacional.",
+    "Un sistema operativo de tiempo real.",
+    "Un compilador nativo de bajo nivel.",
+    "Un adaptador o conector de software."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque la base de datos almacena información pero no funge como puente entre interfaces dispares.",
+    "Es incorrecta porque un sistema operativo es una plataforma base y no un conector arquitectónico puntual.",
+    "Es incorrecta porque los compiladores traducen código, no resuelven diferencias de contratos de interfaz en tiempo de ejecución.",
+    "Es correcta porque los adaptadores y envoltorios (wrappers) reconcilian las diferencias de comunicación entre la aplicación y el COTS."
+   ],
+   "pistas": [
+    "Identifica qué mecanismo arquitectónico permite conectar dos piezas cuyas firmas o protocolos no encajan.",
+    "Recuerda los elementos que actúan como traductores o puentes entre módulos.",
+    "El término clave describe una pieza intermedia que adapta una interfaz a otra esperada."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "Integración de componentes",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el principal reto técnico asociado a la integración de componentes provenientes de terceros?",
+   "opciones": [
+    "Impedir que el componente integrado intercambie mensajes o datos con la aplicación.",
+    "Transformar obligatoriamente todo el código del componente externo a lenguaje ensamblador.",
+    "Evitar que el componente cuente con documentación o especificación técnica.",
+    "Asegurar la interoperabilidad y el manejo de incompatibilidades entre las partes."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque el propósito de integrar un componente es precisamente que interactúe y colabore con el resto.",
+    "Es incorrecta porque la integración no exige convertir componentes a ensamblador.",
+    "Es incorrecta porque la falta de documentación es un obstáculo indeseado y no un objetivo técnico.",
+    "Es correcta porque armonizar datos, protocolos y comportamiento de software ajeno con el propio representa el mayor desafío."
+   ],
+   "pistas": [
+    "Piensa en el problema recurrente cuando se intentan unir dos sistemas creados por equipos distintos.",
+    "El objetivo es lograr que dos sistemas diferentes se entiendan e intercambien datos sin conflicto.",
+    "La dificultad radica en hacer que sistemas con diferentes formatos o protocolos operen en armonía."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "Componentes COTS",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes opciones representa un ejemplo típico de componente COTS integrado en una solución de software?",
+   "opciones": [
+    "Un script temporal de prueba borrado al culminar la etapa de desarrollo.",
+    "Un algoritmo de ordenamiento codificado internamente por un practicante de la empresa.",
+    "Una función matemática privada escrita exclusivamente para calcular un impuesto local.",
+    "Un sistema gestor de bases de datos relacional comercial adquirido bajo licencia para persistencia."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta porque un script temporal de prueba no constituye un componente de software comercial.",
+    "Es incorrecta porque representa desarrollo propio a medida y no un producto comercial externo.",
+    "Es incorrecta porque es código a medida creado específicamente para una regla de negocio interna.",
+    "Es correcta porque un motor de bases de datos comercial es un software estándar listo para usar y vendido por un proveedor."
+   ],
+   "pistas": [
+    "Busca una opción donde el software sea un producto maduro, distribuido comercialmente por un tercero.",
+    "El software no debe haber sido programado por los desarrolladores del proyecto actual.",
+    "Un motor de persistencia creado y vendido por un fabricante especializado encaja en esta definición."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 29
+}

@@ -1,0 +1,32 @@
+{
+  "recomendaciones_http_e2e": {
+    "n": 100,
+    "mean_ms": 16.407,
+    "p50_ms": 15.481,
+    "p95_ms": 21.607,
+    "p99_ms": 25.087,
+    "max_ms": 25.378
+  },
+  "_entorno": {
+    "python": "3.14.6",
+    "so": "Windows-11-10.0.26200-SP0",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "nucleos": 8
+  },
+  "ingesta_http_e2e": {
+    "n": 100,
+    "mean_ms": 6.248,
+    "p50_ms": 5.998,
+    "p95_ms": 7.749,
+    "p99_ms": 9.152,
+    "max_ms": 9.162
+  },
+  "ranking_top_n_1000_materiales": {
+    "n": 100,
+    "mean_ms": 1.295,
+    "p50_ms": 1.186,
+    "p95_ms": 1.85,
+    "p99_ms": 1.941,
+    "max_ms": 2.317
+  }
+}

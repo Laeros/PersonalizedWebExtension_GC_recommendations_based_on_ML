@@ -1,0 +1,225 @@
+{
+ "tema": "t5",
+ "explicacion": "Las solicitudes de cambio son mecanismos formales dentro del control de la configuración del software para proponer modificaciones a elementos ya establecidos en una línea base. Cuando surge una nueva necesidad o se detecta un error, no se altera el código directamente; en su lugar, se genera una Petición de Cambio o RFC (Request for Change). Este documento describe la modificación requerida, su justificación y el elemento afectado. A continuación, se efectúa el Registro de solicitudes en un repositorio o herramienta de seguimiento, lo que asigna un identificador único para monitorear el estado del pedido y evitar pérdidas de información. Finalmente, se realiza una Evaluación de impacto, donde el equipo técnico analiza cómo afectará la modificación propuesta a otros módulos, al cronograma, a los costos y a los riesgos del proyecto. Este flujo estructurado asegura que cualquier alteración al software sea transparente, justificada y controlada antes de tomar decisiones sobre su aprobación.",
+ "ejemplo": "Un cliente solicita agregar autenticación biométrica en una aplicación móvil bancaria ya desplegada en línea base. En lugar de programarlo de inmediato, el líder técnico genera la solicitud RFC-042 detallando la funcionalidad requerida y su justificación. Luego, la ingresa en el registro central de solicitudes con el estado 'Recibida'. El equipo procede con la evaluación de impacto: identifica que afectará al módulo de inicio de sesión y a la base de datos de usuarios, estimando un esfuerzo de 30 horas y un riesgo de incompatibilidad con dispositivos antiguos. Con estos datos documentados, la solicitud queda formalmente lista para su posterior revisión.",
+ "comprobar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Petición de cambio (RFC)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un cliente solicita informalmente por correo electrónico añadir un botón de exportación a PDF en un módulo de facturación que ya forma parte de una línea base. Según las buenas prácticas de control de configuración, ¿qué acción debe aplicar el equipo técnico en primer lugar?",
+   "opciones": [
+    "Modificar directamente la línea base del sistema para reflejar el cambio sin generar documentación previa.",
+    "Codificar e incorporar el botón de inmediato para satisfacer la necesidad del cliente sin demoras.",
+    "Rechazar definitivamente la solicitud por no haber sido enviada durante la fase de levantamiento de requisitos.",
+    "Formalizar la petición elaborando un documento de solicitud de cambio (RFC) con la descripción y justificación del pedido."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Las líneas base no se modifican directamente ni sin seguir un procedimiento documentado y autorizado.",
+    "Incorrecta. Modificar el software directamente sin un registro formal rompe el control de configuración y genera descontrol en la línea base.",
+    "Incorrecta. Los cambios durante el ciclo de vida son normales; no deben rechazarse de inmediato, sino encauzarse mediante el proceso formal de cambio.",
+    "Correcta. Toda propuesta de modificación a un elemento controlado debe formalizarse mediante una Petición de Cambio (RFC) que detalle qué se requiere y por qué."
+   ],
+   "pistas": [
+    "Identifica cuál es el mecanismo formal para canalizar peticiones que no provienen de un canal estructurado.",
+    "Recuerda qué instrumento documenta qué se quiere cambiar y por qué antes de realizar cualquier trabajo.",
+    "Debes elegir la opción que transforma una comunicación informal en un artefacto estructurado denominado RFC."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q2",
+   "concepto": "Registro de solicitudes",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante el desarrollo de un módulo, varios integrantes del equipo reciben propuestas de cambio verbales y por mensajería instantánea, provocando que varias solicitudes se olviden o se atiendan por duplicado. ¿Qué solución práctica debe aplicarse para mitigar este descontrol?",
+   "opciones": [
+    "Prohibir que los usuarios y clientes propongan cambios al software una vez iniciado el proyecto.",
+    "Permitir únicamente solicitudes telefónicas para atenderlas en orden de llegada sin guardar historial.",
+    "Implementar un registro centralizado de solicitudes que asigne un código único y estado a cada petición recibida.",
+    "Crear ramas de código independientes de forma inmediata para cada cambio sugerido sin anotarlo en ninguna lista."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Los proyectos deben aceptar cambios gestionados; prohibirlos no es viable ni responde a la gestión de configuración.",
+    "Incorrecta. Las llamadas no dejan evidencia ni trazabilidad verificable, aumentando el riesgo de omisiones.",
+    "Correcta. Un registro formal y centralizado permite inventariar, asignar identificadores únicos, evitar duplicados y rastrear el avance de cada solicitud.",
+    "Incorrecta. Modificar el repositorio de código sin un control de solicitudes previo incrementa la divergencia y el caos técnico."
+   ],
+   "pistas": [
+    "El problema principal es la pérdida de trazabilidad y la falta de un punto único de consolidación.",
+    "Piensa en la actividad que otorga un identificador y almacena los datos de las peticiones para su seguimiento.",
+    "La solución consiste en registrar y catalogar sistemáticamente cada solicitud en un repositorio o lista común."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Evaluación de impacto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se ha presentado una solicitud para modificar la estructura de la base de datos de usuarios en un sistema en producción. Al aplicar la etapa de evaluación de impacto, ¿cuál de las siguientes tareas debe ejecutar el equipo?",
+   "opciones": [
+    "Identificar los módulos dependientes, estimar el tiempo de adaptación, los costos y los posibles riesgos técnicos.",
+    "Notificar al cliente que el cambio fue completado sin necesidad de análisis técnico adicional.",
+    "Actualizar el código de producción inmediatamente para observar empíricamente qué componentes fallan.",
+    "Eliminar las versiones anteriores de la base de datos para asegurar espacio de almacenamiento."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. La evaluación de impacto consiste en analizar cómo la modificación afectará a otros elementos, cuantificando esfuerzo, costos, cronograma y riesgos.",
+    "Incorrecta. La evaluación de impacto es un análisis previo a la implementación y aprobación; no implica que el cambio esté finalizado.",
+    "Incorrecta. Probar cambios directamente en producción es una mala práctica que pone en riesgo la estabilidad del sistema.",
+    "Incorrecta. Borrar versiones previas elimina el historial y la capacidad de restauración, violando la gestión de configuración."
+   ],
+   "pistas": [
+    "Considera qué significa prever las consecuencias técnicas y de gestión antes de tocar el código.",
+    "La evaluación requiere analizar cómo repercute la modificación en el resto del sistema y en los recursos.",
+    "Busca la alternativa que involucre dimensionar dependencias, riesgos, tiempos y esfuerzos de la solicitud."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Petición de cambio (RFC)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un analista técnico debe redactar una Petición de Cambio (RFC) para reemplazar una librería obsoleta de cifrado. ¿Qué conjunto de datos es indispensable que contenga este artefacto para que cumpla su propósito?",
+   "opciones": [
+    "Un acta de cierre definitivo del proyecto de software.",
+    "El código binario ya compilado y la factura del proveedor de alojamiento.",
+    "Únicamente la firma de aprobación de la gerencia sin explicaciones técnicas del elemento a cambiar.",
+    "Descripción detallada del cambio propuesto, elemento de configuración afectado y motivo o justificación técnica."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. La RFC es un instrumento operativo del control de cambios, no un documento de finalización contractual del proyecto.",
+    "Incorrecta. La RFC se elabora antes de la implementación, por lo que no contiene binarios compilados de la solución.",
+    "Incorrecta. La solicitud describe la necesidad técnica y antecede a la aprobación; no es un documento de firma en blanco.",
+    "Correcta. Una RFC debe definir con claridad qué se desea cambiar, sobre qué elemento específico recae la modificación y las razones que la fundamentan."
+   ],
+   "pistas": [
+    "Piensa en los datos mínimos que alguien necesita conocer para comprender qué se quiere cambiar y por qué.",
+    "El documento debe individualizar el objeto afectado y la razón de la propuesta.",
+    "Revisa la opción que reúne la descripción técnica, el componente involucrado y su justificación."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Registro de solicitudes",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El líder de proyecto necesita auditar el estado de la solicitud 'RFC-104' para saber si ya fue evaluada o si sigue pendiente. ¿En qué elemento debe apoyarse para consultar de forma inmediata esta información histórica y de seguimiento?",
+   "opciones": [
+    "En el registro de solicitudes de cambio, donde se actualiza el estado y metadatos de cada petición.",
+    "En el archivo ejecutable final entregado a los usuarios.",
+    "En el manual de usuario impreso del sistema.",
+    "En el código fuente de los controladores de la aplicación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. El registro de solicitudes almacena el identificador, la fecha, el solicitante y el estado actualizado (ej. pendiente, evaluada, aprobada) de cada RFC.",
+    "Incorrecta. El ejecutable contiene la lógica de la aplicación compilada, no el historial administrativo de cambios.",
+    "Incorrecta. El manual de usuario describe cómo usar el software, no el seguimiento interno de peticiones de cambio.",
+    "Incorrecta. El código fuente refleja la implementación técnica, pero no gestiona el flujo de estados de las solicitudes."
+   ],
+   "pistas": [
+    "Busca el repositorio o instrumento donde se centraliza la bitácora de todas las peticiones.",
+    "Es la herramienta encargada de brindar trazabilidad al ciclo de vida de cada solicitud.",
+    "Elige la opción que menciona explícitamente el registro donde se consignan los metadatos y estados."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q6",
+   "concepto": "Evaluación de impacto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo omite evaluar el impacto de una solicitud que proponía cambiar el formato de fecha en los reportes contables. Tras implementar la modificación, las interfaces que sincronizan datos con el banco central fallaron. ¿Qué aspecto de la evaluación de impacto habría evitado esta falla?",
+   "opciones": [
+    "El análisis de dependencias técnicas e interfaces con sistemas externos antes de ejecutar el cambio.",
+    "La omisión deliberada de pruebas de regresión en el sistema.",
+    "La compra de nuevos servidores de mayor capacidad computacional.",
+    "El reemplazo inmediato del cliente por no avisar de las consecuencias."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. La evaluación de impacto examina las dependencias e integraciones externas; al identificar qué módulos consumían el formato anterior, se habrían anticipado y evitado los errores.",
+    "Incorrecta. Omitir pruebas empeora el escenario; las pruebas son necesarias para validar el software.",
+    "Incorrecta. La falla fue de incompatibilidad de formatos de datos, no por falta de capacidad o hardware.",
+    "Incorrecta. La responsabilidad de analizar los impactos técnicos dentro del sistema es del equipo de ingeniería, no del cliente."
+   ],
+   "pistas": [
+    "El error se produjo debido a que un componente externo dependía del formato modificado.",
+    "La evaluación de impacto debe contemplar qué otros sistemas o módulos interactúan con el elemento modificado.",
+    "Selecciona la opción que apunta al estudio previo de dependencias e interfaces."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Petición de cambio (RFC)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En una auditoría de configuración de software, el evaluador constata que en el repositorio se realizaron 15 modificaciones al código sin ninguna solicitud formal que las respalde. ¿Qué principio de la gestión de solicitudes de cambio se ha vulnerado en este escenario?",
+   "opciones": [
+    "El principio de trazabilidad, que exige que toda alteración a la configuración esté sustentada por una petición de cambio (RFC) registrada.",
+    "El principio de entrega continua sin control de versiones.",
+    "El principio de optimización de memoria en la compilación de código fuente.",
+    "El principio de modularidad de bases de datos relacionales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Cada cambio debe tener origen en una RFC registrada para garantizar trazabilidad y saber qué se modificó, quién lo pidió y con qué justificación.",
+    "Incorrecta. La entrega continua no exime el control de cambios ni promueve la ausencia de versiones controladas.",
+    "Incorrecta. La optimización de memoria es un aspecto de rendimiento de software, no un principio de control de cambios.",
+    "Incorrecta. La modularidad de bases de datos es un concepto de diseño estructural, no del proceso de solicitudes de cambio."
+   ],
+   "pistas": [
+    "Reflexiona sobre la necesidad de saber el origen y justificación de cualquier cambio en el software.",
+    "Sin un documento formal que inicie el cambio, se pierde el rastro entre lo solicitado y lo implementado.",
+    "Busca el concepto que relaciona la RFC con la capacidad de auditar y rastrear modificaciones."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 57
+}

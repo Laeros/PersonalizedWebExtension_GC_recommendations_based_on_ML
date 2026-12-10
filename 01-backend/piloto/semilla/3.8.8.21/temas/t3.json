@@ -1,0 +1,225 @@
+{
+ "tema": "t3",
+ "explicacion": "Las Lógicas Descriptivas (DL) son una familia de lenguajes de representación del conocimiento basados en la lógica formal, específicamente diseñados para estructurar y razonar sobre dominios de conocimiento de manera formal. En las DL, los elementos principales son los conceptos (que representan conjuntos de objetos), los roles (que representan relaciones binarias entre objetos) y los individuos (que representan objetos concretos). La sintaxis define cómo se construyen formalmente las expresiones utilizando constructores lógicos, mientras que la semántica asigna un significado preciso a dichas expresiones mediante la teoría de conjuntos y modelos matemáticos. La expresividad se refiere a la capacidad del lenguaje para representar diversos tipos de conocimiento y restricciones complejas. Por su parte, la decidibilidad garantiza que los algoritmos computacionales puedan determinar siempre, en un tiempo finito, si una afirmación lógica es verdadera o falsa, o si una ontología es consistente, lo cual es fundamental para el desarrollo de herramientas informáticas y motores de inferencia eficientes en la Web Semántica.",
+ "ejemplo": "Consideremos una Lógica Descriptiva básica donde definimos el concepto 'Madre' como la intersección entre el concepto 'Mujer' y el rol 'tieneHijo' valorado al menos con el concepto 'Persona'. Sintácticamente se escribe como: Madre $\\equiv$ Mujer $\\sqcap$ $\\exists$tieneHijo.Persona. Semánticamente, un individuo pertenece al concepto Madre si y solo si es interpretado como una mujer en el dominio y está relacionado mediante el rol 'tieneHijo' con al menos un individuo que pertenece al conjunto de las personas.",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "Sintaxis",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué define la sintaxis en el contexto de las Lógicas Descriptivas?",
+   "opciones": [
+    "La cantidad máxima de relaciones complejas que un lenguaje puede soportar sin perder rendimiento.",
+    "El conjunto de reglas formales que determinan cómo se pueden combinar los símbolos y constructores para formar expresiones válidas.",
+    "El significado exacto y la interpretación matemática de los conceptos mediante teoría de conjuntos.",
+    "La garantía matemática de que un algoritmo terminará de ejecutarse en un tiempo finito."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esto se relaciona más con la expresividad y la complejidad computacional.",
+    "Correcto. La sintaxis se encarga estrictamente de la estructura formal y las reglas de combinación de símbolos.",
+    "Incorrecto. Esto corresponde a la semántica, no a la sintaxis.",
+    "Incorrecto. Esto describe la propiedad de decidibilidad."
+   ],
+   "pistas": [
+    "Piensa en la gramática y la estructura visual de las expresiones.",
+    "La sintaxis no se ocupa de qué significan las cosas, sino de cómo se escriben correctamente.",
+    "Se relaciona con las reglas de construcción de fórmulas usando operadores lógicos."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Semántica",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de la semántica en una Lógica Descriptiva?",
+   "opciones": [
+    "Determinar las reglas gramaticales para escribir fórmulas sin errores de tipeo.",
+    "Asegurar que los algoritmos de razonamiento encuentren respuestas en tiempo finito.",
+    "Establecer el significado formal de las expresiones lógicas mediante la interpretación en conjuntos.",
+    "Medir la cantidad de constructores lógicos disponibles para modelar dominios."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las reglas gramaticales pertenecen al ámbito de la sintaxis.",
+    "Incorrecto. La terminación en tiempo finito corresponde a la decidibilidad.",
+    "Correcto. La semántica dota de significado a las fórmulas mediante interpretaciones formales basadas en teoría de conjuntos.",
+    "Incorrecto. La cantidad de constructores define la expresividad."
+   ],
+   "pistas": [
+    "Piensa en el concepto de significado en lugar de la estructura.",
+    "Utiliza la teoría de conjuntos para relacionar símbolos con el mundo real o dominios interpretados.",
+    "Responde a la pregunta de qué significan realmente los conceptos y roles."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Expresividad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿A qué se refiere la expresividad dentro de las Lógicas Descriptivas?",
+   "opciones": [
+    "A la velocidad con la que los motores de razonamiento procesan las consultas.",
+    "A las reglas estrictas de escritura de símbolos y operadores lógicos.",
+    "A la capacidad del lenguaje para representar diversos y complejos tipos de conocimiento del mundo real.",
+    "A la propiedad matemática de garantizar la terminación de los algoritmos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La velocidad se relaciona con el rendimiento y la eficiencia de los razonadores.",
+    "Incorrecto. Las reglas de escritura forman parte de la sintaxis.",
+    "Correcto. La expresividad mide qué tan rico y detallado puede ser el modelo de conocimiento utilizando los constructores del lenguaje.",
+    "Incorrecto. La garantía de terminación es la decidibilidad."
+   ],
+   "pistas": [
+    "Piensa en cuán rico y detallado puede ser el modelo que creas.",
+    "Compara la capacidad de un lenguaje simple frente a uno complejo para describir restricciones.",
+    "Mide el poder de representación del lenguaje DL."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "Decidibilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante la propiedad de decidibilidad en las Lógicas Descriptivas?",
+   "opciones": [
+    "Porque incrementa la cantidad de constructores y relaciones complejas que se pueden modelar.",
+    "Porque garantiza que los algoritmos computacionales siempre terminarán su ejecución dando una respuesta correcta en tiempo finito.",
+    "Porque permite definir el significado exacto de los conceptos mediante la teoría de conjuntos.",
+    "Porque establece las reglas gramaticales para combinar conceptos y roles de forma válida."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Esto se relaciona con la expresividad.",
+    "Correcto. La decidibilidad asegura que los problemas de razonamiento no caigan en bucles infinitos y puedan ser resueltos por computadoras.",
+    "Incorrecto. Esto describe la semántica.",
+    "Incorrecto. Esto corresponde a la sintaxis."
+   ],
+   "pistas": [
+    "Piensa en la capacidad de un programa informático para no quedarse colgado eternamente.",
+    "Se relaciona con la certeza de obtener una respuesta algorítmica.",
+    "Asegura que el problema de razonamiento sea soluble computacionalmente."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Sintaxis",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un estudiante escribe una fórmula en DL omitiendo un paréntesis o usando un operador no definido, ¿qué aspecto de la lógica está violando principalmente?",
+   "opciones": [
+    "La semántica.",
+    "La expresividad.",
+    "La sintaxis.",
+    "La decidibilidad."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El significado del concepto no es el problema principal en un error tipográfico de estructura.",
+    "Incorrecto. La expresividad mide el poder de representación, no la correcta colocación de símbolos.",
+    "Correcto. Los errores de notación, símbolos incorrectos o mala estructura corresponden directamente a fallas en la sintaxis.",
+    "Incorrecto. La decidibilidad es una propiedad teórica algorítmica, no de un simple error tipográfico de paréntesis."
+   ],
+   "pistas": [
+    "Analiza el tipo de error cometido al redactar la fórmula.",
+    "Se trata de cómo se ven las reglas de formación de la expresión.",
+    "Involucra la correcta utilización de los símbolos permitidos en el lenguaje."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Semántica",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Cuando afirmamos que un concepto como 'Vehículo' engloba a todos los individuos que cumplen con ciertas características en un dominio determinado, ¿qué concepto estamos aplicando?",
+   "opciones": [
+    "La expresividad, al limitar el número de propiedades.",
+    "La sintaxis, al validar las reglas de escritura de la palabra.",
+    "La semántica, al interpretar el significado del concepto en el dominio.",
+    "La decidibilidad, al calcular el tiempo de respuesta del sistema."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No se refiere al límite de propiedades del lenguaje.",
+    "Incorrecto. No se están evaluando reglas de escritura tipográfica.",
+    "Correcto. La relación entre los símbolos del lenguaje y los individuos reales del dominio corresponde a la semántica.",
+    "Incorrecto. No se trata de tiempos de cómputo."
+   ],
+   "pistas": [
+    "Piensa en la conexión entre el concepto abstracto y los objetos del mundo real.",
+    "Involucra la interpretación formal del significado.",
+    "Define a qué elementos del dominio hace referencia el término."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "Expresividad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué ocurre típicamente si se diseña una Lógica Descriptiva con una expresividad extremadamente alta?",
+   "opciones": [
+    "Se pueden modelar dominios muy complejos, pero a menudo se compromete la decidibilidad o la eficiencia computacional.",
+    "Se simplifican automáticamente todas las reglas de la sintaxis y la gramática.",
+    "Se elimina por completo la necesidad de definir una semántica formal.",
+    "Se garantiza que los algoritmos de razonamiento funcionen de manera instantánea."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Existe un balance clásico en DL: a mayor expresividad, mayor complejidad computacional, lo que puede afectar la decidibilidad o eficiencia.",
+    "Incorrecto. La sintaxis no se simplifica por tener mayor expresividad.",
+    "Incorrecto. La semántica siempre es necesaria en la lógica formal.",
+    "Incorrecto. Suele ocurrir lo contrario: razonar con alta expresividad es más complejo y costoso."
+   ],
+   "pistas": [
+    "Piensa en el equilibrio o compromiso (trade-off) entre poder decir muchas cosas y poder calcularlas fácilmente.",
+    "Un lenguaje muy rico en constructores suele ser más difícil de procesar para las computadoras.",
+    "Relaciona la alta capacidad de representación con el costo computacional."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

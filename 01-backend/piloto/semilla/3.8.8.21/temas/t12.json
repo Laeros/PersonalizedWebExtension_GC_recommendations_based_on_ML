@@ -1,0 +1,225 @@
+{
+ "tema": "t12",
+ "explicacion": "En el contexto de la Web Semántica y las guías metodológicas, la negociación de contenidos es el mecanismo que permite a un servidor web seleccionar la representación óptima de un recurso (como HTML, RDF/XML o JSON-LD) basándose en las preferencias explícitas del cliente web enviadas en las cabeceras HTTP. Paralelamente, asegurar una adecuada calidad de datos implica verificar la precisión, consistencia y completitud de la información expuesta en la web. Cuando la estructura o la URI de un recurso cambia o se elimina sin un direccionamiento adecuado, ocurre un fallo en la dereferenciación, proceso mediante el cual los clientes web obtienen una descripción formal del recurso a partir de su URI. Por lo tanto, dominar estos conceptos permite diseñar soluciones interoperables y robustas donde los datos enlazados sean accesibles, comprensibles y de alta confiabilidad tanto para usuarios humanos como para agentes de software automatizados.",
+ "ejemplo": "Un cliente envía una solicitud HTTP GET pidiendo un recurso semántico con la cabecera 'Accept: application/rdf+xml'. El servidor aplica la negociación de contenidos para responder devolviendo el grafo RDF exacto en lugar de una página HTML tradicional, permitiendo una correcta dereferenciación del URI.",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Negociación de contenidos",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué componente o cabecera HTTP utiliza principalmente un cliente para indicar sus preferencias de formato al servidor durante la negociación de contenidos?",
+   "opciones": [
+    "La cabecera Host",
+    "La cabecera Accept",
+    "El parámetro RDF Schema",
+    "La etiqueta HTML Body"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La cabecera Host indica el nombre de dominio del servidor.",
+    "Correcto. La cabecera Accept especifica los tipos de medios que son aceptables para la respuesta.",
+    "Incorrecto. RDF Schema es un vocabulario para modelar, no una cabecera HTTP de negociación.",
+    "Incorrecto. El cuerpo de HTML no se utiliza en las cabeceras de solicitud para negociar formatos de datos."
+   ],
+   "pistas": [
+    "Piensa en cómo el cliente 'acepta' ciertos formatos.",
+    "Busca una cabecera HTTP que empiece con la letra A.",
+    "Se encuentra dentro de las solicitudes HTTP enviadas por el navegador o agente."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q2",
+   "concepto": "Dereferenciación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de la dereferenciación en el contexto de la Web Semántica y los datos enlazados?",
+   "opciones": [
+    "Traducir un archivo OWL a código fuente en lenguaje Java",
+    "Resolver un URI de un recurso para obtener una representación legible y estructurada sobre el mismo",
+    "Eliminar grafos duplicados dentro de una base de datos relacional",
+    "Comprimir consultas SPARQL complejas para acelerar la red"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La traducción a Java no corresponde al concepto de dereferenciación.",
+    "Correcto. La dereferenciación es el acto de acceder a un URI para obtener información descriptiva del recurso.",
+    "Incorrecto. La eliminación de duplicados se relaciona con la gestión de calidad o almacenamiento.",
+    "Incorrecto. La compresión de consultas no define el acceso mediante URIs."
+   ],
+   "pistas": [
+    "Relaciónalo con el uso de URIs en la web.",
+    "Piensa en qué sucede cuando haces clic o consultas un enlace semántico.",
+    "Consiste en obtener información a partir de un identificador web."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Calidad de datos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al integrar datos enlazados de múltiples fuentes, ¿cuál de las siguientes prácticas afecta negativamente la calidad de los datos?",
+   "opciones": [
+    "Utilizar ontologías estandarizadas y validadas con razonadores",
+    "Verificar la consistencia lógica mediante herramientas automáticas",
+    "Aplicar guías metodológicas para estructurar las fuentes semánticas",
+    "Mantener URIs inconsistentes, valores nulos no controlados y contradicciones en los triples RDF"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Usar ontologías estándar mejora la calidad y la interoperabilidad.",
+    "Incorrecto. La verificación automática asegura una mayor calidad.",
+    "Incorrecto. Las guías metodológicas ayudan a mantener un orden adecuado.",
+    "Correcto. Las inconsistencias, contradicciones y URIs mal gestionadas destruyen la calidad de los datos."
+   ],
+   "pistas": [
+    "Busca la opción que describe un problema o mala práctica.",
+    "Piensa en qué debilita la confianza en una base de conocimientos.",
+    "Involucra contradicciones y falta de control en los datos."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Negociación de contenidos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si un servidor web soporta tanto HTML como RDF/XML, ¿cómo resuelve el mecanismo de negociación de contenidos qué formato entregar cuando el cliente solicita ambos con igual prioridad?",
+   "opciones": [
+    "Convirtiendo automáticamente el servidor en un cliente SPARQL",
+    "Aplicando una política interna de preferencia de tipos configurada en el servidor",
+    "Borrando la base de datos de triples RDF",
+    "Rechazando la conexión de forma permanente mediante un error 500"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El servidor no se convierte en cliente por negociar contenidos.",
+    "Correcto. El servidor decide basándose en sus políticas de respaldo o predeterminadas cuando hay empate.",
+    "Incorrecto. Borrar la base de datos destruiría la información.",
+    "Incorrecto. Un error 500 indica fallo interno, no es el comportamiento de negociación."
+   ],
+   "pistas": [
+    "El servidor debe tomar una decisión por defecto.",
+    "Se relaciona con la configuración del lado del servidor.",
+    "Implica políticas predeterminadas ante solicitudes ambiguas."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q5",
+   "concepto": "Dereferenciación",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué estrategia se debe diseñar para asegurar una correcta dereferenciación en un sistema de datos enlazados?",
+   "opciones": [
+    "Almacenar todos los datos en un archivo de texto plano sin URIs",
+    "Bloquear todas las peticiones externas mediante un firewall estricto",
+    "Configurar redirecciones HTTP adecuadas (como códigos 303 See Other) hacia la representación semántica o visual del recurso",
+    "Eliminar el uso de URIs HTTP para evitar la navegación"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los datos enlazados requieren URIs obligatoriamente.",
+    "Incorrecto. Bloquear peticiones impide el acceso a los datos enlazados.",
+    "Correcto. El uso de códigos de redirección 303 es la práctica estándar para separar el recurso de su descripción.",
+    "Incorrecto. Eliminar las URIs rompe los principios de la Web Semántica."
+   ],
+   "pistas": [
+    "Piensa en los códigos de estado HTTP para redireccionar.",
+    "Se requiere separar el objeto real de su representación web.",
+    "Involucra el uso del código HTTP 303."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q6",
+   "concepto": "Calidad de datos",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "¿Por qué es fundamental evaluar la calidad de los datos antes de publicarlos como parte de un grafo de datos enlazados?",
+   "opciones": [
+    "Para incrementar innecesariamente el tamaño del archivo RDF",
+    "Para garantizar que los consumidores y agentes inteligentes interpreten información precisa, limpia y libre de ambigüedades lógicas",
+    "Para evitar el uso de cualquier estándar de la Web Semántica",
+    "Para obligar a los usuarios a pagar por consultar los datos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aumentar el tamaño sin sentido no es un objetivo de calidad.",
+    "Correcto. La calidad asegura que la información sea confiable para las máquinas y usuarios.",
+    "Incorrecto. La calidad busca potenciar el uso de los estándares, no evitarlos.",
+    "Incorrecto. Los datos enlazados promueven la apertura, no el cobro arbitrario."
+   ],
+   "pistas": [
+    "Piensa en el impacto hacia los agentes inteligentes y usuarios.",
+    "Busca la opción que hable de precisión y utilidad.",
+    "Se relaciona con evitar errores lógicos en la información."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Negociación de contenidos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué ventaja principal ofrece la negociación de contenidos en arquitecturas de Web Semántica?",
+   "opciones": [
+    "Convierte automáticamente documentos PDF en bases de datos relacionales",
+    "Permite que un mismo URI sirva tanto páginas web para humanos como datos estructurados para máquinas",
+    "Elimina por completo la necesidad de utilizar el lenguaje SPARQL",
+    "Aumenta la velocidad de procesamiento de las computadoras locales"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No realiza conversiones automáticas de PDF.",
+    "Correcto. Es la base para la reutilización de URIs entre la web de documentos y la web de datos.",
+    "Incorrecto. SPARQL se mantiene como lenguaje de consultas complementario.",
+    "Incorrecto. No acelera directamente el hardware local."
+   ],
+   "pistas": [
+    "Piensa en quién consume la información: humanos y máquinas.",
+    "Un mismo identificador web puede mostrar diferentes caras.",
+    "Conecta la web tradicional de documentos con la web de datos."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t16",
+ "explicacion": "La recreación de escenarios en el desarrollo de videojuegos permite construir los mundos virtuales donde se desarrolla la acción del juego. Para lograr un entorno inmersivo y atractivo, es fundamental combinar los elementos tridimensionales con la ambientación visual adecuada. Los escenarios 3D estructuran el espacio físico, los límites y las rutas por donde se moverá el jugador, mientras que la ambientación visual abarca el uso de luces, sombras, paletas de colores, efectos atmosféricos y texturas que transmiten la atmósfera y la temática general del nivel. Al diseñar un escenario desde cero, el creador debe planificar la distribución espacial y decidir qué elementos estéticos reforzarán las emociones que el jugador debe experimentar en ese espacio. De esta manera, la arquitectura del nivel y el diseño visual trabajan en conjunto para dar vida a mundos interactivos coherentes, funcionales y memorables.",
+ "ejemplo": "Para diseñar un escenario 3D de un bosque misterioso, el creador modela primero los árboles y el terreno (escenarios 3D). Luego, aplica una ambientación visual configurando una luz direccional tenue, una densa niebla de color azul oscuro y partículas de hojas cayendo para generar un aspecto lúgubre y envolvente.",
+ "comprobar": [
+  {
+   "id": "t16-q1",
+   "concepto": "Escenarios 3D",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué acción es fundamental al momento de diseñar y estructurar la geometría base para un nuevo nivel utilizando escenarios 3D?",
+   "opciones": [
+    "Programar la inteligencia artificial de los enemigos que patrullarán el mapa.",
+    "Definir las mallas volumétricas, los límites espaciales y la distribución geométrica del espacio jugable.",
+    "Escribir las líneas de diálogo del protagonista para la cinemática de introducción.",
+    "Componer la banda sonora instrumental que sonará en el fondo del nivel."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La inteligencia artificial pertenece a la lógica de comportamiento y no a la estructuración del escenario 3D.",
+    "Correcta. Los escenarios 3D se centran en la construcción de la geometría, volúmenes y distribución del espacio jugable.",
+    "Incorrecta. Los diálogos forman parte del guion narrativo, ajeno al modelado espacial del escenario.",
+    "Incorrecta. La música forma parte del diseño de audio por computadora, no de la geometría tridimensional del escenario."
+   ],
+   "pistas": [
+    "Piensa en lo que le da forma física y volumen a un mundo virtual.",
+    "El proceso involucra la geometría y la distribución del espacio en tres dimensiones.",
+    "Se relaciona con las mallas y los límites por donde transita el jugador."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q2",
+   "concepto": "Ambientación visual",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al configurar la atmósfera de una mazmorra oscura, ¿qué elementos debes integrar principalmente para lograr una correcta ambientación visual?",
+   "opciones": [
+    "La velocidad de procesamiento del motor de físicas para simular la gravedad.",
+    "Las reglas matemáticas para la detección de colisiones físicas entre el jugador y las paredes.",
+    "Iluminación tenue, sombras marcadas, paleta de colores fríos y efectos de partículas de polvo o niebla.",
+    "Los algoritmos de compresión de archivos para reducir el peso de las texturas en disco."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La simulación de gravedad es una función matemática y física, no visual.",
+    "Incorrecta. La detección de colisiones pertenece a la física del motor de juego, no a la estética visual.",
+    "Correcta. La ambientación visual se compone de luces, sombras, colores y efectos atmosféricos que definen el estilo y la emoción.",
+    "Incorrecta. La compresión de archivos es una tarea de optimización técnica y gestión de recursos."
+   ],
+   "pistas": [
+    "Enfócate en lo que el jugador percibe a través de los ojos para sentir miedo o tensión.",
+    "Involucra cómo interactúan la luz, el color y los efectos atmosféricos.",
+    "Busca la opción que mencione elementos puramente estéticos y lumínicos."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q3",
+   "concepto": "Escenarios 3D",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo debes proceder al construir la estructura inicial de un escenario 3D para un videojuego básico?",
+   "opciones": [
+    "Configurar la base de datos externa para guardar el puntaje máximo de los jugadores.",
+    "Establecer las frecuencias de audio para simular el eco dentro de las habitaciones.",
+    "Diseñar los menús de inicio y las pantallas de carga del sistema.",
+    "Diseñar los volúmenes arquitectónicos y definir las rutas de navegación y obstáculos principales del mapa."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Las bases de datos y el almacenamiento de puntajes forman parte de la arquitectura de software y persistencia.",
+    "Incorrecta. El eco y las frecuencias de audio corresponden al sistema de audio espacial.",
+    "Incorrecta. Los menús pertenecen al diseño de interfaces gráficas.",
+    "Correcta. La creación de escenarios 3D requiere definir la arquitectura, volúmenes y rutas de circulación."
+   ],
+   "pistas": [
+    "Piensa en la creación física y espacial del mapa del juego.",
+    "Se trata de organizar por dónde caminará el personaje.",
+    "Involucra volúmenes, arquitectura y distribución del terreno."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q4",
+   "concepto": "Ambientación visual",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para transmitir un entorno futurista y ciberpunk mediante la ambientación visual, ¿qué combinación de recursos estéticos debes planificar?",
+   "opciones": [
+    "Luces de neón intensas, colores saturados contrastantes, reflejos metálicos y efectos de lluvia digital.",
+    "Una paleta de tonos tierra apagados y texturas de madera rústica sin iluminación artificial.",
+    "La optimización de los fotogramas por segundo mediante la reducción de geometría.",
+    "La programación de scripts para controlar el movimiento de los personajes no jugables."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. El estilo ciberpunk se caracteriza visualmente por luces de neón, colores vibrantes y contrastes urbanos.",
+    "Incorrecta. Los tonos tierra y madera rústica corresponden a una ambientación medieval o campestre, no ciberpunk.",
+    "Incorrecta. La optimización de fotogramas es un proceso técnico de rendimiento, no de diseño visual.",
+    "Incorrecta. Los scripts de movimiento pertenecen a la programación de lógica y no a la estética visual."
+   ],
+   "pistas": [
+    "Imagina una ciudad futurista llena de anuncios luminosos y tecnología.",
+    "Busca elementos estéticos asociados a luces brillantes y ciudades tecnológicas.",
+    "La respuesta correcta incluye neones, colores saturados y efectos urbanos."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q5",
+   "concepto": "Escenarios 3D",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué aspecto técnico y espacial debes priorizar al momento de modelar los elementos que componen un escenario 3D?",
+   "opciones": [
+    "La complejidad de las reglas de negocio del software de gestión externa.",
+    "La escala métrica tridimensional de los objetos en relación con la altura y tamaño del avatar del jugador.",
+    "El tipo de codificación utilizada para las texturas en formatos comprimidos.",
+    "La cantidad de canales de audio estéreo que reproducirán los sonidos ambientales."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Las reglas de negocio pertenecen a la ingeniería de software aplicada a sistemas empresariales.",
+    "Correcta. La escala tridimensional es vital en escenarios 3D para que el personaje encaje de manera coherente con el entorno.",
+    "Incorrecta. La codificación de texturas es un proceso técnico de optimización de assets.",
+    "Incorrecta. Los canales de audio estéreo pertenecen al diseño sonoro."
+   ],
+   "pistas": [
+    "Piensa en las proporciones físicas del personaje dentro del mundo virtual.",
+    "Se relaciona con las medidas y la escala en los ejes espaciales.",
+    "Asegura que las puertas y pasillos tengan el tamaño adecuado para el avatar."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t16-q6",
+   "concepto": "Ambientación visual",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar la ambientación visual para un nivel ambientado en un desierto caluroso, ¿qué decisiones estéticas son las más adecuadas?",
+   "opciones": [
+    "Configurar una iluminación nocturna con tonos azules oscuros y partículas de nieve intensa.",
+    "Implementar árboles frondosos con sombras muy oscuras y un río caudaloso.",
+    "Establecer una interfaz de usuario minimalista con tipografías futuristas.",
+    "Utilizar una paleta de colores cálidos (amarillos y naranjas), iluminación solar brillante y efectos de distorsión por calor."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Tonos azules y nieve corresponden a una ambientación ártica o invernal.",
+    "Incorrecta. Árboles frondosos y ríos pertenecen a un entorno de selva o bosque.",
+    "Incorrecta. Las interfaces minimalistas forman parte de los menús e interfaces, no de la ambientación del mundo.",
+    "Correcta. Un desierto requiere colores cálidos, sol brillante y efectos visuales típicos de altas temperaturas como el espejismo."
+   ],
+   "pistas": [
+    "Visualiza las características visuales típicas de un lugar con altas temperaturas y arena.",
+    "Requiere colores cálidos y efectos relacionados con el sol y el calor.",
+    "La opción correcta menciona colores amarillos, naranjas y efectos de distorsión."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q7",
+   "concepto": "Escenarios 3D",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es el propósito principal de estructurar correctamente las coordenadas espaciales al crear escenarios 3D?",
+   "opciones": [
+    "Definir el balance y la dificultad dinámica de los enemigos según el progreso del usuario.",
+    "Reducir la latencia de la red en partidas multijugador en línea.",
+    "Establecer la jerarquía de clases y patrones de diseño orientados a objetos en el código fuente.",
+    "Posicionar con precisión milimétrica cada objeto, plataforma y límite dentro del mundo virtual del juego."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. El balance y la dificultad dinámica son mecánicas de jugabilidad y teoría de juegos.",
+    "Incorrecta. La latencia de red es un aspecto de conectividad multijugador.",
+    "Incorrecta. La jerarquía de clases pertenece al diseño de software y programación.",
+    "Correcta. Las coordenadas espaciales en 3D permiten ubicar cada elemento en los ejes X, Y y Z de forma exacta."
+   ],
+   "pistas": [
+    "Recuerda que los mundos tridimensionales se basan en ejes cartesianos (X, Y, Z).",
+    "Sirve para saber exactamente dónde colocar cada elemento del mapa.",
+    "Permite el posicionamiento espacial exacto de los objetos modelados."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

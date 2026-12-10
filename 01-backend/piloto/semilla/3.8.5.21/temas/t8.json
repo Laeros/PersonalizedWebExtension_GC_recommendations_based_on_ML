@@ -1,0 +1,225 @@
+{
+ "tema": "t8",
+ "explicacion": "Los estilos bibliográficos y la redacción científica son herramientas fundamentales para presentar los resultados de una investigación de manera formal, clara y ética. Los estilos bibliográficos, como APA, IEEE o Vancouver, dictan las normas estandarizadas para citar fuentes y elaborar referencias, evitando el plagio y permitiendo que otros investigadores verifiquen los datos. Por otro lado, la redacción científica se enfoca en comunicar las ideas con precisión, objetividad, concisión y un tono formal, eliminando ambigüedades o juicios personales innecesarios. En el ámbito de la ingeniería de software y la investigación aplicada, aplicar correctamente estos estándares garantiza que los informes técnicos y artículos académicos mantengan rigor metodológico, facilitando la transmisión del conocimiento científico a la comunidad académica y profesional.",
+ "ejemplo": "Al redactar un informe, si se menciona un algoritmo propuesto por Pérez (2020), se debe incluir la cita correspondiente en el texto y su respectiva referencia bibliográfica al final bajo el estilo seleccionado (por ejemplo, APA: Pérez, J. (2020). Algoritmos avanzados. Editorial Tec.), asegurando una redacción formal y objetiva.",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "Estilos bibliográficos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la función principal de aplicar un estilo bibliográfico formal en un trabajo de investigación?",
+   "opciones": [
+    "Decorar el documento para que estéticamente se vea más llamativo.",
+    "Modificar las opiniones de los autores originales según conveniencia.",
+    "Aumentar de forma arbitraria la cantidad de páginas del documento.",
+    "Acreditar adecuadamente las fuentes utilizadas y prevenir el plagio."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Su propósito no es estético, sino ético, metodológico y de verificación académica.",
+    "Incorrecto. Las citas deben respetar fielmente las ideas originales de los autores sin alterarlas.",
+    "Incorrecto. El número de páginas depende del contenido y alcance, no de la aplicación de normas bibliográficas.",
+    "Correcto. Los estilos bibliográficos estandarizan las citas y referencias para dar crédito a los autores originales y evitar el plagio."
+   ],
+   "pistas": [
+    "Piensa en la relación ética que existe entre tu investigación y los autores previos.",
+    "Analiza qué sucede cuando tomas información externa y necesitas mostrar de dónde la obtuviste legal y éticamente.",
+    "Busca la opción que mencione la prevención de malas prácticas académicas como el plagio."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "Redacción científica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar los resultados de un informe de ingeniería de software, ¿cuál de las siguientes características textuales debe aplicarse?",
+   "opciones": [
+    "Claridad, objetividad y un tono formal.",
+    "Uso constante de metáforas literarias y lenguaje poético.",
+    "Empleo de términos ambiguos para generar misterio.",
+    "Inclusión de opiniones personales cargadas de emociones."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La redacción científica exige precisión, claridad, objetividad y formalidad para transmitir hallazgos técnicos.",
+    "Incorrecto. Las metáforas literarias pertenecen a la narrativa creativa, no a la redacción científica.",
+    "Incorrecto. La ambigüedad confunde al lector; la ciencia busca exactitud y claridad.",
+    "Incorrecto. Las opiniones personales sin sustento empírico restan validez científica al informe."
+   ],
+   "pistas": [
+    "Considera qué tipo de lenguaje requiere un documento técnico o académico.",
+    "Elimina las opciones que hablen de creatividad artística o subjetividad.",
+    "Selecciona la alternativa que promueva la formalidad y la precisión de datos."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Estilos bibliográficos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si estás aplicando el formato de citas en el texto y necesitas referenciar un libro según un manual de estilo, ¿qué elemento es indispensable incluir dentro del párrafo?",
+   "opciones": [
+    "La opinión personal del investigador sobre el autor.",
+    "El color de la portada del libro citado.",
+    "El número de teléfono del autor y su dirección domiciliaria.",
+    "El apellido del autor y el año de publicación."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La cita en el texto debe identificar la fuente externa, no la opinión del redactor sobre el autor.",
+    "Incorrecto. Características físicas externas como el color de la portada son irrelevantes para citar.",
+    "Incorrecto. Los datos personales de contacto no forman parte de las normas bibliográficas.",
+    "Correcto. La mayoría de los estilos bibliográficos estándar exigen el apellido del autor y el año para las citas parentéticas o narrativas."
+   ],
+   "pistas": [
+    "Piensa en los datos mínimos que necesita un lector dentro del párrafo para ubicar la referencia.",
+    "Recuerda los componentes básicos requeridos en el sistema de citación autor-fecha.",
+    "Identifica qué combinación de datos permite rastrear cronológicamente la fuente."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "Redacción científica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Selecciona el enunciado redactado correctamente bajo los parámetros de la comunicación científica:",
+   "opciones": [
+    "Yo siento que nuestro programa es increíblemente rápido y genial.",
+    "Es obvio para todos que mi código no tiene ningún tipo de error.",
+    "Los datos demuestran que el algoritmo propuesto redujo el tiempo de procesamiento.",
+    "Tal vez el software funcione si las estrellas se alinean adecuadamente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Utiliza la primera persona en un sentido emocional (\"siento\", \"genial\"), lo cual es subjetivo.",
+    "Incorrecto. Utiliza afirmaciones absolutas y jactanciosas (\"es obvio para todos\", \"ningún tipo de error\") impropias de la ciencia.",
+    "Correcto. Presenta hechos basándose en datos, manteniendo la objetividad y un tono formal.",
+    "Incorrecto. Emplea expresiones especulativas y poco rigurosas (\"si las estrellas se alinean\")."
+   ],
+   "pistas": [
+    "Busca la frase que se base en evidencias empíricas y datos medibles.",
+    "Descarta las opciones que contengan emociones, subjetividades o lenguaje informal.",
+    "Observa cuál oración comunica un resultado técnico de manera sobria y directa."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "Estilos bibliográficos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo debes proceder al estructurar la lista de referencias bibliográficas al final de tu trabajo de investigación?",
+   "opciones": [
+    "Ordenarlas alfabéticamente por el apellido del autor, aplicando el estilo seleccionado.",
+    "Anotar los enlaces web de internet sin ningún formato ni datos adicionales.",
+    "Incluir únicamente los títulos de los libros sin registrar los nombres de los autores.",
+    "Colocarlas en el orden en que te acordaste de los libros mientras escribías."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los estilos bibliográficos estandarizados requieren un orden alfabético estricto de las referencias finales según el autor.",
+    "Incorrecto. Presentar solo enlaces web sin formato dificulta la validación formal de la literatura.",
+    "Incorrecto. Omitir los autores viola los principios básicos de atribución de fuentes.",
+    "Incorrecto. El orden arbitrario o de memoria desorganiza el rigor metodológico del trabajo."
+   ],
+   "pistas": [
+    "Imagina que buscas un libro específico al final de un documento académico extenso.",
+    "Piensa en qué criterio de organización facilita la búsqueda visual para el lector.",
+    "Recuerda la regla alfabética basada en el apellido del primer autor."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "Redacción científica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al redactar la sección de discusión de la literatura en tu investigación, ¿qué práctica debes aplicar?",
+   "opciones": [
+    "Copiar párrafos enteros de internet sin citar para ahorrar tiempo de redacción.",
+    "Confrontar tus hallazgos con la literatura científica previa de forma crítica.",
+    "Ocultar los resultados que no coincidan con tus expectativas iniciales.",
+    "Inventar autores y referencias falsas para impresionar al jurado evaluador."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Copiar sin citar constituye plagio y falta grave a la ética de investigación.",
+    "Correcto. La discusión implica analizar críticamente los resultados contrastándolos con los antecedentes bibliográficos.",
+    "Incorrecto. Ocultar resultados desfavorables altera la veracidad y la ética del estudio.",
+    "Incorrecto. Inventar referencias falsea la evidencia y rompe la integridad científica."
+   ],
+   "pistas": [
+    "Enfócate en el propósito analítico de contraponer tus resultados con los antecedentes.",
+    "Evita cualquier práctica deshonesta o carente de rigor metodológico.",
+    "Selecciona la opción que fomente la transparencia y el análisis crítico."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "Estilos bibliográficos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si estás elaborando un trabajo de investigación en el área de ingeniería y utilizas un manual de estilo específico (como IEEE), ¿qué norma típica debes aplicar al citar dentro del texto?",
+   "opciones": [
+    "Utilizar exclusivas notas a pie de página con recetas de cocina.",
+    "Mencionar el color de la carpeta donde guardaste el artículo.",
+    "Emplear números arábigos entre corchetes que remiten a la lista de referencias final.",
+    "Escribir poemas cortos alusivos al software antes de cada cita textual."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las recetas de cocina son ajenas al contexto metodológico e ingenieril.",
+    "Incorrecto. El color de una carpeta carece de validez académica y bibliográfica.",
+    "Correcto. Estilos orientados a ingeniería como IEEE utilizan comúnmente sistemas numéricos entre corchetes (ej. [1]) en el texto.",
+    "Incorrecto. Los poemas no tienen relación con los protocolos de citación técnica."
+   ],
+   "pistas": [
+    "Piensa en los formatos numéricos comunes utilizados en publicaciones de ingeniería y tecnología.",
+    "Desecha las opciones absurdas o alejadas de la metodología de investigación.",
+    "Identifica el uso de corchetes con números en la redacción técnica."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

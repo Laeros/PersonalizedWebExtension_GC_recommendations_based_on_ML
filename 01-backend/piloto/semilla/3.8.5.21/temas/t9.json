@@ -1,0 +1,225 @@
+{
+ "tema": "t9",
+ "explicacion": "La identificación y el planteamiento del problema son etapas fundamentales en el desarrollo de una investigación científica, especialmente en el ámbito de la ingeniería de software. Un problema de investigación representa una situación insatisfactoria, un vacío de conocimiento o una dificultad técnica que requiere una solución fundamentada. Para realizar un correcto planteamiento, es necesario analizar el contexto del problema, desglosarlo en sus elementos principales y delimitar su alcance de manera clara y precisa. Esto implica no solo detectar qué está fallando en un sistema o proceso, sino también estructurar lógicamente los síntomas, las causas y los efectos que evidencian la necesidad de estudio. Al analizar un escenario problemático, el investigador establece las bases sólidas para formular preguntas de investigación coherentes, lo que evita desvíos metodológicos y asegura que el trabajo aporte valor práctico y teórico al campo de estudio.",
+ "ejemplo": "Ejemplo: En una empresa de comercio electrónico, los usuarios experimentan tiempos de espera excesivos al procesar sus pagos, lo que genera abandono de carritos de compra. El problema de investigación se plantea analizando por qué la pasarela de pagos actual presenta latencia alta, delimitando el estudio a la optimización de los microservicios de pago.",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Problema de investigación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice el siguiente escenario: Un equipo de desarrollo nota que la aplicación móvil de la universidad se congela al sincronizar las calificaciones, afectando a miles de estudiantes. ¿Cuál de las siguientes opciones describe correctamente la naturaleza de este problema de investigación?",
+   "opciones": [
+    "Un objetivo de marketing para aumentar las descargas de la aplicación en la tienda virtual.",
+    "Una opinión subjetiva sobre el diseño visual de los botones de la interfaz.",
+    "Una situación técnica insatisfactoria que requiere un estudio sistemático para hallar causas y soluciones.",
+    "Una solución definitiva ya implementada que debe documentarse en un manual de usuario."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El enfoque es técnico e informático, no comercial ni de mercadeo.",
+    "Incorrecto. Los problemas de investigación van más allá de gustos estéticos superficiales.",
+    "Correcto. Representa una falla técnica real y delimitada que amerita investigación científica en software.",
+    "Incorrecto. Si fuera una solución ya implementada, no constituiría un problema a investigar."
+   ],
+   "pistas": [
+    "Busca la opción que trate sobre una dificultad técnica real en un sistema.",
+    "Descartas las opciones comerciales o de diseño estético.",
+    "Un problema de investigación busca estudiar una situación insatisfactoria para darle solución."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q2",
+   "concepto": "Planteamiento",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué acción analítica es indispensable al realizar el planteamiento del problema en un proyecto de ingeniería de software?",
+   "opciones": [
+    "Copiar el código fuente de un repositorio externo sin verificar si aplica al caso.",
+    "Desglosar y estructurar lógicamente los síntomas, causas y efectos del fallo detectado.",
+    "Seleccionar aleatoriamente una muestra de usuarios sin definir el contexto tecnológico.",
+    "Redactar directamente las conclusiones antes de programar cualquier solución."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Copiar código sin análisis no forma parte de la metodología científica.",
+    "Correcto. El planteamiento exige analizar a fondo los síntomas, causas y efectos del problema.",
+    "Incorrecto. La selección de muestras corresponde a etapas posteriores del marco operativo.",
+    "Incorrecto. Las conclusiones se obtienen al final, no en el planteamiento."
+   ],
+   "pistas": [
+    "Piensa en cómo se desglosa un problema para entenderlo mejor.",
+    "El planteamiento ordena lógicamente los elementos del problema.",
+    "Involucra identificar síntomas, causas y efectos."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "Problema de investigación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si al analizar el rendimiento de una base de datos distribuida se observa una alta tasa de pérdida de paquetes, ¿cómo se debe interpretar este hallazgo en el contexto del problema de investigación?",
+   "opciones": [
+    "Como el resultado final de la investigación concluida con éxito.",
+    "Como una evidencia cuantificable que sustenta la existencia del problema técnico.",
+    "Como un error irrelevante que no afecta el funcionamiento del software.",
+    "Como una variable independiente que no requiere análisis previo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Es un punto de partida, no un resultado final.",
+    "Correcto. Los datos de rendimiento son evidencias que respaldan y justifican el problema.",
+    "Incorrecto. La pérdida de paquetes en bases de datos distribuidas es un problema crítico.",
+    "Incorrecto. Requiere un análisis exhaustivo para entender su impacto."
+   ],
+   "pistas": [
+    "Relaciona los datos técnicos con la justificación del problema.",
+    "Un síntoma técnico grave demuestra que hay un problema que resolver.",
+    "Sirve para argumentar por qué se debe investigar el sistema."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q4",
+   "concepto": "Planteamiento",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al estructurar el planteamiento del problema de un sistema de gestión hospitalaria lento, ¿cuál es el propósito de delimitar espacial y temporalmente el estudio?",
+   "opciones": [
+    "Acotar el alcance técnico para enfocar el análisis en un entorno y periodo específicos.",
+    "Garantizar que el software funcione en cualquier sistema operativo del mundo.",
+    "Evitar por completo la revisión de literatura previa en bases de datos.",
+    "Aumentar artificialmente la cantidad de páginas del informe de investigación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La delimitación permite centrar el análisis en un contexto y tiempo reales.",
+    "Incorrecto. Ningún software cubre todos los entornos sin restricciones específicas.",
+    "Incorrecto. La revisión de literatura es complementaria y necesaria.",
+    "Incorrecto. Delimitar busca precisión metodológica, no rellenar contenido."
+   ],
+   "pistas": [
+    "Piensa en la importancia de no abarcar más de lo posible en un proyecto.",
+    "La delimitación ayuda a enfocar el esfuerzo de investigación.",
+    "Define dónde y cuándo ocurre la situación problemática."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Problema de investigación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál de las siguientes situaciones representa un falso problema de investigación en ingeniería de software?",
+   "opciones": [
+    "Existe un fallo de seguridad por desbordamiento de búfer en la versión actual del firmware.",
+    "Las consultas SQL en el módulo de inventario tardan más de 10 segundos en completarse.",
+    "El algoritmo de enrutamiento actual genera demoras del 45% en redes de sensores inalámbricos.",
+    "Falta un programador experto en el lenguaje X, por lo que debemos contratar más personal."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Es una vulnerabilidad de ciberseguridad susceptible de estudio e investigación.",
+    "Incorrecto. Es un problema de rendimiento de bases de datos que requiere análisis técnico.",
+    "Incorrecto. Es un problema técnico y algorítmico válido para investigar.",
+    "Correcto. La falta de personal o decisiones administrativas son cuestiones de gestión, no problemas de investigación científica."
+   ],
+   "pistas": [
+    "Distingue entre un problema técnico del software y un problema administrativo o de recursos humanos.",
+    "La investigación científica aborda vacíos de conocimiento o fallos técnicos, no tareas de contratación.",
+    "La opción correcta trata sobre personal y no sobre un componente del sistema informático."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q6",
+   "concepto": "Planteamiento",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante el análisis para el planteamiento del problema, un estudiante confunde las causas con los efectos de un fallo en el sistema de pagos. ¿Qué consecuencia metodológica genera este error?",
+   "opciones": [
+    "Se distorsiona la lógica del problema, dificultando la formulación correcta de la investigación.",
+    "Se mejora automáticamente la eficiencia del código fuente del sistema.",
+    "Se facilita la redacción final de las conclusiones del trabajo.",
+    "Se cumple con rigor el método científico establecido en el sílabo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Invertir causas y efectos rompe la coherencia lógica del planteamiento.",
+    "Incorrecto. Un error conceptual metodológico no optimiza el código.",
+    "Incorrecto. Complica y desvirtúa todo el proceso posterior.",
+    "Incorrecto. Viola el rigor lógico del método científico."
+   ],
+   "pistas": [
+    "Piensa en la relación lógica entre el origen de un problema y sus consecuencias.",
+    "Confundir el porqué ocurre algo con lo que provoca genera inconsistencias.",
+    "Afecta negativamente la estructura del planteamiento."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Problema de investigación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Analice las siguientes opciones y seleccione la que mejor define la función de un problema de investigación bien delimitado en ingeniería de software.",
+   "opciones": [
+    "Sustituir por completo la necesidad de realizar pruebas de calidad.",
+    "Delimitar el objeto de estudio para orientar el diseño metodológico y la búsqueda de soluciones.",
+    "Eliminar la necesidad de consultar bibliografía indexada previa.",
+    "Garantizar que el software desarrollado no tenga ningún costo económico."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de calidad siguen siendo indispensables.",
+    "Correcto. Un buen problema orienta toda la metodología y la dirección del trabajo.",
+    "Incorrecto. La literatura es fundamental para fundamentar el problema.",
+    "Incorrecto. El planteamiento no determina los costos económicos del software."
+   ],
+   "pistas": [
+    "Busca el propósito central de un problema bien definido en el método científico.",
+    "Sirve como brújula para guiar todo el proceso metodológico.",
+    "Ayuda a enfocar los esfuerzos hacia la solución adecuada."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

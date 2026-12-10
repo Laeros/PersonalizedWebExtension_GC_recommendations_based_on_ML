@@ -1,0 +1,300 @@
+{
+ "tema": "t20",
+ "explicacion": "El estudio de la concavidad nos permite describir la curvatura de la gráfica de una función dos veces derivable. Una función es cóncava hacia arriba en un intervalo si su segunda derivada f''(x) es positiva (f''(x) > 0), lo que significa que la gráfica queda por encima de sus rectas tangentes. En cambio, es cóncava hacia abajo si f''(x) es negativa (f''(x) < 0), quedando por debajo de sus rectas tangentes. Un punto de inflexión ocurre en un punto donde la gráfica es continua y la concavidad cambia de sentido, lo que suele suceder donde f''(x) = 0 o no existe. Además, el criterio de la segunda derivada permite clasificar puntos críticos: si c es un punto crítico con f'(c) = 0, entonces f''(c) > 0 indica un mínimo relativo (curvatura hacia arriba) y f''(c) < 0 indica un máximo relativo (curvatura hacia abajo). Si f''(c) = 0, el criterio no decide.",
+ "ejemplo": "Dada f(x) = x³ - 3x, determinemos sus puntos de inflexión y concavidad. Primero calculamos la primera derivada: f'(x) = 3x² - 3. Luego calculamos la segunda derivada: f''(x) = 6x. Igualamos a cero: 6x = 0 ⇒ x = 0. Si x < 0, f''(x) < 0 (cóncava hacia abajo). Si x > 0, f''(x) > 0 (cóncava hacia arriba). Como la concavidad cambia en x = 0 y f(0) = 0, el punto (0, 0) es un punto de inflexión.",
+ "comprobar": [
+  {
+   "id": "t20-q1",
+   "concepto": "Concavidad hacia arriba y hacia abajo",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor de la segunda derivada de f(x) = x⁴ - 6x² + 5 en el punto x = 2 para determinar el sentido de la concavidad.",
+   "opciones": [
+    "24",
+    "12",
+    "36",
+    "0"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de evaluar erróneamente en la primera derivada f'(2) = 4(8) - 12(2) = 8 o de olvidar restar 12.",
+    "Incorrecto. Este valor resulta de calcular f''(1) en lugar de f''(2).",
+    "Correcto. f'(x) = 4x³ - 12x y f''(x) = 12x² - 12. Al evaluar en x = 2, f''(2) = 12(4) - 12 = 36 > 0, indicando concavidad hacia arriba.",
+    "Incorrecto. La segunda derivada en x = 2 no se anula; se anula en x = 1 y x = -1."
+   ],
+   "pistas": [
+    "Recuerda que para analizar la concavidad necesitas calcular la segunda derivada de la función.",
+    "Calcula f'(x) y f''(x), luego sustituye el valor x = 2 en la expresión de f''(x).",
+    "La segunda derivada es 12x² - 12; ahora solo debes evaluar 12(2)² - 12."
+   ],
+   "operacion": "evaluar",
+   "expresion": "12*x**2 - 12",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "24",
+    "12",
+    "36",
+    "0"
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "36"
+   }
+  },
+  {
+   "id": "t20-q2",
+   "concepto": "Punto de inflexión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halle la coordenada x del punto de inflexión de la función f(x) = x³ - 6x² + 9x + 1.",
+   "opciones": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. x = 3 es un punto crítico proveniente de f'(x) = 0, no un punto de inflexión.",
+    "Incorrecto. x = 0 es el intercepto con el eje y si consideramos solo los términos en x, pero f''(0) = -12 ≠ 0.",
+    "Correcto. f'(x) = 3x² - 12x + 9 y f''(x) = 6x - 12. Al resolver 6x - 12 = 0 obtenemos x = 2, donde la segunda derivada cambia de signo.",
+    "Incorrecto. x = 1 es un punto crítico proveniente de f'(x) = 0, no un punto de inflexión."
+   ],
+   "pistas": [
+    "Los puntos de inflexión se encuentran analizando dónde f''(x) = 0 y cambia de signo.",
+    "Calcula la segunda derivada f''(x) e iguálala a cero para despejar x.",
+    "Al derivar dos veces obtienes 6x - 12; resuelve la ecuación 6x - 12 = 0."
+   ],
+   "operacion": "resolver",
+   "expresion": "6*x - 12",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{2}"
+   }
+  },
+  {
+   "id": "t20-q3",
+   "concepto": "Criterio de la segunda derivada",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La función f(x) = 2x³ - 3x² - 12x tiene un punto crítico en x = -1. Evalúe f''(-1) para clasificar dicho punto.",
+   "opciones": [
+    "18",
+    "-18",
+    "-6",
+    "6"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Este valor resulta de evaluar f''(2) = 12(2) - 6 = 18 en lugar de f''(-1).",
+    "Correcto. f'(x) = 6x² - 6x - 12 y f''(x) = 12x - 6. Al evaluar en x = -1: f''(-1) = 12(-1) - 6 = -18 < 0, lo que confirma un máximo relativo.",
+    "Incorrecto. Este resultado se obtiene si se olvida multiplicar por 12 y solo se opera -12 - 6 o se comete un error algebraico.",
+    "Incorrecto. Este valor resulta de un error de signos: 12(-1) + 6 = -6, o de evaluar en x = 1."
+   ],
+   "pistas": [
+    "Aplica el criterio de la segunda derivada evaluando la segunda derivada en el punto crítico dado.",
+    "Calcula f''(x) derivando dos veces f(x), y luego sustituye x = -1.",
+    "La segunda derivada es 12x - 6; calcula 12(-1) - 6."
+   ],
+   "operacion": "evaluar",
+   "expresion": "12*x - 6",
+   "punto": "-1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "18",
+    "-18",
+    "-6",
+    "6"
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-18"
+   }
+  },
+  {
+   "id": "t20-q4",
+   "concepto": "Punto de inflexión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Encuentre las coordenadas x de los posibles puntos de inflexión de la función f(x) = x⁴ - 2x³.",
+   "opciones": [
+    "1, 2",
+    "0, 3/2",
+    "0, 1",
+    "0, 2"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. x = 0 sí es raíz de f''(x), mientras que x = 2 no lo es.",
+    "Incorrecto. x = 3/2 es la raíz no nula de la primera derivada f'(x) = 0, no de la segunda.",
+    "Correcto. f'(x) = 4x³ - 6x² y f''(x) = 12x² - 12x. Al resolver 12x(x - 1) = 0 obtenemos x = 0 y x = 1.",
+    "Incorrecto. x = 2 es una raíz de la función original f(x), no de su segunda derivada."
+   ],
+   "pistas": [
+    "Halla la segunda derivada de f(x) y resuelve f''(x) = 0.",
+    "La primera derivada es 4x³ - 6x²; calcula su derivada y factorízala.",
+    "La ecuación es 12x(x - 1) = 0; los valores son las soluciones directas de cada factor."
+   ],
+   "operacion": "resolver",
+   "expresion": "12*x**2 - 12*x",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1, 2",
+    "0, 3/2",
+    "0, 1",
+    "0, 2"
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{0, 1}"
+   }
+  },
+  {
+   "id": "t20-q6",
+   "concepto": "Concavidad hacia arriba y hacia abajo",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine la segunda derivada f''(x) de la función f(x) = x³ - 3x² + 4x - 5.",
+   "opciones": [
+    "6x - 6",
+    "6x",
+    "3x² - 6x + 4",
+    "6"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Derivando una vez: f'(x) = 3x² - 6x + 4. Derivando por segunda vez: f''(x) = 6x - 6.",
+    "Incorrecto. Se olvidó derivar el término lineal -6x de la primera derivada.",
+    "Incorrecto. Esta expresión corresponde a la primera derivada f'(x), no a la segunda derivada.",
+    "Incorrecto. Esta corresponde a la tercera derivada f'''(x), no a la segunda derivada."
+   ],
+   "pistas": [
+    "Aplica la regla de derivación para potencias dos veces consecutivas.",
+    "Primero halla f'(x) = d/dx(x³ - 3x² + 4x - 5).",
+    "Luego deriva f'(x) = 3x² - 6x + 4 respecto a x."
+   ],
+   "operacion": "derivada",
+   "expresion": "3*x**2 - 6*x + 4",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "6*x - 6",
+    "6*x",
+    "3*x**2 - 6*x + 4",
+    "6"
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6*x - 6"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t20-q5",
+   "concepto": "Criterio de la segunda derivada",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si f(x) es una función derivable tal que f'(c) = 0 y f''(c) > 0, ¿qué conclusión se obtiene sobre x = c mediante el criterio de la segunda derivada?",
+   "opciones": [
+    "El criterio no decide y se requiere otra prueba.",
+    "f tiene un mínimo relativo en x = c.",
+    "f tiene un punto de inflexión en x = c.",
+    "f tiene un máximo relativo en x = c."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El criterio no decide únicamente cuando f''(c) = 0 o f''(c) no existe.",
+    "Correcto. Como f''(c) > 0, la gráfica es cóncava hacia arriba en c, lo que hace que la tangente horizontal quede por debajo, indicando un mínimo relativo.",
+    "Incorrecto. Un punto de inflexión requiere que la concavidad cambie de signo y comúnmente f''(c) = 0, no f''(c) > 0.",
+    "Incorrecto. Un máximo relativo ocurre cuando f''(c) < 0 (concavidad hacia abajo)."
+   ],
+   "pistas": [
+    "Observa el signo de la segunda derivada en el punto crítico.",
+    "f''(c) > 0 indica que la gráfica es cóncava hacia arriba (con forma de copa o 'U').",
+    "En una curva cóncava hacia arriba con tangente horizontal, el punto se encuentra en la parte inferior."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t20-q7",
+   "concepto": "Punto de inflexión",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes condiciones es necesaria para que (c, f(c)) sea un punto de inflexión de una función f continua?",
+   "opciones": [
+    "La concavidad de f cambia de sentido al pasar por x = c.",
+    "La segunda derivada f''(c) debe ser estrictamente positiva.",
+    "La primera derivada f'(c) debe ser igual a cero.",
+    "La función f debe tener un extremo relativo en x = c."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Por definición, un punto de inflexión es un punto donde la gráfica de una función continua cambia de concavidad (de cóncava hacia arriba a cóncava hacia abajo o viceversa).",
+    "Incorrecto. Si f''(c) > 0, la gráfica es cóncava hacia arriba y no hay cambio de concavidad en ese punto.",
+    "Incorrecto. En un punto de inflexión la primera derivada no tiene por qué ser cero; la recta tangente puede tener cualquier pendiente.",
+    "Incorrecto. En un punto de inflexión comúnmente no hay un extremo relativo; de hecho, la función suele cruzar su recta tangente."
+   ],
+   "pistas": [
+    "Recuerda la definición geométrica fundamental de un punto de inflexión.",
+    "Piensa en cómo se curva la función a la izquierda y a la derecha de dicho punto.",
+    "El aspecto definitorio es la transición entre cóncava hacia arriba y cóncava hacia abajo."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 141
+}

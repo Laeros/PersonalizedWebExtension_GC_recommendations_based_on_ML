@@ -1,0 +1,92 @@
+Actúa como un Principal Frontend Architect & Senior WebExtensions Engineer especializado en React 18, TypeScript 5, Shadow DOM Encapsulation, TailwindCSS y Manifest V3 para navegadores Chromium.
+
+Necesito que desarrolles la implementación completa, funcional, altamente optimizada y orientada a producción del MÓDULO CLIENTE FRONTEND (Content Script & Overlay) para el proyecto de tesis: "Módulo Extensible e-Learning Inteligente para Google Classroom".
+
+==================================================
+1. CONTEXTO TÉCNICO Y ARQUITECTURA DEL FRONTEND
+==================================================
+El frontend es una Extensión Web inyectada dinámicamente sobre la plataforma de Google Classroom (LMS). Sus responsabilidades clave son:
+1. Detectar dinámicamente la navegación del usuario en el DOM nativo de Google Classroom mediante `MutationObserver` (cambios de curso, apertura de tareas, navegación en "Trabajo de clase").
+2. Identificar y extraer de forma no invasiva el usuario institucional / sesión activa desde el DOM de Google Classroom para alimentar la telemetría.
+3. Inyectar un panel flotante de control (HCAI Overlay) y bloques de tarjetas adaptativas encapsulados 100% dentro de un SHADOW DOM para garantizar aislamiento total de estilos CSS (cumpliendo la regla de NO alterar la interfaz nativa ni sufrir colisiones de clases CSS).
+4. Implementar un motor de rastreo de telemetría conductual (Clickstream y Dwell Time > 2 segundos) que emita eventos asíncronos en segundo plano usando el Service Worker de Manifest V3.
+5. Gestionar la conexión REST asíncrona con el backend en FastAPI (latencias < 200ms) para renderizar el estado de la Taxonomía de Bloom, las recomendaciones adaptativas y desplegar el Modal Diagnóstico de Arranque en Frío (Cold-Start) cuando el backend indique `cold_start_required: true`.
+
+==================================================
+2. ESTRUCTURA DE ARCHIVOS A GENERAR
+==================================================
+Genera el código fuente completo, modular, profesional y sin omitir nada (cero placeholders, cero comentarios de "implementar después") para la siguiente arquitectura:
+
+extension-hcai-frontend/
+├── manifest.json                    # Manifest V3 con permisos de scripting, storage y host
+├── vite.config.ts                   # Configuración de Bundling para Content Scripts y Assets
+├── src/
+│   ├── types/
+│   │   ├── telemetry.ts             # Interfaces TypeScript de Eventos, Payloads y Respuestas
+│   │   └── recommendation.ts        # Interfaces de Rutas, Niveles de Bloom y Cold-Start
+│   ├── background/
+│   │   └── serviceWorker.ts         # Service Worker V3 para puente de red (Fetch API / Async Queue)
+│   ├── content/
+│   │   ├── index.ts                 # Content script principal y ciclo de vida de inyección
+│   │   ├── domObserver.ts           # Centinela MutationObserver para navegación en Google Classroom
+│   │   └── telemetryTracker.ts      # Captura de clics, interacción con tareas y contador Dwell Time
+│   ├── services/
+│   │   └── apiService.ts            # Cliente HTTP asíncrono que comunica la extensión con FastAPI
+│   └── components/
+│       ├── ShadowContainer.tsx      # HOC de encapsulamiento Shadow DOM para React
+│       ├── HCAIOverlay.tsx          # Widget flotante interactivo (colapsable/expandible)
+│       ├── BloomBar.tsx             # Indicador visual del nivel actual en la Taxonomía de Bloom
+│       ├── RecommendationCards.tsx  # Inyector de tarjetas de sugerencias académicas
+│       └── ColdStartModal.tsx       # Modal modal de evaluación diagnóstica inicial (5 preguntas)
+
+==================================================
+3. ESPECIFICACIÓN DETALLADA DE IMPLEMENTACIÓN
+==================================================
+
+A. CONFIGURACIÓN MANIFEST V3 (manifest.json)
+- Define `manifest_version: 3`.
+- Permisos: `"activeTab"`, `"storage"`, `"scripting"`.
+- Host permissions: `"https://classroom.google.com/*"` y `"http://localhost:8000/*"`.
+- Content Script inyectado en `https://classroom.google.com/*` con `run_at: "document_idle"`.
+
+B. CENTINELA DE DOM Y TELEMETRÍA (content/domObserver.ts y content/telemetryTracker.ts)
+1. `DOMObserver`:
+   - Configura un `MutationObserver` sobre `document.body` que detecte cambios de URL (SPA navigation en Google Classroom) y la presencia de elementos clave de tareas (`[data-material-id]`, enlaces `/c/`, listas de trabajo de clase).
+   - Extrae el ID del curso activo leyendo la estructura de la URL (`/c/COURSE_ID`).
+   - Extrae el identificador o email del usuario logueado en la esquina superior del DOM nativo de Google Classroom con un selector fallback resiliente.
+2. `TelemetryTracker`:
+   - Escucha eventos de `click` en elementos de recursos/tareas.
+   - Mide el tiempo de permanencia (`Dwell Time`): inicia un timer al abrir un recurso y, si supera los 2 segundos, genera un evento de tipo `DWELL_TIME` con la duración exacta.
+   - Canaliza los eventos de forma no bloqueante hacia el `serviceWorker.ts` mediante `chrome.runtime.sendMessage`.
+
+C. ENCAPSULAMIENTO Y COMPONENTES REACT EN SHADOW DOM (components/)
+1. `ShadowContainer`:
+   - Crea un Host Element en el DOM (`#hcai-host-root`) con `position: fixed`, `z-index: 999999`.
+   - Adjunta un `shadowRoot` en modo `open` y crea un contenedor interno donde se monta la raíz de React (`createRoot`).
+   - Inyecta una hoja de estilos interna para aislar completamente el CSS del widget sin contaminar ni sufrir colisiones con los estilos de Google Classroom.
+2. `HCAIOverlay`:
+   - Estado colapsado (botón flotante elegante con icono de cerebro y badge de nivel de Bloom).
+   - Estado expandido (panel de 340px con la barra de Bloom, nivel de afinidad %, y el catálogo de recursos recomendados).
+3. `RecommendationCards`:
+   - Lista de sugerencias de nivelación (ejercicios de debugging, lecturas base) devueltas por el backend.
+   - Permite al estudiante hacer clic en "Ir al recurso" e inyectar el evento de telemetría correspondiente.
+4. `ColdStartModal`:
+   - Se despliega automáticamente sobre la interfaz cuando el backend retorne `cold_start_required: true`.
+   - Presenta un cuestionario interactivo de 5 preguntas breves de diagnóstico inicial con barra de progreso.
+   - Al finalizar, envía las respuestas al endpoint `/api/v1/telemetry/cold-start` y desbloquea la vista normal del panel adaptativo.
+
+D. INTEGRACIÓN CON LA API BACKEND (services/apiService.ts)
+- Implementa funciones asíncronas para invocar la API Gateway REST (FastAPI):
+  - `sendTelemetry(data: TelemetryPayload)`
+  - `submitColdStartAnswers(data: ColdStartPayload)`
+  - `getAdaptiveRecommendations(courseId: string, userId: string)`
+- Aplica manejo de errores con un tiempo límite (*timeout*) de 200 ms y respuestas *fallback* para garantizar que, si el backend no responde, la experiencia del usuario en Google Classroom no se ralentice ni se rompa.
+
+==================================================
+4. CRITERIOS DE CALIDAD Y ENTREGABLE
+==================================================
+1. Provee el código TypeScript/React completo, tipado rigurosamente, modular y sin omitir imports ni métodos.
+2. La inyección en el DOM debe ser 100% segura, previniendo inyecciones duplicadas ante re-renderizados de la SPA de Google Classroom.
+3. Todo el código React debe estar estructurado en componentes funcionales con Hooks (`useState`, `useEffect`, `useCallback`, `useRef`).
+
+Provee el código ordenado dividiendo claramente cada archivo con su respectiva ruta de directorio dentro del proyecto.

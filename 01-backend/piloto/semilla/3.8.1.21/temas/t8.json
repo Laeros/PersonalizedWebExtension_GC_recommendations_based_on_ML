@@ -1,0 +1,225 @@
+{
+ "tema": "t8",
+ "explicacion": "En el desarrollo de videojuegos, la iluminación y las cámaras virtuales son elementos fundamentales para construir la atmósfera visual y definir la perspectiva del jugador dentro del entorno tridimensional o bidimensional. La iluminación no solo permite visibilizar los objetos y las texturas en la escena, sino que también establece el tono dramático, transmite emociones y guía la atención directa del usuario hacia puntos de interés específicos o áreas con las que se puede interactuar. Por su parte, las cámaras virtuales actúan como los ojos del jugador o de un espectador dentro del mundo digital. Estas cámaras determinan el marco de visión, la profundidad de campo y el modo de representación gráfica, condicionando completamente cómo se percibe la acción. Al combinar adecuadamente diferentes tipos de luces con configuraciones de cámara precisas, los desarrolladores logran plasmar el estilo estético deseado y garantizan una jugabilidad fluida y comprensible, asegurando que la información visual relevante sea transmitida de manera clara sin confundir al jugador durante la experiencia interactiva.",
+ "ejemplo": "En un escenario de cueva oscura dentro de un videojuego de aventura, el diseñador coloca una fuente de luz direccional muy tenue para simular la luz de la luna que entra por una grieta, y una luz puntual cálida en la antorcha del personaje. Además, configura una cámara virtual en tercera persona orientada tras la espalda del jugador. Esto permite que el jugador observe con claridad el entorno cercano iluminado por su antorcha mientras mantiene la perspectiva del camino a seguir.",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "Iluminación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de aplicar técnicas de iluminación en un nivel de videojuego?",
+   "opciones": [
+    "Reemplazar completamente el uso de texturas en los objetos 3D.",
+    "Aumentar automáticamente el número de polígonos del modelo 3D.",
+    "Procesar los scripts de inteligencia artificial de los enemigos.",
+    "Aportar volumen, atmósfera e indicar áreas de interés al jugador."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las texturas definen el detalle de la superficie y la luz interactúa con ellas, no las sustituye.",
+    "Incorrecto. La iluminación modifica la percepción del color y sombreado, pero no cambia el conteo de polígonos de un modelo.",
+    "Incorrecto. La inteligencia artificial se procesa en lógica de código y no tiene relación directa con el renderizado de la luz.",
+    "Correcto. La iluminación añade tridimensionalidad mediante sombras y brillos, crea un ambiente y guía la vista del jugador hacia zonas clave."
+   ],
+   "pistas": [
+    "Piensa en cómo la luz ayuda a percibir la forma tridimensional y la visibilidad de los escenarios.",
+    "Identifica qué elementos visuales cambian al encender una luz en una habitación oscura de un juego.",
+    "Busca la opción que resalta la creación de atmósfera y la orientación del jugador."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "Iluminación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cómo influye el uso de sombras proyectadas por la iluminación en la experiencia de un entorno tridimensional?",
+   "opciones": [
+    "Permite definir la ubicación espacial de los objetos respecto al suelo y otras superficies.",
+    "Desactiva los sistemas de detección de colisiones en el motor del videojuego.",
+    "Garantiza que el juego se ejecute exactamente al doble de fotogramas por segundo.",
+    "Elimina la necesidad de definir coordenadas de textura en los modelos tridimensionales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las sombras ofrecen pistas visuales clave sobre la profundidad, distancia y posición de un objeto en el espacio.",
+    "Incorrecto. Las colisiones son independientes del cálculo visual de las sombras de las fuentes de luz.",
+    "Incorrecto. El cálculo de sombras proyectadas suele demandar más recursos de procesamiento, no aumentar el rendimiento.",
+    "Incorrecto. Las coordenadas de textura siguen siendo necesarias para mapear las imágenes sobre las mallas."
+   ],
+   "pistas": [
+    "Considera qué indicación visual te da la sombra de un objeto saltando en el aire.",
+    "Observa cómo el ojo humano percibe la distancia y la profundidad a través del contraste de luz y sombra.",
+    "La respuesta correcta destaca la comprensión de la ubicación y profundidad del objeto en el espacio."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Iluminación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Un diseñador busca simular la luz solar directa que ilumina todo el mapa de manera uniforme con rayos paralelos. ¿Qué tipo de fuente de iluminación conceptual debe emplear?",
+   "opciones": [
+    "Luz focal (Spotlight).",
+    "Luz direccional (Directional light).",
+    "Luz ambiental desactivada.",
+    "Luz puntual (Point light)."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Una luz focal emite un cono de luz en una dirección específica, como una linterna.",
+    "Correcto. La luz direccional simula fuentes de luz extremadamente lejanas como el sol, emitiendo rayos paralelos sobre todo el mapa.",
+    "Incorrecto. Desactivar la luz ambiental no simula la radiación solar directa ni los rayos paralelos.",
+    "Incorrecto. Una luz puntual emite luz en todas direcciones desde un único punto localizado, como una bombilla."
+   ],
+   "pistas": [
+    "Piensa en una fuente de luz que se considere infinitamente distante de la escena.",
+    "Recuerda cuál tipo de luz emite rayos paralelos sin importar la posición específica del punto de origen.",
+    "Elige la opción que lleva el nombre de la característica direccional global de los rayos del sol."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "Iluminación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante equilibrar la iluminación directa con la luz ambiental o indirecta en un videojuego?",
+   "opciones": [
+    "Para acelerar automáticamente la velocidad del motor de física.",
+    "Para evitar que las zonas que quedan fuera de la luz directa se vean totalmente negras e irrealistas.",
+    "Para reducir a cero el consumo de memoria RAM de la tarjeta gráfica.",
+    "Para convertir escenas tridimensionales en imágenes exclusivamente en dos dimensiones."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El motor de física no depende del cálculo del rebote o balance de iluminación.",
+    "Correcto. La luz ambiental simula el rebote de la luz en la realidad, evitando sombras absolutamente oscuras y sin detalle.",
+    "Incorrecto. La iluminación no elimina el consumo de memoria gráfica de las texturas y geometrías.",
+    "Incorrecto. La combinación de luces mantiene la representación en tres dimensiones pero con mejor calidad visual."
+   ],
+   "pistas": [
+    "Piensa en lo que ocurre en la vida real en una sombra cuando no hay luz directa apuntando ahí.",
+    "Considera cómo se verían las sombras de una habitación sin el rebote secundario de la luz.",
+    "Selecciona la opción que menciona el beneficio visual de no tener zonas completamente oscuras."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "Cámaras virtuales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función esencial de una cámara virtual en un motor de videojuegos 3D?",
+   "opciones": [
+    "Gestionar la reproducción de archivos de audio tridimensional.",
+    "Generar el código fuente de las animaciones del personaje principal.",
+    "Definir el punto de vista y la proyección desde la cual se renderiza la escena para el usuario.",
+    "Calcular la trayectoria de colisión entre dos cuerpos rígidos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Aunque puede llevar un receptor de audio, la función principal de la cámara es la proyección gráfica.",
+    "Incorrecto. Las animaciones se generan mediante esqueletos o claves de animación, no por la cámara.",
+    "Correcto. La cámara determina la posición, orientación y franja de visión que se proyecta en la pantalla del usuario.",
+    "Incorrecto. Las colisiones son gestionadas por el motor físico del juego."
+   ],
+   "pistas": [
+    "Recuerda qué componente actúa como los 'ojos' del jugador dentro del mundo virtual.",
+    "Piensa en cómo se determina el marco visual y el ángulo de visión de la pantalla.",
+    "La respuesta correcta hace referencia a la definición del punto de vista y proyección de la escena."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "Cámaras virtuales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Un videojuego utiliza una perspectiva donde la cámara se sitúa a la altura de los ojos del personaje y se mueve con él, permitiendo ver el mundo directamente a través de sus ojos. ¿A qué tipo de cámara se refiere este diseño?",
+   "opciones": [
+    "Cámara libre de espectador.",
+    "Cámara isométrica fija.",
+    "Cámara de primera persona.",
+    "Cámara ortográfica cenital."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La cámara libre de espectador no está vinculada a los ojos del personaje ni a su movimiento directo.",
+    "Incorrecto. La cámara isométrica muestra la escena desde un ángulo diagonal superior en perspectiva paralela.",
+    "Correcto. La cámara de primera persona coloca al jugador dentro de la visión directa del personaje.",
+    "Incorrecto. La cámara ortográfica cenital observa el mundo verticalmente desde arriba sin perspectiva."
+   ],
+   "pistas": [
+    "Reflexiona sobre qué vista te permite ver los brazos o herramientas del personaje en la pantalla.",
+    "Asocia la descripción 'ver a través de los ojos del personaje' con la terminología estándar de cámaras.",
+    "Selecciona la opción que nombra la perspectiva directa en primera persona."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "Cámaras virtuales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la diferencia conceptual principal entre una proyección de cámara perspectiva y una ortográfica?",
+   "opciones": [
+    "La perspectiva impide mover la cámara, mientras que la ortográfica permite rotaciones infinitas.",
+    "La perspectiva solo renderiza objetos en blanco y negro, mientras que la ortográfica utiliza colores completos.",
+    "La perspectiva simula la disminución de tamaño con la distancia, mientras que la ortográfica mantiene las dimensiones paralelas sin deformación por profundidad.",
+    "La perspectiva desactiva el uso de luces y la ortográfica desactiva las mallas 3D."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Ambos tipos de cámaras pueden trasladarse y rotarse libremente en el motor gráfico.",
+    "Incorrecto. El tipo de proyección visual no influye en la paleta de colores del renderizado.",
+    "Correcto. La proyección en perspectiva imita la visión humana alejando los objetos lejanos, mientras que la ortográfica ignora la profundidad para mantener escalas constantes.",
+    "Incorrecto. Tanto la perspectiva como la ortográfica procesan luces y mallas tridimensionales normalmente."
+   ],
+   "pistas": [
+    "Piensa en cómo cambian de tamaño las vías del tren al alejarse en el horizonte.",
+    "Considera cuál de las dos proyecciones conserva las líneas paralelas sin un punto de fuga.",
+    "Elige la opción que explica cómo afecta la distancia al tamaño percibido del objeto."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 43
+}

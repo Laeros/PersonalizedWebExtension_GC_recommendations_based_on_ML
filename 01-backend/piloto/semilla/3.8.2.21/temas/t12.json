@@ -1,0 +1,225 @@
+{
+ "tema": "t12",
+ "explicacion": "En el desarrollo de software, aplicar buenas prácticas y conocer los tipos de pruebas es fundamental para entregar un producto confiable. Las pruebas se dividen en cuatro niveles principales que permiten verificar el sistema de manera progresiva. Las pruebas unitarias evalúan los componentes más pequeños del código, como funciones o métodos individuales de forma aislada. Luego, las pruebas de integración comprueban cómo interactúan entre sí estos diferentes módulos o componentes cuando se combinan. Posteriormente, las pruebas de sistema examinan el software completo y integrado para verificar que cumple con los requisitos especificados en un entorno similar al real. Finalmente, las pruebas de aceptación son realizadas desde la perspectiva del usuario final o del cliente para validar que el sistema satisface sus necesidades de negocio y está listo para su despliegue operativo. Analizar cada uno de estos tipos permite estructurar una estrategia de calidad adecuada.",
+ "ejemplo": "Ejemplo práctico: Al desarrollar una aplicación de comercio electrónico, primero se verifica mediante una prueba unitaria que la función de cálculo de impuestos devuelva el valor correcto. Luego, se usa una prueba de integración para comprobar que el módulo de cálculo se comunica correctamente con la base de datos de productos. Después, se realiza una prueba de sistema para validar todo el flujo de compra, desde la selección del producto hasta el pago. Por último, el cliente ejecuta una prueba de aceptación para confirmar que el sistema cumple exactamente con lo solicitado en el contrato.",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Pruebas unitarias",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un equipo de desarrollo está analizando qué nivel de pruebas aplicar a una nueva función matemática recién programada para calcular descuentos. ¿Cuál es el tipo de prueba adecuado para evaluar este componente de forma aislada?",
+   "opciones": [
+    "Pruebas de integración",
+    "Pruebas unitarias",
+    "Pruebas de sistema",
+    "Pruebas de aceptación"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de integración evalúan la interacción entre varios componentes combinados, no un componente aislado.",
+    "Correcto. Las pruebas unitarias se enfocan en evaluar componentes pequeños y aislados, como funciones o métodos individuales.",
+    "Incorrecto. Las pruebas de sistema evalúan el software completo y no componentes individuales de código.",
+    "Incorrecto. Las pruebas de aceptación validan el sistema desde la perspectiva del negocio o cliente, no a nivel de código."
+   ],
+   "pistas": [
+    "Piensa en la prueba que se realiza al fragmento de código más pequeño posible.",
+    "Este tipo de prueba se ejecuta normalmente sin conectar bases de datos ni redes externas.",
+    "Su nombre proviene de evaluar cada 'unidad' de código por separado."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q2",
+   "concepto": "Integración",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Se requiere analizar un fallo que ocurre cuando el módulo de autenticación de usuarios intenta conectarse con el módulo de gestión de perfiles en la base de datos. ¿Qué tipo de prueba de software debe diseñarse para detectar este problema de comunicación?",
+   "opciones": [
+    "Pruebas de integración",
+    "Pruebas de aceptación",
+    "Pruebas unitarias",
+    "Pruebas de sistema"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las pruebas de integración están diseñadas específicamente para comprobar cómo interactúan los diferentes módulos cuando se combinan.",
+    "Incorrecto. Las pruebas de aceptación son validaciones de negocio con el cliente, no análisis de interfaces entre módulos.",
+    "Incorrecto. Las pruebas unitarias evalúan componentes de forma aislada y no su interacción.",
+    "Incorrecto. Aunque el sistema completo incluye ambos módulos, el análisis específico de la interfaz entre dos módulos corresponde a la integración."
+   ],
+   "pistas": [
+    "Busca el tipo de prueba que se centra en la unión de dos o más partes.",
+    "Analiza qué prueba verifica que los módulos se comuniquen correctamente entre sí.",
+    "Su objetivo es descubrir defectos en las interfaces entre los componentes combinados."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Sistema",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un analista de calidad debe verificar que todo el software funcione correctamente en un entorno simulado al de producción, abarcando todas sus funcionalidades integradas. ¿Qué tipo de prueba debe ejecutar?",
+   "opciones": [
+    "Pruebas de aceptación",
+    "Pruebas de sistema",
+    "Pruebas unitarias",
+    "Pruebas de integración"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aunque validan el software, las pruebas de aceptación las realiza el cliente o usuario final, mientras que las de sistema las ejecuta el equipo técnico.",
+    "Correcto. Las pruebas de sistema examinan el software integrado en su totalidad para verificar el cumplimiento de los requisitos.",
+    "Incorrecto. Las pruebas unitarias evalúan partes aisladas y no el software completo.",
+    "Incorrecto. Las pruebas de integración se centran en interfaces entre módulos, no en la totalidad del sistema integrado."
+   ],
+   "pistas": [
+    "Piensa en la prueba que evalúa la solución informática en su conjunto.",
+    "Este nivel analiza el producto completo frente a los requisitos especificados.",
+    "Se ejecuta antes de entregar el producto a los usuarios para validación final de la organización."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Aceptación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "El cliente final del software está evaluando el producto terminado para decidir si cumple con las necesidades del negocio y si procede a dar el visto bueno para su despliegue. ¿Qué tipo de prueba está realizando?",
+   "opciones": [
+    "Pruebas de integración",
+    "Pruebas de aceptación",
+    "Pruebas unitarias",
+    "Pruebas de sistema"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de integración verifican interfaces técnicas entre módulos.",
+    "Correcto. Las pruebas de aceptación son realizadas desde la perspectiva del usuario final o cliente para validar los requisitos de negocio.",
+    "Incorrecto. Las pruebas unitarias son técnicas de código para desarrolladores.",
+    "Incorrecto. Las pruebas de sistema evalúan técnicamente todo el producto, pero no son ejecutadas por el cliente final para su aprobación operativa."
+   ],
+   "pistas": [
+    "Relaciona la pregunta con la validación final por parte del usuario o cliente.",
+    "Es la prueba que determina si el producto está listo para ser aceptado formalmente.",
+    "Su enfoque principal es el valor de negocio y la satisfacción de los requerimientos del cliente."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q5",
+   "concepto": "Pruebas unitarias",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la fase de codificación, un desarrollador desea analizar errores lógicos en un método específico que calcula el promedio de notas. ¿Cuál es el nivel de prueba más eficiente para este propósito?",
+   "opciones": [
+    "Pruebas unitarias",
+    "Pruebas de integración",
+    "Pruebas de sistema",
+    "Pruebas de aceptación"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las pruebas unitarias permiten aislar rápidamente los errores lógicos dentro de un método o función específica durante la codificación.",
+    "Incorrecto. Las pruebas de integración involucran múltiples módulos, lo cual dificulta aislar un error lógico en un solo método.",
+    "Incorrecto. Las pruebas de sistema evalúan todo el software y no son eficientes para depurar un método aislado.",
+    "Incorrecto. Las pruebas de aceptación se enfocan en los requerimientos de negocio, no en la depuración de métodos de código."
+   ],
+   "pistas": [
+    "Piensa en la prueba que realiza el programador inmediatamente después de escribir su código.",
+    "Evalúa la estructura interna de una parte pequeña del software.",
+    "No requiere la interacción con otros sistemas para encontrar fallos en el algoritmo."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q6",
+   "concepto": "Integración",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar fallos en el intercambio de datos entre el subsistema de pagos y el subsistema de inventario, el equipo determina que ambos módulos funcionan bien por separado, pero fallan al unirse. ¿Qué tipo de prueba evidencia esta situación?",
+   "opciones": [
+    "Pruebas de sistema",
+    "Pruebas de integración",
+    "Pruebas unitarias",
+    "Pruebas de aceptación"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Aunque el fallo podría verse en el sistema, el concepto específico para la unión de subsistemas es la integración.",
+    "Correcto. Las pruebas de integración detectan precisamente los fallos que ocurren cuando dos o más componentes o subsistemas se combinan.",
+    "Incorrecto. Las pruebas unitarias evalúan componentes individuales de forma aislada, por lo que no mostrarían fallos de unión entre subsistemas.",
+    "Incorrecto. Las pruebas de aceptación validan el negocio, no la comunicación técnica entre subsistemas."
+   ],
+   "pistas": [
+    "Enfócate en qué ocurre cuando dos subsistemas diferentes se conectan.",
+    "Analiza la combinación de componentes independientes.",
+    "Este tipo de prueba busca problemas en las conexiones y contratos de comunicación entre módulos."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Sistema",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un analista de pruebas necesita evaluar el comportamiento general de la aplicación completa frente a los requerimientos funcionales y no funcionales especificados. ¿Qué tipo de prueba debe planificar?",
+   "opciones": [
+    "Pruebas de integración",
+    "Pruebas de aceptación",
+    "Pruebas unitarias",
+    "Pruebas de sistema"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de integración se limitan a la interacción entre componentes específicos.",
+    "Incorrecto. Las pruebas de aceptación son hechas por el cliente, mientras que la evaluación integral de requerimientos funcionales y no funcionales la realiza el equipo técnico mediante pruebas de sistema.",
+    "Incorrecto. Las pruebas unitarias no evalúan el comportamiento general de toda la aplicación.",
+    "Correcto. Las pruebas de sistema evalúan el comportamiento y los atributos de toda la aplicación integrada frente a los requisitos."
+   ],
+   "pistas": [
+    "Busca el tipo de prueba que abarca la totalidad del entorno integrado.",
+    "Verifica el funcionamiento del producto como un todo consolidado.",
+    "Se realiza antes de la validación externa con el cliente final."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

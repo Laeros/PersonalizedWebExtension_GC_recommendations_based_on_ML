@@ -1,0 +1,225 @@
+{
+ "tema": "t10",
+ "explicacion": "La documentación del estado de la configuración del software es el registro formal y continuo que describe qué elementos componen el sistema en cada momento de su ciclo de vida y qué modificaciones han sufrido. Su principal instrumento es el Reporte de Estado de Configuración (CSAR, por sus siglas en inglés), el cual recopila información precisa sobre las líneas base aprobadas, el estado de las solicitudes de cambio y las versiones liberadas. Para que esta documentación sea útil, debe seguir una estructura documental estandarizada que organice metadatos clave como identificadores de ítems, versiones, fechas, autores y estados de aprobación. Asimismo, garantiza la trazabilidad de cambios, permitiendo rastrear el origen de una modificación desde su solicitud inicial hasta su implementación y prueba final. Documentar el estado asegura total visibilidad técnica, evita discrepancias en el equipo de desarrollo y permite auditar la evolución del software con fidelidad y rigor.",
+ "ejemplo": "Al actualizar el módulo de autenticación (SCI-04) de la versión 1.2 a la 1.3 por la solicitud aprobada CR-205, se documenta en el CSAR: Ítem: SCI-04 | Versión anterior: 1.2 | Cambio asociado: CR-205 | Versión resultante: 1.3 | Estado: Implementado y verificado | Fecha: 24/10/2025 | Responsable: Equipo Core. De este modo, cualquier miembro del equipo puede auditar el motivo y resultado exacto del cambio.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "Reporte de estado de configuración (CSAR)",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito fundamental de elaborar un Reporte de Estado de Configuración (CSAR) dentro de la gestión de configuración?",
+   "opciones": [
+    "Estimar el presupuesto financiero y la amortización del hardware donde opera el sistema informático.",
+    "Compilar el código fuente automáticamente para generar un instalador ejecutable en el servidor.",
+    "Generar de forma interactiva las interfaces gráficas de usuario basándose en los bocetos del cliente.",
+    "Brindar visibilidad documentada sobre el estado histórico y actual de los elementos de configuración y sus cambios aprobados."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. La estimación de presupuestos y costos de infraestructura pertenece a la gestión financiera o administrativa del proyecto.",
+    "Incorrecta. La compilación y empaquetado de ejecutables corresponde a herramientas de integración o construcción de software, no al CSAR.",
+    "Incorrecta. El diseño o prototipado de interfaces de usuario es una actividad de ingeniería de requisitos y diseño de software.",
+    "Correcta. El CSAR recopila, almacena y expone el estado de los elementos de configuración, líneas base y solicitudes de cambio en el proyecto."
+   ],
+   "pistas": [
+    "Piensa en la función que cumple un reporte formal de estado en el seguimiento del software.",
+    "El CSAR no genera código ni diseña pantallas, sino que registra qué existe y qué se modificó.",
+    "Busca la opción que describe el registro y visibilidad del estado de los ítems y sus modificaciones."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "Trazabilidad de cambios",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un auditor detecta un comportamiento anómalo en el módulo de facturación tras un despliegue reciente. ¿Cómo interviene la trazabilidad de cambios para resolver esta situación?",
+   "opciones": [
+    "Modifica de inmediato el código fuente en el entorno de producción sin registrar ninguna solicitud formal para ahorrar tiempo.",
+    "Permite vincular la versión modificada del módulo con la solicitud de cambio original, el desarrollador asignado y las pruebas ejecutadas.",
+    "Elimina los historiales de versiones anteriores en el repositorio para evitar que se descubran inconsistencias en la auditoría.",
+    "Ejecuta un reinicio forzado del servidor de producción para borrar las tablas temporales y restaurar el sistema operativo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Modificar código en producción sin control de cambios destruye la trazabilidad y agrava las fallas de configuración.",
+    "Correcta. La trazabilidad conecta la versión actual con la solicitud de cambio, el autor y la evidencia de pruebas, facilitando identificar el origen del problema.",
+    "Incorrecta. Eliminar historiales atenta contra la integridad de la configuración e impide cualquier proceso de auditoría formal.",
+    "Incorrecta. Reiniciar el servidor es una acción operativa que no proporciona información sobre qué cambio introdujo la anomalía."
+   ],
+   "pistas": [
+    "Analiza qué datos conectan un error en producción con su causa raíz en el proceso de desarrollo.",
+    "La trazabilidad establece un hilo conductor entre solicitud, implementación y pruebas.",
+    "La respuesta correcta vincula el ítem modificado con su solicitud original y las pruebas realizadas."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "Estructura documental",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al diseñar una plantilla documental para registrar el estado de los elementos de configuración de un proyecto, ¿qué conjunto de campos resulta esencial incluir?",
+   "opciones": [
+    "Lenguaje de programación predilecto del programador, salario por hora y especificaciones de la tarjeta gráfica del equipo local.",
+    "Identificador del ítem de configuración, versión vigente, fecha de corte, estado del ítem y referencia al cambio asociado.",
+    "Dirección IP pública asignada a cada cliente externo, credenciales bancarias de usuarios y contraseñas de red corporativa.",
+    "Historial personal de navegación web del personal de desarrollo y listado de aplicaciones de ocio instaladas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Las preferencias personales o especificaciones de hardware personal no son metadatos de configuración del software.",
+    "Correcta. Estos atributos representan los metadatos esenciales para identificar unívocamente el ítem, su versión y el cambio que justificó su estado actual.",
+    "Incorrecta. Las credenciales bancarias y contraseñas son datos confidenciales de seguridad operativa que nunca deben formar parte de la estructura documental de configuración.",
+    "Incorrecta. El historial de navegación y datos personales no tienen relación alguna con la gestión técnica de elementos de software."
+   ],
+   "pistas": [
+    "Considera qué datos mínimos necesita un ingeniero para identificar con precisión una versión de software.",
+    "La estructura documental técnica debe registrar metadatos del artefacto y de su evolución formal.",
+    "Elige la alternativa que contiene identificador, versión, fecha, estado y referencia de cambio."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Reporte de estado de configuración (CSAR)",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué información específica respecto a las solicitudes de cambio debe contener formalmente un informe CSAR?",
+   "opciones": [
+    "El desglose salarial mensual de los analistas que redactaron las especificaciones iniciales.",
+    "Los precios unitarios cotizados por proveedores de hardware que fueron descartados en la licitación.",
+    "El estado actual de cada solicitud (propuesta, aprobada, rechazada o implementada) y los ítems afectados.",
+    "La lista de contraseñas de acceso y tokens de autenticación de todos los usuarios del sistema."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La compensación económica del personal forma parte de la administración de recursos humanos, no del reporte de configuración.",
+    "Incorrecta. Las cotizaciones comerciales descartadas pertenecen a compras y logística, sin relación con el estado técnico del software.",
+    "Correcta. Un CSAR documenta el ciclo de vida de las solicitudes de cambio indicando su estado y los elementos de configuración que impactan.",
+    "Incorrecta. El almacenamiento de credenciales vulnera las políticas básicas de seguridad y no es competencia de un reporte CSAR."
+   ],
+   "pistas": [
+    "Recuerda qué relación existe entre una solicitud de cambio y el estado de la configuración.",
+    "El informe debe reflejar en qué fase del ciclo de cambio se encuentra cada requerimiento formal.",
+    "La opción correcta detalla el estado de la solicitud y los elementos de configuración asociados."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "Trazabilidad de cambios",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En la gestión de configuración del software, ¿qué significa que la trazabilidad de cambios sea bidireccional?",
+   "opciones": [
+    "Que el cliente y el líder de proyecto se envían correos electrónicos de confirmación en ambos sentidos diariamente.",
+    "Que se guardan dos copias idénticas del código fuente en dos discos duros locales dentro de la misma estación.",
+    "Que permite rastrear tanto hacia adelante (desde la solicitud hasta el código) como hacia atrás (desde el código hacia la solicitud que lo originó).",
+    "Que el software compila tanto en arquitecturas de procesador de 32 bits como de 64 bits de forma nativa."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. La comunicación interpersonal bidireccional no define la trazabilidad formal de los elementos de configuración.",
+    "Incorrecta. La duplicación o respaldo de archivos en discos locales es una práctica básica de respaldo de datos, no trazabilidad.",
+    "Correcta. La bidireccionalidad implica poder navegar desde el origen del cambio hasta los artefactos generados y viceversa.",
+    "Incorrecta. La compatibilidad de arquitecturas es una propiedad de compilación y portabilidad técnica, no de trazabilidad."
+   ],
+   "pistas": [
+    "Analiza los dos sentidos posibles para seguir el rastro de una modificación de software.",
+    "Un sentido va desde el requerimiento hacia el resultado técnico, y el otro va desde el artefacto hacia la justificación.",
+    "Busca la opción que mencione el rastreo hacia adelante y hacia atrás entre solicitudes y artefactos."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "Estructura documental",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un equipo registra sus cambios únicamente mediante mensajes de chat informales sin una estructura documental formal, ¿cuál es la principal consecuencia técnica adversa?",
+   "opciones": [
+    "Incertidumbre sobre qué versiones conforman las líneas base aprobadas e imposibilidad de realizar auditorías formales confiables.",
+    "Falla en la compatibilidad de los paquetes a nivel de la capa física de red en las computadoras del equipo.",
+    "Incompatibilidad absoluta de los archivos de texto con los editores de código instalados en las computadoras.",
+    "Degradación inmediata en la velocidad de reloj y rendimiento físico de la memoria RAM de los servidores."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Sin estructura documental estandarizada, la información se dispersa, se pierde la coherencia de la línea base y se imposibilita auditar el sistema.",
+    "Incorrecta. Los protocolos y capas de red operan independientemente de cómo el equipo documente la gestión del cambio.",
+    "Incorrecta. Los editores de código abren y editan archivos de texto con normalidad, independientemente de la disciplina documental del proyecto.",
+    "Incorrecta. La falta de documentación de configuración no altera las propiedades físicas del hardware como la velocidad de la memoria."
+   ],
+   "pistas": [
+    "Piensa en el impacto organizativo y de control cuando no existen registros normalizados de las versiones.",
+    "La consecuencia directa afecta el conocimiento certero sobre qué componentes están formalmente integrados.",
+    "Identifica la opción vinculada a la pérdida de control de líneas base y falta de auditabilidad."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Estructura documental",
+   "nivel_bloom": "Crear",
+   "enunciado": "Usted debe proponer la estructura formal para documentar el estado de una nueva línea base del sistema. ¿Qué esquema integra de manera más coherente y completa esta documentación?",
+   "opciones": [
+    "Un archivo de notas informales que resuma las opiniones y sugerencias personales de los usuarios recopiladas en reuniones.",
+    "Un manual de usuario enfocado únicamente en la guía de instalación para el cliente final sin referencias a componentes internos.",
+    "Un registro estructurado con identificación de la línea base, inventario de ítems con sus versiones aprobadas, solicitudes de cambio incorporadas y actas de aprobación.",
+    "Una lista plana que contenga exclusivamente nombres de archivos fuente sin número de versión ni fecha de creación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Las opiniones y notas informales no constituyen un registro estructurado del estado de configuración del producto.",
+    "Incorrecta. El manual de usuario es un producto final de entrega, no la documentación técnica de control del estado de la configuración.",
+    "Correcta. Este esquema abarca metadatos de línea base, inventario versionado, trazabilidad de cambios aprobados y la validación formal requerida.",
+    "Incorrecta. Omitir versiones y fechas impide conocer el estado real y las características de los elementos de la línea base."
+   ],
+   "pistas": [
+    "Diseña un esquema que garantice que cualquier auditor sepa qué componentes integran la línea base y por qué.",
+    "Debe incluir identificación formal, ítems versionados, cambios aprobados y soporte de aprobación.",
+    "Elige la alternativa que reúne todos los metadatos formales de control, inventario y aprobación."
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 119
+}

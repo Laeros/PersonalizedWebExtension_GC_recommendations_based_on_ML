@@ -1,0 +1,225 @@
+{
+ "tema": "t6",
+ "explicacion": "El diseño de calidad de software es una etapa fundamental para garantizar que el producto final cumpla con los estándares requeridos y satisfaga las necesidades operativas. Dentro de este proceso, los atributos de diseño permiten evaluar características internas y externas como la modularidad, la eficiencia y la mantenibilidad. Asimismo, los niveles de clases de diseño estructuran la arquitectura del sistema organizando los componentes desde capas generales hasta clases específicas de la interfaz o de la lógica de negocio. Por otro lado, la documentación y las evidencias de calidad aseguran la trazabilidad, el registro y la justificación de las decisiones técnicas tomadas durante el desarrollo. Analizar estos elementos de manera integral ayuda a prevenir fallos futuros, optimizar los recursos y facilitar el mantenimiento del código fuente a lo largo del ciclo de vida del software, garantizando así un producto robusto y sostenible para las organizaciones.",
+ "ejemplo": "Un equipo de desarrollo analiza un sistema de ventas online y decide modularizar el código separando la lógica de la base de datos de la interfaz de usuario. Esto mejora el atributo de diseño de la cohesión. Luego, organizan las clases en niveles arquitectónicos y documentan cada decisión en un manual técnico para asegurar evidencias de calidad.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "Atributos de diseño",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué atributo de diseño de software evalúa principalmente la capacidad de un sistema para ser modificado con el mínimo esfuerzo?",
+   "opciones": [
+    "Mantenibilidad",
+    "Cantidad de líneas de código",
+    "Costo de licenciamiento",
+    "Velocidad de ejecución"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La mantenibilidad es el atributo de calidad que mide qué tan fácil resulta modificar, corregir o adaptar el software.",
+    "Incorrecto. Las líneas de código son una métrica de tamaño, no un atributo cualitativo de diseño enfocado en modificaciones.",
+    "Incorrecto. El costo de licenciamiento es un aspecto económico y administrativo, no un atributo interno del diseño del software.",
+    "Incorrecto. La velocidad de ejecución se relaciona con el rendimiento, no directamente con la facilidad de modificación."
+   ],
+   "pistas": [
+    "Piensa en qué propiedad del diseño facilita realizar cambios futuros.",
+    "Relaciona el concepto con la palabra 'mantener' o 'adaptar' el software.",
+    "Busca la opción que habla explícitamente de facilitar modificaciones."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "Niveles de clases de diseño",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al estructurar los niveles de clases de diseño, ¿qué rol cumplen las clases de la capa de interfaz de usuario?",
+   "opciones": [
+    "Configurar los servidores web y las redes de la infraestructura",
+    "Gestionar la interacción visual y la comunicación directa con el usuario final",
+    "Ejecutar los algoritmos matemáticos complejos del núcleo del negocio",
+    "Almacenar permanentemente los datos en el motor de bases de datos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La configuración de servidores y redes forma parte de la infraestructura física o de despliegue, no del diseño de clases orientadas a objetos.",
+    "Correcto. Las clases de la interfaz de usuario se ubican en el nivel superior para gestionar la interacción visual y la entrada/salida de datos.",
+    "Incorrecto. Los algoritmos del núcleo del negocio pertenecen a las clases de la capa de dominio o lógica de negocio.",
+    "Incorrecto. El almacenamiento permanente corresponde a las clases de la capa de persistencia o datos."
+   ],
+   "pistas": [
+    "Analiza el nombre de la capa: 'interfaz de usuario'.",
+    "Piensa en qué parte del sistema ve e interactúa la persona.",
+    "Descartar opciones de bases de datos o redes físicas."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "Documentación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál es la principal finalidad de mantener una documentación y evidencias de calidad rigurosas en el diseño de software?",
+   "opciones": [
+    "Proporcionar trazabilidad y justificación técnica de las decisiones de diseño tomadas",
+    "Reducir de forma obligatoria el número de programadores en el equipo",
+    "Aumentar automáticamente el rendimiento del procesador durante la ejecución",
+    "Eliminar por completo la necesidad de realizar pruebas de software"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La documentación aporta trazabilidad y evidencia que respalda las decisiones técnicas del diseño.",
+    "Incorrecto. El tamaño del personal no se determina ni se reduce por documentar el software.",
+    "Incorrecto. La documentación es un texto o modelo estático; no modifica directamente el rendimiento del hardware.",
+    "Incorrecto. La documentación complementa, pero nunca reemplaza, la ejecución de las pruebas de software."
+   ],
+   "pistas": [
+    "Piensa en para qué sirve registrar por qué se tomó una decisión técnica.",
+    "Relaciona la documentación con el término 'trazabilidad'.",
+    "Busca la opción que habla de respaldar elecciones de diseño."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Atributos de diseño",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si se analiza que un módulo de software realiza demasiadas tareas no relacionadas entre sí, ¿qué atributo de diseño se está viendo afectado negativamente?",
+   "opciones": [
+    "Reutilización de hardware",
+    "Portabilidad",
+    "Cohesión",
+    "Velocidad de compilación"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La reutilización de hardware no es un atributo interno del diseño de software.",
+    "Incorrecto. La portabilidad mide la capacidad de ejecutar el software en diferentes entornos.",
+    "Correcto. Una baja cohesión ocurre cuando un módulo o clase asume responsabilidades múltiples y no relacionadas.",
+    "Incorrecto. La velocidad de compilación depende del entorno de desarrollo y herramientas, no de la cohesión interna del módulo."
+   ],
+   "pistas": [
+    "Recuerda el principio de que cada módulo debe tener una única responsabilidad.",
+    "El atributo mide qué tan enfocada está una clase o módulo en una sola tarea.",
+    "Selecciona el término clásico de diseño que se opone a la mezcla de responsabilidades."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q5",
+   "concepto": "Niveles de clases de diseño",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué nivel o capa de clases de diseño se encarga específicamente de procesar las reglas del negocio y los cálculos centrales?",
+   "opciones": [
+    "Capa de interfaz gráfica",
+    "Capa de negocio o dominio",
+    "Capa de presentación web",
+    "Capa de controladores de dispositivos externos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La interfaz gráfica maneja la visualización y la interacción con el usuario.",
+    "Correcto. Las clases del dominio o negocio encapsulan las reglas y la lógica central de la aplicación.",
+    "Incorrecto. La presentación web se encarga de mostrar la información al usuario, no de resolver las reglas de negocio.",
+    "Incorrecto. Los controladores de dispositivos pertenecen al control de hardware o controladores de bajo nivel, ajenos al dominio de negocio."
+   ],
+   "pistas": [
+    "Busca el nivel donde residen las reglas principales de la aplicación.",
+    "No confundas la interfaz visual con el motor lógico.",
+    "El concepto clave es 'dominio' o 'negocio'."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q6",
+   "concepto": "Documentación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante una auditoría de calidad de software, se revisa la documentación de diseño para verificar que los requerimientos iniciales se tradujeron correctamente en componentes. ¿Qué aspecto se está evaluando?",
+   "opciones": [
+    "La trazabilidad entre requerimientos y diseño",
+    "La velocidad de respuesta de la base de datos",
+    "El consumo de memoria RAM en tiempo de ejecución",
+    "El costo monetario de las licencias de software"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La trazabilidad conecta los requerimientos con los elementos de diseño para verificar el cumplimiento.",
+    "Incorrecto. La velocidad de la base de datos es una métrica operativa de rendimiento.",
+    "Incorrecto. El consumo de memoria RAM se mide mediante métricas de rendimiento dinámicas.",
+    "Incorrecto. El costo de las licencias es un indicador económico administrativo."
+   ],
+   "pistas": [
+    "Analiza cómo se relacionan los requerimientos con los componentes creados.",
+    "El proceso de seguir un requisito hasta su diseño se llama trazabilidad.",
+    "Selecciona la opción que menciona conectar requerimientos con el diseño."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Atributos de diseño",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si al analizar el diseño de dos clases (A y B) se observa que dependen fuertemente la una de la otra para funcionar, ¿qué atributo de diseño se ve incrementado en este escenario?",
+   "opciones": [
+    "Acoplamiento",
+    "Independencia funcional",
+    "Cohesión",
+    "Modularidad absoluta"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un alto acoplamiento indica una fuerte interdependencia entre módulos, lo cual dificulta cambios aislados.",
+    "Incorrecto. La independencia funcional es lo opuesto al acoplamiento elevado.",
+    "Incorrecto. La cohesión mide la relación interna de los elementos dentro de un mismo módulo, no entre módulos diferentes.",
+    "Incorrecto. La modularidad se beneficia de un bajo acoplamiento, no de uno alto."
+   ],
+   "pistas": [
+    "Piensa en cómo se le llama a la medida de interconexión entre diferentes módulos.",
+    "Un diseño ideal busca minimizar esta propiedad entre componentes.",
+    "El término describe qué tan atados están unos componentes a otros."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

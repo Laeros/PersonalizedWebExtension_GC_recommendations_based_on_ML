@@ -1,0 +1,229 @@
+{
+ "tema": "t11",
+ "explicacion": "La selección e interpretación de métricas es un proceso fundamental en la ingeniería de software para evaluar objetivamente la calidad tanto del producto como del proceso. Al elegir las métricas adecuadas, los equipos de desarrollo pueden realizar una correcta toma de decisiones basada en datos concretos y evidencias cuantificables sobre los defectos, el rendimiento o el avance del proyecto. Asimismo, para validar estos resultados y asegurar la conformidad de los artefactos del software, se emplean mecanismos de control como la revisión formal, que sigue un proceso estructurado con roles definidos y registros formales, y la revisión informal, que consiste en exámenes más flexibles y colaborativos entre pares sin una rigurosidad documental estricta. Estas actividades permiten identificar fallas tempranas y orientar las acciones correctivas necesarias para cumplir con los estándares de calidad establecidos en el desarrollo del sistema.",
+ "ejemplo": "Un equipo de desarrollo selecciona la métrica de densidad de defectos por módulo para evaluar la calidad del código. Tras realizar una revisión informal entre desarrolladores, detectan que el módulo de pagos concentra el mayor número de errores. Utilizando esta métrica para la toma de decisiones, el director de calidad programa una revisión formal con un auditor externo para inspeccionar a fondo dicho módulo antes de pasar a la fase de pruebas del sistema.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Toma de decisiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué acción estratégica permite diseñar un plan de mejora continua basado en la interpretación de la densidad de defectos obtenida de las métricas de prueba?",
+   "opciones": [
+    "Eliminar todas las fases de pruebas para acelerar la entrega final del producto al mercado.",
+    "Establecer un plan de acción correctiva priorizando los módulos con mayor tasa de fallas para optimizar los recursos del equipo.",
+    "Cambiar el lenguaje de programación principal del software sin consultar los requerimientos del cliente.",
+    "Ignorar las métricas obtenidas si el cliente no ha presentado quejas formales durante la primera semana."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Eliminar las pruebas degradaría la calidad del software en lugar de asegurar su mejora.",
+    "Correcta. La toma de decisiones basada en métricas permite estructurar planes de acción enfocados en resolver los problemas críticos del software.",
+    "Incorrecta. Cambiar el lenguaje de programación es una acción radical y desproporcionada que no se deriva directamente de interpretar métricas de defectos.",
+    "Incorrecta. Ignorar los datos métricos contradice el propósito de la gestión de calidad y la mejora basada en evidencias."
+   ],
+   "pistas": [
+    "Piensa en cómo los datos cuantitativos ayudan a guiar las acciones del equipo.",
+    "Relaciona la métrica de defectos con la priorización de esfuerzos.",
+    "Elige la opción que utiliza los datos para corregir problemas de manera planificada."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q2",
+   "concepto": "Revisión formal",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cómo se debe estructurar el diseño de un procedimiento de revisión formal para evaluar la especificación de requerimientos de un proyecto de software?",
+   "opciones": [
+    "Evitando la participación de auditores externos para que el proceso sea completamente informal.",
+    "Definiendo roles claros, una agenda estricta, la preparación previa de los participantes y un registro documentado de los hallazgos.",
+    "Dejando que cada desarrollador revise su propio código en su tiempo libre sin ningún formato de aprobación.",
+    "Realizando una charla casual por chat de texto sin asignar roles ni documentar los acuerdos obtenidos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. La exclusión o inclusión de roles depende del proceso, pero eliminar la estructura documental anula la formalidad.",
+    "Correcta. Una revisión formal se caracteriza por su estructura rigurosa, roles definidos, preparación y documentación de resultados.",
+    "Incorrecta. Revisar el propio código sin registros no cumple con los estándares de una revisión formal.",
+    "Incorrecta. Una charla casual por chat describe una revisión de tipo informal y carece de rigor formal."
+   ],
+   "pistas": [
+    "Piensa en el nivel de rigor y documentación que exige la palabra formal.",
+    "Una revisión formal requiere un proceso planificado con participantes y roles específicos.",
+    "Busca la alternativa que menciona la documentación de hallazgos y una agenda estructurada."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q4",
+   "concepto": "Toma de decisiones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si las métricas indican que el tiempo promedio de resolución de defectos ha aumentado un 40% este mes, ¿qué decisión debe tomar el líder de calidad?",
+   "opciones": [
+    "Analizar las causas del retraso y reasignar recursos o capacitar al personal en las áreas con mayores cuellos de botella.",
+    "Reducir las pruebas de software a la mitad para cumplir con los plazos sin importar los defectos.",
+    "Ocultar el reporte de métricas a la gerencia para evitar cuestionamientos sobre el rendimiento.",
+    "Aumentar el salario de todo el equipo de inmediato sin verificar el motivo del retraso."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Interpretar un aumento en el tiempo de resolución exige investigar la causa raíz y ajustar la gestión de recursos.",
+    "Incorrecta. Reducir las pruebas incrementará los defectos en producción, empeorando el problema.",
+    "Incorrecta. Ocultar métricas va en contra de la ética profesional y la gestión transparente de la calidad.",
+    "Incorrecta. Aumentar el salario sin investigar no resuelve el cuello de botella técnico u operativo."
+   ],
+   "pistas": [
+    "Usa los datos del incremento en el tiempo de resolución para orientar la acción.",
+    "La decisión debe buscar solucionar el cuello de botella identificado.",
+    "Piensa en la gestión de recursos frente a un rendimiento bajo."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q7",
+   "concepto": "Toma de decisiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "Diseñe un criterio de decisión basado en métricas para determinar si un producto de software está listo para pasar a la fase de pruebas de aceptación del cliente.",
+   "opciones": [
+    "Aprobar el pase a producción si el equipo ha trabajado más de 40 horas extras en la semana.",
+    "Basar la decisión exclusivamente en la opinión subjetiva del desarrollador principal sin medir código.",
+    "Continuar con la siguiente fase únicamente si el presupuesto inicial del proyecto se ha agotado por completo.",
+    "Verificar que la densidad de defectos críticos sea igual a cero y que la cobertura de pruebas supere el umbral acordado en el plan de calidad."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Las horas extras trabajadas no son una métrica válida de la calidad del software.",
+    "Incorrecta. La subjetividad del desarrollador contradice la toma de decisiones basada en métricas.",
+    "Incorrecta. Agotar el presupuesto es un indicador financiero negativo, no una métrica de calidad del producto.",
+    "Correcta. Utilizar métricas objetivas como cero defectos críticos y cobertura de pruebas garantiza una decisión basada en calidad."
+   ],
+   "pistas": [
+    "Piensa en qué métricas demuestran realmente que el software tiene calidad suficiente.",
+    "Relaciona la preparación del producto con la ausencia de defectos críticos.",
+    "Elige la opción que combina umbrales cuantitativos de pruebas y defectos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-r1q1",
+   "concepto": "Toma de decisiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué plan de acción debe formular el responsable de calidad para utilizar un indicador de retraso en la entrega de módulos y optimizar el proceso de desarrollo?",
+   "opciones": [
+    "Aumentar el salario del equipo de desarrollo para motivarlos a trabajar más horas de inmediato.",
+    "Cambiar el lenguaje de programación del proyecto completo en la fase final de pruebas.",
+    "Ignorar el indicador de retraso si los desarrolladores afirman que terminarán a tiempo sin verificar datos.",
+    "Diseñar un plan correctivo que redistribuya las tareas críticas basándose en el análisis del indicador de retraso."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Un incentivo salarial no aborda la causa raíz identificada por el indicador de proceso.",
+    "Incorrecto. Cambiar el lenguaje en fase final generará más retrasos y fallas de calidad.",
+    "Incorrecto. Ignorar la métrica contradice el propósito de la selección e interpretación de métricas.",
+    "Correcto. Diseñar un plan correctivo basado en el análisis del indicador permite usar la métrica para una toma de decisiones efectiva."
+   ],
+   "pistas": [
+    "Piense en cómo utilizar la información numérica para guiar acciones futuras.",
+    "El objetivo es corregir el problema identificado por la métrica mediante una estrategia formal.",
+    "La respuesta implica planificar una redistribución usando los datos."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-r2q1",
+   "concepto": "Toma de decisiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "Formule una estrategia basada en la interpretación de métricas para definir una acción directiva cuando los indicadores de pruebas muestran un rendimiento crítico.",
+   "opciones": [
+    "Reemplazar al cliente del proyecto de software debido a que los indicadores de rendimiento no alcanzaron las metas iniciales.",
+    "Establecer una directriz para reasignar recursos a las áreas con mayor densidad de defectos basándose en la tendencia numérica observada.",
+    "Eliminar todas las métricas del proyecto para evitar que el equipo se sienta presionado por los resultados cuantitativos.",
+    "Ignorar las métricas de prueba y confiar exclusivamente en la intuición del equipo de desarrollo para corregir los errores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Cambiar al cliente no resuelve un problema interno de calidad medido a través de los indicadores del proceso de desarrollo.",
+    "Correcta. La toma de decisiones en calidad se fundamenta en utilizar la interpretación de las métricas para definir acciones correctivas y estratégicas, como la reasignación de recursos.",
+    "Incorrecta. Eliminar las métricas elimina la visibilidad del proceso, impidiendo la mejora continua y la identificación objetiva de problemas.",
+    "Incorrecta. Ignorar los datos cuantitativos va en contra de la gestión y selección adecuada de métricas para el aseguramiento de la calidad."
+   ],
+   "pistas": [
+    "Piense en cómo los datos numéricos de calidad guían las acciones gerenciales.",
+    "La acción correcta debe utilizar la información de las métricas para solucionar problemas de rendimiento.",
+    "La alternativa elegida vincula directamente la tendencia observada con una medida correctiva orientada al recurso humano o técnico."
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t11-q3",
+   "etapa": 4,
+   "motivo": "El concepto evaluado es 'Revisión informal', pero la pregunta evalúa tipos de revisión en general, desviándose ligeramente del tema central de 'Selección e interpretación de métricas'."
+  },
+  {
+   "id": "t11-q5",
+   "etapa": 4,
+   "motivo": "El concepto evaluado es 'Revisión formal', pero la pregunta se enfoca en la diferencia entre revisiones formales e informales en lugar de la selección e interpretación de métricas."
+  },
+  {
+   "id": "t11-q6",
+   "etapa": 4,
+   "motivo": "El concepto evaluado es 'Revisión informal', lo cual está fuera del foco principal de 'Selección e interpretación de métricas'."
+  },
+  {
+   "id": "t11-r1q2",
+   "etapa": 4,
+   "motivo": "La pregunta aborda revisiones formales, lo cual no se alinea estrictamente con el tema de selección e interpretación de métricas"
+  },
+  {
+   "id": "t11-r1q3",
+   "etapa": 4,
+   "motivo": "La pregunta trata sobre revisiones informales en lugar de centrarse en la selección e interpretación de métricas"
+  },
+  {
+   "id": "t11-r2q2",
+   "etapa": 4,
+   "motivo": "La pregunta evalúa el tema de 'Revisión formal' en lugar de 'Selección e interpretación de métricas'."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 12,
+  "aceptadas_primera_ronda": 4,
+  "aceptadas": 6,
+  "rechazadas": 6,
+  "rondas_reparacion": 2,
+  "modelos": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 33
+}

@@ -1,0 +1,308 @@
+{
+ "tema": "t9",
+ "explicacion": "Las propiedades de los limites permiten calcular el limite de funciones compuestas a partir de los limites de sus componentes individuales. Entre las principales reglas destacan el limite de una suma o diferencia, que equivale a la suma o diferencia de los limites; el limite de un producto, que es el producto de los limites; y el limite de un cociente, igual al cociente de los limites siempre que el denominador sea distinto de cero. Cuando al sustituir directamente la variable en una funcion racional se obtiene una expresion de la forma 0/0, se esta ante una forma indeterminada. Esto no significa que el limite no exista, sino que se deben aplicar tecnicas algebraicas como la factorizacion o la simplificacion para eliminar la indeterminacion antes de evaluar el limite nuevamente mediante sustitucion directa.",
+ "ejemplo": "Ejemplo: Calcular lim_{x -> 3} (x^2 - 9)/(x - 3). Al sustituir x = 3 se obtiene (3^2 - 9)/(3 - 3) = 0/0 (indeterminado). Factorizando el numerador: (x - 3)(x + 3)/(x - 3) = x + 3 para x != 3. Evaluando el limite: lim_{x -> 3} (x + 3) = 3 + 3 = 6.",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Leyes de límites",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula el valor del limite: lim_{x → 2} (3x + 4).",
+   "opciones": [
+    "6",
+    "12",
+    "10",
+    "8"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Corresponde solo a multiplicar 3 por 2.",
+    "Incorrecto. Ocurre si se multiplica 4 por 3 en lugar de sustituir.",
+    "Correcto. Por sustitucion directa, 3(2) + 4 = 6 + 4 = 10.",
+    "Incorrecto. Se olvido sumar el termino constante 4."
+   ],
+   "pistas": [
+    "Utiliza la sustitucion directa evaluando x en el punto dado.",
+    "Sustituye x por 2 en la expresion 3x + 4.",
+    "Calcula 3(2) + 4 para obtener el resultado final."
+   ],
+   "operacion": "limite",
+   "expresion": "3*x + 4",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "6",
+    "12",
+    "10",
+    "8"
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "10"
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "Formas indeterminadas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula el limite: lim_{x → 3} (x² - 9)/(x - 3).",
+   "opciones": [
+    "3",
+    "0",
+    "6",
+    "No existe"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Es el valor al que se aproxima x, no el valor del limite.",
+    "Incorrecto. Al obtener 0/0 se asumio erroneamente que el limite es 0.",
+    "Correcto. Factorizando (x-3)(x+3)/(x-3) = x+3. Evaluando en x=3 resulta 3+3=6.",
+    "Incorrecto. La indeterminacion 0/0 se puede resolver mediante factorizacion."
+   ],
+   "pistas": [
+    "Al sustituir x=3 se obtiene 0/0, por lo que debes factorizar el numerador.",
+    "La diferencia de cuadrados x² - 9 se factoriza como (x - 3)(x + 3).",
+    "Cancela (x - 3) en numerador y denominador y evalua x + 3 en x = 3."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 - 9)/(x - 3)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "0",
+    "6",
+    "no_existe"
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6"
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Formas indeterminadas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determina el limite: lim_{x → 1} (x² + 2x - 3)/(x - 1).",
+   "opciones": [
+    "3",
+    "4",
+    "2",
+    "0"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Es el valor que acompana a la x simplificada pero no la evaluacion completa.",
+    "Correcto. Factorizando el numerador (x-1)(x+3)/(x-1) = x+3. Evaluando en x=1 resulta 1+3=4.",
+    "Incorrecto. Se evaluo solo la parte constante por error de simplificacion.",
+    "Incorrecto. Se asumio que la forma 0/0 da como resultado 0."
+   ],
+   "pistas": [
+    "La sustitucion directa produce 0/0, factoriza el trinomio del numerador.",
+    "Factoriza x² + 2x - 3 como (x - 1)(x + 3).",
+    "Cancela el factor (x - 1) y evalua x + 3 en x = 1."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 + 2*x - 3)/(x - 1)",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "4",
+    "2",
+    "0"
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4"
+   }
+  },
+  {
+   "id": "t9-q6",
+   "concepto": "Leyes de límites",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalua el limite: lim_{x → 4} (x² - 5).",
+   "opciones": [
+    "3",
+    "21",
+    "16",
+    "11"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se confundio 4² con 4 · 2 = 8, obteniendo 8 - 5 = 3.",
+    "Incorrecto. Se sumo 5 en lugar de restar: 16 + 5 = 21.",
+    "Incorrecto. Solo se calculo 4² omitiendo la resta de 5.",
+    "Correcto. Por propiedades de sustitucion directa: 4² - 5 = 16 - 5 = 11."
+   ],
+   "pistas": [
+    "Aplica la ley de sustitucion directa para polinomios.",
+    "Eleva 4 al cuadrado y resta 5.",
+    "Calcula 16 - 5."
+   ],
+   "operacion": "limite",
+   "expresion": "x**2 - 5",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "21",
+    "16",
+    "11"
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "11"
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Formas indeterminadas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula el valor de lim_{x → 2} (x² - 4)/(x² - 2x).",
+   "opciones": [
+    "4",
+    "0",
+    "2",
+    "1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Corresponde solo al valor del numerador evaluado tras la simplificacion: 2+2=4.",
+    "Incorrecto. Se asumio que 0/0 es igual a 0.",
+    "Correcto. Factorizando numerador (x-2)(x+2) y denominador x(x-2), queda (x+2)/x. Evaluando en x=2 resulta (2+2)/2 = 4/2 = 2.",
+    "Incorrecto. Se dividio x entre x de forma erronea."
+   ],
+   "pistas": [
+    "La evaluacion directa da 0/0, factoriza numerador y denominador.",
+    "Numerador: (x-2)(x+2), Denominador: x(x-2). Simplifica (x-2).",
+    "Evalua (x+2)/x en x = 2 para obtener (2+2)/2."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 - 4)/(x**2 - 2*x)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "0",
+    "2",
+    "1"
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q2",
+   "concepto": "Límite de suma y producto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dados lim_{x → 3} f(x) = 4 y lim_{x → 3} g(x) = 5, aplica las leyes de limites para calcular lim_{x → 3} [2f(x) + g(x)].",
+   "opciones": [
+    "13",
+    "14",
+    "9",
+    "18"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Aplicando la suma y multiplo constante: 2(4) + 5 = 8 + 5 = 13.",
+    "Incorrecto. Se sumo 2 + 4 + 8 por error de calculo.",
+    "Incorrecto. Solo se sumaron los limites f(x) + g(x) = 4 + 5 = 9.",
+    "Incorrecto. Se multiplico 2 por la suma de ambos limites 2(4 + 5) = 18."
+   ],
+   "pistas": [
+    "Aplica la propiedad del multiplo constante y la propiedad de la suma de limites.",
+    "Multiplica el limite de f(x) por 2 y luego sumale el limite de g(x).",
+    "Calcula 2(4) + 5."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-r1q1",
+   "concepto": "Formas indeterminadas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula el siguiente límite resolviendo la forma indeterminada mediante factorización: lim_{x → 2} (x² + x - 6) / (x - 2).",
+   "opciones": [
+    "1",
+    "6",
+    "5",
+    "0"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Obtener 0/0 no significa que el resultado sea 1; es una indeterminación que requiere simplificación algebraica previa.",
+    "Incorrecto. Revisa la suma final tras simplificar. La expresión reducida es (x + 3), y al evaluar x = 2 se obtiene 5.",
+    "¡Correcto! Al sustituir x = 2 directamente se obtiene 0/0. Al factorizar el numerador como (x - 2)(x + 3) y simplificar con el denominador, la expresión se reduce a (x + 3). Evaluando x = 2 resulta 2 + 3 = 5.",
+    "Incorrecto. La sustitución directa genera la forma indeterminada 0/0, la cual no equivale automáticamente a 0. Debes factorizar la expresión."
+   ],
+   "pistas": [
+    "Sustituye x = 2 en la expresión para comprobar si se obtiene la forma indeterminada 0/0.",
+    "Factoriza el trinomio del numerador x² + x - 6 para buscar un factor (x - 2) que simplifique el denominador.",
+    "Tras cancelar el factor común, evalúa la expresión lineal resultante reemplazando x por 2."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 + x - 6)/(x - 2)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "6",
+    "5",
+    "0"
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "5"
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t9-q4",
+   "etapa": 4,
+   "motivo": "Las opciones de respuesta contienen errores de formato y tipografia, especificamente '6 me' y ' -1' en lugar de valores numericos limpios."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 8,
+  "aceptadas_primera_ronda": 6,
+  "aceptadas": 7,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.6-flash",
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 143
+}

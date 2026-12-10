@@ -1,0 +1,3 @@
+arquitectura tema demo: Modelo-Vista-Controlador | preguntas aceptadas: 5 rechazadas: []
+calculo tema demo: Límite de funciones y límites laterales | preguntas aceptadas: 4 rechazadas: [(3, 'SymPy: la respuesta no coincide')]
+prototipo listo

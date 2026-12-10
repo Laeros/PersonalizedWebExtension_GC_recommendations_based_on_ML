@@ -1,0 +1,225 @@
+{
+ "tema": "t16",
+ "explicacion": "En el desarrollo moderno de software, la integración de pruebas en entornos ágiles y DevOps es fundamental para mantener altos estándares de calidad sin perder velocidad. Los entornos ágiles permiten iteraciones rápidas y entregas continuas, donde los casos de prueba deben adaptarse ágilmente a los cambios frecuentes de requerimientos. Por otro lado, DevOps extiende esta agilidad uniendo el desarrollo y las operaciones mediante la automatización de los procesos de construcción, pruebas y despliegue a través de canales de integración continua y entrega continua (CI/CD). Diseñar casos de prueba efectivos en este contexto implica automatizar las verificaciones repetitivas y asegurar que cada modificación de código sea validada de forma temprana y automatizada, minimizando defectos en producción y permitiendo que los equipos respondan rápidamente a las necesidades del negocio con total confianza en la estabilidad del producto.",
+ "ejemplo": "Un equipo de desarrollo ágil que implementa DevOps configura su pipeline en Jenkins para que, cada vez que un desarrollador suba código al repositorio, se ejecuten automáticamente las pruebas unitarias y de integración definidas en sus casos de prueba. Si una prueba falla, el despliegue se detiene y se notifica inmediatamente al equipo, asegurando que ningún error llegue a producción.",
+ "comprobar": [
+  {
+   "id": "t16-q1",
+   "concepto": "Entornos ágiles",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo debe proceder un equipo en un entorno ágil al recibir un nuevo cambio de requisito que afecta una funcionalidad existente?",
+   "opciones": [
+    "Aplicar únicamente pruebas manuales al final del año fiscal sin involucrar al equipo de desarrollo.",
+    "Detener todo el desarrollo durante tres semanas para rediseñar la arquitectura completa del sistema.",
+    "Ignorar las pruebas hasta que finalice el proyecto completo para evitar retrasos en el sprint.",
+    "Actualizar los casos de prueba existentes y reejecutarlos rápidamente para asegurar que la nueva iteración no rompa lo anterior."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las pruebas anuales o tardías van en contra de la retroalimentación rápida que exigen los entornos ágiles.",
+    "Incorrecto. Detener el desarrollo contradice la naturaleza iterativa y rápida de los entornos ágiles.",
+    "Incorrecto. Las pruebas no deben ignorarse, ya que el objetivo ágil es mantener software funcional de forma constante.",
+    "Correcto. En entornos ágiles se valora la adaptabilidad, por lo que actualizar y reejecutar las pruebas asegura entregas continuas y calidad."
+   ],
+   "pistas": [
+    "Piensa en la velocidad y la adaptabilidad características de la metodología ágil.",
+    "Considera qué se hace con los artefactos de calidad cuando los requisitos cambian en un sprint.",
+    "La respuesta implica mantener la sincronía entre los cambios y las pruebas de manera rápida."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q2",
+   "concepto": "DevOps",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En un pipeline de DevOps, ¿en qué momento exacto se deben integrar los casos de prueba automatizados para cumplir con la filosofía de entrega continua?",
+   "opciones": [
+    "De forma automatizada cada vez que se integra código nuevo en el repositorio principal mediante integración continua (CI).",
+    "Únicamente cuando el cliente final decide usar la aplicación en sus oficinas de manera manual.",
+    "Una vez al mes mediante un proceso completamente manual realizado por un auditor externo.",
+    "Solo al final del ciclo de vida del software, antes de archivar el proyecto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. DevOps promueve la automatización temprana y continua dentro del pipeline de CI/CD para detectar errores de inmediato.",
+    "Incorrecto. Esperar al cliente final rompe el principio de automatización temprana de DevOps.",
+    "Incorrecto. Las revisiones manuales mensuales retrasan el flujo continuo que caracteriza a DevOps.",
+    "Incorrecto. Las pruebas tardías pertenecen a modelos tradicionales y no a la filosofía DevOps."
+   ],
+   "pistas": [
+    "Piensa en cómo se unifican el desarrollo y las operaciones mediante herramientas automáticas.",
+    "Recuerda el concepto de Integración Continua (CI).",
+    "El proceso ocurre de manera automática cada vez que hay un cambio de código."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q3",
+   "concepto": "Casos de prueba",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para asegurar una alta cobertura y eficiencia en un entorno DevOps, ¿cómo deben diseñarse los casos de prueba?",
+   "opciones": [
+    "Diseñados para ser automatizables y ejecutarse repetidamente en cada compilación del sistema.",
+    "Pensados para ser ejecutados de forma manual por cien personas simultáneamente sin herramientas.",
+    "Creados exclusivamente para probar escenarios imposibles que nunca ocurren en producción.",
+    "Escritos en un documento de texto extenso que solo deba leerse una vez al año."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los casos de prueba en DevOps deben ser automatizables para soportar la ejecución frecuente en el pipeline.",
+    "Incorrecto. Depender de ejecuciones masivas manuales contradice la automatización que busca DevOps.",
+    "Incorrecto. Los casos de prueba deben enfocarse en escenarios reales y relevantes para el negocio.",
+    "Incorrecto. Los documentos extensos que no se automatizan no sirven para la agilidad de DevOps."
+   ],
+   "pistas": [
+    "Piensa en qué facilita la ejecución rápida y sin intervención humana.",
+    "Relaciona el diseño de pruebas con la automatización.",
+    "El caso de prueba debe poder correrse muchas veces sin esfuerzo extra."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q4",
+   "concepto": "Entornos ágiles",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cuál es la mejor estrategia para gestionar los defectos encontrados durante las iteraciones cortas en un entorno ágil?",
+   "opciones": [
+    "Ignorarlos si son pequeños, aunque afecten la experiencia del usuario final.",
+    "Guardarlos en una lista secreta y no informar al equipo de desarrollo hasta el final del proyecto.",
+    "Registrarlos, priorizarlos y corregirlos dentro del mismo sprint o en el siguiente para mantener la calidad incremental.",
+    "Culpar al cliente por haber especificado mal los requisitos iniciales en la primera semana."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Cualquier defecto que afecte la experiencia debe ser evaluado y gestionado.",
+    "Incorrecto. Ocultar los defectos va en contra de la transparencia que promueven los entornos ágiles.",
+    "Correcto. La gestión ágil de defectos busca la corrección rápida e incremental para evitar la acumulación de deuda técnica.",
+    "Incorrecto. La colaboración y la adaptación son pilares ágiles, por lo que buscar culpables no es una solución."
+   ],
+   "pistas": [
+    "Recuerda que las iteraciones en agilidad son cortas y buscan retroalimentación constante.",
+    "Los problemas detectados se manejan de manera inmediata y colaborativa.",
+    "La corrección debe planificarse dentro del ciclo de trabajo actual o cercano."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q5",
+   "concepto": "DevOps",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de ingeniería desea medir la efectividad de sus pruebas integradas en su cultura DevOps. ¿Qué métrica deberían aplicar?",
+   "opciones": [
+    "El peso en megabytes de los manuales de usuario impresos en papel.",
+    "El número total de líneas de código escritas por cada programador al día sin importar si funcionan.",
+    "El porcentaje de éxito y el tiempo de ejecución de las pruebas automatizadas en el pipeline de CI/CD.",
+    "La cantidad de reuniones presenciales realizadas para discutir sobre teoría de calidad."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los manuales impresos no tienen relación con la automatización de pruebas en DevOps.",
+    "Incorrecto. Las líneas de código no reflejan la calidad ni la efectividad de las pruebas.",
+    "Correcto. Medir el tiempo de ejecución y el éxito de las pruebas en CI/CD permite evaluar la salud del proceso DevOps.",
+    "Incorrecto. Las reuniones no miden de forma directa el rendimiento técnico del pipeline de pruebas."
+   ],
+   "pistas": [
+    "Piensa en indicadores cuantitativos relacionados con la automatización y el rendimiento.",
+    "Se evalúa qué tan rápido y confiable es el pipeline.",
+    "La métrica se enfoca en el éxito y velocidad de las pruebas automatizadas."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t16-q6",
+   "concepto": "Casos de prueba",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al integrar nuevas funcionalidades en un sistema bajo un enfoque ágil y DevOps, ¿qué tipo de casos de prueba se deben priorizar para asegurar que lo existente no falle?",
+   "opciones": [
+    "Casos de prueba de regresión automatizados.",
+    "Casos de prueba impresos para firmar físicamente por la gerencia.",
+    "Casos de prueba que solo se ejecuten una vez y luego se eliminen.",
+    "Casos de prueba basados en intuiciones subjetivas sin datos históricos."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las pruebas de regresión automatizadas son esenciales para garantizar que los cambios nuevos no rompan la funcionalidad previa.",
+    "Incorrecto. Las firmas físicas no forman parte de la automatización ágil ni de DevOps.",
+    "Incorrecto. Eliminar las pruebas impide verificar la regresión en futuros despliegues.",
+    "Incorrecto. La intuición sin datos no garantiza la estabilidad ni la calidad objetiva del software."
+   ],
+   "pistas": [
+    "Piensa en cómo verificar que lo que ya funcionaba sigue funcionando tras un cambio.",
+    "El tipo de prueba busca evitar efectos colaterales indeseados.",
+    "Se relaciona con la capacidad de repetir pruebas anteriores de forma automática."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t16-q7",
+   "concepto": "Entornos ágiles",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo participan los evaluadores (testers) dentro de un equipo ágil junto con los desarrolladores?",
+   "opciones": [
+    "Trabajando aislados en otro departamento y recibiendo el software terminado solo el último día del año.",
+    "Evitando hablar con los desarrolladores para no comprometer la objetividad de la prueba.",
+    "Dedicándose exclusivamente a apagar servidores de producción cuando ocurre un fallo.",
+    "Colaborando desde el inicio del sprint en la definición de criterios de aceptación y diseño temprano de casos de prueba."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Trabajar aislados rompe la comunicación y la colaboración propias de la agilidad.",
+    "Incorrecto. La colaboración estrecha entre testers y desarrolladores es clave para resolver defectos rápidamente.",
+    "Incorrecto. Apagar servidores no es una actividad de aseguramiento de calidad dentro de un equipo ágil.",
+    "Correcto. En entornos ágiles, la calidad es responsabilidad de todo el equipo y los testers colaboran desde el diseño inicial."
+   ],
+   "pistas": [
+    "Considera el principio ágil de colaboración constante entre personas.",
+    "Los evaluadores no esperan al final; participan junto al equipo desde las etapas tempranas.",
+    "Su rol incluye definir qué significa que una tarea esté terminada (criterios de aceptación)."
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

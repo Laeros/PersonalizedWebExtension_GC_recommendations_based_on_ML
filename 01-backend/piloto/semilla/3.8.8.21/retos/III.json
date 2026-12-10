@@ -1,0 +1,106 @@
+{
+ "unidad": "III",
+ "caso": "Como ingeniero de software en una empresa de tecnología educativa, te han asignado integrar información dispersa sobre docentes y publicaciones. Para ello, modelas la información usando grafos RDF estructurados con vocabularios estándar como FOAF y Dublin Core. El sistema debe consultar repositorios externos mediante consultas federadas a endpoints SPARQL, aplicando filtros para refinar los resultados. Además, la aplicación web debe implementar negociación de contenidos y dereferenciación para acceder a los recursos distribuidos en la web semántica, validando finalmente la consistencia de los datos recuperados.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "SELECT",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué forma de consulta SPARQL debes diseñar para extraer una lista detallada con los nombres de los autores y los títulos de sus publicaciones a partir del grafo RDF?",
+   "opciones": [
+    "Una consulta SELECT para recuperar los valores que coinciden con los patrones del grafo.",
+    "Una consulta ASK para verificar si existen autores registrados en el sistema.",
+    "Una consulta basada únicamente en filtros de negociación de contenidos.",
+    "Una consulta CONSTRUCT para generar un nuevo grafo RDF con la información extraída."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. SELECT permite proyectar variables específicas en forma de tabla a partir de un grafo RDF.",
+    "Incorrecto. ASK solo devuelve un valor booleano indicando si hay coincidencias, no lista los datos.",
+    "Incorrecto. La negociación de contenidos maneja formatos HTTP, no es una forma de consulta SPARQL.",
+    "Incorrecto. CONSTRUCT se utiliza para generar un nuevo grafo RDF, no para extraer una lista tabular de variables."
+   ],
+   "pistas": [
+    "Piensa en qué tipo de consulta SPARQL devuelve resultados en formato tabular.",
+    "Busca la forma de consulta diseñada específicamente para proyectar variables y sus valores.",
+    "La respuesta es la opción que permite listar datos detallados en filas y columnas."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Consultas federadas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para integrar datos locales con un repositorio académico externo y distribuido, ¿qué mecanismo SPARQL debes implementar en tu arquitectura de software?",
+   "opciones": [
+    "La palabra clave SERVICE para realizar consultas federadas hacia endpoints SPARQL externos.",
+    "Una consulta ASK para validar el acceso al servidor remoto.",
+    "La dereferenciación manual mediante negociación de contenidos HTTP.",
+    "El uso exclusivo de Dublin Core en un grafo RDF local sin conexión."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La palabra clave SERVICE permite consultar endpoints SPARQL remotos dentro de una misma consulta federada.",
+    "Incorrecto. ASK solo verifica la existencia de patrones, no permite consultar ni integrar datos remotos distribuidos.",
+    "Incorrecto. Aunque la dereferenciación accede a recursos web, no constituye una consulta federada SPARQL.",
+    "Incorrecto. Dublin Core es un vocabulario de metadatos, no un mecanismo de consulta federada."
+   ],
+   "pistas": [
+    "Recuerda el mecanismo SPARQL que permite combinar datos de múltiples servidores.",
+    "Analiza qué palabra clave en SPARQL conecta tu consulta con un endpoint externo.",
+    "La solución implica una consulta que abarca más de un origen de datos en la red."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "CONSTRUCT",
+   "nivel_bloom": "Crear",
+   "enunciado": "Necesitas transformar los resultados de una consulta en un nuevo grafo RDF estandarizado para que otros servicios puedan consumirlo directamente. ¿Qué instrucción SPARQL debes utilizar?",
+   "opciones": [
+    "CONSTRUCT, para construir y retornar un nuevo grafo RDF basado en plantillas.",
+    "SELECT, para generar un documento RDF formateado en tablas.",
+    "ASK, para estructurar un grafo booleano de validación.",
+    "FOAF, para estructurar los metadatos de construcción."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. CONSTRUCT devuelve un grafo RDF construido a partir de una plantilla de tripletas.",
+    "Incorrecto. SELECT retorna tablas de resultados, no grafos RDF.",
+    "Incorrecto. ASK retorna únicamente un valor booleano (true o false).",
+    "Incorrecto. FOAF es un vocabulario para describir personas, no una instrucción de consulta."
+   ],
+   "pistas": [
+    "Piensa en la instrucción cuyo propósito principal es fabricar un grafo nuevo.",
+    "Revisa las formas de consulta SPARQL que generan tripletas RDF como resultado.",
+    "La opción correcta comparte nombre con el verbo en inglés que significa construir."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 9
+}

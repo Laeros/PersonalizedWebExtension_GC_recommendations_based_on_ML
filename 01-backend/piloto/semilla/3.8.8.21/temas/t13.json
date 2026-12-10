@@ -1,0 +1,225 @@
+{
+ "tema": "t13",
+ "explicacion": "La alineación de datos es un proceso fundamental en la Web Semántica que permite transformar bases de datos relacionales tradicionales en datos estructurados bajo el modelo RDF, facilitando la interoperabilidad. Existen técnicas para lograr esto, comenzando por el mapeo automático conocido como Direct Mapping, el cual traduce de manera directa tablas, columnas, claves primarias y foráneas a clases y propiedades RDF sin necesidad de configuraciones complejas. Por otro lado, cuando se requiere mayor personalización y control sobre la estructura semántica resultante, se utiliza R2RML (RDB to RDF Mapping Language). R2RML es un lenguaje basado en RDF que permite definir reglas detalladas y avanzadas para transformar cualquier esquema relacional en un grafo semántico adaptado a las necesidades específicas del proyecto. Comprender y aplicar estas técnicas permite crear soluciones integrales donde la información dispersa en múltiples fuentes relacionales se conecta y se enriquece en un entorno semántico unificado.",
+ "ejemplo": "Ejemplo resuelto: Dada una tabla relacional 'Cliente' con columnas 'id_cliente' y 'nombre', el proceso de Direct Mapping genera automáticamente una clase RDF para la tabla y una propiedad por cada columna. Así, cada fila de la tabla se convierte en una instancia (recurso) de la clase Cliente, donde el 'id_cliente' forma la URI del recurso y la columna 'nombre' se mapea a un literal RDF vinculado mediante una propiedad de datos.",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Direct Mapping",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es la función principal de Direct Mapping al alinear datos relacionales con RDF?",
+   "opciones": [
+    "Crear ontologías complejas utilizando exclusivamente el lenguaje OWL y lógicas descriptivas.",
+    "Ejecutar consultas SPARQL directamente sobre bases de datos relacionales sin transformarlas a grafos.",
+    "Traducir automáticamente tablas y columnas relacionales a clases y propiedades RDF sin reglas personalizadas.",
+    "Eliminar todas las claves foráneas de una base de datos para optimizar el almacenamiento RDF."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Direct Mapping no crea ontologías complejas en OWL, sino que traduce esquemas relacionales estándar.",
+    "Incorrecto. Direct Mapping transforma los datos a RDF, no ejecuta consultas SPARQL nativas sobre SQL.",
+    "Correcto. Direct Mapping realiza una traducción automática y directa de esquemas relacionales a RDF.",
+    "Incorrecto. Las claves foráneas se utilizan justamente para mapear relaciones entre recursos en RDF."
+   ],
+   "pistas": [
+    "Piensa en un método que funcione por defecto.",
+    "Relaciona el concepto con la automatización del esquema.",
+    "Transforma tablas a clases y columnas a propiedades sin intervención manual."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "R2RML",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué característica define principalmente al lenguaje R2RML en la transformación relacional-RDF?",
+   "opciones": [
+    "Es un lenguaje de consulta idéntico a SPARQL optimizado para bases de datos relacionales.",
+    "Genera esquemas relacionales a partir de archivos OWL de forma estrictamente automática.",
+    "Sustituye por completo al modelo RDF en la representación de grafos semánticos.",
+    "Permite definir mapeos personalizados y avanzados usando un vocabulario basado en RDF."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. R2RML es un lenguaje de mapeo, no un lenguaje de consulta como SPARQL.",
+    "Incorrecto. R2RML transforma de relacional a RDF, no al revés de forma automática.",
+    "Incorrecto. R2RML no sustituye a RDF, sino que sirve para generar grafos RDF desde bases relacionales.",
+    "Correcto. R2RML utiliza un vocabulario basado en RDF para expresar reglas de mapeo personalizadas."
+   ],
+   "pistas": [
+    "Piensa en la necesidad de personalizar el mapeo.",
+    "Utiliza grafos y vocabularios RDF para sus propias reglas.",
+    "Ofrece flexibilidad superior al mapeo automático."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Transformación relacional-RDF",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar una transformación relacional-RDF, ¿cómo se representan típicamente las filas de una tabla relacional?",
+   "opciones": [
+    "Como recursos individuales o instancias (sujetos) dentro del grafo RDF resultante.",
+    "Como consultas SPARQL orientadas a la validación de restricciones.",
+    "Como metadatos del sistema gestor de bases de datos relacionales.",
+    "Como axiomas lógicos descriptivos en formato OWL DL."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Cada fila representa una entidad o recurso que actúa como sujeto en el grafo RDF.",
+    "Incorrecto. Las filas no son consultas SPARQL.",
+    "Incorrecto. No son metadatos del gestor, sino datos convertidos en el grafo.",
+    "Incorrecto. Aunque pueden relacionarse con ontologías, las filas se convierten en instancias RDF."
+   ],
+   "pistas": [
+    "Cada registro en una tabla representa un objeto o entidad.",
+    "En un grafo RDF, las entidades corresponden a sujetos.",
+    "Piensa en la correspondencia directa entre registros y recursos."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Mapeo automático",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es una limitación típica del mapeo automático en comparación con enfoques personalizados como R2RML?",
+   "opciones": [
+    "Exige la eliminación previa de todas las claves primarias de la base de datos relacional.",
+    "Solo funciona si los datos están almacenados en formato XML y no en bases relacionales.",
+    "Requiere escribir miles de líneas de código en lenguajes de programación avanzados.",
+    "No permite adaptar los nombres de las clases o propiedades generadas según un vocabulario específico."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las claves primarias son esenciales para generar las URIs de forma automática.",
+    "Incorrecto. Está diseñado específicamente para bases de datos relacionales.",
+    "Incorrecto. Justamente busca evitar configuraciones complejas y código extenso.",
+    "Correcto. El mapeo automático sigue reglas fijas, impidiendo personalizar nombres de clases o propiedades."
+   ],
+   "pistas": [
+    "Piensa en la falta de flexibilidad del proceso por defecto.",
+    "El sistema toma los nombres de las tablas y columnas tal como están.",
+    "No puedes renombrar elementos libremente sin reglas personalizadas."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Direct Mapping",
+   "nivel_bloom": "Crear",
+   "enunciado": "En el contexto de Direct Mapping, ¿cómo se maneja una clave foránea presente en una tabla relacional?",
+   "opciones": [
+    "Se convierte en una propiedad de objeto (object property) que conecta dos recursos RDF.",
+    "Se convierte obligatoriamente en una clase independiente sin instancias.",
+    "Se elimina automáticamente para evitar redundancias en el grafo semántico.",
+    "Se transforma en un comentario de texto plano dentro del grafo RDF."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las claves foráneas relacionan tablas, lo que en RDF se traduce en propiedades que enlazan recursos.",
+    "Incorrecto. No se transforman en clases independientes, sino en propiedades.",
+    "Incorrecto. Las claves foráneas son vitales para mantener las relaciones entre datos.",
+    "Incorrecto. No se convierten en comentarios, sino en relaciones semánticas activas."
+   ],
+   "pistas": [
+    "Une dos tablas en el modelo relacional.",
+    "En RDF, la conexión entre dos recursos se realiza mediante propiedades.",
+    "Relaciona clave foránea con propiedad de objeto."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "R2RML",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué componente de R2RML se utiliza para definir la relación entre una consulta SQL y la clase RDF generada?",
+   "opciones": [
+    "Un esquema físico de almacenamiento en discos magnéticos.",
+    "Una regla de inferencia lógica escrita en cálculo proposicional puro.",
+    "Un mapa de triples (Triples Map) que especifica cómo generar triples a partir de filas de la base de datos.",
+    "Un archivo de configuración basado exclusivamente en etiquetas HTML y CSS."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Es un lenguaje de mapeo semántico, no un esquema de almacenamiento físico.",
+    "Incorrecto. No utiliza cálculo proposicional puro para definir mapeos relacionales.",
+    "Correcto. Los Triples Maps en R2RML vinculan la fuente de datos (SQL) con la creación de sujetos, predicados y objetos.",
+    "Incorrecto. R2RML no utiliza HTML ni CSS."
+   ],
+   "pistas": [
+    "Es la estructura central de mapeo en este lenguaje.",
+    "Combina la fuente de datos con la generación de sujetos, predicados y objetos.",
+    "Contiene instrucciones de mapeo basadas en tripletas."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Transformación relacional-RDF",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es el beneficio principal de realizar una transformación relacional-RDF en proyectos de integración de datos?",
+   "opciones": [
+    "Aumenta la velocidad de ejecución de consultas SQL tradicionales en un 500%.",
+    "Reemplaza totalmente la necesidad de utilizar ontologías y lenguajes como OWL.",
+    "Convierte automáticamente los datos en archivos de texto plano sin estructura.",
+    "Permite unificar y conectar información heterogénea facilitando la interoperabilidad semántica."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No acelera las consultas SQL tradicionales, transforma los datos a un nuevo modelo semántico.",
+    "Incorrecto. Las ontologías y OWL complementan y enriquecen los grafos RDF obtenidos.",
+    "Incorrecto. RDF es un modelo estructurado en grafos, no un texto plano sin estructura.",
+    "Correcto. El objetivo central es la interoperabilidad y la integración semántica de datos dispersos."
+   ],
+   "pistas": [
+    "Piensa en los objetivos globales de la Web Semántica descritos en el curso.",
+    "Se relaciona con conectar sistemas y hacerlos interoperables.",
+    "Integra información heterogénea."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

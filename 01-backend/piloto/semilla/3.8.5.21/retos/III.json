@@ -1,0 +1,106 @@
+{
+ "unidad": "III",
+ "caso": "En el desarrollo de un sistema de gestión académica para la facultad, el equipo de ingeniería de software observa que los tiempos de respuesta del servidor aumentan significativamente durante el periodo de matrícula, generando retrasos y frustración en los estudiantes. Para abordar esta situación, se propone analizar cómo el uso de una arquitectura basada en microservicios influye en la reducción de la latencia del sistema durante los picos de concurrencia. A partir de este escenario, es necesario definir la relación entre la arquitectura implementada y el rendimiento del software, estableciendo las metas que se buscan alcanzar y midiendo adecuadamente cada aspecto técnico involucrado.",
+ "preguntas": [
+  {
+   "id": "uIII-q1",
+   "concepto": "Variables",
+   "nivel_bloom": "Analizar",
+   "enunciado": "A partir del caso planteado sobre el sistema de gestión académica, ¿cuál de las siguientes opciones representa correctamente la identificación de las variables de estudio?",
+   "opciones": [
+    "Variable independiente: Tiempo de respuesta; Variable dependiente: Facultad de ingeniería.",
+    "Variable independiente: Servidor web; Variable the dependiente: Frustración estudiantil.",
+    "Variable independiente: Periodo de matrícula; Variable dependiente: Número de estudiantes.",
+    "Variable independiente: Arquitectura de microservicios; Variable dependiente: Latencia del sistema."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El tiempo de respuesta es la latencia (efecto) y la facultad es un contexto institucional, no una variable analítica.",
+    "Incorrecto. El servidor web es un componente físico y la frustración es subjetiva; no corresponden a la relación técnica causa-efecto planteada.",
+    "Incorrecto. El periodo de matrícula y el número de estudiantes son contextos del problema, no las variables centrales de la investigación técnica.",
+    "Correcto. La arquitectura de microservicios es la causa que se manipula o implementa (independiente) y la latencia es el efecto medido (dependiente)."
+   ],
+   "pistas": [
+    "Piensa en qué elemento técnico se propone como solución para modificar el sistema.",
+    "Identifica cuál es el factor causa y cuál es el factor efecto medible en el rendimiento.",
+    "La causa es la arquitectura aplicada y el efecto es la métrica de desempeño que mejora."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q2",
+   "concepto": "Objetivos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Considerando la problemática de latencia en el sistema de gestión académica, ¿cuál sería el objetivo general adecuado para esta investigación?",
+   "opciones": [
+    "Comprar servidores más potentes para evitar que el sistema se sature en las horas punta.",
+    "Diseñar una nueva interfaz gráfica para que los estudiantes se matriculen más rápido sin errores de conexión.",
+    "Programar los microservicios utilizando un lenguaje de programación moderno y eficiente.",
+    "Evaluar el impacto de la arquitectura de microservicios en la reducción de la latencia del sistema de gestión académica durante el periodo de matrícula."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Comprar hardware es una solución administrativa y económica, ajena al alcance de la ingeniería de software planteada.",
+    "Incorrecto. Diseñar una interfaz es una solución de desarrollo, pero el objetivo de investigación busca analizar el impacto de la arquitectura.",
+    "Incorrecto. Programar con un lenguaje específico es una tarea técnica de codificación, no el propósito analítico de la investigación científica.",
+    "Correcto. El objetivo general refleja analíticamente la meta de la investigación vinculando la variable independiente con la dependiente en el contexto del caso."
+   ],
+   "pistas": [
+    "Recuerda que los objetivos de investigación comienzan con un verbo en infinitivo que denota conocimiento o análisis.",
+    "El objetivo debe relacionar directamente las variables del problema de investigación.",
+    "Debe apuntar a evaluar o determinar el efecto de la propuesta sobre el problema detectado."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIII-q3",
+   "concepto": "Hipótesis",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Tomando en cuenta los elementos del caso sobre el rendimiento del servidor y la arquitectura, ¿cómo se formularía la hipótesis de investigación?",
+   "opciones": [
+    "El tiempo de respuesta depende exclusivamente del número de clics que haga el estudiante en la plataforma.",
+    "Los estudiantes se sienten frustrados cuando el servidor se demora en responder durante la matrícula.",
+    "El uso de una arquitectura basada en microservicios reduce significativamente la latencia del sistema de gestión académica durante el periodo de matrícula.",
+    "La facultad de ingeniería necesita más servidores para que los alumnos puedan matricularse sin problemas."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Atribuye la causa a las acciones del usuario y no a la arquitectura del sistema evaluada en el caso.",
+    "Incorrecto. Esto describe una reacción emocional de los usuarios, pero no es una proposición científica sobre las variables técnicas.",
+    "Correcto. Es una proposición tentativa que relaciona la causa (microservicios) con el efecto esperado (reducir la latencia).",
+    "Incorrecto. Plantea una necesidad de infraestructura física y presupuestal, no una relación de variables de software."
+   ],
+   "pistas": [
+    "Una hipótesis es una respuesta tentativa que vincula la causa y el efecto del problema.",
+    "Debe afirmar la relación esperada entre la arquitectura propuesta y la mejora del rendimiento.",
+    "Contiene tanto la variable independiente como la variable dependiente en una sola afirmación."
+   ],
+   "tema": "uIII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 9
+}

@@ -1,0 +1,9 @@
+{
+  "n": 20,
+  "mean_ms": 34.57,
+  "p50_ms": 31.5,
+  "p95_ms": 37.8,
+  "max_ms": 85.5,
+  "limite_ms": 200,
+  "medicion": "performance.now() en la pagina: clic Abrir -> GET /api/v1/recommendations -> renderizado en Shadow DOM (+1 frame)"
+}

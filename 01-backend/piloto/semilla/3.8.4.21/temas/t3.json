@@ -1,0 +1,225 @@
+{
+ "tema": "t3",
+ "explicacion": "El Proceso de Gestión de Configuración de Software (GCS) es una disciplina esencial de la ingeniería de software cuyo propósito es controlar la evolución de los productos de software a lo largo de su ciclo de vida. Este proceso asegura la integridad, consistencia y trazabilidad de los elementos del sistema ante las continuas modificaciones. Para implementarse, se ejecutan actividades fundamentales como la identificación de los elementos a controlar, el control de cambios, el reporte del estado y la administración de la liberación de versiones. Asimismo, requiere definir roles y responsabilidades precisos; por ejemplo, el Administrador de la Configuración supervisa los repositorios y procedimientos, mientras que el Comité de Control de Cambios evalúa y dictamina las solicitudes de modificación. Todo este marco de trabajo se estructura y formaliza dentro del Plan de Gestión de la Configuración, un documento directriz que especifica las herramientas, normas, responsabilidades y cronogramas que guiarán al equipo para prevenir errores y pérdidas de versiones.",
+ "ejemplo": "En un proyecto estudiantil de desarrollo de un sistema web, el equipo redacta su Plan de Gestión de la Configuración. En él, asignan el rol de Administrador de Configuración a un estudiante y conforman un Comité de Control de Cambios con el docente y el líder del equipo. Para cumplir las actividades de GCS, listan y codifican los archivos clave como elementos de configuración, implementan un formato para solicitar cambios y elaboran reportes periódicos del estado de las versiones antes de cada entrega formal.",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "Actividades de la GCS",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes alternativas describe la actividad de 'Identificación de la configuración' en la GCS?",
+   "opciones": [
+    "Seleccionar, clasificar y nombrar formalmente los elementos del software que estarán bajo control.",
+    "Desplegar de manera automática la aplicación terminada en el entorno final de producción.",
+    "Programar las funciones matemáticas y algoritmos principales del sistema de información.",
+    "Calcular la rentabilidad económica y los costos laborales del equipo de desarrollo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta. La identificación consiste en definir y etiquetar de manera única los elementos o artefactos del software que deben ser gestionados.",
+    "Es incorrecta. El despliegue en entornos operativos corresponde a la fase de liberación o implantación, no a la identificación.",
+    "Es incorrecta. La codificación de algoritmos es parte del desarrollo de software y no una actividad de identificación de configuración.",
+    "Es incorrecta. El análisis de rentabilidad y costos financieros pertenece a la gestión financiera o administrativa del proyecto."
+   ],
+   "pistas": [
+    "Piensa en la etapa inicial donde se decide qué artefactos se van a registrar y controlar.",
+    "Esta actividad se enfoca en determinar y rotular los elementos que componen la configuración del sistema.",
+    "Busca la opción que habla de seleccionar, clasificar y dar nombres o códigos a los elementos del software."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Roles y responsabilidades",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En la GCS, ¿cuál es la responsabilidad principal del Comité de Control de Cambios (CCB)?",
+   "opciones": [
+    "Adquirir los servidores físicos y el cableado de red para las oficinas.",
+    "Evaluar, aprobar o rechazar las solicitudes de cambio propuestas sobre el sistema.",
+    "Escribir las líneas de código fuente de los módulos asignados en cada sprint.",
+    "Diseñar los elementos gráficos y la identidad visual de la interfaz de usuario."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta. La compra de equipamiento físico e infraestructura de red corresponde al área de soporte técnico o compras.",
+    "Es correcta. El Comité de Control de Cambios (CCB) tiene la autoridad de revisar el impacto de las solicitudes de cambio y autorizarlas o desestimarlas.",
+    "Es incorrecta. La escritura directa de código fuente corresponde al rol del desarrollador o programador.",
+    "Es incorrecta. El diseño gráfico es competencia del diseñador UI o de experiencia de usuario."
+   ],
+   "pistas": [
+    "Identifica el órgano que toma decisiones sobre si una modificación procede o no.",
+    "El nombre del comité incluye las palabras 'Control de Cambios', lo que denota autoridad en la toma de decisiones sobre las variaciones.",
+    "Elige la alternativa que se refiere a valorar el impacto de una propuesta de cambio y dar su visto bueno o rechazo."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Plan de gestión de la configuración",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es el Plan de Gestión de la Configuración de Software?",
+   "opciones": [
+    "Un contrato legal exclusivo para la subcontratación de personal temporal.",
+    "El manual técnico que enseña a configurar los controladores de la tarjeta gráfica.",
+    "Un folleto publicitario destinado a los usuarios finales del producto comercial.",
+    "El documento que define las actividades, herramientas, roles y procedimientos de GCS aplicables al proyecto."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta. Los contratos legales corresponden al área jurídica o de recursos humanos.",
+    "Es incorrecta. La configuración de controladores de hardware periférico es una tarea de soporte de hardware, no el plan de GCS del proyecto.",
+    "Es incorrecta. La publicidad y marketing se dirigen a la comercialización externa, no a la gestión técnica de artefactos.",
+    "Es correcta. Es el instrumento guía que documenta cómo se organizará, controlará y auditará la configuración durante el ciclo de vida del software."
+   ],
+   "pistas": [
+    "Considera qué tipo de documento formal guía al equipo en el seguimiento de versiones y cambios.",
+    "El plan reúne todas las directrices, herramientas e integrantes responsables de la configuración en un solo documento.",
+    "Busca la opción que lo define como el documento que detalla actividades, herramientas, roles y reglas de GCS."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "Actividades de la GCS",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué actividad de la GCS se encarga de recopilar y comunicar el estado y el historial de los elementos de configuración a lo largo del tiempo?",
+   "opciones": [
+    "Configuración física de la red local.",
+    "Entrevistas iniciales con clientes para requerimientos.",
+    "Reportes del estado de la configuración.",
+    "Refactorización continua de la base de datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta. El tendido y configuración de redes locales pertenece al área de soporte o infraestructura de telecomunicaciones.",
+    "Es incorrecta. El levantamiento de requerimientos con usuarios pertenece a la ingeniería de requisitos.",
+    "Es correcta. Los reportes o contabilidad del estado registran qué cambios se han efectuado, quién los hizo y cuál es el estado actual de cada elemento.",
+    "Es incorrecta. La refactorización es una práctica de programación para mejorar la estructura interna del código sin cambiar su comportamiento externo."
+   ],
+   "pistas": [
+    "Enfócate en la actividad que produce información para saber qué cambios ocurrieron y cuándo.",
+    "Tiene que ver con registrar eventos, generar informes y llevar la trazabilidad del estado de los artefactos.",
+    "Revisa la opción que contiene expresamente el término 'reportes del estado'."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Roles y responsabilidades",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la función habitual del Administrador de la Configuración en un equipo de software?",
+   "opciones": [
+    "Determinar los salarios y promociones laborales de los ingenieros de software.",
+    "Vender suscripciones de software a los clientes corporativos.",
+    "Redactar las cláusulas legales y tributarias del contrato con los inversores.",
+    "Supervisar el repositorio, aplicar las normas de GCS y mantener la integridad de las líneas base."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Es incorrecta. La gestión de sueldos y ascensos es propia de recursos humanos y la gerencia de la empresa.",
+    "Es incorrecta. La comercialización del producto está a cargo del equipo de ventas.",
+    "Es incorrecta. Los aspectos jurídicos y tributarios corresponden a los asesores legales y contables.",
+    "Es correcta. El Administrador de la Configuración es el responsable técnico de custodiar los repositorios, vigilar el cumplimiento de las políticas de GCS y gestionar las líneas base."
+   ],
+   "pistas": [
+    "Piensa en la persona encargada de la custodia del repositorio y de velar por el cumplimiento del proceso de GCS.",
+    "Este rol mantiene la integridad del software y gestiona las líneas base.",
+    "Selecciona la opción que describe el cuidado del repositorio, las líneas base y las normas del proceso."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Plan de gestión de la configuración",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes elementos forma parte indispensable del contenido de un Plan de Gestión de la Configuración?",
+   "opciones": [
+    "La lista de herramientas de software seleccionadas para el control de versiones y trazabilidad.",
+    "El balance financiero de utilidades y pérdidas del último ejercicio contable.",
+    "El registro de asistencia biométrica y horarios de comida del personal.",
+    "El manual de usuario para el servicio postventa al consumidor final."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta. El plan debe especificar formalmente qué herramientas tecnológicas se emplearán para el repositorio, el control de versiones y el registro de cambios.",
+    "Es incorrecta. El balance financiero es un documento contable ajeno a la configuración del software.",
+    "Es incorrecta. El control de asistencia laboral corresponde al área de talento humano.",
+    "Es incorrecta. El manual de usuario final es un producto de soporte o entrega, no una sección que define la gestión interna de la configuración."
+   ],
+   "pistas": [
+    "Identifica qué recurso técnico requiere el equipo para manejar las versiones y rastrear los artefactos.",
+    "El plan describe métodos, personal y las tecnologías o utilidades informáticas empleadas en el control del software.",
+    "Orienta tu elección hacia el componente que menciona las herramientas elegidas para el control de versiones."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "Actividades de la GCS",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué actividad de la GCS garantiza que una versión de software completa y validada esté empaquetada y disponible para su entrega?",
+   "opciones": [
+    "Depuración de errores mediante pruebas de estrés financiero.",
+    "Administración de la liberación del software.",
+    "Estimación de presupuestos para compra de mobiliario.",
+    "Negociación del contrato de ventas con clientes."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta. Las pruebas de estrés financiero no son parte de las actividades de configuración ni de la ingeniería de software.",
+    "Es correcta. La administración de la liberación (release management) asegura la correcta entrega, empaquetado y distribución de las versiones autorizadas del software.",
+    "Es incorrecta. El presupuesto de mobiliario pertenece a servicios generales o administración.",
+    "Es incorrecta. La negociación de ventas corresponde al departamento comercial."
+   ],
+   "pistas": [
+    "Reflexiona sobre la actividad que entrega formalmente el producto terminado a sus destinatarios.",
+    "Se relaciona directamente con publicar, empaquetar y transferir las versiones aprobadas hacia producción o distribución.",
+    "Busca la alternativa que nombra la 'administración de la liberación' del software."
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 91
+}

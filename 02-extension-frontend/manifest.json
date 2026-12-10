@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Ruta de aprendizaje para Google Classroom",
+  "version": "2.0.0",
+  "description": "Ruta por temas generada a partir del sílabo de cada curso, con pasos, quizzes verificados y nivelación opcional.",
+  "minimum_chrome_version": "110",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "identity"
+  ],
+  "host_permissions": [
+    "https://classroom.google.com/*",
+    "http://localhost:8000/*"
+  ],
+  "background": {
+    "service_worker": "serviceWorker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://classroom.google.com/*",
+        "http://localhost:8000/demo-classroom/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtkXNe8oQweeyyzC1n8tbc9C6GH7LDRY9nghs27nBV1xM5za/9TADHnYCSOeszkEm4Vqko9BRtXTuSXK2MM1cGtfFQhmYA/87/XyGWUSH1TVSYLFPpJ0PwXddGnFLHge2Lenqi3pOkR/4fOwz36m6sfzxgfbITg3TbBnPxmsbEWwNLxL6a/IDrKIiiBmso6Rrhn4b6IC4L8f7zPA2lvVdq/2xjgYlFWuRXKEQzM8jigBjxnIyaY47NR2qDoHtso9rYWYTwYN76iRXA6luB8nSG+hHSxubF1KEHowfojrPa4nw3Tzvy/eQV/hopLYqJCEXRJwuh/Ek1qaoRdBxoEo6bwIDAQAB"
+}

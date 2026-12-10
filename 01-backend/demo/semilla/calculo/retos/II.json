@@ -1,0 +1,138 @@
+{
+ "unidad": "II",
+ "caso": "Un equipo de ingeniería de software modela el tiempo de respuesta R(x) en milisegundos de un microservicio según la carga x de usuarios (en miles), definido por R(x) = (3*x**2 - 12) / (x - 2) para x ≠ 2. Al probar la estabilidad del sistema, los ingenieros necesitan evaluar la forma indeterminada al aproximarse a x = 2, determinar el límite cuando la carga de usuarios crece indefinidamente R(x)/x para analizar el rendimiento asintótico, y determinar el tipo de discontinuidad en x = 2.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "Formas indeterminadas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al evaluar directamente el tiempo de respuesta R(x) = (3x² - 12)/(x - 2) cuando x se aproxima a 2 usuarios (en miles), se obtiene una forma indeterminada 0/0. ¿Cuál es el valor del límite lim_{x → 2} R(x) tras simplificar la expresión?",
+   "opciones": [
+    "12",
+    "No existe",
+    "6",
+    "0"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta. Factorizando el numerador: 3x² - 12 = 3(x - 2)(x + 2). Al cancelar (x - 2) nos queda lim_{x → 2} 3(x + 2) = 3(4) = 12.",
+    "Es incorrecta. El límite sí existe porque la indeterminación 0/0 se puede salvar mediante la factorización del numerador.",
+    "Es incorrecta. Ocurre si se olvida multiplicar por el factor 3 tras simplificar y solo se evalúa (x + 2).",
+    "Es incorrecta. Ocurre si se asume erróneamente que una forma indeterminada 0/0 siempre equivale a 0."
+   ],
+   "pistas": [
+    "Evalúa la estructura del numerador factorizando por término común y diferencia de cuadrados.",
+    "Simplifica el factor (x - 2) que causa la indeterminación 0/0 en el numerador y denominador.",
+    "Evalúa la expresión simplificada 3(x + 2) en x = 2."
+   ],
+   "operacion": "limite",
+   "expresion": "(3*x**2 - 12)/(x - 2)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "12",
+    "no_existe",
+    "6",
+    "0"
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "12"
+   }
+  },
+  {
+   "id": "uII-q2",
+   "concepto": "Límite al infinito",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para analizar la latencia promedio por miles de usuarios a gran escala, los ingenieros evalúan el límite lim_{x → ∞} R(x)/x = lim_{x → ∞} (3x² - 12)/(x² - 2x). ¿A qué valor tiende este límite?",
+   "opciones": [
+    "No existe",
+    "3",
+    "0",
+    "∞"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta. El límite existe y es un valor finito 3.",
+    "Es correcta. Al dividir numerador y denominador entre x², se obtiene lim_{x → ∞} (3 - 12/x²) / (1 - 2/x) = 3/1 = 3.",
+    "Es incorrecta. Ocurre si se confunde el comportamiento al infinito con dividir entre un grado mayor en el numerador.",
+    "Es incorrecta. Ocurre si no se aplica la propiedad de límites al infinito para funciones racionales del mismo grado."
+   ],
+   "pistas": [
+    "Identifica los términos de mayor grado tanto en el numerador como en el denominador.",
+    "Divide cada término por x² para simplificar la función racional cuando x tiende a infinito.",
+    "Calcula el cociente de los coeficientes principales 3/1 al hacer tender los términos con 1/x a cero."
+   ],
+   "operacion": "limite",
+   "expresion": "(3*x**2 - 12)/(x**2 - 2*x)",
+   "punto": "oo",
+   "lado": "+-",
+   "opciones_sympy": [
+    "no_existe",
+    "3",
+    "0",
+    "oo"
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Discontinuidad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Debido a que R(2) no está definida en la implementación original del software, ¿qué tipo de discontinuidad presenta la función R(x) en x = 2 y cómo se redefiniría para hacerla continua?",
+   "opciones": [
+    "Discontinuidad evitable, asignando R(2) = 12",
+    "Discontinuidad de salto, pues los límites laterales difieren",
+    "Discontinuidad evitable, asignando R(2) = 0",
+    "Discontinuidad infinita, pues la función tiende a ∞"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta. El límite en x = 2 existe y es igual a 12, por lo que la discontinuidad es evitable definiendo R(2) = 12.",
+    "Es incorrecta. No hay salto porque los límites por la izquierda y por la derecha son iguales a 12.",
+    "Es incorrecta. Asignar R(2) = 0 no igualaría la función con el valor del límite (12).",
+    "Es incorrecta. La discontinuidad no es infinita porque los límites laterales no son infinitos, sino que ambos valen 12."
+   ],
+   "pistas": [
+    "Compara el valor del límite hallado previamente en x = 2 con la condición de continuidad.",
+    "Recuerda que si el límite existe pero la función no está definida en el punto, la discontinuidad se puede remover.",
+    "El valor a asignar en x = 2 debe coincidir exactamente con el resultado del límite (12)."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 98
+}

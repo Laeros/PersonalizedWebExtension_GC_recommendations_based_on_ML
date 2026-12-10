@@ -1,0 +1,139 @@
+{
+ "unidad": "IV",
+ "caso": "Un equipo de ingeniería de software modela el tiempo de respuesta R(x) (en milisegundos) de un microservicio de procesamiento de datos según la cantidad de hilos concurrentes x (en miles, x > 0), mediante la función de rendimiento R(x) = x^3 - 9*x^2 + 24*x + 10. Para optimizar el balance de carga y garantizar la estabilidad del servidor, el equipo necesita analizar los puntos críticos donde el tiempo de respuesta alcanza valores extremos locales, determinar el punto de inflexión donde cambia la concavidad del rendimiento y hallar la pendiente de la recta tangente en un nivel de carga específico para predecir variaciones.",
+ "preguntas": [
+  {
+   "id": "uIV-q1",
+   "concepto": "Puntos críticos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Utilizando la función de tiempo de respuesta R(x) = x³ - 9x² + 24x + 10 del microservicio, halle los puntos críticos calculando las soluciones de R'(x) = 0.",
+   "opciones": [
+    "x = 4",
+    "x = 2 y x = 4",
+    "x = 3 y x = 6",
+    "x = 2"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. x = 4 es solo uno de los puntos críticos; se omitió la primera raíz x = 2.",
+    "Correcto. Derivando R(x) se obtiene R'(x) = 3x² - 18x + 24. Igualando a cero y dividiendo entre 3 resulta x² - 6x + 8 = 0, cuyas raíces son x = 2 y x = 4.",
+    "Incorrecto. Estos valores no satisfacen la ecuación cuadrática R'(x) = 0.",
+    "Incorrecto. x = 2 es solo uno de los puntos críticos; se omitió la segunda raíz x = 4."
+   ],
+   "pistas": [
+    "Calcula la primera derivada de la función R(x) e iguálala a cero.",
+    "La derivada es R'(x) = 3x² - 18x + 24. Factoriza dividiendo entre 3 para resolver x² - 6x + 8 = 0.",
+    "Busca dos números cuya suma sea 6 y cuyo producto sea 8."
+   ],
+   "operacion": "resolver",
+   "expresion": "3*x**2 - 18*x + 24",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "2, 4",
+    "3, 6",
+    "2"
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{2, 4}"
+   }
+  },
+  {
+   "id": "uIV-q2",
+   "concepto": "Punto de inflexión",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para determinar el punto de inflexión donde cambia la concavidad del rendimiento del microservicio, halle el valor de x para el cual la segunda derivada R''(x) es igual a cero.",
+   "opciones": [
+    "x = 2",
+    "x = 6",
+    "x = 4",
+    "x = 3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. x = 2 es un punto crítico de la primera derivada (máximo relativo), no el punto de inflexión.",
+    "Incorrecto. Se obtuvo al no dividir correctamente entre el coeficiente de x.",
+    "Incorrecto. x = 4 es un punto crítico de la primera derivada (mínimo relativo), no el punto de inflexión.",
+    "Correcto. La segunda derivada es R''(x) = 6x - 18. Al resolver 6x - 18 = 0 se obtiene x = 3."
+   ],
+   "pistas": [
+    "Deriva la función R'(x) = 3x² - 18x + 24 por segunda vez para obtener R''(x).",
+    "La segunda derivada es R''(x) = 6x - 18. Iguala esa expresión a cero.",
+    "Despeja x de la ecuación lineal 6x = 18."
+   ],
+   "operacion": "resolver",
+   "expresion": "6*x - 18",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2",
+    "6",
+    "4",
+    "3"
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3}"
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "Ecuación de recta tangente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule la pendiente m de la recta tangente a la curva R(x) en el punto donde la carga de hilos es x = 1.",
+   "opciones": [
+    "m = 26",
+    "m = 9",
+    "m = 3",
+    "m = 10"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. 26 es el valor de la función R(1), no el valor de la derivada que representa la pendiente.",
+    "Correcto. La pendiente de la recta tangente es el valor de la derivada en x = 1: R'(1) = 3(1)² - 18(1) + 24 = 9.",
+    "Incorrecto. Se obtuvo evaluando solo el primer término 3x² sin considerar el resto de la derivada.",
+    "Incorrecto. 10 es el término independiente de R(x), no la pendiente en x = 1."
+   ],
+   "pistas": [
+    "Recuerda que la pendiente de la recta tangente en x = a es igual a R'(a).",
+    "Sustituye x = 1 en la expresión de la primera derivada R'(x) = 3x² - 18x + 24.",
+    "Calcula 3(1)² - 18(1) + 24 = 3 - 18 + 24."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3*x**2 - 18*x + 24",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "26",
+    "9",
+    "3",
+    "10"
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "9"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 82
+}

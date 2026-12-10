@@ -1,0 +1,225 @@
+{
+ "tema": "t8",
+ "explicacion": "En la arquitectura de software, documentar un sistema completo en un solo diagrama resulta inviable debido a su complejidad. Por esta razón se emplean los puntos de vista o viewpoints. Un punto de vista (viewpoint) es una especificación o estándar que establece las convenciones, tipos de elementos y notaciones requeridas para construir y analizar una vista arquitectónica particular, atendiendo las inquietudes de determinados interesados. De acuerdo con el enfoque del curso, se distinguen categorías principales como los puntos de vista de módulos, de componente-conector y de asignación. Por otra parte, un estilo arquitectónico define una familia de sistemas mediante una especialización de elementos y relaciones, imponiendo restricciones sobre cómo se configuran y colaboran dichas piezas. Mientras que el punto de vista o viewpoint proporciona el marco formal para estructurar y documentar una perspectiva del sistema, el estilo arquitectónico brinda el patrón de diseño y las reglas estructurales para organizar los elementos de software.",
+ "ejemplo": "Un arquitecto de software debe representar tanto la organización estática del código como la interacción de servicios distribuidos. Para documentar el código, aplica el punto de vista de módulos, el cual prescribe el uso de paquetes, clases y relaciones de dependencia. Simultáneamente, adopta el estilo arquitectónico en capas para estructurar dichos módulos, restringiendo que las capas superiores utilicen únicamente los servicios de las capas inmediatamente inferiores. De este modo, el punto de vista determina las reglas de la representación y el estilo fija las restricciones organizativas del diseño.",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "Puntos de vista",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un punto de vista en el contexto de la arquitectura de software?",
+   "opciones": [
+    "Es la especificación de las reglas y convenciones para construir y usar una vista dirigida a atender inquietudes particulares.",
+    "Es una prueba de software orientada a evaluar el rendimiento del procesador central.",
+    "Es el código fuente compilado que ejecuta directamente las operaciones del sistema operativo.",
+    "Es la lista detallada de los costos financieros y recursos económicos del proyecto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: Un punto de vista establece formalmente las convenciones, tipos de modelo y notaciones para crear vistas orientadas a inquietudes específicas.",
+    "Incorrecto: Una prueba de rendimiento es una actividad de aseguramiento de calidad, no una especificación arquitectónica.",
+    "Incorrecto: El código fuente compilado es un artefacto de implementación, no un punto de vista arquitectónico.",
+    "Incorrecto: La gestión presupuestal corresponde a la administración del proyecto y no a un punto de vista de arquitectura."
+   ],
+   "pistas": [
+    "Recuerda que este concepto funciona como una guía o convención metodológica.",
+    "Identifica cuál de las opciones define el marco para construir una vista documental.",
+    "Busca la alternativa que hace referencia explícita a la especificación de convenciones para atender inquietudes de interesados."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "Estilos arquitectónicos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cómo se define un estilo arquitectónico según la teoría de diseño de software?",
+   "opciones": [
+    "Como el cronograma de actividades utilizado por el líder de proyecto para asignar tareas diarias.",
+    "Como el lenguaje formal exclusivo para redactar contratos legales de desarrollo.",
+    "Como el manual de usuario final entregado durante la capacitación del software.",
+    "Como una familia de sistemas caracterizada por tipos de elementos, relaciones y restricciones en su configuración."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: El cronograma de actividades es una herramienta de gestión temporal, no un estilo arquitectónico.",
+    "Incorrecto: No se refiere a aspectos legales contractuales, sino a decisiones de diseño y estructura de software.",
+    "Incorrecto: El manual de usuario es documentación operativa para el usuario, no una definición de diseño arquitectónico.",
+    "Correcto: Un estilo arquitectónico describe una familia de sistemas definiendo tipos de elementos, sus relaciones y un conjunto de restricciones."
+   ],
+   "pistas": [
+    "Piensa en un concepto que describe cómo se organizan y restringen los componentes de un sistema.",
+    "Se relaciona con una familia de soluciones que comparten estructuras y patrones determinados.",
+    "Fíjate en la opción que menciona elementos, relaciones y restricciones de configuración."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Viewpoints",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la función principal de los viewpoints en la documentación de la arquitectura de software?",
+   "opciones": [
+    "Suministrar la plantilla o patrón normativo que dicta cómo debe elaborarse e interpretarse una vista.",
+    "Generar automáticamente la infraestructura de hardware y cableado de red.",
+    "Compilar y optimizar directamente los algoritmos matemáticos dentro de la memoria RAM.",
+    "Reemplazar por completo el proceso de recolección de requisitos del cliente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: Los viewpoints establecen el esquema conceptual, las reglas y la notación para elaborar e interpretar vistas arquitectónicas.",
+    "Incorrecto: Los viewpoints corresponden al ámbito conceptual del diseño de software y no generan infraestructura física.",
+    "Incorrecto: La compilación y optimización son funciones del compilador y del entorno de ejecución, no de los viewpoints.",
+    "Incorrecto: Los viewpoints no sustituyen el levantamiento de requisitos, sino que ayudan a representarlos y abordarlos."
+   ],
+   "pistas": [
+    "Considera el propósito del viewpoint respecto a la generación de documentación estructurada.",
+    "Actúa como el estándar o guía para dar origen a las representaciones concretas.",
+    "Elige la opción que señala la provisión de una plantilla o patrón normativo para construir vistas."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "Estilos arquitectónicos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué impone un estilo arquitectónico sobre los elementos de un sistema?",
+   "opciones": [
+    "La tipografía y gama de colores que debe presentar la interfaz de usuario.",
+    "El salario y perfil profesional de los desarrolladores asignados al módulo.",
+    "Restricciones estructurales sobre los tipos de componentes y las formas en que interactúan entre sí.",
+    "El protocolo obligatorio para realizar compras de servidores en la organización."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: La estética visual corresponde al diseño de experiencia e interfaz de usuario, no al estilo arquitectónico.",
+    "Incorrecto: La asignación de recursos humanos y salarios corresponde a la gestión administrativa del proyecto.",
+    "Correcto: Los estilos arquitectónicos imponen restricciones estructurales y reglas sobre cómo los elementos interactúan y se conectan.",
+    "Incorrecto: Los procesos de adquisición corporativa son ajenos a la estructura interna del software provista por un estilo."
+   ],
+   "pistas": [
+    "Asocia el estilo arquitectónico con la configuración y organización de las partes del software.",
+    "El estilo no define aspectos visuales ni administrativos, sino reglas de conformación técnica.",
+    "Busca la alternativa enfocada en restricciones estructurales e interacción de componentes."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "Puntos de vista",
+   "nivel_bloom": "Recordar",
+   "enunciado": "De acuerdo con el contenido temático del sílabo, ¿cuáles son las categorías principales de puntos de vista y vistas arquitectónicas?",
+   "opciones": [
+    "Vistas de depuración, vistas de testing unitario y vistas de base de datos.",
+    "Vistas de diseño web, vistas móviles y vistas de escritorio.",
+    "Vistas de módulos, vistas de componente-conector y vistas de asignación.",
+    "Vistas financieras, vistas de ventas y vistas de soporte técnico."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: Testing unitario y depuración son etapas del ciclo de desarrollo, no las tres categorías de puntos de vista del curso.",
+    "Incorrecto: Diseño web, móvil y escritorio son plataformas o tipos de aplicaciones, no categorías canónicas de vistas arquitectónicas.",
+    "Correcto: El sílabo contempla explícitamente las categorías de módulos, componente-conector y asignación como estructuras fundamentales.",
+    "Incorrecto: Las vistas financieras o comerciales pertenecen al dominio empresarial y no a la clasificación arquitectónica del curso."
+   ],
+   "pistas": [
+    "Revisa las estructuras y estilos específicos detallados en la Unidad II del sílabo.",
+    "Son tres categorías fundamentales que analizan la estructura estática, el comportamiento en ejecución y el despliegue.",
+    "Identifica la terna que incluye módulos, componente-conector y asignación."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "Viewpoints",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la relación básica entre un viewpoint y una vista (view) en la arquitectura de software?",
+   "opciones": [
+    "Un viewpoint es el estándar o especificación general, mientras que la vista es la representación concreta aplicada a un sistema particular.",
+    "El viewpoint se utiliza únicamente para el hardware y la vista es exclusiva para describir algoritmos numéricos.",
+    "No existe ninguna relación ni distinción, ya que ambos términos denotan exactamente un diagrama de base de datos relacional.",
+    "La vista define las reglas teóricas y el viewpoint es el código binario resultante tras compilar."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: Un viewpoint describe el patrón o convención general para una vista, y la vista es la manifestación concreta de dicho patrón en un sistema.",
+    "Incorrecto: Ambos conceptos se aplican a la arquitectura de software en general y no se restringen a esa separación de hardware y algoritmos.",
+    "Incorrecto: Sí existe una clara distinción formal: el viewpoint es la especificación/meta-modelo y la vista es la instancia concreta.",
+    "Incorrecto: La relación está invertida y un viewpoint no representa código binario ejecutable."
+   ],
+   "pistas": [
+    "Analiza cuál representa la regla o molde y cuál representa la aplicación real a un sistema.",
+    "Compara la idea de 'tipo/especificación' frente a 'instancia concreta'.",
+    "Selecciona la opción donde el viewpoint es la especificación y la vista es la representación concreta resultante."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "Estilos arquitectónicos",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es uno de los beneficios esenciales de identificar y usar estilos arquitectónicos?",
+   "opciones": [
+    "Asegurar que el sistema no requiera mantenimiento durante todo su ciclo de vida útil.",
+    "Eliminar completamente la necesidad de escribir código fuente mediante la creación mágica de binarios.",
+    "Proveer un vocabulario común y soluciones probadas con propiedades de calidad conocidas.",
+    "Garantizar que no se deban realizar pruebas de integración ni de aceptación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: Todo sistema de software evoluciona y requiere mantenimiento independientemente de su arquitectura.",
+    "Incorrecto: Ningún estilo arquitectónico exime del desarrollo ni genera código de manera mágica.",
+    "Correcto: Los estilos proporcionan un vocabulario compartido de diseño, facilitan la reutilización de estructuras conocidas y ayudan a prever atributos de calidad.",
+    "Incorrecto: Las pruebas de software siguen siendo obligatorias sin importar qué estilo se haya adoptado."
+   ],
+   "pistas": [
+    "Piensa en cómo ayuda a los ingenieros comunicarse y reutilizar soluciones estructurales.",
+    "Se vincula con compartir un entendimiento técnico común de patrones arquitectónicos.",
+    "Encuentra la alternativa que menciona un vocabulario común y propiedades conocidas."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 36
+}

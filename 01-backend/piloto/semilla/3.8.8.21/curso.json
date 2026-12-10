@@ -1,0 +1,356 @@
+{
+ "id": "3.8.8.21",
+ "codigo": "3.8.8.21",
+ "nombre": "Web Semántica y Ontologías",
+ "periodo": "2025-II",
+ "tipo": "conceptual",
+ "prerrequisitos": [],
+ "competencias_previas": [
+  "Conocimientos básicos de programación y desarrollo web (HTML, CSS, JavaScript).",
+  "Fundamentos en bases de datos y modelado de datos relacionales.",
+  "Conocimiento en lógica matemática y algoritmos básicos.",
+  "Competencia en matemáticas discretas y estructuras de datos.",
+  "Experiencia con herramientas de desarrollo de software y entornos de programación.",
+  "Habilidad para la investigación y resolución de problemas de manera autónoma."
+ ],
+ "lectura": null,
+ "hash_texto": "b2c808079739f04bd2b03382d2af36b97b02abddfcc315acc7da1cfd4d99b18d",
+ "unidades": [
+  {
+   "numero": "I",
+   "nombre": "Unidad I: Fundamentos de la Web Semántica",
+   "semanas": "Del 18/8/2025 al 13/9/2025",
+   "desempenos": [
+    "El estudiante será capaz de comprender los principios fundamentales de la Web Semántica, identificando su impacto en la gestión e interoperabilidad de datos, y aplicando conceptos de lógica matemática en el contexto semántico."
+   ],
+   "temas": [
+    {
+     "id": "t1",
+     "nombre": "Introducción a la Web Semántica",
+     "cita": "Introducción a la Web Semántica",
+     "desempeno": "El estudiante será capaz de comprender los principios fundamentales de la Web Semántica, identificando su impacto en la gestión e interoperabilidad de datos, y aplicando conceptos de lógica matemática en el contexto semántico.",
+     "semana": "1",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Web",
+      "Arquitectura",
+      "Stack semántico"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t2",
+     "nombre": "Lógica Matemática Aplicada",
+     "cita": "Lógica Matemática Aplicada",
+     "desempeno": "El estudiante será capaz de comprender los principios fundamentales de la Web Semántica, identificando su impacto en la gestión e interoperabilidad de datos, y aplicando conceptos de lógica matemática en el contexto semántico.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Cálculo proposicional",
+      "Cálculo de predicados",
+      "Inferencia"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t3",
+     "nombre": "Lógicas Descriptivas (DL)",
+     "cita": "Lógicas Descriptivas (DL)",
+     "desempeno": "El estudiante será capaz de comprender los principios fundamentales de la Web Semántica, identificando su impacto en la gestión e interoperabilidad de datos, y aplicando conceptos de lógica matemática en el contexto semántico.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t2"
+     ],
+     "conceptos": [
+      "Sintaxis",
+      "Semántica",
+      "Expresividad",
+      "Decidibilidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t4",
+     "nombre": "Ingeniería Ontológica",
+     "cita": "Ingeniería Ontológica",
+     "desempeno": "El estudiante será capaz de comprender los principios fundamentales de la Web Semántica, identificando su impacto en la gestión e interoperabilidad de datos, y aplicando conceptos de lógica matemática en el contexto semántico.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t3"
+     ],
+     "conceptos": [
+      "Metodologías",
+      "METHONTOLOGY",
+      "NeOn Methodology",
+      "Ciclo de vida"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "II",
+   "nombre": "Unidad II: Lenguaje OWL y Construcción de Ontologías",
+   "semanas": "Del 15/9/2025 al 11/10/2025",
+   "desempenos": [
+    "El estudiante será capaz de diseñar e implementar ontologías utilizando el lenguaje OWL y herramientas especializadas, aplicando técnicas de razonamiento para validar la consistencia del conocimiento modelado."
+   ],
+   "temas": [
+    {
+     "id": "t5",
+     "nombre": "Herramientas para Construcción de Ontologías",
+     "cita": "Herramientas para Construcción de Ontologías",
+     "desempeno": "El estudiante será capaz de diseñar e implementar ontologías utilizando el lenguaje OWL y herramientas especializadas, aplicando técnicas de razonamiento para validar la consistencia del conocimiento modelado.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t4"
+     ],
+     "conceptos": [
+      "Protégé",
+      "Interfaz",
+      "Importación",
+      "Exportación"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t6",
+     "nombre": "Lenguaje OWL",
+     "cita": "Lenguaje OWL",
+     "desempeno": "El estudiante será capaz de diseñar e implementar ontologías utilizando el lenguaje OWL y herramientas especializadas, aplicando técnicas de razonamiento para validar la consistencia del conocimiento modelado.",
+     "semana": "6",
+     "prerrequisitos": [
+      "t5"
+     ],
+     "conceptos": [
+      "OWL Lite",
+      "OWL DL",
+      "OWL Full",
+      "Axiomas",
+      "Subsunción"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t7",
+     "nombre": "Constructos Avanzados en OWL",
+     "cita": "Constructos Avanzados en OWL",
+     "desempeno": "El estudiante será capaz de diseñar e implementar ontologías utilizando el lenguaje OWL y herramientas especializadas, aplicando técnicas de razonamiento para validar la consistencia del conocimiento modelado.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t6"
+     ],
+     "conceptos": [
+      "Restricciones cardinales",
+      "Clases enumeradas",
+      "Propiedades inversas",
+      "Propiedades transitivas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t8",
+     "nombre": "Razonamiento y Validación",
+     "cita": "Razonamiento y Validación",
+     "desempeno": "El estudiante será capaz de diseñar e implementar ontologías utilizando el lenguaje OWL y herramientas especializadas, aplicando técnicas de razonamiento para validar la consistencia del conocimiento modelado.",
+     "semana": "8",
+     "prerrequisitos": [
+      "t7"
+     ],
+     "conceptos": [
+      "Razonadores",
+      "HermiT",
+      "Pellet",
+      "Inconsistencias"
+     ],
+     "nivel_propuesto": "Evaluar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "Unidad III: Modelo RDF y Consultas SPARQL",
+   "semanas": "Del 20/10/2025 al 15/11/2025",
+   "desempenos": [
+    "El estudiante será capaz de modelar datos utilizando RDF, crear grafos semánticos y desarrollar consultas SPARQL eficientes para la manipulación y recuperación de información en la Web de Datos."
+   ],
+   "temas": [
+    {
+     "id": "t9",
+     "nombre": "Modelo de Datos RDF",
+     "cita": "Modelo de Datos RDF",
+     "desempeno": "El estudiante será capaz de modelar datos utilizando RDF, crear grafos semánticos y desarrollar consultas SPARQL eficientes para la manipulación y recuperación de información en la Web de Datos.",
+     "semana": "10",
+     "prerrequisitos": [
+      "t8"
+     ],
+     "conceptos": [
+      "Tripletas",
+      "Turtle",
+      "URIs",
+      "Grafos RDF"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t10",
+     "nombre": "Lenguaje de Consultas SPARQL",
+     "cita": "Lenguaje de Consultas SPARQL",
+     "desempeno": "El estudiante será capaz de modelar datos utilizando RDF, crear grafos semánticos y desarrollar consultas SPARQL eficientes para la manipulación y recuperación de información en la Web de Datos.",
+     "semana": "11",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "SELECT",
+      "ASK",
+      "CONSTRUCT",
+      "Filtros",
+      "Consultas federadas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t11",
+     "nombre": "Principios de Datos Enlazados",
+     "cita": "Principios de Datos Enlazados",
+     "desempeno": "El estudiante será capaz de modelar datos utilizando RDF, crear grafos semánticos y desarrollar consultas SPARQL eficientes para la manipulación y recuperación de información en la Web de Datos.",
+     "semana": "12",
+     "prerrequisitos": [
+      "t10"
+     ],
+     "conceptos": [
+      "Tim Berners-Lee",
+      "FOAF",
+      "Dublin Core",
+      "Endpoints SPARQL"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t12",
+     "nombre": "Guías Metodológicas y Negociación",
+     "cita": "Guías Metodológicas y Negociación",
+     "desempeno": "El estudiante será capaz de modelar datos utilizando RDF, crear grafos semánticos y desarrollar consultas SPARQL eficientes para la manipulación y recuperación de información en la Web de Datos.",
+     "semana": "13",
+     "prerrequisitos": [
+      "t11"
+     ],
+     "conceptos": [
+      "Negociación de contenidos",
+      "Dereferenciación",
+      "Calidad de datos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "IV",
+   "nombre": "Unidad IV: Integración y Aplicaciones Avanzadas",
+   "semanas": "Del 17/11/2025 al 3/12/2025",
+   "desempenos": [
+    "El estudiante será capaz de integrar diferentes fuentes de datos usando técnicas de alineación, desarrollar aplicaciones que consuman datos enlazados y aplicar tecnologías de la Web Semántica en proyectos reales."
+   ],
+   "temas": [
+    {
+     "id": "t13",
+     "nombre": "Alineación de Datos",
+     "cita": "Alineación de Datos",
+     "desempeno": "El estudiante será capaz de integrar diferentes fuentes de datos usando técnicas de alineación, desarrollar aplicaciones que consuman datos enlazados y aplicar tecnologías de la Web Semántica en proyectos reales.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t12"
+     ],
+     "conceptos": [
+      "Direct Mapping",
+      "R2RML",
+      "Transformación relacional-RDF",
+      "Mapeo automático"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t14",
+     "nombre": "Enlazado de Grafos RDF",
+     "cita": "Enlazado de Grafos RDF",
+     "desempeno": "El estudiante será capaz de integrar diferentes fuentes de datos usando técnicas de alineación, desarrollar aplicaciones que consuman datos enlazados y aplicar tecnologías de la Web Semántica en proyectos reales.",
+     "semana": "15",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Link discovery",
+      "Algoritmos de matching",
+      "Calidad de enlaces"
+     ],
+     "nivel_propuesto": "Evaluar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t15",
+     "nombre": "Consumo de Datos Enlazados",
+     "cita": "Consumo de Datos Enlazados",
+     "desempeno": "El estudiante será capaz de integrar diferentes fuentes de datos usando técnicas de alineación, desarrollar aplicaciones que consuman datos enlazados y aplicar tecnologías de la Web Semántica en proyectos reales.",
+     "semana": "16",
+     "prerrequisitos": [
+      "t14"
+     ],
+     "conceptos": [
+      "APIs",
+      "Endpoints SPARQL",
+      "Aplicaciones web",
+      "Visualización de grafos"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  }
+ ],
+ "autocorreccion_estructura": {
+  "rondas": 0,
+  "problemas_por_ronda": [
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_estructura": "gemini-3.5-flash-lite",
+ "segundos_estructura": 7
+}

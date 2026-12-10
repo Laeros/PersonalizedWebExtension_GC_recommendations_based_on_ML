@@ -1,0 +1,225 @@
+{
+ "tema": "t13",
+ "explicacion": "En el software de entretenimiento, las interfaces de usuario (UI) juegan un papel fundamental porque actúan como el puente de comunicación entre el jugador y el sistema del juego. A diferencia de las aplicaciones de productividad, en los videojuegos la interfaz debe mantener la inmersión, transmitiendo información vital como la salud, la munición o el puntaje sin distraer la experiencia central. El diseño de UI para entretenimiento abarca cómo se distribuyen los elementos visuales en la pantalla, asegurando que sean claros, accesibles y estéticamente coherentes con la temática del juego. Una interfaz bien diseñada se adapta a las necesidades del usuario, facilitando la comprensión de las mecánicas y permitiendo que el jugador tome decisiones rápidas y fluidas. Por lo tanto, comprender la importancia de las interfaces permite a los desarrolladores crear experiencias más intuitivas y satisfactorias, donde la tecnología se adapta de manera efectiva a las personas.",
+ "ejemplo": "En un videojuego de disparos, la barra de vida y el mapa pequeño se ubican discretamente en las esquinas superiores de la pantalla. Esto es un ejemplo de diseño de UI para entretenimiento, ya que permite al jugador monitorear su estado vital de un vistazo rápido sin perder el foco en la acción central del juego.",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Interfaces de usuario",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de una interfaz de usuario en el software de entretenimiento?",
+   "opciones": [
+    "Calcular las físicas de colisión de los objetos.",
+    "Actuar como puente de comunicación entre el jugador y el sistema del juego.",
+    "Generar las texturas en 3D de los escenarios.",
+    "Programar la inteligencia artificial de los enemigos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las físicas gestionan el movimiento y las colisiones, tareas ajenas a la UI.",
+    "Correcto. La interfaz comunica la información del juego al usuario y recibe sus comandos.",
+    "Incorrecto. Las texturas forman parte del modelado visual y gráfico, no de la interfaz.",
+    "Incorrecto. La IA se encarga del comportamiento de los personajes no jugables, no de la UI."
+   ],
+   "pistas": [
+    "Piensa en cómo interactúas visualmente con un videojuego.",
+    "La interfaz conecta dos entidades distintas: el humano y la máquina.",
+    "Busca la opción que habla de comunicación y conexión."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "Diseño de UI para entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué característica principal debe tener el diseño de UI en los videojuegos en comparación con el software de productividad?",
+   "opciones": [
+    "Ocultar por completo toda la información del puntaje.",
+    "Estar saturado de textos explicativos largos.",
+    "Utilizar únicamente colores en escala de grises.",
+    "Mantener la inmersión del jugador y no distraer la experiencia central."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ocultar información vital impediría que el usuario juegue adecuadamente.",
+    "Incorrecto. Los textos largos arruinan el ritmo y la jugabilidad en el entretenimiento.",
+    "Incorrecto. El uso de color es vital para la estética y la retroalimentación visual.",
+    "Correcto. La UI de entretenimiento prioriza la inmersión y la fluidez sobre la sobrecarga de datos."
+   ],
+   "pistas": [
+    "Considera qué busca sentir un usuario al jugar.",
+    "El entretenimiento requiere que el usuario se adentre en el mundo virtual.",
+    "La opción correcta menciona la inmersión."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Interfaces de usuario",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué información típica muestra una interfaz de usuario en el software de entretenimiento?",
+   "opciones": [
+    "Las especificaciones técnicas de la tarjeta gráfica.",
+    "Salud, munición y puntaje del jugador.",
+    "La biografía de los desarrolladores.",
+    "El código fuente del motor de videojuegos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El hardware se gestiona internamente y no forma parte de la UI del juego.",
+    "Correcto. Estos son datos esenciales para que el jugador conozca su estado en el juego.",
+    "Incorrecto. La biografía pertenece a los créditos, no a la interfaz de juego activa.",
+    "Incorrecto. El código fuente no se muestra al usuario común en la interfaz."
+   ],
+   "pistas": [
+    "Piensa en lo que ves en pantalla al jugar.",
+    "Necesitas saber cuánta vida te queda.",
+    "Busca los elementos de estado del jugador."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Diseño de UI para entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante que la tecnología de las interfaces se adapte a las personas en el desarrollo de software?",
+   "opciones": [
+    "Para facilitar la comprensión de las mecánicas y permitir decisiones fluidas.",
+    "Para reducir la velocidad de procesamiento del equipo.",
+    "Para obligar al usuario a leer manuales de cien páginas.",
+    "Para complicar el uso del software deliberadamente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una buena adaptación busca la usabilidad y la fluidez en la toma de decisiones.",
+    "Incorrecto. La UI busca mejorar la experiencia humana, no alterar el rendimiento de hardware.",
+    "Incorrecto. Los videojuegos buscan ser intuitivos, no requerir manuales extensos.",
+    "Incorrecto. Complicar el uso va en contra de la calidad y la experiencia del usuario."
+   ],
+   "pistas": [
+    "Relaciona la tecnología con la comodidad del usuario.",
+    "Una interfaz accesible ayuda a entender el juego rápidamente.",
+    "La respuesta habla de fluidez y comprensión de mecánicas."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Interfaces de usuario",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un jugador no logra entender su estado actual en el juego debido a una pantalla confusa, ¿qué componente está fallando?",
+   "opciones": [
+    "La interfaz de usuario.",
+    "El archivo de audio principal.",
+    "La iluminación ambiental.",
+    "El modelo 3D del personaje."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La interfaz es la encargada de mostrar el estado y la información al jugador.",
+    "Incorrecto. El audio transmite sonido, no datos visuales de la interfaz.",
+    "Incorrecto. La iluminación crea atmósfera, no muestra información directa de estado.",
+    "Incorrecto. El modelo 3D representa visualmente al personaje, pero no comunica datos de estado."
+   ],
+   "pistas": [
+    "Piensa en qué parte del software muestra los datos visuales al usuario.",
+    "Es el puente entre el sistema y el jugador.",
+    "Corresponde al concepto principal de comunicación visual."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "Diseño de UI para entretenimiento",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes acciones demuestra un buen diseño de UI en el software de entretenimiento?",
+   "opciones": [
+    "Cambiar la ubicación de los menús en cada nivel sin previo aviso.",
+    "Usar letras extremadamente pequeñas imposibles de leer.",
+    "Ubicar elementos vitales en zonas visibles sin bloquear la acción principal.",
+    "Colocar todos los botones en el centro tapando toda la pantalla."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La inconsistencia confunde al usuario y frustra su aprendizaje.",
+    "Incorrecto. La legibilidad es un principio básico de accesibilidad y diseño.",
+    "Correcto. La ubicación estratégica permite informar sin estorbar la jugabilidad.",
+    "Incorrecto. Tapar la pantalla bloquea la visión y arruina la experiencia de juego."
+   ],
+   "pistas": [
+    "Imagina dónde te gustaría ver tu barra de vida.",
+    "Debe ser útil pero no estorbar.",
+    "Busca la opción que cuida la visibilidad y la acción."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Interfaces de usuario",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué rol cumple el estudiante de ingeniería de software al valorar las necesidades del usuario en relación con las interfaces?",
+   "opciones": [
+    "Especificar requisitos que aseguren que la tecnología se adapte a las personas.",
+    "Diseñar únicamente los servidores de red del videojuego.",
+    "Ignorar las opiniones de los jugadores por completo.",
+    "Limitarse a escribir código sin importar la experiencia visual."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El perfil del egresado valora al usuario y especifica requisitos para adaptar la tecnología.",
+    "Incorrecto. Los servidores de red son una parte técnica distinta al diseño de interfaces.",
+    "Incorrecto. Ignorar al usuario va en contra de la calidad y el diseño centrado en personas.",
+    "Incorrecto. La ingeniería de software requiere atender los requisitos y la experiencia del cliente."
+   ],
+   "pistas": [
+    "Revisa las competencias del perfil de egreso en el sílabo.",
+    "La tecnología debe adaptarse a las personas.",
+    "La opción correcta menciona especificar requisitos para satisfacer necesidades."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

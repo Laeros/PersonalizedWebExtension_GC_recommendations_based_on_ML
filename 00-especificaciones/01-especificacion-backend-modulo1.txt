@@ -1,0 +1,103 @@
+Actúa como un Principal Software Architect & Lead Backend Engineer especializado en Python (FastAPI), PostgreSQL (JSONB/SQLAlchemy v2 async) y Machine Learning Operations (MLOps).
+
+Necesito que desarrolles la implementación completa, funcional, limpia y orientada a producción del MÓDULO 1 DE BACKEND para el proyecto de tesis: "Módulo Extensible e-Learning Inteligente para Google Classroom".
+
+==================================================
+1. CONTEXTO TÉCNICO Y ARQUITECTURA DEL MÓDULO
+==================================================
+El Módulo 1 es el núcleo de Ingesta, Anonimización Criptográfica y Persistencia Heterogénea. Debe encargarse de:
+1. Exponer un API REST Gateway asíncrono en FastAPI.
+2. Interceptar payloads de telemetría enviados por la Extensión Web Chromium (Manifest V3).
+3. Aplicar un protocolo de anonimización estricto disociando el ID/correo institucional mediante SHA-256 con Salt dinámico/secreto antes de cualquier almacenamiento (cumpliendo GDPR/FERPA y el principio de privacidad por diseño).
+4. Persistir los eventos en PostgreSQL v15 utilizando SQLAlchemy 2.0 Async, combinando esquemas relacionales para perfiles y esquemas polimórficos JSONB indexados mediante GIN para la telemetría (Clickstream / Dwell Time).
+5. Implementar el módulo de inicio rápido (Cold-Start Evaluation) para detectar si un usuario es nuevo y retornar la bandera correspondiente.
+
+==================================================
+2. ESTRUCTURA DE ARCHIVOS A GENERAR
+==================================================
+Genera el código fuente completo, estructurado y sin omitir nada (cero placeholders, cero comentarios del tipo "// implementar luego") para la siguiente arquitectura:
+
+app/
+├── core/
+│   ├── config.py             # Configuración centralizada con Pydantic-Settings (Env vars, DB URL, Salt)
+│   ├── database.py           # Configuración de Engine y SessionLocal async con SQLAlchemy 2.0
+│   └── security.py           # AnonymizerService (SHA-256 + Salt HMAC)
+├── models/
+│   ├── base.py               # DeclarativeBase de SQLAlchemy
+│   ├── user.py               # Modelo 'usuarios_anonimizados' (Relacional + JSONB profile)
+│   └── telemetry.py          # Modelo 'telemetria_logs' (Polimórfico JSONB indexado)
+├── schemas/
+│   └── telemetry.py          # Validaciones Pydantic v2 para Clickstream, Dwell Time y Payload Heterogéneo
+├── services/
+│   └── telemetry_service.py  # Lógica de negocio para Ingesta, Anonimización y Cold-Start check
+├── api/
+│   └── v1/
+│       ├── endpoints/
+│       │   └── telemetry.py  # Rutas POST /telemetry y GET /users/{id_hash}/status
+│       └── router.py         # Inclusión de rutas
+└── main.py                   # Inicialización FastAPI, Middleware CORS restricto y ciclo de vida (Lifespan)
+
+==================================================
+3. ESPECIFICACIÓN DETALLADA DE IMPLEMENTACIÓN
+==================================================
+
+A. SEGURIDAD Y ANONIMIZACIÓN (core/security.py)
+- Implementa la clase `AnonymizerService`.
+- Debe usar un algoritmo SHA-256 digest alimentado por una clave secreta (`SECRET_SALT`) proveniente de variables de entorno.
+- Proporciona un método `hash_user_id(raw_id: str) -> str` que limpie la cadena (lowercase, strip), aplique el salt y devuelva un hash hexadecimal de 64 caracteres.
+
+B. MODELOS DE DATOS SQLALCHEMY 2.0 ASYNC (models/)
+1. Tabla `usuarios_anonimizados`:
+   - `id_hash`: String(64), Primary Key, Indexed.
+   - `fecha_registro`: DateTime(timezone=True), default=func.now().
+   - `perfil_coldstart`: JSONB, nullable=True (Guarda respuestas iniciales si existen).
+   - `is_coldstart_completed`: Boolean, default=False.
+2. Tabla `telemetria_logs`:
+   - `id_log`: BigInteger, Primary Key, autoincrement=True.
+   - `id_hash`: String(64), ForeignKey('usuarios_anonimizados.id_hash'), Indexed.
+   - `tipo_evento`: String(50), Indexed (ej: 'CLICK', 'DWELL_TIME', 'SUBMISSION_RETRY').
+   - `curso_id`: String(100), Indexed.
+   - `payload_json`: JSONB, nullable=False.
+   - `timestamp`: DateTime(timezone=True), default=func.now(), Indexed.
+   - Incluye una instrucción para definir un índice GIN sobre `payload_json` usando PostgreSQL `postgresql_ops`.
+
+C. ESQUEMAS PYDANTIC V2 (schemas/telemetry.py)
+- Define `TelemetryEventRequest`:
+  - `raw_user_id`: Email/ID en bruto (validado como string/email).
+  - `event_type`: Enum (CLICK, DWELL_TIME, MATERIAL_VIEW, SUBMISSION_RETRY).
+  - `course_id`: str.
+  - `payload`: Dict[str, Any] (Valida que no venga vacío).
+  - `timestamp`: Optional[datetime].
+- Define `ColdStartEvaluationRequest`:
+  - `raw_user_id`: str.
+  - `quiz_answers`: Dict[str, Any] (5 preguntas diagnósticas).
+- Define `TelemetryResponse`:
+  - `status`: str ('success').
+  - `id_hash`: str.
+  - `cold_start_required`: bool.
+  - `latency_ms`: float.
+
+D. LÓGICA DE SERVICIO Y ENDPOINTS (api/v1/endpoints/telemetry.py)
+- Implementa la ruta `POST /api/v1/telemetry/ingest`:
+  - Mide la latencia de procesamiento interna.
+  - Anonimiza `raw_user_id` usando `AnonymizerService`.
+  - Verifica si el usuario existe en `usuarios_anonimizados`. Si no existe, lo crea automáticamente marcando `is_coldstart_completed=False`.
+  - Guarda el evento en `telemetria_logs` mapeando el payload a JSONB.
+  - Retorna HTTP 200 OK en < 50ms con el `id_hash` generado y la bandera `cold_start_required`.
+- Implementa la ruta `POST /api/v1/telemetry/cold-start`:
+  - Recibe la evaluación diagnóstica, anonimiza el id, actualiza `perfil_coldstart` con las respuestas y cambia `is_coldstart_completed=True`.
+- Aplica manejo de excepciones personalizado (HTTPException 400, 422, 500) y dependencias con `AsyncSession`.
+
+E. CONFIGURACIÓN Y MAIN (main.py, core/config.py, core/database.py)
+- Usa `asyncpg` como driver de conexión PostgreSQL (`postgresql+asyncpg://...`).
+- Configura un Pool de conexiones con `pool_size=20`, `max_overflow=10`.
+- Configura CORS explícito para permitir llamadas desde extensiones de navegador (`chrome-extension://*`).
+
+==================================================
+4. CRITERIOS DE CALIDAD Y ENTREGABLE
+==================================================
+1. Escribe el código Python limpio, tipado con type hints explícitos (`typing.Dict`, `typing.Optional`, `AsyncGenerator`, etc.).
+2. Toda interacción con la Base de Datos DEBE ser completamente asíncrona (`async/await`).
+3. El código debe ser autocontenido y listo para ser ejecutado mediante `uvicorn app.main:app --reload`.
+
+Provee el código completo dividiendo claramente cada archivo con su respectiva ruta de directorio.

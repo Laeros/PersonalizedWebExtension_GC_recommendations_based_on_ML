@@ -1,0 +1,167 @@
+{
+ "id": "n1",
+ "titulo": "Repaso de Ingeniería Web",
+ "origen": "curso_prerrequisito",
+ "explicacion": "El repaso de Ingeniería Web abarca los conocimientos previos fundamentales que sirven de base para el desarrollo de sistemas interactivos y aplicaciones basados en la web. Como requisito indispensable del curso de desarrollo de videojuegos, comprender la arquitectura web, el manejo de solicitudes y respuestas entre cliente y servidor, y la estructura de datos mediante servicios permite entender cómo los juegos modernos pueden integrar componentes en línea, gestión de bases de datos de usuarios y la conectividad necesaria para experiencias multijugador o tableros de puntuación. Aplicar estos conceptos previos asegura que el estudiante pueda estructurar la lógica de comunicación y recursos multimedia que luego se desplegarán en interfaces interactivas, vinculando el diseño de software previo con los requerimientos específicos de los sistemas de entretenimiento digital actuales.",
+ "ejemplo": "Un ejemplo práctico del uso de conceptos de Ingeniería Web en videojuegos es el desarrollo de una API RESTful que permite almacenar y recuperar el puntaje máximo (High Score) de los jugadores. El cliente del videojuego realiza una solicitud HTTP POST al servidor enviando el nombre y puntaje, el servidor procesa la información y la guarda en una base de datos, y posteriormente devuelve una respuesta en formato JSON con la lista actualizada de los mejores jugadores para mostrarla en el menú principal.",
+ "comprobar": [
+  {
+   "id": "n1-q1",
+   "concepto": "Arquitectura Cliente-Servidor",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Cómo se aplica correctamente el modelo cliente-servidor al diseñar un sistema de guardado en la nube para un videojuego?",
+   "opciones": [
+    "El servidor compila el código fuente del videojuego cada vez que el usuario presiona el botón de iniciar partida.",
+    "El cliente almacena todas las bases de datos de usuarios de forma descentralizada sin requerir la intervención de ningún servidor.",
+    "El videojuego (cliente) envía una solicitud HTTP con los datos de la partida a un servidor remoto que procesa y almacena la información.",
+    "El servidor ejecuta localmente el motor gráfico del videojuego mientras el cliente solo renderiza los píxeles de la pantalla."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El servidor web almacena datos y gestiona lógica, no compila el código del cliente en tiempo de ejecución.",
+    "Incorrecto. Esto describiría un sistema peer-to-peer o sin servidor centralizado, lo cual no es el modelo clásico cliente-servidor.",
+    "Correcto. El cliente realiza peticiones al servidor para gestionar datos persistentes como el progreso de la partida.",
+    "Incorrecto. El procesamiento gráfico local corresponde al cliente, no al servidor en este modelo estándar."
+   ],
+   "pistas": [
+    "Piensa en quién inicia la petición de guardar datos y quién los recibe.",
+    "Recuerda el rol del cliente y del servidor en la web.",
+    "La opción correcta involucra solicitudes y almacenamiento remoto."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q2",
+   "concepto": "Protocolo HTTP y Métodos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si estás implementando una función para obtener el perfil de un usuario desde una base de datos web para tu juego, ¿qué método HTTP debes utilizar?",
+   "opciones": [
+    "POST",
+    "DELETE",
+    "PUT",
+    "GET"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. POST se utiliza generalmente para enviar nuevos datos o crear registros.",
+    "Incorrecto. DELETE se emplea para eliminar recursos del servidor.",
+    "Incorrecto. PUT se utiliza para actualizar o reemplazar recursos existentes.",
+    "Correcto. El método GET se utiliza específicamente para solicitar y recuperar recursos o datos del servidor."
+   ],
+   "pistas": [
+    "Piensa en la acción de 'obtener' o 'traer' información.",
+    "Es el método más común al cargar una página web o consultar datos.",
+    "No modifica datos en el servidor, solo los lee."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q3",
+   "concepto": "Formatos de Intercambio de Datos (JSON)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Por qué es útil utilizar JSON al transferir configuraciones de niveles desde un servidor web hacia un videojuego?",
+   "opciones": [
+    "Porque compila automáticamente el videojuego a código nativo de consola.",
+    "Porque permite estructurar pares clave-valor de manera ligera y fácilmente interpretable por la mayoría de lenguajes de programación.",
+    "Porque cifra de forma militar obligatoria todas las contraseñas de los usuarios.",
+    "Porque reemplaza por completo la necesidad de utilizar un motor gráfico en 3D."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. JSON es un formato de datos, no un compilador de código.",
+    "Correcto. JSON es un formato basado en texto ligero, estructurado y muy compatible con múltiples lenguajes para el intercambio de datos.",
+    "Incorrecto. JSON no realiza cifrado por defecto; para eso se requieren protocolos adicionales como HTTPS.",
+    "Incorrecto. Los datos de configuración no sustituyen la lógica de un motor gráfico."
+   ],
+   "pistas": [
+    "Piensa en cómo se representan los datos estructurados en la web moderna.",
+    "Es un formato ligero basado en texto.",
+    "Facilita la lectura de configuraciones sin ser un lenguaje de programación."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q4",
+   "concepto": "Gestión de Sesiones y Autenticación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para permitir que un jugador mantenga su sesión iniciada mientras navega por diferentes menús conectados a un backend web, ¿qué mecanismo se debe aplicar?",
+   "opciones": [
+    "Guardar el estado de sesión únicamente en la memoria caché del monitor.",
+    "Enviar la contraseña del usuario en texto plano en cada solicitud gráfica.",
+    "Reiniciar el navegador cada vez que se cambia de pantalla en el juego.",
+    "Tokens de autenticación (como JSON Web Tokens o JWT) o sesiones basadas en cookies."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El monitor es un periférico de salida y no almacena sesiones web.",
+    "Incorrecto. Enviar contraseñas en texto plano es una grave vulnerabilidad de seguridad.",
+    "Incorrecto. Reiniciar el navegador destruye la experiencia de usuario y la sesión.",
+    "Correcto. Los tokens como JWT o las cookies permiten identificar al usuario autenticado en cada petición posterior al servidor."
+   ],
+   "pistas": [
+    "Piensa en credenciales temporales que validan la identidad tras el inicio de sesión.",
+    "Evita enviar la contraseña repetidamente por razones de seguridad.",
+    "Involucra tokens o cookies."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n1-q5",
+   "concepto": "Consumo de APIs",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al desarrollar un módulo dentro del videojuego que consulta el clima del mundo real mediante una API externa, ¿cómo debe manejar el juego la respuesta asíncrona?",
+   "opciones": [
+    "Ignorando la respuesta de la red y usando valores aleatorios fijos permanentemente.",
+    "Forzando al usuario a reinstalar el juego cada vez que se consulte el clima.",
+    "Utilizando promesas, callbacks o funciones asíncronas para evitar que el juego se congele mientras espera los datos.",
+    "Deteniendo por completo el hilo principal de ejecución hasta que el servidor responda obligatoriamente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Ignorar la red derrota el propósito de consumir una API externa.",
+    "Incorrecto. Reinstalar el juego es un proceso totalmente innecesario para consultas web dinámicas.",
+    "Correcto. La programación asíncrona evita el bloqueo de la interfaz y del bucle principal del juego mientras se espera la red.",
+    "Incorrecto. Detener el hilo principal causaría que el juego se 'congele' o deje de responder (lag extremo)."
+   ],
+   "pistas": [
+    "Piensa en qué ocurre si el servidor web tarda dos segundos en responder.",
+    "El juego no debe congelarse mientras espera la red.",
+    "Se usan mecanismos para manejar operaciones que toman tiempo sin bloquear el flujo."
+   ],
+   "tema": "n1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 11
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t15",
+ "explicacion": "Una vez finalizada la investigación y analizados los datos, el paso final consiste en comunicar los hallazgos mediante las conclusiones, las recomendaciones y la elaboración del informe escrito. Las conclusiones resumen de forma directa si se respondieron las preguntas de investigación y se cumplieron los objetivos planteados. Por otro lado, las recomendaciones sugieren acciones futuras o mejoras basadas en los resultados obtenidos, dirigidas a investigadores o profesionales interesados en el tema. La elaboración del informe de investigación estructura todo el proceso metodológico y los resultados en un documento formal y organizado siguiendo normas académicas. Finalmente, la exposición de los trabajos de investigación permite presentar y defender los resultados de manera oral y visual ante una audiencia, facilitando la retroalimentación y la difusión del conocimiento adquirido a lo largo del curso.",
+ "ejemplo": "Ejemplo aplicado: Si un grupo de estudiantes investigó sobre la optimización de algoritmos de búsqueda, su conclusión afirmará si el nuevo algoritmo redujo el tiempo de procesamiento. Su recomendación podría ser probar el algoritmo en bases de datos más grandes. Todo esto se redacta en el informe final y se presenta en una exposición de 10 minutos ante la clase.",
+ "comprobar": [
+  {
+   "id": "t15-q1",
+   "concepto": "Conclusiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es la función principal de las conclusiones al finalizar un trabajo de investigación?",
+   "opciones": [
+    "Detallar paso a paso los pasos del marco operativo y las encuestas aplicadas",
+    "Sintetizar los hallazgos principales en relación directa con los objetivos planteados",
+    "Describir detalladamente los errores cometidos durante la recolección de datos",
+    "Incluir nueva bibliografía no mencionada previamente en el marco teórico"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El marco operativo se detalla antes; las conclusiones se centran en los resultados y objetivos.",
+    "Correcto. Las conclusiones sintetizan los hallazgos respondiendo directamente a los objetivos de la investigación.",
+    "Incorrecto. Los errores o limitaciones pueden ir en la discusión, pero el objetivo de la conclusión es cerrar el estudio con base en los resultados.",
+    "Incorrecto. La bibliografía se coloca en la sección de referencias y no se deben introducir nuevas fuentes en las conclusiones."
+   ],
+   "pistas": [
+    "Piensa en el propósito de cerrar el estudio respondiendo a lo que te propusiste al inicio.",
+    "Relaciona esta sección con los objetivos del trabajo.",
+    "Busca la opción que resume los hallazgos conectados con las metas iniciales."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q2",
+   "concepto": "Recomendaciones",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué aspecto se debe priorizar al redactar las recomendaciones de una investigación?",
+   "opciones": [
+    "Proponer acciones futuras o mejoras prácticas basadas estrictamente en los resultados",
+    "Establecer la calificación final que debe obtener el grupo de investigación",
+    "Modificar las hipótesis iniciales para que coincidan con los datos obtenidos",
+    "Repetir textualmente las conclusiones para dar mayor énfasis al documento"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las recomendaciones ofrecen sugerencias prácticas y futuras derivadas de los resultados y limitaciones.",
+    "Incorrecto. Las recomendaciones son de índole académica y metodológica, no evaluativas de calificaciones.",
+    "Incorrecto. Las hipótesis no se modifican a posteriori; se contrastan en los resultados.",
+    "Incorrecto. Repetir las conclusiones no aporta nuevas directrices ni sugerencias de acción."
+   ],
+   "pistas": [
+    "Piensa en qué harías después de terminar el estudio para mejorar futuros trabajos.",
+    "No es una repetición, sino una sugerencia de acción futura.",
+    "Busca la opción orientada a proponer mejoras o nuevas líneas de estudio."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q3",
+   "concepto": "Informe de investigación",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es la estructura general que debe reflejar la elaboración del informe de investigación?",
+   "opciones": [
+    "Un documento formal que integre el planteamiento, marco teórico, metodología, resultados y conclusiones",
+    "Una colección desordenada de opiniones personales sobre el tema elegido",
+    "Un resumen ejecutivo de una sola página sin referencias bibliográficas",
+    "Un manual de instrucciones técnicas sin relación con los objetivos de estudio"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El informe integra de manera estructurada y formal todas las etapas del proceso de investigación.",
+    "Incorrecto. Un informe científico se basa en evidencias y método, no en opiniones subjetivas.",
+    "Incorrecto. El informe de investigación es un documento completo que incluye todas sus partes formales y referencias.",
+    "Incorrecto. El informe debe responder directamente a los objetivos y al problema planteado."
+   ],
+   "pistas": [
+    "Piensa en un documento que recopile todo lo que has hecho en el curso de investigación.",
+    "Debe ser un reporte completo y formal.",
+    "Busca la opción que mencione la integración de las fases del método científico."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q4",
+   "concepto": "Exposición",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al realizar la exposición del trabajo de investigación, ¿cuál es una buena práctica recomendada para el estudiante?",
+   "opciones": [
+    "Comunicar de forma clara y sintética el problema, la metodología, los resultados y las conclusiones",
+    "Leer todo el texto del informe palabra por palabra sin mirar a la audiencia",
+    "Omitir los resultados obtenidos para generar misterio en los evaluadores",
+    "Evitar responder las preguntas del público para no evidenciar dudas"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una exposición efectiva resume los puntos clave de la investigación de manera clara y dinámica.",
+    "Incorrecto. Leer todo el documento distrae a la audiencia y demuestra poca apropiación del tema.",
+    "Incorrecto. Los resultados son el núcleo de la exposición y nunca deben omitirse.",
+    "Incorrecto. La defensa y el intercambio de preguntas son partes esenciales de la exposición académica."
+   ],
+   "pistas": [
+    "Piensa en cómo presentarías los puntos más importantes de tu proyecto a tus compañeros.",
+    "Involucra un resumen dinámico y visual de los aspectos clave.",
+    "Busca la opción que promueva la claridad y la síntesis."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q5",
+   "concepto": "Conclusiones",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si un estudiante redacta sus conclusiones basándose en suposiciones personales no evaluadas en el estudio, ¿qué error está cometiendo?",
+   "opciones": [
+    "Incluir información o juicios que no se derivan directamente de los resultados analizados",
+    "Demostrar una excelente capacidad de síntesis de los datos cuantitativos",
+    "Cumplir estrictamente con los criterios metodológicos del método científico",
+    "Responder de manera precisa a las preguntas de investigación formuladas"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las conclusiones deben derivarse exclusivamente de los resultados y datos analizados, no de opiniones.",
+    "Incorrecto. Sintetizar suposiciones externas no refleja un análisis correcto de los datos del estudio.",
+    "Incorrecto. Basarse en suposiciones va en contra de los principios del método científico.",
+    "Incorrecto. Las preguntas se responden con base en los datos empíricos, no en suposiciones."
+   ],
+   "pistas": [
+    "Recuerda que las conclusiones solo deben nacer de lo que arrojó el análisis de datos.",
+    "Evita mezclar opiniones personales sin respaldo empírico.",
+    "Busca la opción que señala la desconexión entre los resultados y los juicios emitidos."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t15-q6",
+   "concepto": "Recomendaciones",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué característica deben tener las recomendaciones propuestas al finalizar un informe informático o tecnológico?",
+   "opciones": [
+    "Ser viables, concretas y orientadas a futuras mejoras técnicas o metodológicas",
+    "Extenderse por más de cincuenta páginas con teorías sin probar",
+    "Tratar sobre temas totalmente ajenos al software o problema investigado",
+    "Ser imposibles de cumplir para demostrar un nivel superior de exigencia"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las recomendaciones deben ser prácticas, realistas y útiles para futuras investigaciones o aplicaciones.",
+    "Incorrecto. Deben ser concisas y directas, no extensas recopilaciones teóricas.",
+    "Incorrecto. Las recomendaciones deben guardar coherencia directa con el alcance del estudio.",
+    "Incorrecto. Proponer metas inalcanzables resta valor práctico al trabajo de investigación."
+   ],
+   "pistas": [
+    "Piensa en sugerencias que realmente se puedan aplicar en la práctica.",
+    "Deben ser realistas y útiles.",
+    "Busca la opción que destaca la viabilidad y la conexión con el estudio."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t15-q7",
+   "concepto": "Informe de investigación",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Por qué es fundamental la correcta elaboración y presentación del informe de investigación al término del curso?",
+   "opciones": [
+    "Porque consolida todo el proceso metodológico y permite documentar la solución al problema planteado",
+    "Porque evita que se realicen conclusiones y recomendaciones sobre el estudio",
+    "Porque reemplaza la necesidad de haber realizado el análisis de datos y la búsqueda bibliográfica",
+    "Porque sirve exclusivamente como un requisito administrativo sin valor académico"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El informe consolida rigurosamente todo el trabajo y documenta la solución informática o científica desarrollada.",
+    "Incorrecto. El informe incluye obligatoriamente las conclusiones y recomendaciones.",
+    "Incorrecto. El informe refleja el análisis y la literatura previa, no los reemplaza.",
+    "Incorrecto. Tiene un alto valor académico y formativo dentro de la competencia de ingeniería de software."
+   ],
+   "pistas": [
+    "Piensa en el documento final como la culminación de tu esfuerzo en el proyecto.",
+    "Integra y da validez a todo el esfuerzo metodológico realizado.",
+    "Busca la opción que resalta la consolidación del proceso científico."
+   ],
+   "tema": "t15",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

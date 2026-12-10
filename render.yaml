@@ -1,0 +1,42 @@
+# Blueprint de Render para el backend del piloto (plan gratuito).
+# Base de datos: Neon (PostgreSQL), proyecto "HCAI" en AWS US East 2 (Ohio). Su cadena de conexión se pega en
+# DATABASE_URL tal como la entrega Neon (el backend la adapta a asyncpg y SSL).
+# Guía completa: 05-piloto/README.md
+services:
+  - type: web
+    name: ruta-hcai-backend
+    runtime: python
+    plan: free
+    region: ohio            # misma región que Neon para menor latencia
+    repo: https://github.com/Laeros/PersonalizedWebExtension_GC_recommendations_based_on_ML
+    branch: main
+    rootDir: 01-backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers
+    healthCheckPath: /vivo
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"
+      - key: ENVIRONMENT
+        value: production   # desactiva la maqueta /demo-classroom y exige el inicio de sesión con Google
+      - key: AUTO_CREATE_TABLES
+        value: "true"
+      - key: DB_POOL_SIZE
+        value: "5"
+      - key: DB_MAX_OVERFLOW
+        value: "5"
+      - key: DOMINIOS_PERMITIDOS
+        value: ulasalle.edu.pe   # solo cuentas institucionales pueden iniciar sesión
+      - key: ALLOWED_EXTENSION_IDS
+        value: ebpakhpdbelkgefipjmfncijkgemngfe   # ID fijo de la extensión (clave en manifest.json)
+      - key: DATABASE_URL
+        sync: false         # cadena de conexión de Neon
+      - key: SECRET_SALT
+        sync: false         # 64 caracteres al azar; NO debe cambiar durante el piloto
+      - key: GOOGLE_CLIENT_ID
+        sync: false         # ID de cliente OAuth (Google Cloud, tipo "Aplicación web")
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_API_KEYS
+        sync: false         # opcional: claves adicionales separadas por comas

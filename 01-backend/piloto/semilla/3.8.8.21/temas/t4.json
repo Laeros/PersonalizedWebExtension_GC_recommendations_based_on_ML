@@ -1,0 +1,225 @@
+{
+ "tema": "t4",
+ "explicacion": "La Ingeniería Ontológica es una disciplina que agrupa un conjunto de metodologías, actividades y herramientas orientadas a estructurar, desarrollar y gestionar ontologías. Una ontología es una especificación formal y explícita de un dominio de conocimiento compartido. Para construir estas estructuras de manera ordenada, se siguen metodologías estandarizadas que definen procesos estructurados. Dentro de este campo, destacan marcos de trabajo reconocidos como METHONTOLOGY y NeOn Methodology, los cuales guían al desarrollador a través de distintas fases y actividades. Estas fases conforman el ciclo de vida de la ontología, que abarca desde la identificación de requisitos iniciales, la conceptualización del dominio, la formalización y codificación en lenguajes como OWL, hasta su posterior evaluación, mantenimiento y reutilización en diferentes aplicaciones de la Web Semántica.",
+ "ejemplo": "Ejemplo práctico: Al desarrollar una ontología para el dominio de una biblioteca universitaria, el ciclo de vida inicia definiendo los requisitos (identificar qué se quiere modelar, como libros, autores y préstamos). Luego, utilizando METHONTOLOGY, se realiza la conceptualización estructurando los términos en un glosario y jerarquías. Finalmente, se codifica el modelo y se evalúa su consistencia.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "Metodologías",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de utilizar metodologías en la ingeniería ontológica?",
+   "opciones": [
+    "Proveer un marco estructurado de actividades y guías para el desarrollo ordenado de ontologías.",
+    "Compilar automáticamente el código fuente en bases de datos relacionales tradicionales.",
+    "Ejecutar consultas SPARQL directamente sobre grafos RDF sin validación previa.",
+    "Sustituir por completo la necesidad de definir clases e individuos en el lenguaje OWL."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las metodologías ofrecen un conjunto de fases, actividades y directrices para guiar la construcción sistemática de ontologías.",
+    "Incorrecto. Las metodologías de ingeniería ontológica no compilan código en bases de datos relacionales.",
+    "Incorrecto. Las consultas SPARQL y los grafos RDF pertenecen a otra etapa tecnológica y no son el propósito de una metodología de diseño.",
+    "Incorrecto. Las metodologías guían el proceso de diseño, pero no eliminan la necesidad de definir clases e individuos."
+   ],
+   "pistas": [
+    "Piensa en cómo cualquier disciplina de ingeniería organiza sus procesos de trabajo.",
+    "Las metodologías sirven como guías sistemáticas y marcos de referencia para los desarrolladores.",
+    "Su objetivo principal es ordenar las actividades de diseño y construcción, no ejecutar código o consultas."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "METHONTOLOGY",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Respecto a la metodología METHONTOLOGY para el desarrollo de ontologías, señale la afirmación correcta:",
+   "opciones": [
+    "Es una metodología estructurada que propone un marco para el desarrollo de ontologías basado en actividades como la conceptualización y codificación.",
+    "Es un lenguaje de programación exclusivo para consultar datos enlazados en la Web Semántica.",
+    "Es un protocolo de red encargado de la negociación de contenidos en servidores web semánticos.",
+    "Es una herramienta de software instalable utilizada únicamente para crear grafos RDF visuales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. METHONTOLOGY es una de las metodologías más conocidas y estructuradas para la construcción de ontologías.",
+    "Incorrecto. METHONTOLOGY no es un lenguaje de programación.",
+    "Incorrecto. No tiene relación con protocolos de red o negociación de contenidos.",
+    "Incorrecto. No es una herramienta de software instalable como Protégé, sino un marco metodológico."
+   ],
+   "pistas": [
+    "Se relaciona directamente con el diseño metodológico visto en el tema de ingeniería ontológica.",
+    "Es un marco de referencia que define cómo estructurar los pasos del desarrollo conceptual.",
+    "No es un software ni un lenguaje, sino una guía metodológica estructurada."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q3",
+   "concepto": "NeOn Methodology",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué característica distingue principalmente a la NeOn Methodology en la ingeniería ontológica?",
+   "opciones": [
+    "Reemplaza el ciclo de vida de los proyectos por un proceso lineal e irreversible de una sola fase.",
+    "Está orientada a escenarios de desarrollo complejos que involucran la reutilización de ontologías y recursos distribuidos.",
+    "Se limita estrictamente a la creación de ontologías desde cero sin permitir la incorporación de datos externos.",
+    "Funciona exclusivamente como un motor de razonamiento lógico para detectar inconsistencias en OWL."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las metodologías modernas promueven enfoques flexibles e iterativos, no lineales ni irreversibles.",
+    "Correcto. NeOn Methodology destaca por abordar escenarios de desarrollo complejos y enfatizar la reutilización de ontologías existentes.",
+    "Incorrecto. Al contrario, NeOn facilita la reutilización y el uso de recursos distribuidos.",
+    "Incorrecto. Los motores de razonamiento son software de inferencia, no metodologías de diseño."
+   ],
+   "pistas": [
+    "Piensa en los desafíos modernos de integrar múltiples fuentes de conocimiento en la web.",
+    "Esta metodología se diseñó pensando en la reutilización de recursos ya existentes.",
+    "Su enfoque es flexible ante escenarios complejos y distribuidos."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "Ciclo de vida",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el contexto de la ingeniería ontológica, ¿cuál de las siguientes opciones describe mejor el ciclo de vida de una ontología?",
+   "opciones": [
+    "La cantidad de propiedades de objeto que se pueden declarar en un archivo con sintaxis RDF/XML.",
+    "Las etapas secuenciales o iterativas por las que pasa una ontología, desde su planificación y requisitos hasta su mantenimiento.",
+    "El tiempo exacto en segundos que tarda un razonador lógico en procesar una consulta SPARQL.",
+    "El periodo de vigencia legal de una ontología publicada bajo licencias de datos abiertos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No está determinado por la cantidad de propiedades en un archivo.",
+    "Correcto. El ciclo de vida engloba las fases de gestión, diseño, desarrollo, evaluación y mantenimiento de la ontología.",
+    "Incorrecto. No se refiere al tiempo de procesamiento de un razonador.",
+    "Incorrecto. No alude a aspectos legales o de licencias."
+   ],
+   "pistas": [
+    "En ingeniería de software, el ciclo de vida abarca desde el análisis inicial hasta el retiro o mantenimiento.",
+    "Incluye fases como especificación, conceptualización, formalización y evaluación.",
+    "Describe las etapas evolutivas por las que transcurre el modelo de conocimiento."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Metodologías",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante seguir una metodología en el diseño de ontologías para sistemas complejos?",
+   "opciones": [
+    "Porque convierte automáticamente cualquier texto en lenguaje natural a código SPARQL ejecutable.",
+    "Porque asegura la calidad, facilita la interoperabilidad y reduce los errores conceptuales durante el modelado.",
+    "Porque elimina la necesidad de definir clases, subclases o propiedades en el dominio.",
+    "Porque garantiza que el sistema operativo ejecute el código de la ontología sin necesidad de CPU."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La traducción automática de texto natural a SPARQL no es función de una metodología.",
+    "Correcto. Las metodologías ayudan a mantener la calidad y consistencia del modelo de conocimiento.",
+    "Incorrecto. Las clases y propiedades son esenciales en el modelado ontológico y no se eliminan.",
+    "Incorrecto. No existe software que ejecute código sin recursos de CPU."
+   ],
+   "pistas": [
+    "Piensa en los beneficios de estandarizar procesos en cualquier proyecto de ingeniería.",
+    "Ayuda a prevenir inconsistencias y mejora la reutilización del conocimiento.",
+    "Su meta es lograr un modelo de alta calidad y coherente."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q6",
+   "concepto": "METHONTOLOGY",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Dentro del marco de METHONTOLOGY, ¿qué actividad típica se realiza en la fase de conceptualización?",
+   "opciones": [
+    "Compilar archivos binarios ejecutables para arquitecturas de 64 bits.",
+    "Escribir consultas de recuperación de datos utilizando el lenguaje de consulta SPARQL.",
+    "Organizar el conocimiento del dominio en términos, conceptos, relaciones y atributos estructurados.",
+    "Configurar los permisos de red del servidor web donde se alojará la ontología final."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las ontologías se expresan en lenguajes basados en lógica y web, no en binarios ejecutables.",
+    "Incorrecto. SPARQL se utiliza en etapas posteriores de consulta, no en la conceptualización metodológica.",
+    "Correcto. La conceptualización organiza el conocimiento identificando conceptos, relaciones y atributos del dominio.",
+    "Incorrecto. La configuración de servidores no forma parte de la conceptualización ontológica."
+   ],
+   "pistas": [
+    "En esta fase se estructuran los elementos que conformarán el vocabulario del dominio.",
+    "Se definen conceptos, relaciones y atributos antes de pasarlos a un lenguaje formal.",
+    "No involucra aspectos de redes ni archivos binarios."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "Ciclo de vida",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Durante la fase de evaluación dentro del ciclo de vida de una ontología, ¿qué acción se lleva a cabo principalmente?",
+   "opciones": [
+    "Generar un mapeo relacional directo utilizando la especificación R2RML.",
+    "Diseñar la interfaz gráfica de usuario en HTML y CSS para una página web comercial.",
+    "Verificar si la ontología cumple con los requisitos iniciales y es coherente desde el punto de vista técnico.",
+    "Negociar el contenido HTTP con los clientes web para la transferencia de archivos multimedia."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. R2RML se emplea para el mapeo de bases de datos relacionales a RDF, no para evaluar ontologías.",
+    "Incorrecto. Las interfaces web en HTML/CSS pertenecen al desarrollo web general.",
+    "Correcto. La evaluación valida que la ontología sea consistente y responda a los requisitos planteados.",
+    "Incorrecto. La negociación de contenido HTTP es un tema de la web tradicional y de arquitecturas de red."
+   ],
+   "pistas": [
+    "Piensa en la palabra 'evaluación' aplicada a la validación de un producto de ingeniería.",
+    "Se comprueba la calidad técnica y la satisfacción de los requisitos del modelo.",
+    "No está relacionado con diseño web ni con mapeos R2RML."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 19
+}

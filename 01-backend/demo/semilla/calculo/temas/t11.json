@@ -1,0 +1,299 @@
+{
+ "tema": "t11",
+ "explicacion": "Una función f es continua en un punto x = c si se cumplen simultáneamente tres condiciones: primero, f(c) está definida; segundo, el límite de f(x) cuando x tiende a c existe; y tercero, dicho límite es igual al valor de la función, es decir, lim_{x->c} f(x) = f(c). De manera intuitiva, su gráfica no presenta saltos, huecos ni asíntotas verticales en ese valor. Si alguna de estas condiciones falla, decimos que la función presenta una discontinuidad en c. Las discontinuidades pueden ser evitables o removibles (cuando el límite existe pero difiere de f(c) o f(c) no existe) o no evitables (cuando los límites laterales son distintos o alguno es infinito). Además, las propiedades de las funciones continuas indican que la suma, resta, producto y cociente (con denominador no nulo) de funciones continuas dan como resultado funciones continuas en su dominio común, al igual que su composición.",
+ "ejemplo": "Dada la función f(x) = (x^2 - 4)/(x - 2) para x != 2 y f(2) = k, determinemos el valor de k para que f sea continua en x = 2. Primero calculamos el límite cuando x tiende a 2: lim_{x->2} (x^2 - 4)/(x - 2) = lim_{x->2} (x - 2)(x + 2)/(x - 2) = lim_{x->2} (x + 2) = 4. Para que f sea continua en x = 2, se debe cumplir que f(2) = lim_{x->2} f(x). Por lo tanto, k = 4.",
+ "comprobar": [
+  {
+   "id": "t11-q1",
+   "concepto": "Continuidad en un punto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para que la función f(x) = (x² - 9)/(x - 3) si x ≠ 3, y f(3) = k, sea continua en x = 3, ¿cuál debe ser el valor de k?",
+   "opciones": [
+    "3",
+    "9",
+    "0",
+    "6"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 3 es el valor al que se aproxima x, no el límite de la función.",
+    "Incorrecto. 9 corresponde a evaluar directamente x² en x = 3 ignorando la simplificación del cociente.",
+    "Incorrecto. Este resultado se obtiene por una cancelación errónea en el numerador.",
+    "Correcto. El límite cuando x tiende a 3 es lim_{x→3} (x - 3)(x + 3)/(x - 3) = 3 + 3 = 6. Para ser continua, se requiere f(3) = k = 6."
+   ],
+   "pistas": [
+    "Recuerda que para que f sea continua en x = 3, debe cumplirse que f(3) = lim_{x→3} f(x).",
+    "Calcula el límite factorizando la diferencia de cuadrados en el numerador: (x² - 9) = (x - 3)(x + 3).",
+    "Al simplificar el factor común (x - 3), evalúa x + 3 en x = 3 para obtener el valor de k."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 - 9)/(x - 3)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "9",
+    "0",
+    "6"
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6"
+   }
+  },
+  {
+   "id": "t11-q2",
+   "concepto": "Continuidad en un punto",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dada la función definida a trozos f(x) = 2x + a si x ≤ 1, y f(x) = x² + 3 si x > 1, determine el valor de a para que f sea continua en x = 1.",
+   "opciones": [
+    "1",
+    "2",
+    "-2",
+    "4"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se obtiene al restar erróneamente 4 - 2 o sustituir x = 0.",
+    "Correcto. El límite por la derecha es 1² + 3 = 4. Por la izquierda y en el punto es 2(1) + a = 2 + a. Igualando: 2 + a = 4, por lo tanto a = 2.",
+    "Incorrecto. Error de signo al despejar la ecuación: a = 4 - 2 = 2, no -2.",
+    "Incorrecto. 4 es el valor del límite por la derecha, pero se debe despejar 'a' de 2 + a = 4."
+   ],
+   "pistas": [
+    "Para que sea continua en x = 1, los límites laterales deben ser iguales entre sí y a f(1).",
+    "Calcula el límite por la derecha evaluando x² + 3 en x = 1, e iguala la expresión 2(1) + a con dicho resultado.",
+    "Tienes la ecuación 2 + a = 4. Resuelve para encontrar el valor de a."
+   ],
+   "operacion": "resolver",
+   "expresion": "2*1 + x - (1**2 + 3)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "2",
+    "-2",
+    "4"
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{2}"
+   }
+  },
+  {
+   "id": "t11-q4",
+   "concepto": "Discontinuidad",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor de x en el que la función f(x) = 1/(x - 5) presenta una discontinuidad.",
+   "opciones": [
+    "-5",
+    "1",
+    "0",
+    "5"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. En x = -5, f(-5) = -1/10, la función está definida y es continua.",
+    "Incorrecto. 1 es el valor del numerador, no la raíz del denominador.",
+    "Incorrecto. En x = 0, f(0) = -1/5, por lo que la función está definida y es continua.",
+    "Correcto. La función racional no está definida cuando el denominador es cero, es decir, x - 5 = 0, lo que da x = 5."
+   ],
+   "pistas": [
+    "Una función racional es continua en todos los puntos donde su denominador no sea cero.",
+    "Halla el valor de x que hace que el denominador (x - 5) se anule.",
+    "Resuelve la ecuación lineal simple x - 5 = 0."
+   ],
+   "operacion": "resolver",
+   "expresion": "x - 5",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-5",
+    "1",
+    "0",
+    "5"
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{5}"
+   }
+  },
+  {
+   "id": "t11-q6",
+   "concepto": "Propiedades de funciones continuas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si f(x) y g(x) son continuas en x = 2, con f(2) = 5 y g(2) = 3, ¿cuál es el valor de lim_{x→2} [2f(x) - g(x)]?",
+   "opciones": [
+    "2",
+    "10",
+    "13",
+    "7"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se restaron f(2) y g(2) directamente sin multiplicar f(2) por el escalar 2: 5 - 3 = 2.",
+    "Incorrecto. Corresponde solo al primer término 2·f(2) = 10, olvidando restar g(2).",
+    "Incorrecto. Se sumaron los términos en vez de restar: 10 + 3 = 13.",
+    "Correcto. Por propiedades de funciones continuas, el límite de la combinación lineal es 2·f(2) - g(2) = 2(5) - 3 = 10 - 3 = 7."
+   ],
+   "pistas": [
+    "Aplica la propiedad: si f y g son continuas en c, lim_{x→c} [a·f(x) + b·g(x)] = a·f(c) + b·g(c).",
+    "Sustituye f(2) = 5 y g(2) = 3 en la expresión 2·f(2) - g(2).",
+    "Realiza la operación aritmética: 2(5) - 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*5 - 3",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2",
+    "10",
+    "13",
+    "7"
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "7"
+   }
+  },
+  {
+   "id": "t11-q3",
+   "concepto": "Continuidad en un punto",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes condiciones NO es obligatoria para que f sea continua en x = c?",
+   "opciones": [
+    "El límite lim_{x→c} f(x) debe existir.",
+    "f(c) debe estar definida.",
+    "lim_{x→c} f(x) debe ser igual a f(c).",
+    "La derivada f'(c) debe existir."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La existencia del límite bilateral es la segunda condición indispensable de continuidad.",
+    "Incorrecto. Que f(c) esté definida es la primera condición indispensable de continuidad.",
+    "Incorrecto. Que el límite coincida con f(c) es la tercera condición indispensable de continuidad.",
+    "Correcto. Una función puede ser continua en un punto sin ser diferenciable en él (por ejemplo, f(x) = |x| en x = 0)."
+   ],
+   "pistas": [
+    "Revisa las tres condiciones básicas de la definición de continuidad en un punto.",
+    "Piensa en si una gráfica puede ser continua teniendo una punta o esquina afilada en c.",
+    "La continuidad sólo involucra el valor de la función y los límites, no conceptos de pendientes o derivadas."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t11-q5",
+   "concepto": "Discontinuidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué tipo de discontinuidad presenta la función f(x) = (x² - 1)/(x - 1) en x = 1?",
+   "opciones": [
+    "De salto finito",
+    "Evitable o removible",
+    "De salto infinito",
+    "Esencial no infinita"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No hay salto finito porque los límites laterales por izquierda y derecha son exactamente iguales (ambos son 2).",
+    "Correcto. El límite lim_{x→1} (x² - 1)/(x - 1) = 2 existe, por lo que la discontinuidad se puede evitar redefiniendo f(1) = 2.",
+    "Incorrecto. No es infinita porque los límites laterales no divergen a ±∞, convergen a 2.",
+    "Incorrecto. Es evitable, no esencial, dado que el límite bilateral existe."
+   ],
+   "pistas": [
+    "Calcula si el límite bilateral existe en x = 1 al simplificar la expresión.",
+    "Si lim_{x→c} f(x) existe finito pero la función no está definida en c, la discontinuidad recibe un nombre específico.",
+    "Como el hueco en la gráfica se puede 'rellenar' definiendo un solo punto, la discontinuidad es removible."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t11-q7",
+   "concepto": "Propiedades de funciones continuas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si f(x) = x² y g(x) = x - 4 son continuas en todos los números reales, ¿en qué intervalo o conjunto es continua la función cociente h(x) = f(x)/g(x)?",
+   "opciones": [
+    "En todos los reales excepto en x = 4",
+    "En todos los reales excepto en x = 0",
+    "Únicamente en el intervalo (0, 4)",
+    "En todos los números reales ℝ"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Por la propiedad del cociente de funciones continuas, h(x) es continua en todo su dominio, el cual excluye los valores donde g(x) = 0, es decir, x = 4.",
+    "Incorrecto. En x = 0 el numerador se anula pero el denominador es -4 ≠ 0, por lo que la función sí es continua en x = 0.",
+    "Incorrecto. La función está definida y es continua en muchos más puntos, tanto para x < 4 como para x > 4.",
+    "Incorrecto. En x = 4 el denominador se anula, por lo que la función no está definida ni es continua allí."
+   ],
+   "pistas": [
+    "Recuerda la propiedad de continuidad del cociente f(x)/g(x).",
+    "El cociente de funciones continuas es continuo en todos los puntos donde el denominador no sea cero.",
+    "Identifica para qué valor se anula el denominador x - 4."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "t11",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 80
+}

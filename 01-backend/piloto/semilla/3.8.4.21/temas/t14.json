@@ -1,0 +1,225 @@
+{
+ "tema": "t14",
+ "explicacion": "La extracción, transformación y carga de data, conocida por las siglas ETL, es un proceso fundamental dentro del despliegue y la administración de la liberación del software. Este flujo se compone de tres etapas secuenciales: la extracción consiste en obtener los datos crudos desde sus fuentes originales o legadas; la transformación se encarga de limpiar, filtrar, estructurar y validar los datos para alinearlos con los requerimientos del nuevo sistema; y la carga deposita finalmente la información en la base de datos de destino. Este proceso resulta indispensable durante una migración de datos, ya que permite mover la información operativa sin interrumpir el funcionamiento general del software. Asimismo, una adecuada estrategia ETL vela por la integridad de bases de datos, garantizando que no se introduzcan inconsistencias, registros duplicados ni datos corruptos en el nuevo entorno liberado.",
+ "ejemplo": "Al realizar la liberación de una plataforma académica, se extraen los datos de los estudiantes desde un archivo CSV antiguo. En la etapa de transformación, se homologan los formatos de fecha a YYYY-MM-DD y se eliminan registros sin documento de identidad. Finalmente, se cargan los datos transformados en la nueva base de datos relacional, donde las restricciones de clave única aseguran la integridad de la base de datos evitando registros duplicados.",
+ "comprobar": [
+  {
+   "id": "t14-q1",
+   "concepto": "Procesos ETL",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de la fase de transformación en un flujo de extracción, transformación y carga de data?",
+   "opciones": [
+    "Adaptar, limpiar y estructurar los datos según las reglas y formatos del sistema de destino.",
+    "Eliminar permanentemente la base de datos original una vez concluida la migración.",
+    "Guardar copias de respaldo de los servidores antes de ejecutar el despliegue de software.",
+    "Obtener los registros directamente desde la base de datos de origen sin modificar su estructura."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La fase de transformación se encarga de formatear, limpiar y validar los datos extraídos para adaptarlos al modelo de datos de destino.",
+    "Incorrecto. Eliminar la base de origen no es tarea de la fase de transformación en un flujo ETL.",
+    "Incorrecto. El respaldo de servidores es una medida preventiva de la administración del sistema, no la función de la transformación de datos.",
+    "Incorrecto. La obtención directa de registros sin modificarlos corresponde a la fase de extracción."
+   ],
+   "pistas": [
+    "Piensa en lo que ocurre entre obtener los datos y guardarlos definitivamente.",
+    "Esta fase modifica el formato y calidad de la información recopilada.",
+    "Consiste en adaptar los datos para que encajen con las reglas del nuevo repositorio."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "Migración de datos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante la liberación de una nueva versión del sistema, el equipo de software traslada los registros de usuarios desde un servidor heredado hacia una nueva base de datos. ¿Qué proceso están llevando a cabo?",
+   "opciones": [
+    "Seguimiento de incidencias.",
+    "Auditoría de código fuente.",
+    "Migración de datos.",
+    "Elaboración del sílabo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El seguimiento de incidencias se enfoca en registrar y resolver fallas del software, no en mover datos entre bases.",
+    "Incorrecto. La auditoría de código analiza la calidad de la programación, no el traslado de información persistente.",
+    "Correcto. La migración de datos es la transferencia de datos entre formatos, sistemas de almacenamiento o bases de datos durante el despliegue.",
+    "Incorrecto. La elaboración del sílabo forma parte de la planificación académica y no del despliegue de datos del software."
+   ],
+   "pistas": [
+    "Analiza la acción de mover la información de un sistema antiguo a uno nuevo.",
+    "Implica transferir datos entre diferentes repositorios de almacenamiento.",
+    "Es la transferencia efectiva de registros conocida como migración."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q3",
+   "concepto": "Integridad de bases de datos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al cargar la data en el nuevo sistema de producción, se detecta que existen claves primarias duplicadas y valores nulos en campos obligatorios. ¿Qué propiedad del almacenamiento de datos se ha vulnerado?",
+   "opciones": [
+    "La integridad de bases de datos.",
+    "El control de versiones del sílabo.",
+    "Las métricas de ejecución de pruebas de interfaz.",
+    "La frecuencia de reuniones de aprobación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La integridad garantiza que la data sea precisa, consistente y cumpla con las restricciones impuestas como claves primarias y campos obligatorios.",
+    "Incorrecto. El control de versiones del sílabo aplica a la documentación docente y no a las restricciones de la base de datos.",
+    "Incorrecto. Las métricas de pruebas miden la ejecución de tests de software, no la coherencia estructural de los datos guardados.",
+    "Incorrecto. Las reuniones de aprobación gestionan el cambio organizativo, no las reglas de consistencia en la base de datos."
+   ],
+   "pistas": [
+    "Observa la presencia de duplicados y campos obligatorios faltantes.",
+    "Se relaciona con la precisión y consistencia de las reglas relacionales de la base de datos.",
+    "Esta propiedad asegura que los datos cumplan las restricciones de la base de datos."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "Procesos ETL",
+   "nivel_bloom": "Crear",
+   "enunciado": "Se le encomienda diseñar un canal (pipeline) completo para importar datos hacia la nueva aplicación antes de su liberación. ¿Qué secuencia lógica de componentes debe estructurar?",
+   "opciones": [
+    "Transformación sin datos de entrada, carga en tablas temporales y posterior extracción.",
+    "Carga directa a producción, extracción posterior y transformación de la data en vivo.",
+    "Generación de métricas de software, auditoría de cambios y eliminación de fuentes de datos.",
+    "Extracción desde el origen, transformación mediante reglas de negocio y carga en la base de datos final."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No es posible transformar información sin haber realizado primero la extracción de las fuentes.",
+    "Incorrecto. No se puede cargar antes de extraer ni transformar en producción directamente sin correr riesgos de inconsistencia.",
+    "Incorrecto. Estas actividades pertenecen a métricas y auditoría, no al diseño del canal ETL.",
+    "Correcto. La secuencia lógica estándar y correcta de un proceso ETL es Extraer -> Transformar -> Cargar."
+   ],
+   "pistas": [
+    "Recuerda el orden indicado por el acrónimo ETL.",
+    "Primero se obtiene la información, luego se procesa y finalmente se guarda.",
+    "La secuencia es Extraer, Transformar y Cargar."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "Migración de datos",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es crucial planificar la migración de datos al administrar la liberación de un software?",
+   "opciones": [
+    "Porque sustituye la necesidad de realizar pruebas de software antes de salir a producción.",
+    "Porque elimina la necesidad de documentar las solicitudes de cambio del proyecto.",
+    "Porque establece automáticamente los créditos y horas teóricas del plan de estudios.",
+    "Porque asegura que la información histórica necesaria esté disponible y sea totalmente funcional en el nuevo entorno desplegado."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La migración de datos no reemplaza las pruebas de software; ambas son fases necesarias y complementarias.",
+    "Incorrecto. Las solicitudes de cambio deben seguir documentándose para la gestión de la configuración.",
+    "Incorrecto. Los créditos y horas teóricas son aspectos administrativos del sílabo, totalmente ajenos a los datos de la aplicación.",
+    "Correcto. Una buena planificación garantiza que la información previa esté accesible y utilizable en el nuevo sistema liberado."
+   ],
+   "pistas": [
+    "Piensa en el valor de la información histórica para los usuarios del nuevo sistema.",
+    "Planificar evita pérdidas de información relevante durante la transición al nuevo software.",
+    "Su objetivo es garantizar que la información procesada esté disponible en la aplicación liberada."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "Integridad de bases de datos",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Al finalizar la fase de carga dentro del proceso ETL, ¿cuál de las siguientes acciones evalúa adecuadamente si se mantuvo la integridad de bases de datos?",
+   "opciones": [
+    "Desactivar todas las reglas de validación en la base de datos de destino para acelerar la consulta.",
+    "Revisar que la fecha del examen final coincida con la programación del semestre.",
+    "Comprobar únicamente que el archivo de código fuente compile sin errores en el servidor.",
+    "Verificar que las restricciones de unicidad, claves foráneas y recuentos de registros coincidan según las reglas establecidas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Desactivar validaciones deteriora la integridad de la base de datos en lugar de evaluarla o protegerla.",
+    "Incorrecto. Las fechas de exámenes son parte de la gestión académica del curso y no evalúan la base de datos.",
+    "Incorrecto. La compilación del código valida la sintaxis del programa, no la consistencia de los datos en la base.",
+    "Correcto. La verificación de claves, unicidad y recuento garantiza la validez e integridad de la información cargada."
+   ],
+   "pistas": [
+    "Busca la alternativa que compruebe la coherencia y validez de las relaciones entre datos.",
+    "Evaluar la integridad implica validar restricciones como claves y conteo de registros.",
+    "Comprobar la unicidad y claves foráneas en la base receptora confirma que la carga conservó la consistencia."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "Procesos ETL",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué significan las siglas ETL en el marco de la gestión de la liberación y administración de data de software?",
+   "opciones": [
+    "Execution, Testing, Logging (Ejecución, Prueba y Registro).",
+    "Extract, Transform, Load (Extracción, Transformación y Carga).",
+    "Encryption, Transfer, Locking (Encriptación, Transferencia y Bloqueo).",
+    "Evaluation, Tracking, Licensing (Evaluación, Seguimiento y Licenciamiento)."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Execution, Testing, Logging no corresponde a las siglas ETL.",
+    "Correcto. ETL corresponde al acrónimo en inglés de Extract, Transform, Load (Extracción, Transformación y Carga).",
+    "Incorrecto. Encryption, Transfer, Locking no define el proceso ETL de manejo de datos.",
+    "Incorrecto. Evaluation, Tracking, Licensing no es la definición del acrónimo ETL."
+   ],
+   "pistas": [
+    "Identifica los tres pasos principales del procesamiento de datos.",
+    "Las letras corresponden a extraer, transformar y cargar.",
+    "Significa Extract, Transform, Load."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 28
+}

@@ -1,0 +1,167 @@
+{
+ "id": "n2",
+ "titulo": "Aplicar el conocimiento de ciencias de la computación, de tecnologías de la información, y de las organizaciones, para desarrollar soluciones informáticas.",
+ "origen": "competencia_previa",
+ "explicacion": "La aplicación del conocimiento de ciencias de la computación, tecnologías de la información y organizaciones consiste en integrar fundamentos teóricos, herramientas tecnológicas y la realidad operativa de las empresas para desarrollar soluciones informáticas efectivas. Las ciencias de la computación aportan los principios lógicos, las estructuras de datos y los algoritmos necesarios para construir aplicaciones robustas. Las tecnologías de la información ofrecen la infraestructura, redes, bases de datos y plataformas requeridas para su despliegue y funcionamiento continuo. Por su parte, la comprensión de las organizaciones permite identificar procesos de negocio, necesidades de los usuarios y restricciones normativas o presupuestarias. Al combinar estas tres dimensiones, el profesional no solo escribe código funcional, sino que diseña e implementa un sistema alineado con los objetivos estratégicos de la empresa. En el contexto de la gestión de la configuración, esta integración garantiza que los artefactos desarrollados respondan a los requerimientos técnicos y a las dinámicas de cambio de la organización.",
+ "ejemplo": "Un equipo de desarrollo debe automatizar el proceso de aprobación de créditos de un banco. Para ello, utiliza conocimientos de ciencias de la computación al diseñar un algoritmo de evaluación de riesgo crediticio; aplica tecnologías de la información al desplegar un servicio web seguro conectado a bases de datos relacionales; y considera la perspectiva organizacional al integrar las reglas del negocio bancario y las normativas de cumplimiento de la institución.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una empresa de logística necesita un software para optimizar rutas de entrega. ¿Qué combinación de acciones representa la aplicación coordinada de ciencias de la computación, tecnologías de la información y el ámbito organizacional?",
+   "opciones": [
+    "Diseñar un algoritmo de optimización de rutas (ciencias de la computación), desplegar la aplicación en servidores web seguros (TI) y adaptar los flujos de trabajo a la estructura operativa de la empresa (organizaciones).",
+    "Limitar el proyecto al uso de bases de datos relacionales sin evaluar los requerimientos ni la estructura del negocio logístico.",
+    "Rediseñar los procesos administrativos de la empresa sin implementar software ni infraestructura tecnológica.",
+    "Programar la interfaz gráfica en HTML/CSS, comprar servidores locales y contratar personal administrativo adicional para operar el sistema manualmente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Esta opción integra la parte lógica-algorítmica (computación), la infraestructura de despliegue (TI) y la adaptación a la operativa de la empresa (organizaciones).",
+    "Incorrecto. Usar únicamente bases de datos ignorando la evaluación organizacional y de arquitectura impide desarrollar una solución integral.",
+    "Incorrecto. Modificar procesos administrativos sin desarrollar software omite el uso de ciencias de la computación y de TI.",
+    "Incorrecto. Contratar personal manual para operar el sistema no representa el desarrollo ni la integración de una solución informática automatizada."
+   ],
+   "pistas": [
+    "Identifica cuáles aspectos corresponden a los principios lógicos, a la infraestructura técnica y al entorno del negocio.",
+    "Observa la opción que combine explícitamente algoritmos, servidores de hospedaje y procesos operativos empresariales.",
+    "Evalúa qué alternativa aborda equilibradamente el componente de computación, el tecnológico y el de gestión organizacional."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo debe implementar un sistema de control de ventas para una tienda minorista. ¿Qué acción evidencia una adecuada aplicación del conocimiento de tecnologías de la información?",
+   "opciones": [
+    "Redactar los contratos laborales del personal de ventas que usará el sistema.",
+    "Configurar la red local, bases de datos y la infraestructura del servidor donde se hospedará la aplicación de ventas.",
+    "Definir los objetivos estratégicos a diez años de la junta directiva de la tienda minorista.",
+    "Demostrar matemáticamente la complejidad temporal del algoritmo de ordenamiento utilizado."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Redactar contratos laborales es una tarea de gestión humana y legal, no una solución de tecnologías de la información.",
+    "Correcto. La configuración de redes, servidores y bases de datos es una aplicación directa del ámbito de las tecnologías de la información.",
+    "Incorrecto. Definir los objetivos estratégicos a diez años pertenece a la alta dirección organizacional, no específicamente a las TI.",
+    "Incorrecto. La demostración matemática de la complejidad algorítmica pertenece al campo de las ciencias de la computación."
+   ],
+   "pistas": [
+    "Recuerda que las tecnologías de la información se enfocan en la infraestructura, plataformas y almacenamiento.",
+    "Busca la alternativa orientada al soporte de hardware, redes y gestores de bases de datos.",
+    "Elige la opción que aborda la configuración técnica del servidor y de la red operativa."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q3",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se solicita desarrollar una plataforma de educación virtual para una universidad. Para aplicar el conocimiento de las ciencias de la computación en la solución informática, el equipo debe priorizar:",
+   "opciones": [
+    "La reestructuración del organigrama institucional y la asignación de presupuestos departamentales.",
+    "El diseño e implementación de estructuras de datos y algoritmos eficientes para la gestión y procesamiento de contenidos educativos.",
+    "La adquisición de mobiliario para las aulas físicas de la universidad.",
+    "La negociación de licencias comerciales con proveedores externos de servidores de almacenamiento en la nube."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La reestructuración del organigrama y asignación de presupuestos pertenece al ámbito organizacional y administrativo.",
+    "Correcto. Las ciencias de la computación se fundamentan en la lógica de programación, estructuras de datos y algoritmos para resolver problemas computacionales.",
+    "Incorrecto. Adquirir mobiliario físico no guarde relación con el desarrollo de soluciones software ni con las ciencias de la computación.",
+    "Incorrecto. La negociación de licencias y contratación de servidores corresponde al dominio de gestión de TI y compras."
+   ],
+   "pistas": [
+    "Piensa en la base teórica y computacional necesaria para construir componentes de software.",
+    "Distingue entre infraestructuras/licencias, gestión institucional y principios algorítmicos.",
+    "La respuesta correcta hace referencia a estructuras de datos y algoritmos."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q4",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una clínica desea automatizar el registro de historias clínicas de sus pacientes. ¿Cuál de las siguientes acciones refleja una aplicación del conocimiento de las organizaciones al desarrollar la solución informática?",
+   "opciones": [
+    "Analizar los flujos de atención al paciente, normativas legales de confidencialidad y la jerarquía del personal médico para adaptar el software a sus operaciones reales.",
+    "Desarrollar un nuevo lenguaje de programación adaptado exclusivamente al sistema de la clínica.",
+    "Optimizar la estructura del índice de la base de datos MySQL para reducir el tiempo de búsqueda a nivel de disco.",
+    "Configurar las reglas de cortafuegos en el router principal de la clínica para evitar accesos no autorizados a la red."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Entender los procesos operativos, la jerarquía de roles y los aspectos normativos/legales es la base de la aplicación del conocimiento de las organizaciones.",
+    "Incorrecto. Crear un lenguaje de programación es una tarea de ciencias de la computación y no aborda las necesidades operativas de la clínica.",
+    "Incorrecto. La optimización del índice en bases de datos es una técnica de tecnologías de la información y ciencias de la computación.",
+    "Incorrecto. Configurar reglas de cortafuegos en routers pertenece a la administración de redes en TI."
+   ],
+   "pistas": [
+    "Considera los factores del entorno humano, normativo y de procesos institucionales.",
+    "Diferencia entre optimización técnica de software/redes y el análisis del funcionamiento operativo del negocio.",
+    "Selecciona la opción que habla de flujos de atención, normativas legales y roles del personal."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "conocimientos previos del curso",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un ingeniero de software está diseñando una solución informática para la gestión de solicitudes de cambio en un proyecto de software. ¿Por qué es indispensable aplicar de manera combinada las ciencias de la computación, las TI y las organizaciones?",
+   "opciones": [
+    "Porque basta con conocer la estructura organizacional de la empresa para que el código informático se genere automáticamente sin intervención técnica.",
+    "Porque permite crear un algoritmo funcional (computación), alojarlo en una infraestructura accesible (TI) y alinearlo con los procedimientos de aprobación y roles de la empresa (organizaciones).",
+    "Porque el conocimiento organizacional únicamente sirve para realizar auditorías contables y no influye en el desarrollo de soluciones informáticas.",
+    "Porque las ciencias de la computación reemplazan completamente la necesidad de contar con infraestructura de TI y procesos organizacionales."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Conocer la organización no genera código de manera automática; requiere de la ingeniería de software y ciencias de la computación.",
+    "Correcto. La integración equilibrada de los tres pilares asegura un software técnicamente correcto, desplegable y útil para la estructura de la empresa.",
+    "Incorrecto. El conocimiento organizacional define los requerimientos de usuario y flujos de trabajo, influyendo directamente en la solución informática.",
+    "Incorrecto. Las ciencias de la computación no sustituyen la infraestructura de TI ni la dinámica organizacional; se complementan."
+   ],
+   "pistas": [
+    "Analiza qué rol cumple cada uno de los tres componentes en el ciclo de desarrollo.",
+    "Recuerda que ninguno de los tres pilares excluye o reemplaza a los otros dos.",
+    "Busca la alternativa que articula algoritmo (computación), infraestructura (TI) y roles de aprobación (organizaciones)."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 28
+}

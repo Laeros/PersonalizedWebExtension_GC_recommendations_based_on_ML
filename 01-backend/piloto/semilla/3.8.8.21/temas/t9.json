@@ -1,0 +1,225 @@
+{
+ "tema": "t9",
+ "explicacion": "El Modelo de Datos RDF (Resource Description Framework) es un estándar de la W3C diseñado para representar información en la Web de manera estructurada y comprensible para las máquinas. Su unidad fundamental de representación es la tripleta, compuesta por un sujeto, un predicado y un objeto. Cada uno de estos elementos se identifica unívocamente mediante URIs (Identificadores Uniformes de Recursos), lo que permite enlazar datos distribuidos por toda la red global. Al interconectar múltiples tripletas, se forma una estructura en red conocida como grafo RDF. Para facilitar la lectura y escritura humana de estos grafos complejos sin perder rigor formal, se emplean lenguajes de serialización textual orientados a la simplicidad como Turtle (Terse RDF Triple Language), el cual permite agrupar prefijos y expresar las relaciones de forma compacta y legible.",
+ "ejemplo": "Ejemplo en formato Turtle: @prefix ex: <http://example.org/> . ex:Ana ex:conoce ex:Juan . Esta única tripleta indica que el recurso 'Ana' (sujeto) tiene la relación 'conoce' (predicado) con el recurso 'Juan' (objeto).",
+ "comprobar": [
+  {
+   "id": "t9-q1",
+   "concepto": "Tripletas",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál es la estructura exacta que debe componer una tripleta RDF válida para representar que un recurso 'PersonaA' trabaja en una organización 'EmpresaX'?",
+   "opciones": [
+    "Sujeto: trabajaEn, Predicado: PersonaA, Objeto: EmpresaX",
+    "Sujeto: PersonaA, Predicado: EmpresaX, Objeto: trabajaEn",
+    "Sujeto: PersonaA, Predicado: trabajaEn, Objeto: EmpresaX",
+    "Sujeto: EmpresaX, Predicado: PersonaA, Objeto: trabajaEn"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El sujeto no puede ser el predicado; 'trabajaEn' representa la relación y por lo tanto ocupa la posición de predicado.",
+    "Incorrecto. La posición del objeto y el predicado están invertidas; la relación debe ir en el medio.",
+    "Correcto. Una tripleta RDF sigue estrictamente el orden de Sujeto (el recurso del que se habla), Predicado (la propiedad o relación) y Objeto (el valor o recurso relacionado).",
+    "Incorrecto. La organización no es el sujeto principal que realiza la acción en esta afirmación específica modelada de esta manera."
+   ],
+   "pistas": [
+    "Piensa en el orden gramatical básico de una oración simple: quién hace o es algo, qué relación tiene, y con quién o qué.",
+    "El primer elemento es el recurso principal, el segundo describe el vínculo y el tercero es el valor destino.",
+    "Recuerda la secuencia: Sujeto, luego Predicado, y finalmente Objeto."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q2",
+   "concepto": "Turtle",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al redactar un documento utilizando la sintaxis de Turtle, ¿cómo se deben finalizar obligatoriamente las declaraciones de tripletas individuales?",
+   "opciones": [
+    "Con un punto y coma (;)",
+    "Con un punto final (.)",
+    "Con un guion bajo (_)",
+    "Con una coma (,)"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El punto y coma se utiliza para abreviar múltiples predicados y objetos que comparten un mismo sujeto.",
+    "Correcto. En la sintaxis Turtle, cada sentencia de tripleta completa debe terminar con un punto.",
+    "Incorrecto. El guion bajo se utiliza para nodos en blanco, no para finalizar oraciones.",
+    "Incorrecto. La coma se utiliza en Turtle para abreviar objetos múltiples que comparten el mismo sujeto y predicado."
+   ],
+   "pistas": [
+    "Piensa en la puntuación tradicional al terminar una oración completa en un texto.",
+    "No es una coma ni un punto y coma, busca el signo que cierra una idea totalmente.",
+    "Es un único carácter tipográfico muy común al final de los párrafos."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q3",
+   "concepto": "URIs",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para asegurar la interoperabilidad global en RDF, ¿qué elemento se utiliza principalmente para identificar de forma unívoca a los recursos y propiedades?",
+   "opciones": [
+    "Contadores numéricos autoincrementales",
+    "Direcciones de memoria RAM del servidor",
+    "URIs (Identificadores Uniformes de Recursos)",
+    "Nombres de variables locales en texto plano"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los números autoincrementales dependen del contexto de una base de datos local y carecen de unicidad global.",
+    "Incorrecto. Las direcciones de memoria son volátiles y estrictamente internas de un equipo.",
+    "Correcto. Las URIs proporcionan identificadores globales y únicos en la web semántica para evitar ambigüedades.",
+    "Incorrecto. El texto plano local no es globalmente único ni interoperable en la web."
+   ],
+   "pistas": [
+    "Es un estándar web ampliamente conocido que empieza normalmente con http:// o https://.",
+    "Permite que dos bases de datos diferentes reconozcan exactamente el mismo concepto en todo el planeta.",
+    "Son las siglas en inglés de Uniform Resource Identifier."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q4",
+   "concepto": "Grafos RDF",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué estructura de datos matemática subyacente se utiliza conceptualmente para representar un conjunto interconectado de tripletas RDF?",
+   "opciones": [
+    "Un grafo dirigido y etiquetado",
+    "Una matriz bidimensional estática",
+    "Un árbol binario de búsqueda estrictamente balanceado",
+    "Una pila de tipo LIFO"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un grafo RDF se modela formalmente como un grafo dirigido donde los nodos son sujetos y objetos, y las aristas son los predicados etiquetados.",
+    "Incorrecto. Las matrices estáticas no reflejan la flexibilidad de las relaciones semánticas en red.",
+    "Incorrecto. Los árboles binarios imponen jerarquías estrictas que limitan la representación libre de redes semánticas.",
+    "Incorrecto. Las pilas siguen un orden de acceso restringido LIFO que no describe redes de conocimiento."
+   ],
+   "pistas": [
+    "El nombre del concepto incluye la palabra 'Grafo'.",
+    "Las conexiones entre nodos tienen una dirección específica indicada por el predicado.",
+    "Piensa en nodos unidos por flechas con etiquetas."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q5",
+   "concepto": "Turtle",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Para qué se utiliza la directiva '@prefix' al inicio de un documento en la sintaxis Turtle?",
+   "opciones": [
+    "Para declarar contraseñas de acceso al servidor RDF",
+    "Para indicar la versión exacta del sistema operativo",
+    "Para abreviar URIs largas mediante el uso de prefijos y nombres cortos",
+    "Para ordenar alfabéticamente las propiedades numéricas"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Turtle es un lenguaje de serialización de datos, no maneja autenticación de servidores.",
+    "Incorrecto. No tiene relación con especificaciones de sistemas operativos.",
+    "Correcto. Los prefijos en Turtle permiten reemplazar bases de URIs extensas por alias cortos, mejorando la legibilidad.",
+    "Incorrecto. La directiva no realiza ordenamientos alfabéticos de datos."
+   ],
+   "pistas": [
+    "Ayuda a no tener que escribir URLs larguísimas repetidas veces en el documento.",
+    "Asocia un nombre corto a una porción inicial de una URI.",
+    "Comienza con la arroba seguido de la palabra prefix."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t9-q6",
+   "concepto": "Tripletas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si deseas construir una nueva afirmación en RDF donde el objeto de la relación es un valor literal (como una fecha o un texto), ¿qué componente ocupa obligatoriamente el tercer lugar de la tripleta?",
+   "opciones": [
+    "Una sentencia de código ejecutable en JavaScript",
+    "Un literal o un nodo con valor de datos",
+    "Un nuevo predicado obligatorio",
+    "Un operador lógico booleano de negación"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. RDF describe datos estáticos y semánticos, no ejecuta código de programación directamente.",
+    "Correcto. El tercer elemento de una tripleta RDF es el objeto, el cual puede ser una URI o un literal (como cadenas de texto, números o fechas).",
+    "Incorrecto. El predicado ocupa siempre el segundo lugar, no el tercero.",
+    "Incorrecto. Los operadores booleanos de negación pertenecen a lógicas formales, no son objetos directos de tripletas básicas."
+   ],
+   "pistas": [
+    "Recuerda que la estructura básica consta de Sujeto, Predicado y...",
+    "Cuando el dato es un valor estricto como 'Juan' o '2025', se le denomina literal.",
+    "Es el componente final de la tripleta que almacena el dato final."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t9-q7",
+   "concepto": "Grafos RDF",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al diseñar un grafo RDF para integrar información de múltiples fuentes heterogéneas, ¿cuál es la principal ventaja estructural que se obtiene?",
+   "opciones": [
+    "La reducción del tamaño del archivo a cero bytes",
+    "La capacidad de fusionar datos distribuidos de manera nativa sin requerir esquemas rígidos centralizados",
+    "La obligación de utilizar exclusivamente bases de datos relacionales tradicionales",
+    "La eliminación absoluta de cualquier tipo de error lógico en los datos"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Ningún archivo de datos puede reducir su tamaño a cero bytes.",
+    "Correcto. Los grafos RDF permiten combinar datos de diferentes fuentes de forma flexible y descentralizada gracias al uso de URIs y un modelo basado en enlaces.",
+    "Incorrecto. RDF reemplaza o complementa a las bases de datos relacionales, no obliga a utilizarlas.",
+    "Incorrecto. Los grafos facilitan la integración, pero no garantizan la ausencia total de errores lógicos introducidos por los usuarios."
+   ],
+   "pistas": [
+    "Piensa en cómo se conectan piezas de información de diferentes lugares de la web.",
+    "No necesitas tablas rígidas como en SQL para empezar a relacionar información.",
+    "Se relaciona con la descentralización y la interoperabilidad de los datos."
+   ],
+   "tema": "t9",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 28
+}

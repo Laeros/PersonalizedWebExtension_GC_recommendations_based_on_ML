@@ -1,0 +1,225 @@
+{
+ "tema": "t4",
+ "explicacion": "El panorama de la reutilización de software abarca el proceso de crear nuevos sistemas informáticos aprovechando componentes, diseños o activos ya existentes en lugar de construirlos desde cero. Esta práctica es fundamental dentro de las decisiones de diseño arquitectónico, ya que permite optimizar tiempos, reducir costos de desarrollo y mejorar la calidad del producto final al incorporar elementos que previamente han sido probados y validados. Entre los conceptos clave de este enfoque se encuentran la reutilización de software como proceso general, los diversos mecanismos de reuso que facilitan la integración de piezas preexistentes (como bibliotecas, servicios o marcos de trabajo) y las estrategias de software que definen las políticas o planificaciones de la organización para incorporar sistemáticamente componentes en sus proyectos. Comprender este panorama ayuda a los desarrolladores a tomar decisiones estructuradas sobre cuándo construir software nuevo o adaptar soluciones previas dentro de la arquitectura general de un sistema.",
+ "ejemplo": "Un equipo de desarrollo necesita construir un módulo de autenticación de usuarios para una aplicación web. En lugar de programar la lógica de encriptación y manejo de credenciales desde cero, deciden integrar una biblioteca de seguridad ya validada en el mercado. En este escenario, la reutilización de software permite reducir tiempos de desarrollo y minimizar fallos de seguridad mediante el reuso de un componente probado.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "Reutilización de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿En qué consiste fundamentalmente la reutilización de software dentro del diseño arquitectónico?",
+   "opciones": [
+    "En emplear artefactos, componentes o diseños existentes para construir nuevos sistemas.",
+    "En construir todos los módulos de un sistema desde cero sin utilizar código externo.",
+    "En descartar sistemas previos para evitar problemas de compatibilidad en proyectos nuevos.",
+    "En redactar la documentación técnica sin implementar código ejecutable."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La reutilización consiste en aprovechar elementos ya existentes (código, componentes o diseños) para crear nuevos sistemas.",
+    "Incorrecto. Construir todo desde cero es lo opuesto al concepto de reuso de software.",
+    "Incorrecto. El descarte total de sistemas previos ignora el valor del reuso de activos ya validados.",
+    "Incorrecto. La reutilización implica el uso de activos de software y diseño, no solo redactar documentación sin implementación."
+   ],
+   "pistas": [
+    "Piensa en la idea principal detrás de volver a usar algo que ya existe.",
+    "La palabra clave es aprovechar elementos construidos previamente en lugar de hacer todo desde el inicio.",
+    "Busca la opción que habla de emplear artefactos o componentes existentes en la creación de software."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "Mecanismos de reuso",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un mecanismo de reuso en el desarrollo de software?",
+   "opciones": [
+    "Un método manual para traducir código de un lenguaje a otro sin herramientas.",
+    "Un tipo de prueba que elimina componentes antiguos del servidor de producción.",
+    "Una regla que prohíbe el uso de bibliotecas de terceros en un proyecto universitario.",
+    "Una técnica o medio técnico que facilita la integración y aprovechamiento de componentes preexistentes."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La traducción manual no define el concepto de técnica para la reutilización estructurada de activos.",
+    "Incorrecto. Los mecanismos de reuso se enfocan en la integración de activos, no en la eliminación mediante pruebas.",
+    "Incorrecto. El reuso busca facilitar el aprovechamiento de bibliotecas y componentes, no prohibirlos.",
+    "Correcto. Un mecanismo de reuso es el medio técnico o vía que permite integrar y utilizar componentes existentes de forma estructurada."
+   ],
+   "pistas": [
+    "Considera cómo se canaliza o posibilita técnicamente la reutilización.",
+    "Identifica la alternativa que describe el medio o técnica para integrar componentes previos.",
+    "La respuesta correcta define el mecanismo como un medio técnico para integrar piezas preexistentes."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q3",
+   "concepto": "Estrategias de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿A qué se refiere una estrategia de software en el contexto de la reutilización?",
+   "opciones": [
+    "Al plan u orientación organizada para incorporar sistemáticamente el reuso en los proyectos.",
+    "A la eliminación de las fases de análisis para acelerar la programación.",
+    "A la compra aleatoria de herramientas informáticas sin plan de trabajo.",
+    "A la restricción de compartir código entre diferentes equipos de desarrollo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La estrategia de software define la planificación e intencionalidad para aplicar el reuso de manera ordenada.",
+    "Incorrecto. La estrategia de reuso no elimina el análisis, sino que guía cómo reutilizar de forma sistemática.",
+    "Incorrecto. Una estrategia requiere planificación y organización, no compras al azar.",
+    "Incorrecto. Restringir el código compartido contradice el principio estratégico del reuso."
+   ],
+   "pistas": [
+    "Relaciona la palabra 'estrategia' con la planificación y los objetivos de una organización.",
+    "Busca la opción que menciona un plan u orientación organizada para aplicar el reuso.",
+    "La opción correcta se refiere a la planificación sistemática del reuso en los proyectos."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "Reutilización de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es un beneficio directo de aplicar la reutilización de software en un proyecto?",
+   "opciones": [
+    "Eliminar la necesidad de realizar diseño arquitectónico en el proyecto.",
+    "Aumentar el tiempo de desarrollo para probar nuevas tecnologías.",
+    "Reducir el esfuerzo de desarrollo y aprovechar componentes cuya calidad ya fue probada.",
+    "Garantizar que el sistema no requerirá mantenimiento en el futuro."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El reuso requiere decisiones de diseño arquitectónico para integrar correctamente las piezas reutilizadas.",
+    "Incorrecto. La reutilización busca reducir los tiempos de desarrollo, no aumentarlos sin justificación.",
+    "Correcto. El reuso disminuye el esfuerzo necesario y aumenta la confiabilidad al usar elementos previamente comprobados.",
+    "Incorrecto. Reutilizar componentes no exime al sistema de requerir mantenimiento futuro."
+   ],
+   "pistas": [
+    "Piensa en las ventajas en términos de tiempo, esfuerzo y calidad probada.",
+    "Centra tu atención en cómo el reuso afecta la carga de trabajo y la confianza en el código.",
+    "Selecciona la opción que señala la reducción de esfuerzo y el beneficio de usar partes probadas."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Mecanismos de reuso",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes elementos representa un mecanismo común para hacer efectivo el reuso de software?",
+   "opciones": [
+    "El formateo periódico de los equipos de desarrollo.",
+    "El uso de bibliotecas de funciones o componentes reutilizables.",
+    "La suspensión de las reuniones de planificación de arquitectura.",
+    "La reescritura constante de código duplicado en cada módulo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El formateo de equipos es una tarea operativa de hardware sin relación con mecanismos de reuso de software.",
+    "Correcto. Las bibliotecas y componentes empaquetados constituyen un mecanismo clave para reutilizar código funcional.",
+    "Incorrecto. La suspensión de reuniones no representa ningún mecanismo de ingeniería para reutilizar activos.",
+    "Incorrecto. Reescribir código duplicado es justamente lo que se busca evitar mediante los mecanismos de reuso."
+   ],
+   "pistas": [
+    "Piensa en una estructura o recurso de programación habitual que contiene funciones listas para usar.",
+    "Busca un elemento técnico que empaquete código para ser llamado por diferentes aplicaciones.",
+    "La respuesta correcta menciona el uso de bibliotecas de funciones o componentes."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q6",
+   "concepto": "Estrategias de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la meta principal de definir una estrategia de reutilización a nivel organizacional?",
+   "opciones": [
+    "Maximizar la eficiencia y el valor obtenido al coordinar cómo y cuándo reutilizar activos.",
+    "Evitar el uso de arquitecturas de software en los nuevos proyectos.",
+    "Asegurar que cada desarrollador programe con su propio estilo sin estándares.",
+    "Forzar la utilización de software obsoleto sin importar sus fallas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una estrategia coordinada busca obtener el mayor valor, eficiencia y consistencia en la reutilización.",
+    "Incorrecto. La estrategia de reuso es parte integral de la toma de decisiones arquitectónicas, no su sustituto.",
+    "Incorrecto. La estrategia busca estandarizar y sistematizar el reuso, no fomentar estilos dispersos.",
+    "Incorrecto. Reutilizar no significa usar código defectuoso u obsoleto de forma obligatoria."
+   ],
+   "pistas": [
+    "Reflexiona sobre el propósito corporativo de coordinar los esfuerzos de desarrollo.",
+    "Busca la opción que resalte la eficiencia y el valor de coordinar las decisiones de reuso.",
+    "La respuesta correcta abarca la maximización de la eficiencia mediante la coordinación intencional."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "Reutilización de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué rol cumplen los activos preexistentes en el panorama de la reutilización de software?",
+   "opciones": [
+    "Actúan como bloques de construcción que se integran a la nueva solución.",
+    "Generan la obligación de no realizar pruebas de integración.",
+    "Impiden la comunicación entre diferentes componentes del sistema.",
+    "Sustituyen la etapa de levantamiento de requisitos del cliente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los activos preexistentes sirven como piezas o bloques de construcción que se ensamblan dentro del nuevo diseño.",
+    "Incorrecto. La integración de activos preexistentes exige realizar pruebas para verificar su correcto funcionamiento.",
+    "Incorrecto. Los activos reutilizables se seleccionan e integran para colaborar adecuadamente en el sistema.",
+    "Incorrecto. Aunque se reutilice software, los requisitos del cliente deben ser identificados siempre."
+   ],
+   "pistas": [
+    "Visualiza los módulos existentes como piezas de un ensamblaje.",
+    "Identifica la metáfora que describe a los activos reutilizables como partes de una estructura mayor.",
+    "Elige la opción que define a estos activos como bloques de construcción."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 95
+}

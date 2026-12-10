@@ -1,0 +1,106 @@
+{
+ "unidad": "II",
+ "caso": "Una startup de software financiero necesita certificar sus procesos y evaluar su producto antes de salir al mercado. Para ello, el equipo de ingeniería implementa un modelo de madurez para estructurar sus procesos de desarrollo y evalúa el código midiendo las líneas de código fuente y la cantidad de funciones del sistema. Asimismo, realizan una revisión formal del diseño arquitectónico para asegurar que el sistema cumpla con los estándares internacionales de calidad y confiabilidad exigidos por la industria bancaria.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "CMMI",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué acción debe realizar el equipo de ingeniería al adoptar CMMI para estructurar y mejorar sus procesos de desarrollo en la startup financiera?",
+   "opciones": [
+    "Definir y establecer niveles de madurez y áreas de proceso estructuradas para la mejora continua.",
+    "Medir exclusivamente el rendimiento del hardware donde se instalará la aplicación bancaria.",
+    "Realizar pruebas unitarias automáticas sin documentar los procesos organizacionales.",
+    "Calcular de forma manual las líneas de código fuente ejecutadas diariamente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. CMMI se enfoca en la mejora de procesos a través de niveles de madurez y áreas de proceso definidas.",
+    "Incorrecto. El rendimiento del hardware no es el objetivo principal del modelo CMMI.",
+    "Incorrecto. Las pruebas automáticas pertenecen a la fase de pruebas y no definen la madurez de los procesos organizacionales por sí mismas.",
+    "Incorrecto. Las líneas de código corresponden a métricas de tamaño y producto, no a la gestión de procesos de CMMI."
+   ],
+   "pistas": [
+    "Piensa en qué aspecto del desarrollo evalúan los modelos de madurez.",
+    "El concepto se relaciona con la gestión de procesos y la mejora continua en la organización.",
+    "Busca la opción que mencione niveles de madurez y áreas de proceso."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q2",
+   "concepto": "LOC",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si el equipo de la startup decide utilizar la métrica LOC para evaluar el producto software, ¿cómo se aplica correctamente esta métrica en el contexto del caso?",
+   "opciones": [
+    "Midiendo el tiempo de respuesta del servidor ante transacciones concurrentes.",
+    "Contando el número total de líneas de código fuente desarrolladas para dimensionar el software.",
+    "Verificando el cumplimiento de los niveles de madurez organizacional del CMMI.",
+    "Evaluando el nivel de satisfacción de los clientes mediante una encuesta de usabilidad."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El tiempo de respuesta mide rendimiento y eficiencia, no el tamaño en líneas de código.",
+    "Correcto. LOC (Lineas De Código) es una métrica orientada al tamaño basada en el conteo de líneas de código fuente.",
+    "Incorrecto. Los niveles de madurez pertenecen al modelo CMMI y no al tamaño del código fuente.",
+    "Incorrecto. La satisfacción del cliente pertenece a evaluaciones de calidad de uso y no al conteo de líneas de código."
+   ],
+   "pistas": [
+    "Recuerda qué significan las siglas LOC en métricas de software.",
+    "Esta métrica está orientada estrictamente al tamaño del producto.",
+    "Busca la opción que hable sobre contar líneas de código fuente."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Revisión formal",
+   "nivel_bloom": "Crear",
+   "enunciado": "Durante la evaluación del diseño arquitectónico del sistema financiero, el equipo lleva a cabo una revisión formal. ¿Cuál es el propósito principal de esta actividad en el proceso?",
+   "opciones": [
+    "Definir los objetivos estratégicos de la startup en el mercado financiero.",
+    "Calcular el costo total de la no calidad basado en las fallas reportadas por los usuarios finales.",
+    "Instalar de manera automática las actualizaciones del software en el servidor de producción.",
+    "Examinar rigurosamente los productos de trabajo con roles definidos para detectar defectos tempranamente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La definición de objetivos estratégicos es una labor gerencial general y no una revisión formal de ingeniería de software.",
+    "Incorrecto. El cálculo de costos de la no calidad es una actividad económica y de gestión, no una revisión técnica formal.",
+    "Incorrecto. La instalación de actualizaciones corresponde a despliegue o entrega continua, no a una revisión formal.",
+    "Correcto. Una revisión formal es una técnica estructurada de control de calidad para examinar artefactos y detectar defectos."
+   ],
+   "pistas": [
+    "Piensa en qué consiste una revisión técnica dentro del aseguramiento de la calidad.",
+    "Se realiza sobre los productos de trabajo o diseño antes de avanzar en el ciclo de vida.",
+    "Busca la opción que menciona la detección temprana de defectos mediante un examen riguroso."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 10
+}

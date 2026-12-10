@@ -1,0 +1,106 @@
+{
+ "unidad": "IV",
+ "caso": "Como ingeniero de software en un equipo de desarrollo de videojuegos, te encuentras implementando el módulo central del Entregable 3. Debes programar la generación procedural de un escenario tridimensional complejo utilizando estructuras basadas en vértices y polígonos. Asimismo, requieres incorporar agentes controlados por computadora que interactúen de forma dinámica dentro de dicho entorno virtual, reaccionando a las acciones del jugador principal mediante lógica de toma de decisiones automatizada. Para lograrlo, es fundamental coordinar la representación espacial de los objetos gráficos con los algoritmos de comportamiento computacional en el motor del juego.",
+ "preguntas": [
+  {
+   "id": "uIV-q1",
+   "concepto": "Mallas 3D",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué componente fundamental debe manipular al programar la lógica para construir y renderizar los escenarios tridimensionales del juego en el motor gráfico?",
+   "opciones": [
+    "Conjuntos de vértices, aristas y caras que forman polígonos",
+    "Archivos de audio comprimidos en formato MP3",
+    "Algoritmos de compresión de paquetes de red TCP",
+    "Sentencias SQL para consultas directas a bases de datos relacionales"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto: Las mallas 3D se componen fundamentalmente de vértices, aristas y caras que estructuran los polígonos del escenario.",
+    "Incorrecto: El audio corresponde a otro subsistema multimedia y no a la geometría de los objetos.",
+    "Incorrecto: Los paquetes de red controlan la conectividad multijugador, no la estructura visual espacial.",
+    "Incorrecto: Las bases de datos relacionales gestionan persistencia, no la representación gráfica tridimensional."
+   ],
+   "pistas": [
+    "Piense en los elementos geométricos básicos que conforman cualquier objeto en un espacio virtual.",
+    "Revise cómo se interconectan los puntos en el espacio tridimensional para formar figuras.",
+    "La respuesta involucra vértices, aristas y caras formando estructuras poligonales."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q2",
+   "concepto": "Inteligencia artificial en juegos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para que los enemigos del videojuego respondan automáticamente a las acciones del usuario, ¿qué tecnología debe implementar el ingeniero de software?",
+   "opciones": [
+    "Tablas hash para almacenamiento local de contraseñas",
+    "Un sistema estático de renderizado de texturas 2D",
+    "Controladores exclusivos para joysticks de consola",
+    "Algoritmos de inteligencia artificial para la toma de decisiones"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto: Las tablas hash son estructuras de datos generales para almacenamiento, ajenas al comportamiento de IA.",
+    "Incorrecto: Las texturas 2D pertenecen al apartado gráfico visual, no a la lógica de comportamiento.",
+    "Incorrecto: Los controladores de entrada gestionan el hardware del usuario, no las decisiones autónomas.",
+    "Correcto: La inteligencia artificial en juegos permite automatizar el comportamiento de los personajes no jugadores (NPC)."
+   ],
+   "pistas": [
+    "Considere qué subsistema simula el comportamiento inteligente en los personajes no jugables.",
+    "Se relaciona con la capacidad de los agentes virtuales para reaccionar ante estímulos.",
+    "La respuesta involucra algoritmos orientados a la toma de decisiones automatizada."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "Comportamientos autónomos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al configurar que los agentes del juego patrullen el escenario y persigan al jugador sin intervención manual constante, ¿qué concepto de programación se está aplicando?",
+   "opciones": [
+    "Configuración de la resolución de pantalla",
+    "Generación estática de menús principales",
+    "Comportamientos autónomos en los agentes del juego",
+    "Serialización de datos para guardado de partidas"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto: La resolución de pantalla es un parámetro de despliegue gráfico, no de lógica de agentes.",
+    "Incorrecto: Los menús principales forman parte de la interfaz de usuario y no del comportamiento dinámico de los agentes.",
+    "Correcto: Los comportamientos autónomos permiten que las entidades actúen por sí mismas basándose en reglas programadas.",
+    "Incorrecto: La serialización sirve para persistir el estado de la partida, no para mover entidades en tiempo real."
+   ],
+   "pistas": [
+    "Piense en cómo se le otorga independencia de movimiento a los personajes controlados por la computadora.",
+    "Analice qué término define la acción de actuar sin control humano directo en cada instante.",
+    "La respuesta se refiere directamente a las acciones independientes ejecutadas por los agentes."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 20
+}

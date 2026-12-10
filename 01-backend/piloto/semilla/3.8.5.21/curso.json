@@ -1,0 +1,336 @@
+{
+ "id": "3.8.5.21",
+ "codigo": "3.8.5.21",
+ "nombre": "Metodología de la Investigación Científica",
+ "periodo": "2025-II",
+ "tipo": "conceptual",
+ "prerrequisitos": [
+  "Inglés Aplicado"
+ ],
+ "competencias_previas": [
+  "Aplicar fundamentos matemáticos, principios algorítmicos y teorías de Ciencias de la Computación en la modelación y diseño de soluciones informáticas."
+ ],
+ "lectura": null,
+ "hash_texto": "ba128abd48f51425cf885da44660939a6edef068d3bf42e246426314afea5383",
+ "unidades": [
+  {
+   "numero": "I",
+   "nombre": "Fundamentos de la investigación científica",
+   "semanas": "Del 18/8/2025 al 13/9/2025",
+   "desempenos": [
+    "Dado un problema de investigación, el estudiante está en capacidad de conocer los conceptos asociados con el problema y la investigación."
+   ],
+   "temas": [
+    {
+     "id": "t1",
+     "nombre": "Importancia de la investigación",
+     "cita": "Importancia de la investigación",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de conocer los conceptos asociados con el problema y la investigación.",
+     "semana": "1",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Investigación",
+      "Ciencia",
+      "Problema"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t2",
+     "nombre": "Tipos y niveles de Investigación",
+     "cita": "Tipos y niveles de Investigación",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de conocer los conceptos asociados con el problema y la investigación.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Tipos de investigación",
+      "Niveles de investigación"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t3",
+     "nombre": "Etapas del método científico",
+     "cita": "Etapas del método científico",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de conocer los conceptos asociados con el problema y la investigación.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t2"
+     ],
+     "conceptos": [
+      "Método científico",
+      "Etapas",
+      "Proceso"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t4",
+     "nombre": "Importancia de la ética y la responsabilidad social en la investigación",
+     "cita": "Importancia de la ética y la responsabilidad social",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de conocer los conceptos asociados con el problema y la investigación.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t3"
+     ],
+     "conceptos": [
+      "Ética",
+      "Responsabilidad social"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Recordar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "II",
+   "nombre": "Revisión de la literatura",
+   "semanas": "Del 15/9/2025 al 11/10/2025",
+   "desempenos": [
+    "Dado un problema de investigación, el estudiante está en capacidad de realizar búsquedas en bases de datos indexadas, realizar el análisis de datos y emplear estilos de redacción."
+   ],
+   "temas": [
+    {
+     "id": "t5",
+     "nombre": "Búsqueda de información en bases de datos indexadas y estrategias",
+     "cita": "Búsqueda de información en bases de datos indexadas",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de realizar búsquedas en bases de datos indexadas, realizar el análisis de datos y emplear estilos de redacción.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Bases de datos",
+      "Indexación",
+      "Estrategias de búsqueda"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t6",
+     "nombre": "Selección y análisis de estudios",
+     "cita": "Selección y análisis de estudios",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de realizar búsquedas en bases de datos indexadas, realizar el análisis de datos y emplear estilos de redacción.",
+     "semana": "6",
+     "prerrequisitos": [
+      "t5"
+     ],
+     "conceptos": [
+      "Selección",
+      "Análisis",
+      "Estudios previos"
+     ],
+     "nivel_propuesto": "Analizar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t7",
+     "nombre": "Presentación y discusión de la literatura",
+     "cita": "Presentación y discusión de la literatura",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de realizar búsquedas en bases de datos indexadas, realizar el análisis de datos y emplear estilos de redacción.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t6"
+     ],
+     "conceptos": [
+      "Literatura",
+      "Discusión",
+      "Presentación"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t8",
+     "nombre": "Estilos bibliográficos y redacción",
+     "cita": "Estilos bibliográficos y redacción",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de realizar búsquedas en bases de datos indexadas, realizar el análisis de datos y emplear estilos de redacción.",
+     "semana": "8",
+     "prerrequisitos": [
+      "t7"
+     ],
+     "conceptos": [
+      "Estilos bibliográficos",
+      "Redacción científica"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "Planteamiento y formulación de la investigación",
+   "semanas": "Del 20/10/2025 al 15/11/2025",
+   "desempenos": [
+    "Dado un problema de investigación, el estudiante está en capacidad de identificar y plantear problemas de investigación, así como definir variables, objetivos e hipótesis asociadas con las preguntas de investigación"
+   ],
+   "temas": [
+    {
+     "id": "t9",
+     "nombre": "Identificación y planteamiento del problema",
+     "cita": "Identificación y planteamiento del problema",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de identificar y plantear problemas de investigación, así como definir variables, objetivos e hipótesis asociadas con las preguntas de investigación",
+     "semana": "10",
+     "prerrequisitos": [
+      "t8"
+     ],
+     "conceptos": [
+      "Planteamiento",
+      "Problema de investigación"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t10",
+     "nombre": "Definición de variables",
+     "cita": "Definición de variables",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de identificar y plantear problemas de investigación, así como definir variables, objetivos e hipótesis asociadas con las preguntas de investigación",
+     "semana": "11",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Variables",
+      "Operacionalización"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t11",
+     "nombre": "Objetivos e hipótesis",
+     "cita": "Objetivos e hipótesis",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de identificar y plantear problemas de investigación, así como definir variables, objetivos e hipótesis asociadas con las preguntas de investigación",
+     "semana": "12",
+     "prerrequisitos": [
+      "t10"
+     ],
+     "conceptos": [
+      "Objetivos",
+      "Hipótesis"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t12",
+     "nombre": "Preguntas de investigación",
+     "cita": "Preguntas de investigación",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de identificar y plantear problemas de investigación, así como definir variables, objetivos e hipótesis asociadas con las preguntas de investigación",
+     "semana": "13",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Preguntas",
+      "Formulación"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "IV",
+   "nombre": "Marco operativo y tratamiento de datos",
+   "semanas": "Del 17/11/2025 al 3/12/2025",
+   "desempenos": [
+    "Dado un problema de investigación, el estudiante está en capacidad de diseñar el marco operativo, definir la población y muestra y conocer técnicas de recopilación y análisis de datos, así como realizar la discusión y obtener las conclusiones."
+   ],
+   "temas": [
+    {
+     "id": "t13",
+     "nombre": "Diseño del marco operativo, fuentes y población",
+     "cita": "Diseño del marco operativo. Fuentes de información y técnicas. Población y muestra",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de diseñar el marco operativo, definir la población y muestra y conocer técnicas de recopilación y análisis de datos, así como realizar la discusión y obtener las conclusiones.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t11"
+     ],
+     "conceptos": [
+      "Marco operativo",
+      "Población",
+      "Muestra",
+      "Fuentes de información"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t14",
+     "nombre": "Técnicas e instrumentos de recopilación y análisis de datos",
+     "cita": "Técnicas e instrumentos de recopilación de datos. Análisis de datos. Discusión de resultados",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de diseñar el marco operativo, definir la población y muestra y conocer técnicas de recopilación y análisis de datos, así como realizar la discusión y obtener las conclusiones.",
+     "semana": "15",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "Instrumentos",
+      "Recopilación de datos",
+      "Análisis de datos",
+      "Discusión de resultados"
+     ],
+     "nivel_propuesto": "Analizar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t15",
+     "nombre": "Conclusiones, recomendaciones y elaboración del informe",
+     "cita": "Conclusiones. Recomendaciones. Elaboración del informe. Exposición de trabajos de investigación",
+     "desempeno": "Dado un problema de investigación, el estudiante está en capacidad de diseñar el marco operativo, definir la población y muestra y conocer técnicas de recopilación y análisis de datos, así como realizar la discusión y obtener las conclusiones.",
+     "semana": "16",
+     "prerrequisitos": [
+      "t14"
+     ],
+     "conceptos": [
+      "Conclusiones",
+      "Recomendaciones",
+      "Informe de investigación",
+      "Exposición"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  }
+ ],
+ "autocorreccion_estructura": {
+  "rondas": 0,
+  "problemas_por_ronda": [
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_estructura": "gemini-3.5-flash-lite",
+ "segundos_estructura": 6
+}

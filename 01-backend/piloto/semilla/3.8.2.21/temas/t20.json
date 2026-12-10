@@ -1,0 +1,225 @@
+{
+ "tema": "t20",
+ "explicacion": "En el desarrollo de software, la calidad no solo depende de las pruebas, sino también de revisar formalmente los procesos y productos mediante auditorías internas y externas de calidad. Las auditorías permiten evaluar si el equipo cumple con los estándares establecidos y los procesos definidos. Asimismo, para mantener el control del software a lo largo de su ciclo de vida, es fundamental aplicar la gestión de configuración, que asegura el registro y control de cada componente y artefacto creado. Por otro lado, la gestión del cambio se encarga de manejar de manera controlada cualquier modificación que se solicite en el proyecto. Finalmente, la gestión de riesgos permite identificar, analizar y anticiparse a eventos negativos que puedan afectar los objetivos de calidad y entrega del producto. Al integrar estos elementos, la organización puede proponer y crear planes de mejora estructurados que aseguran un funcionamiento óptimo y profesional.",
+ "ejemplo": "Ejemplo: Una empresa de software va a lanzar un sistema crítico. Para asegurar la calidad, el equipo de auditoría interna revisa los repositorios y encuentra que no se están registrando los cambios de código. Aplicando la gestión de configuración, se establece una herramienta centralizada para versionar los documentos y el código. Además, mediante la gestión de riesgos, se identifica que los cambios no controlados pueden generar fallas, por lo que se implementa un flujo estricto de gestión del cambio.",
+ "comprobar": [
+  {
+   "id": "t20-q1",
+   "concepto": "Auditorías",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes acciones representa la creación de un plan de auditoría interna de calidad para un proyecto de software?",
+   "opciones": [
+    "Ejecutar pruebas unitarias automatizadas en el código fuente para encontrar errores de sintaxis.",
+    "Diseñar un programa estructurado que defina objetivos, alcance, criterios y evaluadores independientes para revisar los procesos del proyecto.",
+    "Cambiar los requerimientos del cliente sin consultar al comité de calidad.",
+    "Ignorar los estándares de la organización para acelerar la entrega del producto."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las pruebas unitarias forman parte de la verificación técnica, no de una auditoría de procesos.",
+    "Correcto. Diseñar un programa estructurado con objetivos y criterios es una actividad de creación orientada a las auditorías internas de calidad.",
+    "Incorrecto. Cambiar requerimientos sin control viola los principios de calidad y gestión.",
+    "Incorrecto. Ignorar los estándares destruye el propósito de cualquier evaluación de calidad."
+   ],
+   "pistas": [
+    "Piensa en qué actividad diseña el proceso de revisión.",
+    "Una auditoría evalúa el cumplimiento de procesos y estándares.",
+    "Busca la opción que describe el diseño formal de un programa de evaluación."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t20-q2",
+   "concepto": "Auditorías",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de realizar una auditoría externa de calidad en una organización de desarrollo de software?",
+   "opciones": [
+    "Eliminar por completo la necesidad de realizar pruebas funcionales en el sistema.",
+    "Verificar de manera objetiva e independiente el cumplimiento de los estándares y procesos de calidad acordados.",
+    "Asignar nuevos sueldos al personal encargado de realizar las pruebas de software.",
+    "Modificar el código fuente para corregir errores de programación encontrados por los desarrolladores."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Una auditoría no reemplaza las actividades de prueba del software.",
+    "Correcto. Las auditorías externas buscan verificar objetivamente el cumplimiento de normas y procesos.",
+    "Incorrecto. Las auditorías no tienen relación con la administración salarial.",
+    "Incorrecto. Los auditores evalúan procesos, no se dedican a corregir código directamente."
+   ],
+   "pistas": [
+    "Piensa en el rol de un agente externo que evalúa a la empresa.",
+    "La auditoría revisa procesos, no escribe código.",
+    "La respuesta correcta menciona la verificación objetiva de estándares."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t20-q3",
+   "concepto": "Gestión del cambio",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para un proyecto de software que sufre constantes modificaciones, ¿cómo se debe diseñar un proceso efectivo de gestión del cambio?",
+   "opciones": [
+    "Rechazar absolutamente cualquier tipo de cambio solicitado por el cliente después de iniciar el proyecto.",
+    "Omitir la documentación de los cambios para ahorrar tiempo en el desarrollo.",
+    "Permitir que cualquier desarrollador modifique el código base en producción sin previo aviso.",
+    "Establecer un flujo donde toda solicitud de cambio sea documentada, evaluada en su impacto y aprobada formalmente antes de implementarse."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los cambios a veces son necesarios; deben gestionarse, no prohibirse ciegamente.",
+    "Incorrecto. Omitir la documentación impide la trazabilidad y el control de calidad.",
+    "Incorrecto. Modificar el código sin avisar genera inestabilidad y errores críticos.",
+    "Correcto. Crear un flujo de evaluación, documentación y aprobación define una correcta gestión del cambio."
+   ],
+   "pistas": [
+    "Un cambio debe ser controlado, no prohibido ni libre.",
+    "Se requiere un flujo formal de evaluación de impacto.",
+    "La opción correcta incluye documentar, evaluar y aprobar."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t20-q4",
+   "concepto": "Gestión del cambio",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué sucede si un proyecto de software carece de un proceso adecuado de gestión del cambio?",
+   "opciones": [
+    "La calidad del software aumenta automáticamente por la flexibilidad.",
+    "Se incrementa el riesgo de desajustes, errores imprevistos y pérdida de control sobre la línea base del producto.",
+    "El proyecto se desarrolla siempre a tiempo y sin ningún tipo de inconveniente.",
+    "Los costos del proyecto se reducen drásticamente debido a la libertad de acción."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La flexibilidad sin control reduce la calidad, no la aumenta.",
+    "Correcto. La falta de control genera caos, errores y pérdida de la línea base.",
+    "Incorrecto. La ausencia de control suele generar retrasos y problemas.",
+    "Incorrecto. La falta de control suele incrementar los costos por retrabajo."
+   ],
+   "pistas": [
+    "Piensa en las consecuencias negativas de no controlar las modificaciones.",
+    "La falta de orden afecta la línea base del proyecto.",
+    "El desorden genera errores y pérdida de control."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t20-q5",
+   "concepto": "Gestión de configuración",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué estrategia se debe diseñar para implementar una adecuada gestión de configuración en un proyecto de desarrollo?",
+   "opciones": [
+    "Permitir que los archivos de código se sobrescriban libremente sin historial de cambios.",
+    "Definir repositorios centralizados, control de versiones estricto y un inventario claro de todos los elementos de configuración del software.",
+    "Guardar todas las versiones de los archivos en carpetas compartidas locales de las computadoras personales de los desarrolladores.",
+    "Evitar el uso de herramientas de control de versiones para mantener la simplicidad."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Sobrescribir archivos sin historial destruye el trabajo previo y la trazabilidad.",
+    "Correcto. Definir repositorios, control de versiones e inventario es la base de la gestión de configuración.",
+    "Incorrecto. Las carpetas locales no garantizan un control centralizado ni seguro.",
+    "Incorrecto. No usar herramientas de control de versiones es una mala práctica grave."
+   ],
+   "pistas": [
+    "Se requiere un control centralizado de los elementos del software.",
+    "Piensa en herramientas de versionado e inventarios.",
+    "La opción correcta incluye repositorios y control de versiones."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t20-q6",
+   "concepto": "Gestión de configuración",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el objetivo principal de la gestión de configuración en la ingeniería de software?",
+   "opciones": [
+    "Ejecutar pruebas de rendimiento bajo condiciones de alta carga de usuarios.",
+    "Reducir la cantidad de requerimientos funcionales solicitados por el cliente.",
+    "Diseñar interfaces gráficas atractivas para los usuarios finales del sistema.",
+    "Mantener la integridad y la trazabilidad de los productos de software y sus artefactos a lo largo de su ciclo de vida."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las pruebas de rendimiento corresponden a la fase de pruebas.",
+    "Incorrecto. La gestión de configuración no altera la cantidad de requerimientos.",
+    "Incorrecto. Las interfaces gráficas pertenecen al diseño de la aplicación, no a la configuración.",
+    "Correcto. Su fin es mantener la integridad y trazabilidad de los artefactos del software."
+   ],
+   "pistas": [
+    "Se relaciona con mantener el control de los componentes del sistema.",
+    "Busca términos como integridad y trazabilidad.",
+    "La respuesta correcta se enfoca en los artefactos y su ciclo de vida."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t20-q7",
+   "concepto": "Gestión de riesgos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para asegurar el éxito en la entrega de un producto, ¿cómo se debe estructurar un plan inicial de gestión de riesgos?",
+   "opciones": [
+    "Asumir que ningún problema afectará al equipo de desarrollo durante el ciclo de vida.",
+    "Identificar posibles eventos adversos, analizar su probabilidad e impacto, y diseñar planes de mitigación o contingencia.",
+    "Esperar a que los problemas ocurran en producción para recién empezar a buscar soluciones improvisadas.",
+    "Eliminar todas las actividades de planificación para centrarse únicamente en la codificación rápida."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Asumir que nada fallará es una actitud irresponsable en ingeniería de software.",
+    "Correcto. Identificar riesgos, analizar impacto y crear planes de mitigación es la esencia de la gestión de riesgos.",
+    "Incorrecto. Actuar solo cuando ocurren problemas es gestión reactiva, no planificación de riesgos.",
+    "Incorrecto. Eliminar la planificación incrementa exponencialmente los riesgos del proyecto."
+   ],
+   "pistas": [
+    "La gestión de riesgos es preventiva, no reactiva.",
+    "Involucra identificar, analizar y planificar respuestas.",
+    "La opción correcta menciona mitigación y contingencia."
+   ],
+   "tema": "t20",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

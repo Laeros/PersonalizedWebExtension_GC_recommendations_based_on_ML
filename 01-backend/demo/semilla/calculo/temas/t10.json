@@ -1,0 +1,302 @@
+{
+ "tema": "t10",
+ "explicacion": "Un límite infinito ocurre cuando los valores de f(x) crecen o decrecen sin límite a medida que x se aproxima a un número real c, expresándose como ∞ o -∞. Esto da origen a una asíntota vertical en la recta x = c, la cual corresponde a un valor donde el denominador se anula mientras el numerador es distinto de cero. Por otra parte, un límite al infinito analiza el comportamiento de f(x) cuando x toma valores arbitrariamente grandes en magnitud, es decir, cuando x tiende a ∞ o a -∞. Si este límite da como resultado un número real L, la recta horizontal y = L es una asíntota horizontal de la función. Para funciones racionales, el límite al infinito se evalúa dividiendo el numerador y el denominador entre la mayor potencia de x presente en el denominador.",
+ "ejemplo": "Ejemplo: Para f(x) = (2x + 1) / (x - 3), halle la asíntota vertical y la asíntota horizontal. Solución: El denominador se anula en x = 3 con numerador distinto de cero (2(3)+1=7), por tanto x = 3 es una asíntota vertical. Para la asíntota horizontal, calculamos lim_{x → ∞} (2x + 1)/(x - 3) = lim_{x → ∞} (2 + 1/x)/(1 - 3/x) = 2/1 = 2. Así, la asíntota horizontal es la recta y = 2.",
+ "comprobar": [
+  {
+   "id": "t10-q1",
+   "concepto": "Límite infinito",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite lateral de la función f(x) = 1 / (x - 2) cuando x tiende a 2 por la derecha (2⁺).",
+   "opciones": [
+    "0",
+    "∞",
+    "No existe",
+    " -∞"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Cuando el denominador tiende a cero y el numerador no es cero, el cociente no se anula.",
+    "Correcto. Con x > 2, el denominador (x - 2) es un número positivo muy pequeño, por lo que 1 sobre un valor positivo muy pequeño tiende a +∞.",
+    "Incorrecto. El límite lateral derecho existe en sentido extendido y es igual a +∞.",
+    "Incorrecto. Al aproximarse por la derecha, (x - 2) es positivo, de modo que el resultado no puede ser negativo."
+   ],
+   "pistas": [
+    "Sustituya valores muy cercanos a 2 por la derecha, como 2.1 o 2.01.",
+    "Observe el signo de la diferencia (x - 2) cuando x es ligeramente mayor que 2.",
+    "Dividir una constante positiva entre valores positivos infinitesimales resulta en +∞."
+   ],
+   "operacion": "limite",
+   "expresion": "1/(x-2)",
+   "punto": "2",
+   "lado": "+",
+   "opciones_sympy": [
+    "0",
+    "oo",
+    "no_existe",
+    "-oo"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "oo"
+   }
+  },
+  {
+   "id": "t10-q2",
+   "concepto": "Límite infinito",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Evalúe el límite lateral lim_{x → 3⁻} (x + 1) / (x - 3).",
+   "opciones": [
+    "4",
+    "∞",
+    "0",
+    "-∞"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El valor 4 es solo el límite del numerador, pero el denominador tiende a 0.",
+    "Incorrecto. Al ser x menor que 3, el denominador es negativo, por lo que el cociente es negativo.",
+    "Incorrecto. Una constante no nula dividida entre algo que se aproxima a cero tiende al infinito, no a cero.",
+    "Correcto. Cuando x tiende a 3 por la izquierda (x < 3), el numerador tiende a 4 y el denominador a 0 por la izquierda (negativo), lo que da como resultado -∞."
+   ],
+   "pistas": [
+    "Evalúe por separado el signo del numerador y del denominador cuando x se acerca a 3 por valores menores.",
+    "El numerador se aproxima a 4 y el denominador se aproxima a un número negativo cercano a 0.",
+    "Un número positivo entre un número negativo infinitamente pequeño da -∞."
+   ],
+   "operacion": "limite",
+   "expresion": "(x+1)/(x-3)",
+   "punto": "3",
+   "lado": "-",
+   "opciones_sympy": [
+    "4",
+    "oo",
+    "0",
+    "-oo"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-oo"
+   }
+  },
+  {
+   "id": "t10-q3",
+   "concepto": "Límite al infinito",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el límite al infinito lim_{x → ∞} (2x + 1) / (x - 1).",
+   "opciones": [
+    "0",
+    "∞",
+    "2",
+    "1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El límite sería 0 si el grado del denominador fuera estrictamente mayor que el del numerador.",
+    "Incorrecto. El límite no diverge a infinito porque ambos polinomios tienen el mismo grado.",
+    "Correcto. Al dividir numerador y denominador por x, obtenemos (2 + 1/x)/(1 - 1/x). Al tender x a ∞, los términos 1/x tienden a 0, quedando 2/1 = 2.",
+    "Incorrecto. El número 1 es solo el coeficiente principal del denominador, no el cociente de los coeficientes principales."
+   ],
+   "pistas": [
+    "Divida el numerador y el denominador entre la potencia de mayor grado en el denominador, que es x.",
+    "Evalúe los términos de la forma c/x a medida que x crece sin límite.",
+    "Al simplificar la expresión queda (2 + 0)/(1 - 0) = 2."
+   ],
+   "operacion": "limite",
+   "expresion": "(2*x+1)/(x-1)",
+   "punto": "oo",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "oo",
+    "2",
+    "1"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "t10-q4",
+   "concepto": "Límite al infinito",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcule el límite al infinito lim_{x → ∞} (x² + 1) / (x³ - 2).",
+   "opciones": [
+    "∞",
+    "1/2",
+    "0",
+    "1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El resultado no es ∞ porque el denominador domina al numerador cuando x tiende a infinito.",
+    "Incorrecto. No se obtiene 1/2 ya que los grados de los polinomios no son iguales.",
+    "Correcto. El grado del denominador (3) es mayor que el del numerador (2). Al dividir por x³, se obtiene (1/x + 1/x³)/(1 - 2/x³), que tiende a 0/1 = 0.",
+    "Incorrecto. El límite no da 1 porque el numerador crece más lentamente que el denominador."
+   ],
+   "pistas": [
+    "Compare los grados del polinomio en el numerador y en el denominador.",
+    "Divida toda la expresión por la potencia máxima del denominador, que es x³.",
+    "El numerador tenderá a 0 mientras que el denominador tenderá a 1."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2+1)/(x**3-2)",
+   "punto": "oo",
+   "lado": "+-",
+   "opciones_sympy": [
+    "oo",
+    "1/2",
+    "0",
+    "1"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "0"
+   }
+  },
+  {
+   "id": "t10-q5",
+   "concepto": "Asíntota vertical",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor de 'a' tal que la recta x = a es la asíntota vertical de la función f(x) = (x + 5) / (x - 4).",
+   "opciones": [
+    "-5",
+    "5",
+    "-4",
+    "4"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. En x = -5 el numerador se anula, pero el denominador es -9, por lo que f(-5) = 0 (es una raíz, no una asíntota).",
+    "Incorrecto. x = 5 produce un denominador igual a 1, por lo que f(5) = 10.",
+    "Incorrecto. Al evaluar en x = -4 el denominador es -8, no cero.",
+    "Correcto. La asíntota vertical se encuentra donde el denominador es igual a cero (x - 4 = 0), es decir, x = 4, y el numerador no es cero."
+   ],
+   "pistas": [
+    "Busque el valor de x que anula el denominador sin anular el numerador.",
+    "Iguale la expresión del denominador x - 4 a cero.",
+    "La ecuación x - 4 = 0 tiene como solución única x = 4."
+   ],
+   "operacion": "resolver",
+   "expresion": "x-4",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-5",
+    "5",
+    "-4",
+    "4"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{4}"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t10-q6",
+   "concepto": "Asíntota horizontal",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halle el valor de la constante 'b' en la asíntota horizontal y = b de la función f(x) = (4x - 1) / (2x + 3).",
+   "opciones": [
+    "-1/3",
+    "2",
+    "4",
+    "1/2"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El valor -1/3 proviene de igualar el numerador o término independiente, lo cual no define la asíntota horizontal.",
+    "Correcto. Calculando lim_{x → ∞} (4x - 1)/(2x + 3) obtenemos 4/2 = 2. Por tanto, la recta y = 2 es la asíntota horizontal.",
+    "Incorrecto. El valor 4 es solo el coeficiente del numerador, no el cociente entre coeficientes principales.",
+    "Incorrecto. El cociente de los coeficientes principales es 4/2 = 2, no 1/2."
+   ],
+   "pistas": [
+    "La asíntota horizontal se obtiene al calcular el límite de f(x) cuando x tiende a ∞.",
+    "Al ser los grados iguales en numerador y denominador, divida los coeficientes de los términos de mayor grado.",
+    "Divida 4 (coeficiente de x en el numerador) entre 2 (coeficiente de x en el denominador)."
+   ],
+   "operacion": "limite",
+   "expresion": "(4*x-1)/(2*x+3)",
+   "punto": "oo",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-1/3",
+    "2",
+    "4",
+    "1/2"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "t10-q7",
+   "concepto": "Asíntota horizontal",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determine el valor de 'b' para la asíntota horizontal y = b de la función f(x) = (3x² - 2) / (x² + 4) cuando x tiende a -∞.",
+   "opciones": [
+    "-2",
+    "3",
+    "0",
+    "-∞"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El número -2 proviene de los términos independientes, no del comportamiento en el infinito.",
+    "Correcto. El límite lim_{x → -∞} (3x² - 2)/(x² + 4) equivale al cociente de coeficientes de x², que es 3/1 = 3. Por lo tanto, y = 3.",
+    "Incorrecto. El límite daría 0 solo si el denominador tuviera mayor grado que el numerador.",
+    "Incorrecto. Al ser los grados iguales, el límite no tiende a -∞ sino a una constante finita."
+   ],
+   "pistas": [
+    "Calcule lim_{x → -∞} de la función dada.",
+    "Identifique las potencias de mayor grado en el numerador y denominador.",
+    "Como ambas son x², el límite es la razón de sus coeficientes principales: 3 / 1 = 3."
+   ],
+   "operacion": "limite",
+   "expresion": "(3*x**2-2)/(x**2+4)",
+   "punto": "-oo",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-2",
+    "3",
+    "0",
+    "-oo"
+   ],
+   "tema": "t10",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "3"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 80
+}

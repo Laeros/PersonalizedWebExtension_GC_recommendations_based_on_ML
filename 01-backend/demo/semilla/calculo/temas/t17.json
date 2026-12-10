@@ -1,0 +1,309 @@
+{
+ "tema": "t17",
+ "explicacion": "La derivada de una función f en un punto x₀ representa geométricamente la pendiente m de la recta tangente a su gráfica en dicho punto, es decir, m = f'(x₀). Conociendo el punto de tangencia (x₀, y₀), donde y₀ = f(x₀), la ecuación punto-pendiente de la recta tangente es y - y₀ = m(x - x₀). Por otro lado, la recta normal es perpendicular a la recta tangente en el mismo punto de contacto; por ende, si m ≠ 0, su pendiente es m_n = -1/m, y su ecuación corresponde a y - y₀ = (-1/m)(x - x₀). Cuando dos curvas se cortan en un punto común, el ángulo de intersección θ entre ellas se define como el ángulo formado por sus respectivas rectas tangentes en ese punto. Si m₁ y m₂ son las pendientes de ambas curvas en la intersección, el ángulo agudo se determina mediante tan(θ) = |(m₂ - m₁) / (1 + m₁ · m₂)|, siempre que m₁ · m₂ ≠ -1.",
+ "ejemplo": "Dada f(x) = x² en x₀ = 1. El punto es (1, 1). La derivada es f'(x) = 2x, por lo que la pendiente tangente es m = 2(1) = 2. La recta tangente es y - 1 = 2(x - 1), es decir, y = 2x - 1. La pendiente normal es m_n = -1/2, dando la recta normal y - 1 = -1/2(x - 1), o sea, y = -x/2 + 3/2.",
+ "comprobar": [
+  {
+   "id": "t17-q1",
+   "concepto": "Ecuación de recta tangente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halla la pendiente de la recta tangente a la curva f(x) = x² - 3x + 2 en el punto donde x = 2.",
+   "opciones": [
+    "0",
+    "4",
+    "1",
+    "-1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Este valor corresponde a f(2) = 2² - 3(2) + 2 = 0, es decir, el valor de la función y no de su derivada.",
+    "Incorrecto. Este valor resulta de evaluar f'(x) olvidando restar 3, calculando solo 2(2) = 4.",
+    "Correcto. La derivada es f'(x) = 2x - 3. Evaluando en x = 2: f'(2) = 2(2) - 3 = 1.",
+    "Incorrecto. Posible error de signo al operar 2(2) - 3 o al derivar."
+   ],
+   "pistas": [
+    "Recuerda que la pendiente de la recta tangente se calcula derivando la función.",
+    "Calcula la derivada f'(x) de f(x) = x² - 3x + 2 usando reglas básicas de derivación.",
+    "Evalúa la expresión obtenida f'(x) = 2x - 3 sustituyendo x por 2."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*x - 3",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "0",
+    "4",
+    "1",
+    "-1"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1"
+   }
+  },
+  {
+   "id": "t17-q2",
+   "concepto": "Ecuación de recta normal",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula la pendiente de la recta normal a la curva f(x) = x³ en x = 1.",
+   "opciones": [
+    "3",
+    "-3",
+    "-1/3",
+    "1/3"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Se calculó la pendiente de la recta tangente f'(1) = 3 en lugar de la normal.",
+    "Incorrecto. Se tomó el opuesto de la pendiente tangente (-m) sin invertir la fracción.",
+    "Correcto. La derivada es f'(x) = 3x², por lo que la pendiente tangente en x = 1 es m = 3. La pendiente normal es m_n = -1/m = -1/3.",
+    "Incorrecto. Se tomó el inverso positivo (1/m) olvidando el signo negativo de perpendicularidad."
+   ],
+   "pistas": [
+    "La recta normal es perpendicular a la recta tangente en el punto de contacto.",
+    "Encuentra primero la pendiente de la recta tangente derivando f(x) y evaluando en x = 1.",
+    "Aplica la relación m_normal = -1 / m_tangente con m_tangente = 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "-1/(3*x**2)",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "-3",
+    "-1/3",
+    "1/3"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1/3"
+   }
+  },
+  {
+   "id": "t17-q3",
+   "concepto": "Ecuación de recta tangente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determina el valor de la ordenada al origen b en la ecuación y = mx + b de la recta tangente a f(x) = x² + 1 en x = 1.",
+   "opciones": [
+    "2",
+    "-1",
+    "1",
+    "0"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 2 corresponde a la pendiente m o al valor de f(1), no a la ordenada al origen b.",
+    "Incorrecto. Error común al despejar la constante en la ecuación punto-pendiente.",
+    "Incorrecto. 1 es el valor constante de la función original o el valor de x, no la ordenada b.",
+    "Correcto. f(1) = 2 y f'(x) = 2x, luego m = 2. La recta tangente es y - 2 = 2(x - 1), es decir, y = 2x + 0. Por ende b = 0."
+   ],
+   "pistas": [
+    "Halla el punto de tangencia (1, f(1)) y la pendiente m = f'(1).",
+    "Escribe la recta tangente en la forma y - y₀ = m(x - x₀) y simplifícala a y = mx + b.",
+    "Con (x₀, y₀) = (1, 2) y m = 2, despeja y en y - 2 = 2(x - 1) para identificar el término independiente."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(x**2 + 1) - (2*x)*(x)",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2",
+    "-1",
+    "1",
+    "0"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "0"
+   }
+  },
+  {
+   "id": "t17-q4",
+   "concepto": "Ecuación de recta normal",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Encuentra el valor de la ordenada al origen b en la recta normal y = mx + b a la curva f(x) = 2x² en el punto (1, 2).",
+   "opciones": [
+    "-9/4",
+    "9/4",
+    "7/4",
+    "2"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Error de signo al operar los términos independientes.",
+    "Correcto. f'(x) = 4x, por lo que m = 4. La pendiente normal es m_n = -1/4. La recta normal es y - 2 = -1/4(x - 1) => y = -1/4 x + 1/4 + 2 = -1/4 x + 9/4. Así, b = 9/4.",
+    "Incorrecto. Ocurre al restar 1/4 en lugar de sumarlo: 2 - 1/4 = 7/4.",
+    "Incorrecto. Se tomó simplemente y₀ = 2 sin sumarle el término resultante de la multiplicación."
+   ],
+   "pistas": [
+    "Calcula la pendiente normal m_n = -1 / f'(1).",
+    "Usa la fórmula punto-pendiente: y - 2 = m_n(x - 1).",
+    "Sustituye m_n = -1/4 y calcula 2 - (-1/4)(1) = 2 + 1/4."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2 - (-1/4)*1",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-9/4",
+    "9/4",
+    "7/4",
+    "2"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "9/4"
+   }
+  },
+  {
+   "id": "t17-q5",
+   "concepto": "Ecuación de recta tangente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Halla los valores de x donde la recta tangente a la curva f(x) = x³ - 3x es horizontal.",
+   "opciones": [
+    "-3, 3",
+    "0, 1",
+    "0",
+    "-1, 1"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Error algebraico al despejar 3x² = 3 como x² = 9.",
+    "Incorrecto. Se consideró erróneamente x = 0 como punto crítico y solo la raíz positiva.",
+    "Incorrecto. Corresponde a una raíz de f(x) = 0, no de la derivada f'(x) = 0.",
+    "Correcto. Una recta tangente es horizontal si f'(x) = 0. f'(x) = 3x² - 3 = 0 => 3(x² - 1) = 0 => x = ±1."
+   ],
+   "pistas": [
+    "Una recta es horizontal cuando su pendiente es igual a cero.",
+    "Deriva f(x) e iguala dicha derivada a 0.",
+    "Resuelve la ecuación cuadrática 3x² - 3 = 0."
+   ],
+   "operacion": "resolver",
+   "expresion": "3*x**2 - 3",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-3, 3",
+    "0, 1",
+    "0",
+    "-1, 1"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{-1, 1}"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t17-q6",
+   "concepto": "Ángulo de intersección entre curvas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula el valor de tan(θ), donde θ es el ángulo agudo de intersección entre las curvas y = x² e y = x en el punto (1, 1).",
+   "opciones": [
+    "3",
+    "1/2",
+    "1",
+    "1/3"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Se invirtió la fracción, calculando (1 + m₁·m₂) / |m₁ - m₂|.",
+    "Incorrecto. Error en el cálculo del denominador, usando 1 + 1 en vez de 1 + m₁·m₂.",
+    "Incorrecto. Ocurre si se olvida el denominador y solo se resta el numerador |2 - 1| = 1.",
+    "Correcto. Las derivadas son m₁ = 2x evaluada en 1 (m₁ = 2) y m₂ = 1. Entonces tan(θ) = |(2 - 1) / (1 + 2·1)| = |1 / 3| = 1/3."
+   ],
+   "pistas": [
+    "Obtén las pendientes m₁ y m₂ de ambas curvas derivando y evaluando en x = 1.",
+    "Aplica la fórmula tan(θ) = |(m₁ - m₂) / (1 + m₁ · m₂)|.",
+    "Sustituye m₁ = 2 y m₂ = 1 en la fórmula: |2 - 1| / (1 + 2(1))."
+   ],
+   "operacion": "evaluar",
+   "expresion": "Abs(2 - 1)/(1 + 2*1)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "1/2",
+    "1",
+    "1/3"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1/3"
+   }
+  },
+  {
+   "id": "t17-r1q1",
+   "concepto": "Ecuación de recta normal",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determina el punto de corte con el eje x (abscisa en el origen) de la recta normal a la curva f(x) = x² en el punto (1, 1).",
+   "opciones": [
+    "x = 1",
+    "x = -3",
+    "x = 3",
+    "x = 3/2"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El valor x = 1 es la abscisa del punto de tangencia original, no el lugar donde la recta normal interseca al eje x.",
+    "Incorrecto. Este valor proviene de un error de signo al despejar la ecuación -x/2 + 3/2 = 0.",
+    "Correcto. La derivada es f'(x) = 2x, por lo que en x = 1 la pendiente tangente es m_T = 2 y la pendiente normal es m_N = -1/2. La ecuación de la normal es y - 1 = -1/2(x - 1), que simplifica a y = -x/2 + 3/2. Al hacer y = 0, se resuelve -x/2 + 3/2 = 0, obteniendo x = 3.",
+    "Incorrecto. El valor 3/2 corresponde a la ordenada en el origen (corte con el eje y, cuando x = 0), no a la abscisa en el origen."
+   ],
+   "pistas": [
+    "Recuerda que la recta normal es perpendicular a la tangente en el punto dado, y que el corte con el eje x ocurre cuando la coordenada y vale cero.",
+    "Calcula f'(1) para conocer la pendiente tangente, halla la pendiente perpendicular m_N = -1/f'(1) y formula la ecuación punto-pendiente de la recta normal.",
+    "La ecuación de la recta normal es y - 1 = -1/2(x - 1), equivalente a y = -x/2 + 3/2. Ahora sustituye y = 0 y despeja el valor de x."
+   ],
+   "operacion": "resolver",
+   "expresion": "-x/2 + 3/2",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "-3",
+    "3",
+    "3/2"
+   ],
+   "tema": "t17",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3}"
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t17-q7",
+   "etapa": 3,
+   "motivo": "SymPy: la respuesta no coincide"
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 8,
+  "aceptadas_primera_ronda": 6,
+  "aceptadas": 7,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.8-flash",
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 301
+}

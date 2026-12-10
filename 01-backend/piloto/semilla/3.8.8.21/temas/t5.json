@@ -1,0 +1,225 @@
+{
+ "tema": "t5",
+ "explicacion": "Las herramientas para la construcción de ontologías son software especializado que facilita el diseño, desarrollo y gestión de modelos semánticos basados en estándares como OWL. Entre las aplicaciones más destacadas se encuentra Protégé, un entorno de código abierto ampliamente utilizado en la Web Semántica. Para trabajar con estas herramientas, es fundamental comprender su Interfaz, la cual organiza visualmente elementos como clases, propiedades e individuos. Asimismo, el proceso de desarrollo se beneficia enormemente de la Importación de ontologías previas para reutilizar conocimiento ya existente y de la Exportación del modelo final en diversos formatos normalizados como RDF/XML o Turtle, asegurando así la interoperabilidad entre diferentes sistemas y aplicaciones.",
+ "ejemplo": "Ejemplo resuelto: Al iniciar Protégé, se utiliza la opción de importar una ontología externa de la Schema.org mediante URL para integrarla al proyecto actual. Luego, se modelan las clases personalizadas en la interfaz y finalmente se exporta el trabajo completo en formato RDF/XML para ser utilizado en una aplicación web semántica.",
+ "comprobar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Protégé",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es Protégé en el contexto de la Web Semántica?",
+   "opciones": [
+    "Un lenguaje de programación basado en Java para consultar bases de datos relacionales.",
+    "Una herramienta software de código abierto para la construcción y gestión de ontologías.",
+    "Un formato gráfico para representar bases de datos NoSQL.",
+    "Un servidor web utilizado exclusivamente para alojar páginas HTML semánticas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Protégé no es un lenguaje de programación, sino una aplicación de escritorio con interfaz gráfica.",
+    "Correcto. Protégé es el editor y herramienta principal de código abierto para crear ontologías.",
+    "Incorrecto. No maneja bases de datos NoSQL, sino modelos de conocimiento basados en ontologías y OWL.",
+    "Incorrecto. No es un servidor web, es una aplicación orientada al diseño ontológico."
+   ],
+   "pistas": [
+    "Piensa en el software más popular mencionado en el curso para diseñar ontologías.",
+    "Es una aplicación gráfica descargable que soporta el lenguaje OWL.",
+    "Es la herramienta central estudiada para la ingeniería ontológica."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q2",
+   "concepto": "Interfaz",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de las pestañas o paneles principales en la interfaz de Protégé?",
+   "opciones": [
+    "Ejecutar servidores de bases de datos relacionales en segundo plano.",
+    "Compilar código fuente en Java para crear aplicaciones móviles.",
+    "Traducir automáticamente texto natural a lenguajes de marcado como HTML.",
+    "Permitir la gestión visual y estructurada de clases, propiedades e individuos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No administra motores de bases de datos relacionales.",
+    "Incorrecto. Protégé no compila aplicaciones móviles.",
+    "Incorrecto. Su propósito no es traducir HTML, sino gestionar entidades semánticas.",
+    "Correcto. La interfaz está diseñada para organizar y manipular los componentes básicos de la ontología."
+   ],
+   "pistas": [
+    "Se relaciona con cómo el usuario interactúa visualmente con los elementos del modelo.",
+    "Permite ver las jerarquías de clases y propiedades.",
+    "Organiza las vistas para crear la estructura de la ontología."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Importación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Para qué se utiliza la función de importación en una herramienta de construcción de ontologías?",
+   "opciones": [
+    "Para convertir imágenes PNG en grafos semánticos RDF.",
+    "Para incorporar ontologías o vocabularios externos ya existentes y reutilizar su conocimiento.",
+    "Para eliminar todos los datos duplicados de una base de datos local automáticamente.",
+    "Para enviar la ontología finalizada a un servidor remoto mediante FTP."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No convierte imágenes a grafos.",
+    "Correcto. La importación permite integrar vocabularios externos para fomentar la reutilización.",
+    "Incorrecto. No es una función de limpieza de bases de datos locales.",
+    "Incorrecto. Eso correspondería a una función de publicación o exportación."
+   ],
+   "pistas": [
+    "Piense en la ventaja de no reinventar la rueda al diseñar modelos semánticos.",
+    "Consiste en traer contenido creado por terceros a su espacio de trabajo.",
+    "Permite enlazar su ontología con vocabularios estándar ya publicados."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Exportación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué acción realiza la función de exportación al finalizar el diseño de una ontología en Protégé?",
+   "opciones": [
+    "Imprime el código fuente en formato físico utilizando una impresora conectada.",
+    "Cierra el programa borrando todo el historial de cambios recientes.",
+    "Transforma la ontología en una hoja de cálculo de Microsoft Excel sin metadatos.",
+    "Guarda y transforma el modelo en formatos estándar como RDF/XML o Turtle para su distribución."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No está diseñado para imprimir documentos físicos.",
+    "Incorrecto. Exportar no borra el historial de la aplicación.",
+    "Incorrecto. No convierte el modelo a simples planillas sin estructura semántica.",
+    "Correcto. Permite serializar el modelo en formatos estándar de la Web Semántica."
+   ],
+   "pistas": [
+    "Se usa al terminar el modelo para que otros sistemas puedan leerlo.",
+    "Involucra formatos estandarizados basados en web.",
+    "Permite generar archivos con extensiones como .owl o .ttl."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Protégé",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si un equipo de desarrollo necesita modelar una jerarquía compleja utilizando el estándar OWL y validarla mediante razonadores lógicos, ¿por qué elegirían Protégé?",
+   "opciones": [
+    "Porque ofrece soporte nativo para OWL, editores visuales y conectividad con razonadores.",
+    "Porque automatiza la creación de código fuente en C++ para sistemas embebidos.",
+    "Porque permite diseñar interfaces gráficas de usuario para páginas web en JavaScript.",
+    "Porque es un gestor de bases de datos relacionales optimizado para consultas SQL masivas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Protégé destaca precisamente por su soporte completo para OWL y razonadores lógicos.",
+    "Incorrecto. No genera código en C++ para hardware.",
+    "Incorrecto. No crea interfaces web en JavaScript.",
+    "Incorrecto. No es un gestor de bases de datos relacionales ni usa SQL."
+   ],
+   "pistas": [
+    "Analice las tecnologías principales estudiadas en la Unidad II del curso.",
+    "El software debe entender lenguajes basados en descripciones lógicas.",
+    "Busca una herramienta especializada en ontologías y razonamiento."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q6",
+   "concepto": "Interfaz",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Un estudiante evalúa la usabilidad de una herramienta para ontologías y nota que su interfaz facilita la creación rápida de subclases y la asignación de dominios y rangos mediante paneles dedicados. ¿Qué impacto tiene esto en el proceso de desarrollo?",
+   "opciones": [
+    "Impide que se puedan importar ontologías externas de forma correcta.",
+    "Obliga a escribir todo el código OWL de forma manual sin ayuda visual.",
+    "Reduce la complejidad del modelado y agiliza la construcción de la taxonomía.",
+    "Elimina por completo la necesidad de conocer los fundamentos de la lógica descriptiva."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Una buena interfaz potencia la importación, no la bloquea.",
+    "Incorrecto. Precisamente evita tener que codificar todo en texto plano manualmente.",
+    "Correcto. Una buena interfaz simplifica las tareas repetitivas y ayuda a estructurar mejor el conocimiento.",
+    "Incorrecto. Conocer la lógica sigue siendo necesario aunque la interfaz sea amigable."
+   ],
+   "pistas": [
+    "Piense en cómo una interfaz intuitiva ayuda al diseñador de ontologías.",
+    "Facilita organizar clases y propiedades sin errores sintácticos graves.",
+    "Mejora la eficiencia en la ingeniería ontológica."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Importación",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para diseñar una nueva ontología sobre biodiversidad marina reutilizando taxonomías biológicas ya existentes en la web, ¿qué estrategia de construcción debe implementar utilizando las herramientas vistas?",
+   "opciones": [
+    "Crear el proyecto base en Protégé e importar los vocabularios externos relevantes antes de definir clases propias.",
+    "Exportar la ontología vacía a un formato gráfico y traducirla manualmente a lenguaje HTML.",
+    "Programar un sistema operativo desde cero para almacenar los datos biológicos en archivos de texto.",
+    "Descartar las herramientas especializadas y modelar todo exclusivamente mediante consultas SPARQL."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La estrategia de integración correcta implica iniciar el proyecto e importar vocabularios previos.",
+    "Incorrecto. Exportar un archivo vacío no ayuda a integrar conocimiento externo.",
+    "Incorrecto. Programar un sistema operativo no tiene relación con construir ontologías.",
+    "Incorrecto. SPARQL es un lenguaje de consulta, no una herramienta para construir o importar la estructura inicial."
+   ],
+   "pistas": [
+    "Considere el principio de reutilización en la ingeniería ontológica.",
+    "Debe traer contenido externo hacia su espacio de trabajo inicial.",
+    "Integre vocabularios existentes al inicio de su modelado en la herramienta."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

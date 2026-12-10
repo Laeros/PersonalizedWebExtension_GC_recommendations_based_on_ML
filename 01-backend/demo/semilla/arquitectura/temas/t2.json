@@ -1,0 +1,225 @@
+{
+ "tema": "t2",
+ "explicacion": "Las vistas arquitectónicas son representaciones simplificadas y parciales de un sistema de software que permiten abstraer la complejidad del diseño. Debido a que una sola representación no puede capturar todas las decisiones de diseño arquitectónico, la arquitectura se organiza en diferentes vistas de software. Cada vista se enfoca en aspectos específicos del sistema, como la estructura de módulos, la interacción entre componentes o la asignación de elementos en la infraestructura de despliegue. El modelado de vistas facilita la comunicación clara entre los interesados, permitiendo que desarrolladores, evaluadores y clientes entiendan la representación arquitectónica sin abrumarse con detalles no relevantes para su rol. A través de este enfoque, las decisiones de diseño arquitectónico se documentan de forma coherente y estructurada, asegurando que la arquitectura responda a las necesidades funcionales y de calidad del software antes de avanzar en las etapas de implementación.",
+ "ejemplo": "Ejemplo resuelto: Al diseñar una plataforma web, el equipo decide crear una vista de módulos para organizar las clases del dominio y una vista de despliegue para representar los servidores donde se ejecutarán. ¿Por qué es necesario utilizar ambas vistas? Solución: Porque una vista individual no puede mostrar simultáneamente la estructura de código y la distribución física. La combinación de ambas permite representar diferentes perspectivas arquitectónicas del sistema para atender las necesidades de desarrolladores y administradores de sistemas.",
+ "comprobar": [
+  {
+   "id": "t2-q1",
+   "concepto": "Vistas de software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es una vista de software en el contexto de las decisiones de diseño arquitectónico?",
+   "opciones": [
+    "Una representación de un aspecto o perspectiva específica de la arquitectura del sistema.",
+    "Un archivo ejecutable que contiene la interfaz gráfica de usuario final.",
+    "Una herramienta automática de compilación y pruebas unitarias de código.",
+    "Un diagrama de secuencia detallado para cada método de las clases del sistema."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una vista de software representa una perspectiva o aspecto particular del diseño arquitectónico para gestionar su complejidad.",
+    "Incorrecto. Una vista es un artefacto de modelado o documentación arquitectónica, no el código ejecutable de la interfaz.",
+    "Incorrecto. Las herramientas de compilación y pruebas son herramientas de desarrollo, no representaciones arquitectónicas.",
+    "Incorrecto. Los diagramas de secuencia detallados a nivel de método corresponden a diseño detallado, no a la abstracción de una vista arquitectónica."
+   ],
+   "pistas": [
+    "Piensa en el propósito de documentar aspectos parciales del sistema para reducir la complejidad.",
+    "Recuerda que la arquitectura requiere abstraer diferentes perspectivas del sistema.",
+    "Una vista abstrae una perspectiva o aspecto específico del diseño arquitectónico."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q2",
+   "concepto": "Vistas de software",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es fundamental utilizar múltiples vistas de software al documentar una arquitectura?",
+   "opciones": [
+    "Porque cada vista reemplaza por completo el uso de código fuente en la etapa de programación.",
+    "Porque las normas de compilación obligan a generar una vista gráfica por cada línea de código escrita.",
+    "Porque una sola vista resulta insuficiente para capturar todas las decisiones y perspectivas de la arquitectura.",
+    "Porque el cliente requiere revisar la arquitectura únicamente a través de código fuente ejecutado."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las vistas guían la construcción del sistema, pero no reemplazan el código fuente.",
+    "Incorrecto. Las reglas de compilación no exigen vistas gráficas por línea de código; las vistas ayudan a la abstracción.",
+    "Correcto. Ninguna vista por sí sola puede mostrar todas las estructuras y decisiones arquitectónicas del sistema.",
+    "Incorrecto. Las vistas ayudan a comunicarse con diferentes interesados, abstrayendo la complejidad del código."
+   ],
+   "pistas": [
+    "Considera si un único diagrama puede mostrar a la vez servidores, código y comunicación.",
+    "Observa que diferentes interesados tienen distintas necesidades de información sobre el diseño.",
+    "Una sola vista no abarca todas las perspectivas del diseño arquitectónico."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q3",
+   "concepto": "Representación arquitectónica",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Un equipo necesita comunicar a los administradores de red cómo se distribuirán los servicios en los servidores físicos. ¿Qué objetivo cumple la representación arquitectónica en este escenario?",
+   "opciones": [
+    "Reemplazar los contratos de nivel de servicio por diagramas conceptuales de UML.",
+    "Eliminar la necesidad de tomar decisiones de diseño técnico en el proyecto.",
+    "Permitir la comunicación clara de aspectos de infraestructura con interesados específicos.",
+    "Garantizar la conversión automática del modelo arquitectónico en código binario ejecutable."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las representaciones no sustituyen acuerdos contractuales o de nivel de servicio.",
+    "Incorrecto. Al contrario, las representaciones capturan y comunican las decisiones de diseño tomadas.",
+    "Correcto. La representación arquitectónica sirve para comunicar decisiones de diseño relevantes a interesados particulares.",
+    "Incorrecto. La representación arquitectónica comunica decisiones de diseño, no genera automáticamente binarios."
+   ],
+   "pistas": [
+    "Reflexiona sobre el objetivo principal de documentar decisiones para un grupo de interesados.",
+    "Piensa en el rol de los administradores de red y su necesidad de ver la infraestructura.",
+    "La representación sirve para comunicar aspectos específicos del diseño a interesados concretos."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q4",
+   "concepto": "Representación arquitectónica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un arquitecto de software debe mostrar cómo interactúan los módulos principales durante la ejecución de una transacción. ¿Qué enfoque de representación arquitectónica debe aplicar?",
+   "opciones": [
+    "Escribir la documentación únicamente en lenguaje natural sin diagramas abstractos.",
+    "Seleccionar una vista que modele las estructuras de componentes y sus interacciones de tiempo de ejecución.",
+    "Elaborar un esquema del circuito físico de la tarjeta madre de los servidores.",
+    "Crear una representación centrada únicamente en la distribución del personal de desarrollo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El uso exclusivo de lenguaje natural carece de la precisión de modelos arquitectónicos estructurados.",
+    "Correcto. Se debe aplicar una vista adecuada para representar los elementos en ejecución y sus interacciones.",
+    "Incorrecto. El diseño de hardware de servidores escapa a la representación arquitectónica del software.",
+    "Incorrecto. La distribución del equipo es un aspecto de gestión de proyectos, no de arquitectura de software."
+   ],
+   "pistas": [
+    "Analiza qué tipo de información se necesita: módulos en ejecución e interacciones.",
+    "Descarta opciones enfocadas en hardware físico de bajo nivel o gestión de personal.",
+    "Debes elegir una vista que capture componentes e interacciones durante la ejecución."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q5",
+   "concepto": "Modelado de vistas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al revisar el modelado de vistas de un sistema, se observa que se usó un único diagrama para intentar representar las clases, las tablas de la base de datos y los servidores de despliegue. ¿Qué problema arquitectónico presenta este diseño?",
+   "opciones": [
+    "Impide que el sistema se compile correctamente al no tener archivos de código fuente.",
+    "Asegura que todos los interesados entiendan el sistema sin requerir lecturas adicionales.",
+    "Cumple perfectamente con el principio de abstracción al reducir el número de diagramas a uno solo.",
+    "Mezcla diferentes perspectivas en una sola representación, provocando sobrecarga de información y confusión."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La compilación depende del código fuente, no de los diagramas de modelado.",
+    "Incorrecto. Al contrario, la saturación de información en un diagrama dificulta la comprensión de los interesados.",
+    "Incorrecto. Combinar aspectos no afines destruye la abstracción útil y dificulta la comprensión.",
+    "Correcto. Intentar colocar toda la información en un solo modelo contraviene el propósito de las vistas, creando confusión."
+   ],
+   "pistas": [
+    "Examina la consecuencia de unir perspectivas de código, datos y despliegue en un solo lugar.",
+    "Recuerda que las vistas existen para separar preocupaciones y reducir complejidad.",
+    "Mezclar perspectivas saturadas en un solo gráfico causa sobrecarga y confusión."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t2-q6",
+   "concepto": "Modelado de vistas",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Un equipo evalúa la documentación arquitectónica de un proyecto. Descubren que solo tienen la vista de despliegue, pero carecen de una vista de módulos. ¿Es adecuada esta documentación para orientar a los desarrolladores en la construcción del software?",
+   "opciones": [
+    "No, porque la vista de despliegue solo sirve para definir el presupuesto económico del proyecto.",
+    "No, porque la vista de despliegue no muestra la organización estructural del código fuente necesaria para los desarrolladores.",
+    "Sí, porque la vista de despliegue es la única vista necesaria para construir y programar cualquier sistema.",
+    "Sí, porque los desarrolladores no necesitan conocer la estructura interna de los módulos para programar."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El objetivo de la vista de despliegue es técnico (infraestructura/ejecución), no presupuestario.",
+    "Correcto. La vista de despliegue no brinda la información de estructura modular que los desarrolladores requieren.",
+    "Incorrecto. La vista de despliegue muestra nodos de infraestructura, no estructuras de código.",
+    "Incorrecto. Los desarrolladores requieren comprender la organización modular para escribir código estructurado."
+   ],
+   "pistas": [
+    "Evalúa qué información proporciona la vista de despliegue en comparación con lo que necesita un desarrollador.",
+    "Piensa si conocer servidores te dice cómo organizar el código fuente de los módulos.",
+    "Falta la información modular clave para la programación, por lo que la documentación resulta insuficiente."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q7",
+   "concepto": "Modelado de vistas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Se le solicita proponer un plan de modelado de vistas para un nuevo sistema bancario que aborde tanto la organización del código como su distribución en la nube y las interacciones clave. ¿Qué conjunto de vistas estructuradas debe proponer?",
+   "opciones": [
+    "Un conjunto que combine una vista de módulos, una vista de componentes y conectores, y una vista de asignación o despliegue.",
+    "Un solo diagrama de clases que incluya las direcciones IP de los servidores de producción.",
+    "Un documento extenso en texto plano sin diagramas que detalle cada línea de código.",
+    "Una serie de capturas de pantalla de la interfaz gráfica de usuario en alta resolución."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Proponer vistas de módulos, componentes e interacciones (componente-conector) y asignación responde integralmente a los requerimientos.",
+    "Incorrecto. Mezclar direcciones IP en un diagrama de clases contraviene el principio de separación de vistas.",
+    "Incorrecto. Un texto plano sin representaciones ni vistas estructuradas no constituye un modelo arquitectónico.",
+    "Incorrecto. Las capturas de interfaz no modelan la arquitectura ni la estructura de código o despliegue."
+   ],
+   "pistas": [
+    "Diseña una propuesta integradora que cubra las tres necesidades: código, ejecución y distribución.",
+    "Busca una solución que contemple la separación adecuada de perspectivas en distintas vistas.",
+    "La combinación adecuada incluye vistas de módulos, de componente-conector y de asignación/despliegue."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 162
+}

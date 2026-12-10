@@ -1,0 +1,225 @@
+{
+ "tema": "t4",
+ "explicacion": "La identificación de objetos en la Gestión de la Configuración del Software (GCS) consiste en seleccionar, nombrar y organizar formalmente todos los artefactos generados durante el ciclo de vida del software para mantener su trazabilidad y control. Un ítem de configuración de software (SCI o Software Configuration Item) es cualquier elemento de trabajo que se coloca formalmente bajo control de configuración, como documentos de requisitos, código fuente o casos de prueba. Para diferenciar cada objeto de manera unívoca, se emplean esquemas de nomenclatura estandarizados que combinan metadatos como tipo de artefacto, subsistema y versión. Finalmente, estos elementos no se gestionan de forma aislada, sino mediante una estructura de configuración que modela las relaciones jerárquicas y de dependencia entre los distintos SCIs. De esta manera, el equipo puede rastrear cómo se compone un producto completo, qué partes dependen de otras y cómo impacta cualquier modificación realizada en un elemento sobre el resto del sistema.",
+ "ejemplo": "En un sistema de ventas, se define como Ítem de Configuración (SCI) al módulo de pagos. Siguiendo el esquema de nomenclatura estándar 'PROY-MOD-TIPO-VER', su código fuente recibe el identificador unívoco 'SISVEN-PAG-SRC-v1.0'. A nivel de estructura de configuración, este SCI se ubica como un nodo hijo dependiente del componente general 'SISVEN-NUCLEO-v1.0' y se asocia jerárquicamente a su documento de especificación 'SISVEN-PAG-REQ-v1.0'.",
+ "comprobar": [
+  {
+   "id": "t4-q1",
+   "concepto": "Ítems de configuración (SCI)",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un Ítem de Configuración de Software (SCI) en el contexto de la GCS?",
+   "opciones": [
+    "Cualquier artefacto de software seleccionado formalmente para ser puesto bajo control de configuración.",
+    "Una herramienta automatizada exclusiva para compilar código fuente en el servidor.",
+    "Un defecto reportado por los usuarios finales durante las pruebas de aceptación.",
+    "Un desarrollador asignado temporalmente como líder de cambios en el proyecto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un SCI es una entidad o artefacto producido durante el ciclo de vida que se coloca bajo control de versiones y cambios formal.",
+    "Incorrecto. Las herramientas de compilación son utilidades de software, no los ítems o artefactos producidos que se controlan.",
+    "Incorrecto. Un reporte de defecto o bug es una incidencia de seguimiento, no la definición conceptual de un SCI.",
+    "Incorrecto. Los desarrolladores son roles humanos dentro del equipo, no ítems de configuración del producto software."
+   ],
+   "pistas": [
+    "Piensa en los artefactos y entregables producidos durante el desarrollo de software.",
+    "Recuerda qué tipo de elementos tangibles o digitales requieren control de versiones formal.",
+    "Se trata de los documentos, modelos o código que el equipo decide someter formalmente a control."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q2",
+   "concepto": "Ítems de configuración (SCI)",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de los siguientes elementos suele catalogarse comúnmente como un SCI?",
+   "opciones": [
+    "El modelo de computadora utilizado por el programador.",
+    "El documento de especificación de requisitos del sistema.",
+    "El horario de ingreso y salida del personal del proyecto.",
+    "La factura de compra de las licencias de oficina."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El modelo de computadora es hardware general de soporte y no un producto software o artefacto del sistema desarrollado.",
+    "Correcto. Los documentos de requisitos son artefactos clave del ciclo de vida del software sujetos a evolución y control de versiones.",
+    "Incorrecto. Los horarios del personal son registros administrativos y no forman parte del software ni de su configuración.",
+    "Incorrecto. Las facturas son comprobantes contables y no elementos que compongan el producto de software bajo GCS."
+   ],
+   "pistas": [
+    "Identifica cuál de las opciones corresponde a un artefacto del ciclo de vida del software.",
+    "Considera qué documento técnico define las funciones del software y cambia durante el proyecto.",
+    "Busca el entregable técnico que especifica lo que el sistema debe hacer."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q3",
+   "concepto": "Esquemas de nomenclatura",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el propósito fundamental de un esquema de nomenclatura en la GCS?",
+   "opciones": [
+    "Asignar contraseñas de seguridad a los integrantes del equipo.",
+    "Garantizar que todo el código fuente se compile sin errores sintácticos.",
+    "Reducir automáticamente el tamaño en disco de los archivos fuente.",
+    "Identificar de manera unívoca y estandarizada cada objeto de configuración."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La seguridad y autenticación mediante contraseñas es ajena a la convención de nombres de los artefactos.",
+    "Incorrecto. La ausencia de errores de compilación depende de la sintaxis del lenguaje y del compilador, no del nombre asignado al archivo.",
+    "Incorrecto. El esquema de nombres no realiza tareas de compresión ni optimización de espacio en disco.",
+    "Correcto. La nomenclatura establece reglas consistentes para nombrar y distinguir sin ambigüedades cada ítem y versión dentro de la GCS."
+   ],
+   "pistas": [
+    "Observa la palabra 'nomenclatura' y su relación directa con los nombres.",
+    "Piensa en cómo evitar confusiones cuando existen miles de archivos en un proyecto.",
+    "La meta principal es brindar una identificación clara, única y reconocible a cada artefacto."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q4",
+   "concepto": "Esquemas de nomenclatura",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué información suele incluirse comúnmente en el identificador de un SCI bajo un esquema de nomenclatura?",
+   "opciones": [
+    "El identificador del proyecto, tipo de artefacto y número de versión.",
+    "El porcentaje de batería del equipo del desarrollador.",
+    "La dirección IP pública de la pasarela de pagos.",
+    "El salario asignado al desarrollador que redactó el artefacto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los esquemas formales habitualmente combinan el proyecto, el tipo de objeto (código, diseño, prueba) y la versión correspondiente.",
+    "Incorrecto. El estado de la batería es un parámetro efímero de hardware sin pertinencia alguna en la nomenclatura.",
+    "Incorrecto. Las direcciones de red corresponden a la infraestructura y configuración de despliegue, no al nombre del ítem.",
+    "Incorrecto. Los datos salariales son privados de recursos humanos y carecen de relevancia técnica en el nombre de un ítem."
+   ],
+   "pistas": [
+    "Revisa qué metadatos permiten reconocer qué es el archivo y a qué proyecto pertenece.",
+    "Un buen nombre describe el artefacto, a qué sistema corresponde y en qué revisión está.",
+    "Combina el código del sistema, la categoría del archivo y su versión."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q5",
+   "concepto": "Estructura de configuración",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué representa la estructura de configuración en la identificación de objetos?",
+   "opciones": [
+    "La lista de precios de mercado de los productos de la competencia.",
+    "Las relaciones jerárquicas y de dependencia existentes entre los distintos ítems de configuración.",
+    "El contrato de trabajo firmado por el cliente al inicio del proyecto.",
+    "El diagrama de circuito eléctrico del servidor de base de datos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El estudio de mercado de la competencia corresponde a ventas y marketing, no a la organización interna de los SCIs.",
+    "Correcto. La estructura de configuración modela cómo se interconectan, descomponen y relacionan jerárquicamente los SCIs que forman el producto.",
+    "Incorrecto. Los contratos comerciales son documentos legales que no representan la arquitectura ni vínculos entre ítems del software.",
+    "Incorrecto. Los circuitos eléctricos son parte de la ingeniería electrónica/hardware y no de la estructura lógica de GCS."
+   ],
+   "pistas": [
+    "Considera el término 'estructura' y cómo se organizan las partes de un todo.",
+    "Piensa en cómo se relacionan entre sí módulos, especificaciones y componentes.",
+    "Se refiere al modelo o árbol que muestra las dependencias y jerarquías entre SCIs."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t4-q6",
+   "concepto": "Estructura de configuración",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la forma gráfica o conceptual más común para representar una estructura de configuración?",
+   "opciones": [
+    "Una gráfica circular de gastos mensuales de oficina.",
+    "Una onda senoidal de voltaje de la fuente de alimentación.",
+    "Un árbol o grafo jerárquico de composición y dependencias.",
+    "Un mapa geográfico de la ciudad donde opera el servidor."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Las gráficas circulares financieras reflejan costos, no dependencias estructurales entre artefactos de software.",
+    "Incorrecto. Las ondas senoidales corresponden a mediciones de corriente eléctrica en hardware.",
+    "Correcto. Generalmente se modela mediante árboles o grafos dirigidos donde los nodos representan SCIs y las aristas sus relaciones de dependencia.",
+    "Incorrecto. Los mapas geográficos ubican posiciones físicas y no relaciones lógicas entre componentes de software."
+   ],
+   "pistas": [
+    "Piensa en cómo se muestra la descomposición de un sistema en módulos y submódulos.",
+    "Recuerda las estructuras de datos que manejan relaciones padre-hijo.",
+    "Es un grafo o árbol que parte del sistema global y se ramifica hacia sus partes componentes."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t4-q7",
+   "concepto": "Ítems de configuración (SCI)",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿A partir de qué momento un artefacto pasa a ser gestionado formalmente como un SCI?",
+   "opciones": [
+    "En el instante en que se compra la licencia del sistema operativo.",
+    "Únicamente cuando el producto final es dado de baja y descontinuado.",
+    "Cada vez que un programador enciende su computadora de trabajo.",
+    "Cuando es identificado y formalmente incorporado a la línea base de la configuración."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La adquisición del sistema operativo es previa e independiente de los artefactos creados y controlados en el proyecto.",
+    "Incorrecto. Cuando el producto se retira finaliza su soporte, mientras que la gestión de SCIs ocurre durante el desarrollo y mantenimiento.",
+    "Incorrecto. El encendido de equipos es una acción operativa rutinaria que no determina el estatus formal de un artefacto.",
+    "Correcto. Un artefacto se gestiona como SCI al ser identificado formalmente y aprobado para integrarse al control de configuración (línea base)."
+   ],
+   "pistas": [
+    "Considera el concepto de 'control formal' en la GCS.",
+    "Piensa en el momento en que un artefacto se aprueba y se protege contra cambios no autorizados.",
+    "Ocurre cuando el elemento se define formalmente y se incluye en una línea base aprobada."
+   ],
+   "tema": "t4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 72
+}

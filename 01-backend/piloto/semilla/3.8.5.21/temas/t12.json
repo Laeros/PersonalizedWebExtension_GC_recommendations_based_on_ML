@@ -1,0 +1,225 @@
+{
+ "tema": "t12",
+ "explicacion": "Las preguntas de investigación orientan el rumbo del estudio y establecen qué se desea conocer exactamente. En el proceso de formulación, estas interrogantes deben ser claras, específicas y alcanzables dentro de la metodología seleccionada, evitando términos ambiguos o juicios de valor. Al analizar un problema, las preguntas descomponen la dificultad principal en partes manejables, relacionándose directamente con los objetivos, las variables y las hipótesis planteadas. Una adecuada formulación permite delimitar el alcance del trabajo, asegurando que la recolección y el análisis de datos respondan de manera directa a la incertidumbre inicial planteada en la investigación científica.",
+ "ejemplo": "Problema: La lentitud en los servidores de una empresa afecta la atención al cliente. Pregunta formulada: ¿De qué manera la implementación de un algoritmo de balanceo de carga reduce el tiempo de respuesta del servidor web en la empresa X?",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Preguntas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál es la función principal de las preguntas de investigación dentro de un estudio científico?",
+   "opciones": [
+    "Resumir la bibliografía leída en las bases de datos.",
+    "Demostrar que el problema no tiene solución técnica.",
+    "Reemplazar por completo la necesidad de plantear una hipótesis.",
+    "Guiar y delimitar el propósito central que el estudio busca resolver."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Eso corresponde al marco teórico o revisión de literatura, no a la pregunta.",
+    "Incorrecta. La investigación busca proponer soluciones, no afirmar que no las hay.",
+    "Incorrecta. Las preguntas y las hipótesis son complementarias, no se reemplazan.",
+    "Correcta. Las preguntas guían y delimitan el propósito central del estudio."
+   ],
+   "pistas": [
+    "Piensa en qué aspecto del estudio se encarga de orientar la dirección general.",
+    "Relaciona la pregunta con el propósito central del investigador.",
+    "La opción correcta menciona guiar y delimitar el propósito."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q2",
+   "concepto": "Formulación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué criterio es fundamental al momento de realizar la formulación de una pregunta de investigación?",
+   "opciones": [
+    "Plantearse utilizando adjetivos subjetivos y opiniones personales.",
+    "Estar redactada exclusivamente en formato de exclamación.",
+    "Ser clara, específica y susceptible de ser respondida empíricamente.",
+    "Ser lo suficientemente amplia para abarcar cualquier disciplina científica."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Deben evitarse los juicios de valor y la subjetividad.",
+    "Incorrecta. Las preguntas de investigación siempre son interrogativas.",
+    "Correcta. Una buena formulación debe ser clara, específica y empíricamente abordable.",
+    "Incorrecta. La delimitación es clave; no debe ser excesivamente amplia."
+   ],
+   "pistas": [
+    "Considera las características de claridad y medición.",
+    "Una buena formulación evita la ambigüedad y facilita la recolección de datos.",
+    "La opción correcta destaca la claridad y la respuesta empírica."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Preguntas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar un problema complejo, ¿cómo deben estructurarse las preguntas secundarias o específicas?",
+   "opciones": [
+    "Cambiando de tema radicalmente respecto a la pregunta principal.",
+    "Repitiendo exactamente la misma pregunta principal tres veces.",
+    "Descomponiendo el problema principal en subcomponentes medibles.",
+    "Agregando suposiciones falsas para confundir al lector."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Deben mantener congruencia con el problema central.",
+    "Incorrecta. Repetir la pregunta no aporta valor analítico.",
+    "Correcta. Las preguntas secundarias descomponen el problema central en aspectos específicos.",
+    "Incorrecta. Las suposiciones falsas invalidan el rigor científico."
+   ],
+   "pistas": [
+    "Piensa en dividir el todo en partes más pequeñas.",
+    "Las subpreguntas abordan aspectos particulares del problema principal.",
+    "La opción correcta habla de descomponer el problema en subcomponentes."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Formulación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál de los siguientes enunciados representa un error frecuente en la formulación de preguntas de investigación?",
+   "opciones": [
+    "Delimitar claramente el tiempo, el espacio y las variables.",
+    "Utilizar preguntas que implican juicios de valor o respuestas de 'sí' o 'no' simples.",
+    "Vincular la pregunta directamente con los objetivos del estudio.",
+    "Alinear la interrogante con la metodología cuantitativa o cualitativa elegida."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecta. Delimitar tiempo y espacio es una buena práctica, no un error.",
+    "Correcta. Las preguntas que se responden con un simple 'sí' o 'no' o que usan juicios de valor son errores comunes.",
+    "Incorrecta. Vincular con objetivos es correcto.",
+    "Incorrecta. Alinear con la metodología es necesario."
+   ],
+   "pistas": [
+    "Busca aquella opción que describa una práctica deficiente o inadecuada.",
+    "Evita preguntas cerradas que no permitan un análisis profundo.",
+    "La opción correcta señala el uso de preguntas cerradas o con juicios de valor."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q5",
+   "concepto": "Preguntas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si una investigación busca relacionar las variables 'tiempo de carga' y 'satisfacción del usuario', ¿cómo debe reflejarse esto en la pregunta?",
+   "opciones": [
+    "Preguntando explícitamente por la relación o impacto entre ambas variables.",
+    "Describiendo la historia de la computación sin mencionar las variables.",
+    "Indagando sobre el presupuesto financiero de una empresa externa.",
+    "Preguntando únicamente por la biografía del creador del software."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. La pregunta debe conectar directamente las variables del estudio.",
+    "Incorrecta. La historia general no vincula el tiempo de carga con la satisfacción.",
+    "Incorrecta. El presupuesto financiero está fuera del alcance de las variables descritas.",
+    "Incorrecta. La biografía del creador no corresponde a las variables técnicas."
+   ],
+   "pistas": [
+    "La pregunta debe entrelazar los conceptos clave del problema.",
+    "Identifica dónde se mencionan las variables del enunciado.",
+    "La opción correcta pregunta por la relación entre el tiempo de carga y la satisfacción."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q6",
+   "concepto": "Formulación",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la viabilidad de una pregunta formulada, ¿qué aspecto se debe verificar obligatoriamente?",
+   "opciones": [
+    "Que la respuesta sea completamente obvia antes de iniciar.",
+    "Que ignore por completo los límites de tiempo del semestre académico.",
+    "Que requiera una inversión económica imposible de solventar.",
+    "Que existan recursos y métodos accesibles para responderla."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Si la respuesta es obvia, la investigación carece de novedad y sentido.",
+    "Incorrecta. Los límites de tiempo del sílabo y del curso deben respetarse.",
+    "Incorrecta. Una inversión imposible afecta negativamente la viabilidad.",
+    "Correcta. La viabilidad implica que se cuente con recursos, métodos y tiempo para resolverla."
+   ],
+   "pistas": [
+    "Piensa en si es posible llevar a cabo la investigación en la práctica.",
+    "La viabilidad evalúa recursos y accesibilidad.",
+    "La opción correcta menciona la existencia de recursos y métodos accesibles."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Preguntas",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué relación existe entre las preguntas de investigación y los objetivos del estudio?",
+   "opciones": [
+    "Las preguntas indican qué se quiere saber; los objetivos indican qué se quiere lograr.",
+    "Las preguntas sirven únicamente para rellenar espacio en la introducción.",
+    "No guardan ninguna relación y pertenecen a etapas totalmente aisladas.",
+    "Los objetivos siempre deben redactarse en formato de pregunta interrogativa."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Existe una correspondencia directa: la pregunta es la interrogante y el objetivo es la acción a lograr.",
+    "Incorrecta. Tienen un rol metodológico fundamental, no son de relleno.",
+    "Incorrecta. Están estrechamente alineadas en el planteamiento del problema.",
+    "Incorrecta. Los objetivos se redactan con verbos en infinitivo, no como preguntas."
+   ],
+   "pistas": [
+    "Compara la pregunta con la acción que plantea el investigador.",
+    "Una interrogante busca conocimiento; un objetivo busca una meta o logro.",
+    "La opción correcta diferencia el qué se quiere saber del qué se quiere lograr."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

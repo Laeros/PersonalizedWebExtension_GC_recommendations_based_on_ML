@@ -1,0 +1,225 @@
+{
+ "tema": "t2",
+ "explicacion": "En el ámbito de la metodología de la investigación científica, es fundamental comprender cómo se clasifican los estudios. Los tipos de investigación agrupan a los trabajos según su propósito fundamental, como la investigación básica o aplicada. Por otro lado, los niveles de investigación indican la profundidad con la que se aborda el estudio de un fenómeno o problema determinado, partiendo desde los niveles más exploratorios y descriptivos hasta los explicativos o correlacionales. Conocer estos conceptos permite al estudiante identificar correctamente la naturaleza y el alcance de cualquier trabajo académico o científico que desarrolle durante su formación profesional.",
+ "ejemplo": "Si un estudiante realiza una investigación para identificar cuáles son los lenguajes de programación más utilizados en la industria local sin manipular ninguna variable, se trata de una investigación de tipo aplicada con un nivel descriptivo.",
+ "comprobar": [
+  {
+   "id": "t2-q1",
+   "concepto": "Tipos de investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según los fundamentos de la investigación científica, ¿cómo se denominan las clasificaciones generales que agrupan a los estudios según su propósito fundamental?",
+   "opciones": [
+    "Niveles de investigación",
+    "Técnicas de recopilación",
+    "Estilos bibliográficos",
+    "Tipos de investigación"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los niveles indican la profundidad del estudio, no el propósito general de agrupación.",
+    "Incorrecto. Las técnicas son herramientas operativas para recolectar datos, no categorías de propósito.",
+    "Incorrecto. Los estilos bibliográficos corresponden a normas de redacción y citación.",
+    "Correcto. Los tipos de investigación agrupan los estudios según su propósito fundamental en la ciencia."
+   ],
+   "pistas": [
+    "Piensa en la categoría general que define el propósito de un estudio.",
+    "El enunciado menciona directamente los 'Tipos y niveles de Investigación'.",
+    "La respuesta hace referencia directa al primer concepto principal del tema."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q2",
+   "concepto": "Niveles de investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué término metodológico se utiliza para indicar la profundidad con la que se aborda el estudio de un fenómeno dentro de la investigación?",
+   "opciones": [
+    "Población y muestra",
+    "Niveles de investigación",
+    "Tipos de investigación",
+    "Variables de estudio"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Población y muestra corresponden al marco operativo del estudio.",
+    "Correcto. Los niveles de investigación indican la profundidad y el alcance con el que se estudia un problema.",
+    "Incorrecto. Los tipos se refieren al propósito general de la investigación.",
+    "Incorrecto. Las variables son propiedades que se miden o evalúan en el planteamiento del problema."
+   ],
+   "pistas": [
+    "Busca el concepto relacionado con la 'profundidad' del análisis.",
+    "Hace referencia a la escala de alcance del conocimiento científico.",
+    "Es el segundo concepto principal estudiado en el tema de la semana 2."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q3",
+   "concepto": "Tipos de investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Dentro de la clasificación general de los estudios científicos, ¿cuál de las siguientes opciones corresponde a un tipo de investigación frecuentemente mencionado en la metodología?",
+   "opciones": [
+    "Investigación en base de datos indexada",
+    "Investigación aplicada",
+    "Investigación de formato APA",
+    "Investigación con índice alfabético"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las bases de datos indexadas son fuentes de información para la revisión de literatura.",
+    "Correcto. La investigación aplicada es uno de los tipos de investigación fundamentales orientados a resolver problemas prácticos.",
+    "Incorrecto. APA es un estilo bibliográfico, no un tipo de investigación.",
+    "Incorrecto. El índice alfabético no es un tipo de investigación."
+   ],
+   "pistas": [
+    "Busca una categoría que vincule la ciencia con la solución de problemas prácticos.",
+    "Está relacionada con la competencia del perfil de egreso referida a soluciones informáticas.",
+    "Es la contraparte metodológica de la investigación básica."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q4",
+   "concepto": "Niveles de investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Señale cuál de las siguientes alternativas representa un nivel de investigación comúnmente reconocido en la literatura metodológica:",
+   "opciones": [
+    "Nivel descriptivo",
+    "Nivel de formato bibliográfico",
+    "Nivel de base de datos",
+    "Nivel de marco operativo"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El nivel descriptivo es uno de los niveles tradicionales que determinan la profundidad de un estudio.",
+    "Incorrecto. El formato bibliográfico pertenece a la redacción y citación.",
+    "Incorrecto. La base de datos es un repositorio de información, no un nivel investigativo.",
+    "Incorrecto. El marco operativo es una fase de planificación de la tesis, no un nivel de investigación."
+   ],
+   "pistas": [
+    "Piensa en cómo se describen las características de un fenómeno estudiado.",
+    "Es un nivel inicial donde se especifican propiedades o perfiles.",
+    "Empieza con la palabra 'descriptivo'."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q5",
+   "concepto": "Tipos de investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto de los tipos de investigación, ¿cuál de las siguientes opciones describe el enfoque que busca ampliar el conocimiento teórico sin buscar una aplicación práctica inmediata?",
+   "opciones": [
+    "Investigación básica",
+    "Investigación bibliográfica indexada",
+    "Investigación en base operativa",
+    "Investigación de estilo APA"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La investigación básica o pura busca acrecentar el conocimiento teórico sin fines prácticos inmediatos.",
+    "Incorrecto. Estar en una base indexada es una característica de búsqueda bibliográfica.",
+    "Incorrecto. El marco operativo trata sobre la ejecución y no es un tipo de investigación teórica.",
+    "Incorrecto. APA es un estilo de redacción y citación."
+   ],
+   "pistas": [
+    "Se opone conceptualmente a la investigación aplicada.",
+    "Su objetivo principal es generar teoría y conocimiento fundamental.",
+    "También se le suele llamar investigación pura."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t2-q6",
+   "concepto": "Niveles de investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué nivel de investigación se caracteriza por buscar las causas de los eventos y fenómenos físicos o sociales, respondiendo al porqué de las cosas?",
+   "opciones": [
+    "Nivel operativo de datos",
+    "Nivel explicativo",
+    "Nivel exploratorio básico",
+    "Nivel de revisión literaria"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El tratamiento de datos es parte del marco operativo final.",
+    "Correcto. El nivel explicativo busca establecer las causas de los fenómenos, yendo más allá de la descripción.",
+    "Incorrecto. El nivel exploratorio se usa cuando el tema ha sido poco estudiado, no busca explicar causas profundas.",
+    "Incorrecto. La revisión literaria pertenece a la Unidad II del curso."
+   ],
+   "pistas": [
+    "Piensa en el nivel que responde a la pregunta '¿por qué ocurre?'.",
+    "Es el nivel de mayor profundidad causal.",
+    "Su nombre deriva del verbo 'explicar'."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t2-q7",
+   "concepto": "Tipos y niveles de Investigación",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Según los contenidos específicos de la semana 2 del sílabo, ¿qué aspectos metodológicos se estudian conjuntamente en dicha sesión?",
+   "opciones": [
+    "Tipos y niveles de Investigación",
+    "Identificación y planteamiento del problema",
+    "Búsqueda en bases de datos indexadas",
+    "Diseño del marco operativo"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La semana 2 del sílabo aborda explícitamente los tipos y niveles de investigación.",
+    "Incorrecto. El planteamiento del problema corresponde a la Unidad III.",
+    "Incorrecto. La búsqueda en bases de datos corresponde a la Unidad II.",
+    "Incorrecto. El diseño del marco operativo corresponde a la Unidad IV."
+   ],
+   "pistas": [
+    "Revisa el título exacto del tema de la semana 2 en el sílabo.",
+    "El enunciado de la pregunta repite la cita textual del sílabo para este concepto.",
+    "Son los dos pilares conceptuales evaluados en esta actividad."
+   ],
+   "tema": "t2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 24
+}

@@ -1,0 +1,106 @@
+{
+ "unidad": "I",
+ "caso": "En el proyecto de desarrollo del sistema bancario SafeBank, la empresa TechSoft establece el Plan de gestión de la configuración para definir el control del proyecto. Durante las distintas Fases de desarrollo del Ciclo de vida del software, el Administrador de Configuración (cumpliendo sus Roles y responsabilidades) identifica los Ítems de configuración (SCI), tales como código fuente y manuales de usuario. Para organizar los elementos, aplica Esquemas de nomenclatura estandarizados y define la Estructura de configuración. Asimismo, establece la Definición de línea base en Puntos de control clave, diferenciando los Tipos de líneas base para asegurar la trazabilidad mediante las Actividades de la GCS.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Ítems de configuración (SCI)",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto de la empresa TechSoft expuesto en el caso, ¿cuál de las siguientes opciones define correctamente a un Ítem de Configuración de Software (SCI)?",
+   "opciones": [
+    "Un reporte de estado financiero producido únicamente al finalizar la auditoría externa.",
+    "Una métrica de ejecución de pruebas que mide el rendimiento del servidor bancario.",
+    "Un artefacto o elemento de software formalmente identificado que se gestiona como una unidad única dentro de la GCS.",
+    "Un cambio de código no registrado que realizan los programadores de forma informal."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta porque un reporte financiero no constituye la definición de un ítem de configuración de software.",
+    "Es incorrecta porque las métricas de pruebas evalúan la calidad o rendimiento, no definen un SCI en sí.",
+    "Es correcta porque un SCI (Software Configuration Item) es cualquier artefacto de software identificado y gestionado como una unidad dentro de la GCS.",
+    "Es incorrecta porque la GCS busca justamente evitar cambios no registrados o informales."
+   ],
+   "pistas": [
+    "Piensa en la unidad fundamental que se identifica y controla dentro de la gestión de configuración.",
+    "Recuerda que abarca elementos como código fuente o manuales que se administran individualmente.",
+    "Identifica la opción que describe a un artefacto gestionado como unidad en la GCS."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "Definición de línea base",
+   "nivel_bloom": "Recordar",
+   "enunciado": "De acuerdo con el caso de estudio de SafeBank, ¿qué constituye formalmente una Línea Base en la GCS?",
+   "opciones": [
+    "Una especificación o producto que ha sido formalmente revisado y acordado, y que sirve como base para desarrollo posterior.",
+    "El presupuesto total aprobado para la contratación de ingenieros de software.",
+    "Un conjunto de solicitudes de cambio pendientes de revisión por el cliente.",
+    "El manual de instalación del servidor web sin revisión formal previa."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Es correcta porque una línea base es un elemento o conjunto de elementos revisado y aprobado formalmente que sirve como referencia.",
+    "Es incorrecta porque el presupuesto financiero no es la definición técnica de una línea base en software.",
+    "Es incorrecta porque las solicitudes pendientes aún no conforman una versión acordada y aprobada.",
+    "Es incorrecta porque un documento sin revisión formal previa no puede constituir una línea base."
+   ],
+   "pistas": [
+    "Considera la condición necesaria de aprobación y revisión formal para establecer un punto de referencia.",
+    "Asocia el concepto con un estado del producto que sirve como punto de partida acordado.",
+    "Busca la opción que mencione la revisión y acuerdo formal sobre el producto para desarrollos posteriores."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Roles y responsabilidades",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la función principal que asume el Administrador de Configuración según lo presentado en el caso de TechSoft?",
+   "opciones": [
+    "Realizar el mantenimiento preventivo del hardware de los servidores bancarios.",
+    "Gestionar y coordinar la identificación, estructura y control de los ítems de configuración.",
+    "Programar la lógica de negocio de los componentes bancarios del sistema SafeBank.",
+    "Evaluar las competencias salariales y contratar a los ingenieros del equipo."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Es incorrecta porque el mantenimiento de hardware corresponde al equipo de soporte o infraestructura.",
+    "Es correcta porque el Administrador de Configuración se encarga de estructurar, identificar y velar por el control de los elementos de configuración.",
+    "Es incorrecta porque la programación de la lógica de negocio corresponde a los desarrolladores de software.",
+    "Es incorrecta porque la gestión salarial y contratación es función del área de recursos humanos o gerencia."
+   ],
+   "pistas": [
+    "Identifica las tareas enfocadas en el control y organización de los artefactos del proyecto.",
+    "Diferencia las labores de desarrollo de software de las funciones de gestión de configuración.",
+    "Selecciona la opción que describe la coordinación e identificación de los elementos en la GCS."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 23
+}

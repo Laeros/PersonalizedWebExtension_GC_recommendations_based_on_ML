@@ -1,0 +1,302 @@
+{
+ "tema": "t16",
+ "explicacion": "La razón de cambio describe cómo varía una cantidad respecto a otra. La razón de cambio promedio mide la variación neta de una función f(x) en un intervalo [a, b], calculada mediante el cociente incremental [f(b) - f(a)] / (b - a). Geométricamente, representa la pendiente de la recta secante que corta a la curva en dos puntos. Por otro lado, la razón de cambio instantánea mide la rapidez de cambio en un punto específico x = a, y se obtiene tomando el límite de la razón promedio cuando el cambio en la variable independiente tiende a cero. Este límite define formalmente la derivada de la función, f'(a). Desde el punto de vista geométrico, la derivada representa la pendiente de la recta tangente a la curva en dicho punto. En el ámbito físico, si la función describe la posición de un objeto en el tiempo, la razón de cambio promedio corresponde a la velocidad media y la razón de cambio instantánea representa su velocidad instantánea.",
+ "ejemplo": "Dada la función de posición s(t) = t² + 2t (en metros), para hallar la velocidad instantánea en t = 3 s, calculamos la derivada: s'(t) = 2t + 2. Evaluando en t = 3, obtenemos s'(3) = 2(3) + 2 = 8 m/s. Geométricamente, 8 es la pendiente de la recta tangente a la curva en el punto (3, 15).",
+ "comprobar": [
+  {
+   "id": "t16-q1",
+   "concepto": "Razón de cambio promedio",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para la función f(x) = x² + 3x, calcula la razón de cambio promedio en el intervalo [1, 4].",
+   "opciones": [
+    "24",
+    "4",
+    "8",
+    "7"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 24 es solo la variación total f(4) - f(1), falta dividir entre la longitud del intervalo (4 - 1).",
+    "Incorrecto. 4 corresponde únicamente al valor de f(1).",
+    "Correcto. f(4) = 28 y f(1) = 4; la razón promedio es (28 - 4)/(4 - 1) = 24/3 = 8.",
+    "Incorrecto. 7 se obtiene de un error aritmético al evaluar la resta f(4) - f(1)."
+   ],
+   "pistas": [
+    "Recuerda que la razón de cambio promedio es el cambio en y dividido entre el cambio en x.",
+    "Evalúa f(4) y f(1) por separado y réstalos para encontrar la diferencia en el numerador.",
+    "Calcula (f(4) - f(1)) / (4 - 1) = (28 - 4) / 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "((4**2 + 3*4) - (1**2 + 3*1)) / (4 - 1)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "24",
+    "4",
+    "8",
+    "7"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "8"
+   }
+  },
+  {
+   "id": "t16-q2",
+   "concepto": "Razón de cambio instantánea",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determina la razón de cambio instantánea de la función f(x) = 3x² - 5x en el punto x = 2.",
+   "opciones": [
+    "2",
+    "1",
+    "12",
+    "7"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. 2 es el valor de f(2), no la razón de cambio instantánea.",
+    "Incorrecto. 1 resulta de derivar incorrectamente o restar erróneamente los términos.",
+    "Incorrecto. 12 corresponde a evaluar solo 6x en x = 2, olvidando restar 5.",
+    "Correcto. La derivada es f'(x) = 6x - 5. Evaluando en x = 2 se obtiene f'(2) = 6(2) - 5 = 7."
+   ],
+   "pistas": [
+    "La razón de cambio instantánea corresponde a la derivada evaluada en el punto dado.",
+    "Primero halla la derivada f'(x) aplicando las reglas de derivación básicas.",
+    "Sustituye x = 2 en la expresión f'(x) = 6x - 5."
+   ],
+   "operacion": "evaluar",
+   "expresion": "6*x - 5",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2",
+    "1",
+    "12",
+    "7"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "7"
+   }
+  },
+  {
+   "id": "t16-q3",
+   "concepto": "Interpretación física y geométrica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula la pendiente de la recta tangente a la curva f(x) = x³ - 2x en el punto x = 1.",
+   "opciones": [
+    "-1",
+    "3",
+    "0",
+    "1"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. -1 es el valor de la función f(1), no la pendiente de la tangente.",
+    "Incorrecto. 3 es el valor de 3x² en x = 1 sin restar la derivada de -2x.",
+    "Incorrecto. 0 resulta de confundir la pendiente con puntos críticos o una resta incorrecta.",
+    "Correcto. La pendiente de la recta tangente es f'(1). Dado que f'(x) = 3x² - 2, f'(1) = 3(1)² - 2 = 1."
+   ],
+   "pistas": [
+    "Geométricamente, la pendiente de la recta tangente es el valor de la derivada en ese punto.",
+    "Calcula la derivada f'(x) usando la regla de potencias.",
+    "Evalúa f'(x) = 3x² - 2 en x = 1."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3*x**2 - 2",
+   "punto": "1",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-1",
+    "3",
+    "0",
+    "1"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1"
+   }
+  },
+  {
+   "id": "t16-q4",
+   "concepto": "Interpretación física y geométrica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "La posición de una partícula está modelada por s(t) = 2t² - 8t + 5, donde s se mide en metros y t en segundos. ¿Cuál es su velocidad instantánea en t = 3 s?",
+   "opciones": [
+    "4",
+    "8",
+    "-1",
+    "12"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La velocidad instantánea es v(t) = s'(t) = 4t - 8. Evaluando en t = 3: v(3) = 4(3) - 8 = 4 m/s.",
+    "Incorrecto. 8 es el valor constante que se resta en la expresión de la velocidad.",
+    "Incorrecto. -1 es la posición s(3), no la velocidad instantánea.",
+    "Incorrecto. 12 es el resultado de 4(3) sin restar el término independiente de la derivada."
+   ],
+   "pistas": [
+    "Físicamente, la velocidad instantánea es la razón de cambio de la posición respecto al tiempo.",
+    "Deriva la función de posición s(t) para obtener la función velocidad v(t).",
+    "Evalúa v(t) = 4t - 8 en t = 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "4*x - 8",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "4",
+    "8",
+    "-1",
+    "12"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "4"
+   }
+  },
+  {
+   "id": "t16-q5",
+   "concepto": "Razón de cambio promedio",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un automóvil recorre una distancia dada por s(t) = 3t² + t (en metros). ¿Cuál es la velocidad promedio en el intervalo de tiempo [2, 5] segundos?",
+   "opciones": [
+    "22",
+    "26",
+    "66",
+    "14"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. s(5) = 80 y s(2) = 14. La velocidad promedio es (80 - 14)/(5 - 2) = 66/3 = 22 m/s.",
+    "Incorrecto. 26 es el resultado de promediar valores erróneos o evaluar la derivada incorrectamente.",
+    "Incorrecto. 66 es la distancia neta recorrida s(5) - s(2), pero falta dividir entre el tiempo transcurrido.",
+    "Incorrecto. 14 es el valor de la posición inicial s(2)."
+   ],
+   "pistas": [
+    "La velocidad promedio corresponde a la razón de cambio promedio de la posición.",
+    "Encuentra las posiciones en los extremos del intervalo: s(5) y s(2).",
+    "Divide la diferencia s(5) - s(2) entre la diferencia de tiempos (5 - 2)."
+   ],
+   "operacion": "evaluar",
+   "expresion": "((3*5**2 + 5) - (3*2**2 + 2)) / (5 - 2)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "22",
+    "26",
+    "66",
+    "14"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "22"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t16-q6",
+   "concepto": "Razón de cambio instantánea",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Calcula la razón de cambio instantánea de f(x) = 4/x en x = 2.",
+   "opciones": [
+    "-1",
+    "1",
+    "-2",
+    "2"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La derivada de f(x) = 4x⁻¹ es f'(x) = -4/x². Evaluando en x = 2 se obtiene -4/(2²) = -4/4 = -1.",
+    "Incorrecto. 1 omite el signo negativo que surge al derivar una potencia negativa.",
+    "Incorrecto. -2 es el valor de f(2) con signo opuesto, no el valor de la derivada.",
+    "Incorrecto. 2 es el valor de la función f(2) = 4/2."
+   ],
+   "pistas": [
+    "Reescribe 4/x como 4x⁻¹ para aplicar la regla de la potencia.",
+    "La derivada de k*x⁻¹ es -k*x⁻².",
+    "Sustituye x = 2 en la derivada -4/x²."
+   ],
+   "operacion": "evaluar",
+   "expresion": "-4 / (x**2)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "-1",
+    "1",
+    "-2",
+    "2"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1"
+   }
+  },
+  {
+   "id": "t16-q7",
+   "concepto": "Interpretación física y geométrica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Determina el valor de x en el que la recta tangente a la curva f(x) = x² - 6x tiene pendiente igual a 0.",
+   "opciones": [
+    "3",
+    "6",
+    "0",
+    "-3"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La pendiente de la tangente es f'(x) = 2x - 6. Igualando a cero: 2x - 6 = 0, por lo que x = 3.",
+    "Incorrecto. 6 es la otra raíz de f(x), pero en x = 6 la pendiente es 6.",
+    "Incorrecto. 0 es una de las raíces de f(x), pero en x = 0 la pendiente es -6.",
+    "Incorrecto. -3 es un error de signo al despejar 2x = 6."
+   ],
+   "pistas": [
+    "Recuerda que la pendiente de la recta tangente es igual a la derivada f'(x).",
+    "Deriva la función y plantea la ecuación f'(x) = 0.",
+    "Resuelve la ecuación lineal 2x - 6 = 0 para hallar x."
+   ],
+   "operacion": "resolver",
+   "expresion": "2*x - 6",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "3",
+    "6",
+    "0",
+    "-3"
+   ],
+   "tema": "t16",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "{3}"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 47
+}

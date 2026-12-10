@@ -1,0 +1,314 @@
+{
+ "tema": "t12",
+ "explicacion": "La derivada de una función en un punto representa la razón de cambio instantánea con la que varía dicha función, y geométricamente corresponde a la pendiente de la recta tangente a la curva en ese punto. Formalmente, se define a través del límite del cociente de incrementos cuando el cambio en la variable tiende a cero. Para que una función sea diferenciable o derivable en un punto, es indispensable analizar su comportamiento desde ambas direcciones mediante las derivadas laterales: la derivada por la izquierda y la derivada por la derecha. Una función es diferenciable en un punto si y solo si ambas derivadas laterales existen y son exactamente iguales entre sí. Si las derivadas laterales toman valores distintos, como ocurre con frecuencia en puntos angulosos o cúspides (por ejemplo, en el vértice del valor absoluto), la derivada general no existe en ese punto. Además, toda función diferenciable es necesariamente continua, aunque la continuidad no garantiza que sea derivable.",
+ "ejemplo": "Para determinar si f(x) = |x| es diferenciable en x = 0, se calculan sus derivadas laterales mediante el cociente incremental. Por la derecha: lim_(x→0⁺) (|x| - 0)/(x - 0) = lim_(x→0⁺) x/x = 1. Por la izquierda: lim_(x→0⁻) (|x| - 0)/(x - 0) = lim_(x→0⁻) (-x)/x = -1. Como las derivadas laterales son distintas (1 ≠ -1), el límite global no existe y f(x) no es diferenciable en x = 0.",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Definición de derivada",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Calcule la derivada de f(x) = x² en el punto x = 3 evaluando el límite del cociente de incrementos: lim_(x→3) (x² - 9)/(x - 3).",
+   "opciones": [
+    "9",
+    "0",
+    "6",
+    "3"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 9 corresponde a f(3), es decir, la función evaluada en 3, no la tasa de cambio instantánea.",
+    "Incorrecto. 0 resulta de evaluar directamente sin simplificar la indeterminación 0/0.",
+    "Correcto. Al factorizar x² - 9 como (x - 3)(x + 3) y simplificar con el denominador, queda lim_(x→3) (x + 3) = 6.",
+    "Incorrecto. 3 es el valor del punto x al que se aproxima el límite, no el resultado del cociente incremental."
+   ],
+   "pistas": [
+    "Observa que al sustituir x = 3 directamente obtienes la forma indeterminada 0/0.",
+    "Factoriza la diferencia de cuadrados en el numerador para cancelar el factor común (x - 3).",
+    "Tras simplificar te queda el límite de (x + 3) cuando x tiende a 3; evalúa esa expresión sustituyendo x por 3."
+   ],
+   "operacion": "limite",
+   "expresion": "(x**2 - 9)/(x - 3)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "9",
+    "0",
+    "6",
+    "3"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6"
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Derivadas laterales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Calcule la derivada lateral por la derecha de f(x) = |x| en x = 0 evaluando lim_(x→0⁺) |x|/x.",
+   "opciones": [
+    "No existe",
+    " -1",
+    "0",
+    "1"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La derivada lateral por la derecha sí existe individualmente y toma el valor constante 1.",
+    "Incorrecto. -1 corresponde a la derivada lateral por la izquierda, donde x < 0 y |x| = -x.",
+    "Incorrecto. Se confunde el valor de f(0) = 0 con el límite de la razón de cambio lateral.",
+    "Correcto. Para valores de x > 0, |x| = x, por lo que el cociente x/x es igual a 1 en todo el recorrido a la derecha de cero."
+   ],
+   "pistas": [
+    "Recuerda la definición por tramos de la función valor absoluto para números mayores que cero.",
+    "Para x > 0 se cumple que |x| = x, sustituye esto en el cociente |x|/x.",
+    "Al dividir x entre x obtienes la constante 1, por lo que el límite de una constante es ese mismo número."
+   ],
+   "operacion": "limite",
+   "expresion": "Abs(x)/x",
+   "punto": "0",
+   "lado": "+",
+   "opciones_sympy": [
+    "no_existe",
+    " -1",
+    "0",
+    "1"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1"
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Derivadas laterales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Calcule la derivada lateral por la izquierda de f(x) = |x| en x = 0 evaluando lim_(x→0⁻) |x|/x.",
+   "opciones": [
+    "No existe",
+    "0",
+    "1",
+    "-1"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El límite lateral izquierdo sí existe de forma independiente y su valor es -1.",
+    "Incorrecto. 0 es el valor de la función evaluada en el origen, no el límite de su razón de cambio.",
+    "Incorrecto. 1 es el resultado de la derivada lateral por la derecha, cuando x > 0.",
+    "Correcto. Cuando x se aproxima a cero por la izquierda (x < 0), |x| = -x, de modo que el cociente (-x)/x resulta en -1."
+   ],
+   "pistas": [
+    "Determina cómo se define algebraicamente |x| cuando x toma valores estrictamente negativos.",
+    "Para x < 0 se tiene |x| = -x; reemplaza esa expresión en el numerador.",
+    "Al simplificar la fracción (-x)/x obtienes la constante -1, cuyo límite cuando x tiende a 0⁻ es directamente ese valor."
+   ],
+   "operacion": "limite",
+   "expresion": "Abs(x)/x",
+   "punto": "0",
+   "lado": "-",
+   "opciones_sympy": [
+    "no_existe",
+    "0",
+    "1",
+    "-1"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "-1"
+   }
+  },
+  {
+   "id": "t12-q6",
+   "concepto": "Definición de derivada",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Calcule la función derivada f'(x) para f(x) = 2x + 5 aplicando las reglas de derivación obtenidas de su definición formal.",
+   "opciones": [
+    "2x",
+    "2",
+    "0",
+    "5"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. 2x mantiene la variable x en lugar de derivarla; la derivada de x respecto a x es 1.",
+    "Correcto. La derivada de una función lineal f(x) = mx + b es su pendiente constante m, por lo que d/dx (2x + 5) = 2.",
+    "Incorrecto. 0 sería la derivada si la función fuese únicamente una constante, pero contiene el término 2x.",
+    "Incorrecto. 5 es el término constante de la función original, cuya derivada es 0."
+   ],
+   "pistas": [
+    "Piensa en la gráfica de f(x) = 2x + 5: es una línea recta con pendiente constante.",
+    "Aplica la regla de la suma: deriva 2x y súmale la derivada de la constante 5.",
+    "La derivada de 2x es 2 y la derivada de 5 es 0; suma ambos resultados."
+   ],
+   "operacion": "derivada",
+   "expresion": "2*x + 5",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "2*x",
+    "2",
+    "0",
+    "5"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "2"
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Diferenciabilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Para f(x) = x|x|, determine si f es diferenciable en x = 0 evaluando el límite del cociente incremental lim_(x→0) (x|x| - 0)/(x - 0) = lim_(x→0) |x|.",
+   "opciones": [
+    "1",
+    "No existe",
+    "0",
+    " -1"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. 1 sería la derivada lateral si la función fuese |x|, pero aquí el factor x adicional amortigua la pendiente hacia 0.",
+    "Incorrecto. A diferencia de |x|, en x|x| los límites laterales del cociente incremental coinciden en 0, por lo que la derivada sí existe.",
+    "Correcto. El límite bilateral de |x| cuando x tiende a 0 es 0, tanto por la derecha como por la izquierda; por lo tanto, f'(0) = 0 y la función es diferenciable en 0.",
+    "Incorrecto. -1 proviene de confundir este cociente con el de |x|/x, pero aquí la x del denominador se cancela con la x multiplicativa."
+   ],
+   "pistas": [
+    "Simplifica primero la expresión dentro del límite cancelando x en el numerador y denominador.",
+    "El límite resultante a evaluar es lim_(x→0) |x|.",
+    "Evalúa la función continua |x| cuando x tiende a 0 directamente sustituyendo x = 0."
+   ],
+   "operacion": "limite",
+   "expresion": "Abs(x)",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "no_existe",
+    "0",
+    " -1"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "0"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q8",
+   "concepto": "Definición de derivada",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Halle la función derivada f'(x) para la función f(x) = 3x² - 4x.",
+   "opciones": [
+    "6x² - 4",
+    "6x - 4",
+    "3x - 4",
+    "6x"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No se restó 1 al exponente de x² durante el proceso de derivación.",
+    "Correcto. Derivando término a término mediante la regla de la potencia: d/dx (3x²) = 6x y d/dx (-4x) = -4, obteniendo 6x - 4.",
+    "Incorrecto. Se olvidó multiplicar el coeficiente 3 por el exponente 2 al derivar x².",
+    "Incorrecto. Se omitió la derivada del término lineal -4x, la cual es -4."
+   ],
+   "pistas": [
+    "Aplica la regla de la derivada para potencias d/dx(x^n) = n*x^(n-1) a cada término por separado.",
+    "Multiplica el exponente 2 por el coeficiente 3 y disminuye el exponente de x en uno para el primer término.",
+    "Para el segundo término, la derivada de -4x es simplemente -4; une ambos resultados."
+   ],
+   "operacion": "derivada",
+   "expresion": "3*x**2 - 4*x",
+   "punto": "0",
+   "lado": "+-",
+   "opciones_sympy": [
+    "6*x**2 - 4",
+    "6*x - 4",
+    "3*x - 4",
+    "6*x"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "6*x - 4"
+   }
+  },
+  {
+   "id": "t12-r1q1",
+   "concepto": "Definición de derivada",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Calcule la derivada de la función f(x) = √x en el punto x = 4 evaluando el límite del cociente incremental: lim_(x→4) (√x - 2)/(x - 4).",
+   "opciones": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Es incorrecta. Resulta de simplificar equivocadamente los términos de la fracción sin efectuar la racionalización correspondiente.",
+    "Es incorrecta. Se obtiene si se toma erróneamente solo el valor de 1/√4 sin considerar la suma del binomio conjugado en el denominador.",
+    "Es correcta. Al racionalizar el numerador multiplicando por (√x + 2)/(√x + 2), se obtiene (x - 4)/((x - 4)(√x + 2)). Tras simplificar, queda 1/(√x + 2), que al evaluar en x = 4 resulta en 1/(2 + 2) = 1/4.",
+    "Es incorrecta. Ocurre por un error aritmético al sumar los términos del denominador evaluado o al confundir la raíz."
+   ],
+   "pistas": [
+    "La sustitución directa en x = 4 produce la indeterminación 0/0, por lo que se requiere manipular algebraicamente la expresión.",
+    "Racionaliza la fracción multiplicando tanto el numerador como el denominador por el conjugado (√x + 2).",
+    "Cancela el factor común (x - 4) y calcula el valor numérico sustituyendo x = 4 en la expresión resultante 1/(√x + 2)."
+   ],
+   "operacion": "limite",
+   "expresion": "(sqrt(x) - 2)/(x - 4)",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8"
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "1/4"
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "t12-q2",
+   "etapa": 3,
+   "motivo": "SymPy: Expresión con caracteres no permitidos: '1 text: 1 alternative'"
+  },
+  {
+   "id": "t12-q5",
+   "etapa": 4,
+   "motivo": "La tercera opción contiene texto extra ('1 road text alternative: 1') que afecta la limpieza de las opciones de respuesta."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 9,
+  "aceptadas_primera_ronda": 6,
+  "aceptadas": 7,
+  "rechazadas": 2,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.8-flash",
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 142
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t12",
+ "explicacion": "El desarrollo 3D en los videojuegos permite crear mundos virtuales con profundidad, ancho y altura, a diferencia de los juegos tradicionales planos en 2D. Para ubicar cualquier objeto, personaje o elemento dentro de este entorno tridimensional, se utilizan las coordenadas espaciales. Estas coordenadas se basan en un sistema de ejes cartesianos conocido comúnmente como X, Y y Z. El eje X representa el movimiento horizontal (izquierda y derecha), el eje Y representa el movimiento vertical (arriba y abajo), y el eje Z añade la profundidad (adelante y atrás). Comprender cómo interactúan estos tres ejes es fundamental para posicionar correctamente los elementos visuales, calcular distancias y gestionar las interacciones físicas dentro del motor del videojuego. Sin este sistema numérico espacial, los objetos flotarían sin rumbo y no se podría simular un entorno realista para que el jugador pueda explorarlo.",
+ "ejemplo": "Si queremos colocar un cofre del tesoro exactamente en el centro del escenario tridimensional, a dos metros a la derecha del origen, flotando un metro hacia arriba y a cuatro metros de profundidad frente a la cámara, asignaríamos las coordenadas espaciales (X=2, Y=1, Z=4) dentro del entorno de desarrollo 3D.",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Coordenadas espaciales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué representa principalmente el eje Z en un sistema de coordenadas espaciales dentro del desarrollo 3D?",
+   "opciones": [
+    "La altura o posición vertical absoluta del objeto.",
+    "El ancho horizontal de la pantalla de visualización.",
+    "La profundidad o distancia hacia adelante y hacia atrás.",
+    "La velocidad de rotación del objeto en el escenario."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La posición vertical está representada por el eje Y.",
+    "Incorrecto. El ancho horizontal corresponde al eje X.",
+    "Correcto. En un entorno 3D, el eje Z se utiliza habitualmente para representar la profundidad.",
+    "Incorrecto. La rotación es una propiedad de transformación independiente de la posición lineal del eje Z."
+   ],
+   "pistas": [
+    "Piensa en las tres dimensiones físicas que percibes en el mundo real.",
+    "Los ejes X e Y manejan el plano horizontal y vertical respectivamente.",
+    "El eje Z añade la tercera dimensión geométrica al espacio."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q2",
+   "concepto": "Desarrollo 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la principal diferencia entre el desarrollo 2D y el desarrollo 3D en los videojuegos?",
+   "opciones": [
+    "El desarrollo 3D solo se puede programar utilizando inteligencia artificial avanzada.",
+    "El desarrollo 2D no requiere el uso de ningún sistema de coordenadas.",
+    "El desarrollo 3D incluye la dimensión de profundidad (Z), permitiendo entornos tridimensionales.",
+    "El desarrollo 2D utiliza motores gráficos completamente distintos a los de 3D."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La inteligencia artificial no es un requisito exclusivo ni diferenciador del desarrollo 3D.",
+    "Incorrecto. Los juegos en 2D también requieren coordenadas espaciales en los ejes X e Y.",
+    "Correcto. La inclusión de la profundidad es el cambio estructural fundamental del 3D.",
+    "Incorrecto. Muchos motores modernos manejan ambos tipos de desarrollo bajo la misma infraestructura."
+   ],
+   "pistas": [
+    "Analiza qué número representan las siglas en ambos conceptos.",
+    "Piensa en cómo se visualizan los objetos en una pantalla plana frente a un espacio con volumen.",
+    "La diferencia radica en la cantidad de ejes espaciales utilizados."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Coordenadas espaciales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un personaje en un juego 3D se mueve exclusivamente hacia arriba o hacia abajo, ¿qué eje del espacio tridimensional está modificando principalmente?",
+   "opciones": [
+    "El eje Z.",
+    "El eje X.",
+    "El eje W.",
+    "El eje Y."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El eje Z modifica la profundidad (adelante/atrás).",
+    "Incorrecto. El eje X modifica la posición horizontal (izquierda/derecha).",
+    "Incorrecto. El eje W no se utiliza en coordenadas espaciales cartesianas estándar de videojuegos.",
+    "Correcto. El eje Y se encarga de definir la altura o posición vertical."
+   ],
+   "pistas": [
+    "Recuerda la función de cada letra en el plano cartesiano básico.",
+    "El movimiento vertical siempre está asociado al segundo eje.",
+    "No es ni la X ni la Z."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Desarrollo 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante la introducción al desarrollo 3D en la creación de videojuegos?",
+   "opciones": [
+    "Porque permite estructurar espacios virtuales con volumen y perspectivas realistas para el usuario.",
+    "Porque elimina por completo la necesidad de programar la lógica del juego.",
+    "Porque reduce los costos de desarrollo a cero en cualquier proyecto.",
+    "Porque sustituye la necesidad de usar interfaces y menús en el juego."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El desarrollo 3D aporta volumen y realismo visual mediante el manejo de espacios tridimensionales.",
+    "Incorrecto. La programación de la lógica sigue siendo indispensable sin importar la dimensión.",
+    "Incorrecto. El desarrollo 3D suele requerir más recursos y activos multimedia complejos.",
+    "Incorrecto. Las interfaces y menús se siguen requiriendo independientemente de la dimensión del juego."
+   ],
+   "pistas": [
+    "Piensa en qué aporta visualmente el 3D a la experiencia del usuario.",
+    "Se relaciona con la inmersión y la geometría del entorno.",
+    "Permite modelar escenarios con volumen."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q5",
+   "concepto": "Coordenadas espaciales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En un motor de desarrollo 3D, ¿qué representan los valores (0, 0, 0) asignados a un objeto?",
+   "opciones": [
+    "El límite máximo de velocidad del objeto.",
+    "El tamaño exacto de la textura aplicada al objeto.",
+    "El origen del sistema de coordenadas espaciales del mundo.",
+    "El nivel de iluminación ambiental de la escena."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No indican propiedades de movimiento o velocidad.",
+    "Incorrecto. Las dimensiones de las texturas se miden en píxeles, no en coordenadas espaciales.",
+    "Correcto. Las coordenadas (0,0,0) representan el punto de origen o centro del sistema cartesiano.",
+    "Incorrecto. La iluminación se controla mediante otros parámetros y componentes específicos."
+   ],
+   "pistas": [
+    "Piensa en el punto de partida matemático de cualquier gráfico cartesiano.",
+    "Es el punto donde se cruzan todos los ejes principales.",
+    "Se le conoce como el punto de origen."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q6",
+   "concepto": "Desarrollo 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Dentro del contexto del desarrollo 3D, ¿cuál de los siguientes elementos es fundamental para representar objetos en el espacio?",
+   "opciones": [
+    "Un sistema de coordenadas espaciales.",
+    "Un servidor de base de datos relacional.",
+    "Un protocolo de red de área local.",
+    "Un compilador de lenguaje ensamblador."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las coordenadas espaciales son indispensables para ubicar los elementos en el entorno 3D.",
+    "Incorrecto. Las bases de datos no son un requisito geométrico para representar objetos visuales.",
+    "Incorrecto. Los protocolos de red sirven para la conectividad, no para la representación espacial.",
+    "Incorrecto. No se requiere lenguaje ensamblador para posicionar elementos 3D."
+   ],
+   "pistas": [
+    "Relaciona la pregunta con el segundo concepto clave del tema.",
+    "Necesitas ubicar los objetos usando matemáticas espaciales.",
+    "Involucra ejes como X, Y y Z."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Coordenadas espaciales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un objeto se desplaza horizontalmente hacia la derecha en un entorno 3D, ¿qué eje experimenta el cambio numérico principal?",
+   "opciones": [
+    "El eje T.",
+    "El eje Z.",
+    "El eje Y.",
+    "El eje X."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El eje T no forma parte del sistema de coordenadas espaciales básicas.",
+    "Incorrecto. El eje Z rige la profundidad.",
+    "Incorrecto. El eje Y rige el movimiento vertical.",
+    "Correcto. El movimiento horizontal (izquierda/derecha) se rige por el eje X."
+   ],
+   "pistas": [
+    "Piensa en el primer eje del plano cartesiano tradicional.",
+    "Controla el desplazamiento horizontal.",
+    "Es la contraparte horizontal del eje vertical Y."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 22
+}

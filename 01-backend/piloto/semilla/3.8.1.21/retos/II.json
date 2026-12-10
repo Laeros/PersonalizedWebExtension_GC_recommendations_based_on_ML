@@ -1,0 +1,106 @@
+{
+ "unidad": "II",
+ "caso": "Como ingeniero de software en un estudio de videojuegos, te encuentras desarrollando un prototipo que combina entornos en 2D y 3D. Debes estructurar la arquitectura del software para gestionar la lógica del juego de manera desacoplada. Asimismo, necesitas posicionar objetos interactivos utilizando coordenadas espaciales tridimensionales y aplicar transformaciones geométricas para mover elementos. Para la parte visual, es fundamental la creación de modelos de objetos, la asignación de materiales y la aplicación de texturas, respaldados por operaciones matemáticas en 2D para la interfaz y cálculos de posición en el plano.",
+ "preguntas": [
+  {
+   "id": "uII-q1",
+   "concepto": "Patrones de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "¿Qué patrón de diseño es el más adecuado para desacoplar el sistema de entrada del jugador de la lógica de movimiento de los objetos en el prototipo?",
+   "opciones": [
+    "Patrón Relational para conectar bases de datos con los niveles",
+    "Patrón Singleton para almacenar todas las variables globales del juego",
+    "Patrón Factory para crear texturas de manera procedural",
+    "Patrón Observer para notificar eventos de entrada a los sistemas interesados"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. No existe un patrón estándar llamado Relational en este contexto de arquitectura de software para juegos.",
+    "Incorrecto. Singleton se usa para instancias únicas, pero no resuelve el desacoplamiento de eventos de entrada y genera problemas de mantenimiento.",
+    "Incorrecto. El patrón Factory se enfoca en la creación de objetos, no en la gestión de eventos de entrada y lógica.",
+    "Correcto. El patrón Observer permite que la lógica del juego reaccione a las acciones de entrada sin acoplar directamente ambos componentes."
+   ],
+   "pistas": [
+    "Piensa en un patrón enfocado en la comunicación basada en eventos y notificación.",
+    "Busca una solución donde un objeto avisa a otros cuando ocurre una acción.",
+    "El patrón se llama Observer y notifica a los suscriptores sobre cambios de estado."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q2",
+   "concepto": "Coordenadas espaciales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al posicionar un cofre del tesoro dentro del escenario tridimensional, ¿cómo deben interpretarse las coordenadas espaciales (X, Y, Z) en el motor del juego?",
+   "opciones": [
+    "Como un punto en un sistema cartesiano tridimensional que define la posición exacta del objeto respecto al origen del mundo",
+    "Como la velocidad constante del personaje en el eje temporal",
+    "Como una matriz de transformación geométrica para escalar los materiales",
+    "Como un conjunto de valores exclusivos para calcular las texturas 2D del objeto"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las coordenadas espaciales determinan la posición tridimensional exacta de los objetos en el mundo virtual.",
+    "Incorrecto. Las coordenadas espaciales indican posición en el espacio, no velocidad temporal.",
+    "Incorrecto. Las matrices de transformación operan sobre las coordenadas, pero no son la definición de las coordenadas espaciales en sí mismas.",
+    "Incorrecto. Las texturas se mapean mediante coordenadas UV, no mediante coordenadas espaciales del mundo 3D."
+   ],
+   "pistas": [
+    "Relaciona las coordenadas con la ubicación geométrica en un espacio de tres dimensiones.",
+    "Piensa en los ejes X, Y y Z y su función en un entorno 3D.",
+    "Definen dónde se ubica un objeto respecto al origen del sistema."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uII-q3",
+   "concepto": "Materiales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para que un objeto 3D simule una superficie metálica reflectante dentro del desarrollo del juego, ¿qué elemento debes configurar en el motor?",
+   "opciones": [
+    "Una transformación geométrica de rotación en el eje Z",
+    "Un patrón de diseño de software para controlar la velocidad de renderizado",
+    "Un material que incluya propiedades de shader y texturas para reflejar la iluminación del entorno",
+    "Un sistema de coordenadas espaciales en dos dimensiones"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La rotación cambia la orientación del objeto, pero no su material o apariencia superficial.",
+    "Incorrecto. Los patrones de diseño estructuran código, no definen la apariencia visual de una superficie.",
+    "Correcto. Los materiales definen cómo reacciona la superficie de un objeto ante la luz, simulando propiedades como el metal.",
+    "Incorrecto. Las coordenadas espaciales determinan la posición, no las propiedades visuales del material."
+   ],
+   "pistas": [
+    "Piensa en los componentes visuales que se aplican a la malla de un objeto.",
+    "Involucra propiedades de reflejo, color y shaders.",
+    "Es el elemento encargado de darle la apariencia física superficial al modelo."
+   ],
+   "tema": "uII",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 8
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t5",
+ "explicacion": "Un framework de aplicaciones (o armazón de aplicaciones) es un entorno o conjunto de herramientas y librerías reutilizables que proporciona una estructura genérica prefijada para el desarrollo de software. En el contexto de la reutilización de software y las decisiones de diseño arquitectónico, los frameworks permiten a los desarrolladores enfocar su esfuerzo en la lógica de negocio específica del sistema, en lugar de construir desde cero la arquitectura base, la gestión de eventos o la infraestructura común. La estructura de aplicaciones definida por un framework impone un esqueleto organizativo sobre el cual se integran y extienden diversos componentes. El reuso de componentes mediante frameworks acelera el proceso de desarrollo, promueve estándares de calidad y facilita el mantenimiento a largo plazo. Así, al emplear un framework de aplicaciones, el programador no necesita reinventar funciones de infraestructura recurrente, sino adaptar y ensamblar partes preconstruidas para satisfacer los requisitos específicos del usuario dentro de una arquitectura consistente y fiable.",
+ "ejemplo": "Considere el desarrollo de un sistema de gestión escolar. En lugar de escribir manualmente el control de sesiones de usuario, el manejo de solicitudes HTTP y el enrutamiento desde cero, el equipo adopta un framework de aplicaciones web. El framework provee la estructura base de la aplicación y componentes reutilizables para el manejo de rutas y persistencia. El desarrollador solo debe añadir los módulos específicos del dominio escolar, reutilizando los componentes integrados en el armazón para la autenticación y la infraestructura.",
+ "comprobar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Frameworks",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un framework de aplicaciones según el contexto de reutilización y arquitectura de software?",
+   "opciones": [
+    "Un diagrama UML utilizado únicamente para documentar la base de datos de un proyecto.",
+    "Un entorno o armazón de software preconstruido que proporciona una estructura genérica para desarrollar aplicaciones.",
+    "Un sistema operativo completo diseñado exclusivamente para ejecutar bases de datos relacionales.",
+    "Un estándar de hardware para interconectar servidores físicos en una red local."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los diagramas UML son modelos visuales de diseño, no estructuras de software ejecutable ni frameworks.",
+    "Correcto. Un framework de aplicaciones es un conjunto de herramientas y estructuras de software reutilizables que sirve como base para construir aplicaciones.",
+    "Incorrecto. Un framework es un armazón de software a nivel de aplicación o middleware, no un sistema operativo completo de base de datos.",
+    "Incorrecto. El framework de aplicaciones pertenece al software y su arquitectura, no al hardware físico de red."
+   ],
+   "pistas": [
+    "Piensa en la definición general de un armazón de software dentro de la reutilización.",
+    "Considera qué elemento proporciona la estructura base ejecutable para construir aplicaciones sin empezar desde cero.",
+    "Busca la opción que describe un conjunto o entorno preconstruido de software que facilita el desarrollo de aplicaciones."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q2",
+   "concepto": "Estructura de aplicaciones",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el papel principal de la estructura de aplicaciones que proporciona un framework?",
+   "opciones": [
+    "Eliminar la necesidad de escribir código ejecutable en el proyecto final.",
+    "Servir como un documento técnico de lectura exclusiva para los usuarios finales.",
+    "Reemplazar por completo la necesidad de definir requisitos con el cliente.",
+    "Proporcionar un esqueleto organizativo genérico sobre el cual se integran y extienden los componentes del sistema."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El uso de un framework requiere escribir código específico del dominio sobre su estructura.",
+    "Incorrecto. La estructura de aplicaciones es un concepto técnico de arquitectura y código, no un documento de usuario final.",
+    "Incorrecto. La estructura de un framework no elimina la necesidad de capturar los requisitos del usuario.",
+    "Correcto. La estructura de aplicaciones de un framework establece el esqueleto base que organiza e integra los diferentes módulos del software."
+   ],
+   "pistas": [
+    "Piensa en la función de soporte que tiene el armazón sobre los módulos desarrollados.",
+    "Identifica la opción que menciona el esqueleto u organización del sistema.",
+    "Elige la opción que señala cómo se integran y extienden los componentes sobre una base preconstruida."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Reuso de componentes",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es un beneficio fundamental del reuso de componentes al utilizar un framework de aplicaciones?",
+   "opciones": [
+    "Convertir el software en un componente puramente de hardware comercial (COTS).",
+    "Garantizar que el sistema no requiera ningún tipo de mantenimiento o actualización en el futuro.",
+    "Prescindir de las fases de análisis de calidad y pruebas de software.",
+    "Evitar la reinvención de soluciones a problemas comunes de infraestructura, acelerando el desarrollo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los componentes reutilizados en un framework son software, no elementos de hardware.",
+    "Incorrecto. El reuso de componentes no elimina la necesidad de dar mantenimiento o evolucionar el diseño del software.",
+    "Incorrecto. El análisis de calidad y las pruebas siguen siendo requeridos en el desarrollo de software.",
+    "Correcto. Reutilizar componentes del framework permite a los desarrolladores ahorrar tiempo al no programar servicios de infraestructura recurrentes desde cero."
+   ],
+   "pistas": [
+    "Recuerda por qué la reutilización de software es eficiente para el trabajo del programador.",
+    "Fíjate en qué ocurre cuando no se necesita programar la infraestructura desde cero.",
+    "La respuesta correcta señala el ahorro de esfuerzo al no reinventar partes comunes del sistema."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Frameworks",
+   "nivel_bloom": "Recordar",
+   "enunciado": "Dentro del panorama de la reutilización de software, ¿a qué categoría pertenecen los armazones para middleware y aplicaciones?",
+   "opciones": [
+    "Líneas de producción de hardware.",
+    "Frameworks de software.",
+    "Documentación en texto plano.",
+    "Patrones de arquitectura de datos pura."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los armazones (frameworks) son del ámbito del software, no de líneas de producción de hardware.",
+    "Correcto. En la sumilla del curso se explicita que los armazones para middleware y aplicaciones son frameworks de software utilizados para la reutilización.",
+    "Incorrecto. Un framework es código y estructura ejecutable, no solo documentación escrita.",
+    "Incorrecto. Aunque se relacionan con la arquitectura, los frameworks son implementaciones o armazones de software reutilizables, no solo patrones conceptuales."
+   ],
+   "pistas": [
+    "Revisa cómo el sílabo menciona a los armazones para middleware y aplicaciones.",
+    "Relaciona la palabra 'armazón' traducida directamente en el contexto del software.",
+    "Busca la opción que contiene el término 'Frameworks de software'."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Estructura de aplicaciones",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué característica define la interacción entre el código del desarrollador y la estructura del framework de aplicaciones?",
+   "opciones": [
+    "El framework impone una estructura en la que el flujo de control general es gestionado por la propia arquitectura del framework.",
+    "La estructura del framework impide que se realicen modificaciones o adiciones de módulos.",
+    "El framework prohíbe el uso de componentes orientados a objetos.",
+    "El código del desarrollador debe compilar el framework en un procesador externo."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La estructura de un framework dicta la arquitectura y el control principal sobre el cual se acoplan las partes específicas desarrolladas.",
+    "Incorrecto. El propósito de la estructura del framework es precisamente permitir la adición y extensión de módulos.",
+    "Incorrecto. Los frameworks de aplicaciones típicamente hacen uso extensivo de los mecanismos del enfoque orientado a objetos.",
+    "Incorrecto. La compilación depende del lenguaje, no de un procesador externo específico."
+   ],
+   "pistas": [
+    "Piensa en cuál de las partes toma la iniciativa del flujo o arquitectura base.",
+    "Recuerda que el framework establece el esqueleto sobre el cual se acopla el código.",
+    "Selecciona la opción que describe cómo el framework gestiona el flujo y la estructura organizativa."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q6",
+   "concepto": "Reuso de componentes",
+   "nivel_bloom": "Recordar",
+   "enunciado": "En el contexto de la reutilización en la arquitectura de software, ¿qué elemento permite empaquetar piezas de funcionalidad reutilizables dentro de un framework?",
+   "opciones": [
+    "Los cables de conexión de red.",
+    "Los componentes de software.",
+    "Las especificaciones de hardware de los servidores.",
+    "Los manuales operativos en papel."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los cables son parte de la infraestructura de red física, no del software.",
+    "Correcto. Los componentes de software son las unidades reutilizables que ofrecen funcionalidades específicas e integradas dentro del framework.",
+    "Incorrecto. Las especificaciones de hardware no son piezas de código ni funcionalidad del software.",
+    "Incorrecto. Los manuales son documentación y no empaquetan funcionalidad técnica dentro de un framework."
+   ],
+   "pistas": [
+    "Identifica la unidad modular del software orientada al reuso.",
+    "El concepto clave es 'reuso de componentes'.",
+    "Elige la opción que menciona directamente los componentes de software."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Frameworks",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la relación entre el uso de frameworks de aplicaciones y las decisiones de diseño arquitectónico?",
+   "opciones": [
+    "La elección de un framework constituye una decisión arquitectónica clave pues condiciona la estructura y reutilización en el sistema.",
+    "Los frameworks eliminan por completo la necesidad de tomar cualquier decisión de diseño arquitectónico.",
+    "Los frameworks solo se aplican en la etapa final de evaluación de calidad y no en el diseño.",
+    "Elegir un framework de aplicaciones no influye en absoluto en la arquitectura final del software."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Seleccionar un framework determina la estructura general, las reglas de integración y los mecanismos de reutilización, siendo una decisión fundamental en el diseño arquitectónico.",
+    "Incorrecto. Aunque el framework da una base, el arquitecto debe seguir tomando decisiones sobre patrones, vistas y calidad.",
+    "Incorrecto. Los frameworks se seleccionan e introducen en las etapas de diseño e implementación, no únicamente al evaluar.",
+    "Incorrecto. El framework condiciona directamente la arquitectura, por lo que sí influye de manera importante."
+   ],
+   "pistas": [
+    "Considera el tema de la Unidad I del sílabo donde se incluyen los frameworks de aplicaciones.",
+    "Piensa en el impacto que tiene elegir el esqueleto base de una aplicación.",
+    "Selecciona la opción que afirma que la elección del framework condiciona e influye en las decisiones arquitectónicas."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 94
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t12",
+ "explicacion": "Las métricas de ejecución de pruebas permiten evaluar de manera cuantitativa la calidad del software y el desempeño del proceso de testing durante la gestión de la configuración. Tres indicadores fundamentales son la densidad de defectos, la tasa de resolución y la eficacia de las pruebas. La densidad de defectos mide la cantidad de fallos encontrados en relación con el tamaño del código (habitualmente expresado en miles de líneas de código o KLOC), identificando qué componentes presentan un mayor nivel de riesgo. La tasa de resolución calcula el porcentaje de defectos corregidos y verificados con respecto al total de defectos reportados en un período de tiempo determinado, reflejando la capacidad de respuesta del equipo de desarrollo. Por último, la eficacia de las pruebas mide la proporción de defectos detectados durante la fase de pruebas frente al total general de defectos descubiertos tanto en pruebas como en producción. El diseño y análisis de estas métricas facilitan la toma de decisiones informadas para la liberación del producto.",
+ "ejemplo": "En un módulo con un tamaño de 5 KLOC se identificaron 20 defectos durante la etapa de pruebas. El equipo corrigió 15 de estos defectos antes del despliegue, y posteriormente los usuarios reportaron 5 defectos en el entorno de producción. Los cálculos correspondientes son: 1) Densidad de defectos = 20 defectos / 5 KLOC = 4.0 defectos/KLOC. 2) Tasa de resolución = (15 resueltos / 20 reportados) * 100 = 75%. 3) Eficacia de las pruebas = [20 / (20 + 5)] * 100 = (20 / 25) * 100 = 80%.",
+ "comprobar": [
+  {
+   "id": "t12-q1",
+   "concepto": "Densidad de defectos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un sistema posee un tamaño de 10 KLOC (10 000 líneas de código) y durante la ejecución de las pruebas se han reportado 30 defectos en total. ¿Cuál es la densidad de defectos por KLOC de dicho sistema?",
+   "opciones": [
+    "30 defectos por KLOC",
+    "0.3 defectos por KLOC",
+    "3.0 defectos por KLOC",
+    "300 defectos por KLOC"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Corresponde únicamente a la cantidad total de defectos reportados sin normalizar por el tamaño en KLOC.",
+    "Incorrecto. Este valor resulta de dividir los defectos entre 100 en lugar de entre las 10 KLOC declaradas.",
+    "Correcto. Se obtiene dividiendo la cantidad de defectos (30) entre el tamaño del sistema en KLOC (10), dando 3.0 defectos por KLOC.",
+    "Incorrecto. Se obtiene al multiplicar la cantidad de defectos por las KLOC en lugar de dividirlos."
+   ],
+   "pistas": [
+    "Recuerda que la densidad de defectos es una métrica que relaciona los fallos con el tamaño del código.",
+    "Aplica la fórmula: Densidad = Total de defectos / Tamaño en KLOC.",
+    "Divide 30 defectos entre 10 KLOC para obtener la respuesta."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q2",
+   "concepto": "Tasa de resolución",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante un ciclo de pruebas se registraron 40 defectos en la plataforma de seguimiento. Al finalizar la iteración, el equipo de desarrollo corrigió y verificó exitosamente 32 de esos defectos. ¿Cuál es la tasa de resolución?",
+   "opciones": [
+    "20%",
+    "8%",
+    "75%",
+    "80%"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Representa el porcentaje de defectos no resueltos o pendientes (8/40 * 100).",
+    "Incorrecto. Resulta de calcular la diferencia de defectos sin convertirla adecuadamente a porcentaje sobre el total.",
+    "Incorrecto. Es un valor erróneo derivado de asimilar los defectos resueltos a 30 en lugar de 32.",
+    "Correcto. La tasa de resolución se calcula como (32 defectos resueltos / 40 defectos reportados) * 100 = 80%."
+   ],
+   "pistas": [
+    "Identifica la proporción de defectos solucionados respecto al total reportado.",
+    "Aplica la relación: Tasa de resolución = (Defectos resueltos / Total de defectos reportados) * 100.",
+    "Divide 32 entre 40 y multiplica el resultado por 100."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q3",
+   "concepto": "Eficacia de pruebas",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "El equipo de QA detectó 45 defectos en la fase de pruebas previa a la liberación. Tras el despliegue en producción, los usuarios reportaron 5 defectos adicionales. ¿Cuál fue la eficacia de las pruebas?",
+   "opciones": [
+    "90%",
+    "11.1%",
+    "88.8%",
+    "10%"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Eficacia = [45 en pruebas / (45 en pruebas + 5 en producción)] * 100 = (45 / 50) * 100 = 90%.",
+    "Incorrecto. Corresponde a dividir los defectos de producción entre los de pruebas (5/45 * 100).",
+    "Incorrecto. Resulta de dividir erróneamente los defectos resueltos entre el total de pruebas sin sumar los de producción.",
+    "Incorrecto. Corresponde al porcentaje de defectos escapados a producción (5/50 * 100)."
+   ],
+   "pistas": [
+    "Considera el total absoluto de defectos encontrados sumando las pruebas previas y la producción.",
+    "Aplica la fórmula: Eficacia = [Defectos en pruebas / (Defectos en pruebas + Defectos en producción)] * 100.",
+    "Divide 45 entre 50 (el total de defectos) y multiplica por 100."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q4",
+   "concepto": "Densidad de defectos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "El Módulo A tiene un tamaño de 2 KLOC y presenta 10 defectos. El Módulo B tiene un tamaño de 20 KLOC y presenta 50 defectos. ¿Qué conclusión analítica es correcta sobre su densidad de defectos?",
+   "opciones": [
+    "El Módulo B es de mayor riesgo porque acumula 50 defectos en total en comparación con los 10 del Módulo A.",
+    "Ambos módulos presentan la misma densidad de defectos al pertenecer al mismo proyecto de software.",
+    "El Módulo A tiene menor densidad de defectos porque 10 es una cantidad absoluta inferior a 50.",
+    "El Módulo A tiene mayor densidad de defectos (5 defectos/KLOC) que el Módulo B (2.5 defectos/KLOC)."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Confunde la cantidad absoluta de defectos con la métrica de densidad de defectos por unidad de tamaño.",
+    "Incorrecto. La densidad de defectos varía en cada módulo de acuerdo a su tamaño y fallos detectados.",
+    "Incorrecto. El número absoluto de defectos no determina la densidad; se debe dividir entre el tamaño en KLOC de cada módulo.",
+    "Correcto. Al normalizar por KLOC, el Módulo A tiene 10/2 = 5 defectos/KLOC y el Módulo B tiene 50/20 = 2.5 defectos/KLOC, siendo A el de mayor densidad."
+   ],
+   "pistas": [
+    "Calcula la densidad de defectos de manera independiente para cada módulo antes de comparar.",
+    "Obtén los valores: Módulo A = 10 / 2; Módulo B = 50 / 20.",
+    "Compara los resultados: 5.0 defectos/KLOC para el Módulo A frente a 2.5 defectos/KLOC para el Módulo B."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q5",
+   "concepto": "Tasa de resolución",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Un informe de calidad muestra una tasa de resolución de defectos del 95% previa a la liberación, pero el 5% de defectos sin resolver corresponde a fallos de severidad crítica. Un evaluador analiza si autorizar el paso a producción. ¿Qué juicio es el más adecuado?",
+   "opciones": [
+    "La tasa del 95% es alta, pero el riesgo de liberación sigue siendo crítico debido a la severidad de los defectos abiertos.",
+    "La métrica de tasa de resolución indica que el 95% del código del software carece por completo de errores.",
+    "El pase a producción debe aprobarse de inmediato porque la tasa de resolución supera el umbral estándar del 90%.",
+    "El porcentaje del 95% garantiza que ningún usuario encontrará fallos en el entorno de producción."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Una alta tasa de resolución en términos porcentuales no compensa el impacto de fallos críticos o bloqueantes sin solucionar.",
+    "Incorrecto. La tasa de resolución mide defectos solucionados respecto a detectados, no la ausencia total de errores en el código.",
+    "Incorrecto. Aprobar automáticamente por un porcentaje sin evaluar la severidad de los defectos pendientes representa un alto riesgo.",
+    "Incorrecto. Ninguna tasa de resolución asegura la ausencia total de defectos en el entorno operativo."
+   ],
+   "pistas": [
+    "Evalúa el equilibrio entre la cantidad porcentual de fallos corregidos y la severidad cualitativa de los pendientes.",
+    "Piensa en el impacto funcional que produce un fallo de severidad 'crítica' en producción.",
+    "La respuesta correcta prioriza el análisis de riesgo por la severidad de los fallos sobre el indicador porcentual."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t12-q6",
+   "concepto": "Eficacia de pruebas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Estás diseñando una estrategia de calidad y necesitas fundamentar la adopción de la métrica 'Eficacia de pruebas' ante el comité de dirección. ¿Qué argumento justifica mejor su propósito dentro de la gestión de la configuración?",
+   "opciones": [
+    "Mide la cantidad total de horas trabajadas por los probadores durante la ejecución de las pruebas funcionales.",
+    "Permite verificar el tiempo medio de respuesta y la velocidad de ejecución de la infraestructura de pruebas automatizadas.",
+    "Garantiza el porcentaje exacto de historias de usuario que se implementaron dentro del presupuesto asignado.",
+    "Permite evaluar la capacidad del proceso de pruebas para contener los defectos antes de que afecten a la fase de producción."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las horas trabajadas miden esfuerzo o costo de testing, no la eficacia del filtrado de defectos.",
+    "Incorrecto. El tiempo de respuesta de la infraestructura mide rendimiento técnico de herramientas, no la eficacia en detección de defectos.",
+    "Incorrecto. El cumplimiento presupuestario de historias de usuario atañe a la gestión de proyectos, no a la eficacia de pruebas.",
+    "Correcto. La eficacia de pruebas sintetiza estratégicamente la habilidad del equipo para filtrar los fallos internamente antes de la liberación."
+   ],
+   "pistas": [
+    "Piensa en la meta principal de realizar pruebas antes de liberar el software a los usuarios finales.",
+    "Considera el concepto de 'filtrado de defectos' en los entornos de prueba frente a producción.",
+    "La respuesta correcta destaca la contención de defectos antes del despliegue en producción."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t12-q7",
+   "concepto": "Densidad de defectos",
+   "nivel_bloom": "Crear",
+   "enunciado": "Como líder de QA, debes crear la plantilla para el reporte consolidado de métricas de ejecución de pruebas. ¿Qué estructura de datos y campos debes diseñar para identificar y priorizar los módulos de mayor riesgo por densidad de defectos?",
+   "opciones": [
+    "Incluir el tamaño en KLOC y el total de defectos detectados por módulo para calcular la densidad y clasificar los módulos por nivel de riesgo.",
+    "Sumar todos los defectos del proyecto sin separar por módulo y ordenarlos alfabéticamente por el nombre del archivo.",
+    "Medir el tiempo de compilación del código fuente y contabilizar las líneas de comentarios añadidas al proyecto.",
+    "Registrar el número de commits por desarrollador y listar ordenadamente las versiones del repositorio de código."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Para estructurar un reporte que priorice por densidad de defectos, se requiere capturar el tamaño (KLOC) y la cantidad de fallos de cada módulo específico.",
+    "Incorrecto. Sumar sin diferenciar por módulo impide calcular la densidad modular y priorizar los componentes de mayor riesgo.",
+    "Incorrecto. El tiempo de compilación y los comentarios no miden la presencia de defectos ni permiten obtener la densidad.",
+    "Incorrecto. Los commits por desarrollador no aportan información sobre los defectos ni su relación con el tamaño del módulo."
+   ],
+   "pistas": [
+    "Identifica los dos datos esenciales necesarios para calcular la fórmula de densidad de defectos en un reporte.",
+    "Considera que el diseño debe permitir comparar módulos individuales según su tamaño y fallos.",
+    "La opción correcta relaciona el tamaño en KLOC y los defectos por módulo para categorizar el riesgo."
+   ],
+   "tema": "t12",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 49
+}

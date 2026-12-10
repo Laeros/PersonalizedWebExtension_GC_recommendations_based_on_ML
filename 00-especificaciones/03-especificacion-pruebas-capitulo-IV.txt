@@ -1,0 +1,58 @@
+Actúa como un Ingeniero de QA y Arquitecto de Software Senior especializado en aplicaciones web (React, Manifest V3, Web Extensions) y microservicios en Python (FastAPI, PostgreSQL v15, PyTest).
+
+Necesito que generes el INFORME Y SCRIPT DE EJECUCIÓN TÉCNICA DE PRUEBAS completo para el Capítulo IV de la Tesis: "Módulo Extensible e-Learning Inteligente para Google Classroom".
+
+==================================================
+ESTRUCTURA REQUERIDA PARA CADA CASO DE PRUEBA
+==================================================
+Para CADA UNO de los casos de prueba detallados abajo, debes incluir estrictamente:
+1. EXPLICACIÓN TÉCNICA: Justificación del caso, componente involucrado, precondiciones y resultado esperado.
+2. CÓDIGO DE PRUEBA COMPLETO Y EJECUTABLE: Script en Python (PyTest + HTTPX), JavaScript/TypeScript (Jest / Playwright) o SQL según corresponda.
+3. VERIFICACIÓN Y ASSERTIONS: Comprobaciones explícitas (asserts) para validar el criterio de aceptación.
+
+==================================================
+LISTADO DE CASOS DE PRUEBA A DESARROLLAR
+==================================================
+
+1. PRUEBAS UNITARIAS Y DE SEGURIDAD (Backend & ML)
+   - CP-UNIT-01: Verificación de Anonymizer Service (RF-09).
+     * Prueba: Hashing determinista SHA-256 + Salt sobre 'userId', longitud de 64 caracteres, irreversibilidad y verificación de colisión = 0.
+     * Lenguaje/Herramienta: PyTest en Python.
+
+   - CP-UNIT-02: Cálculo de Similitud de Coseno para Rutas Adaptativas (RF-06).
+     * Prueba: Simulación de vector de vacíos cognitivos vs. matriz TF-IDF de materiales, filtrado por umbral (minScoreThreshold = 0.5) y ordenamiento Top-N.
+     * Lenguaje/Herramienta: PyTest en Python con NumPy/SciPy.
+
+2. PRUEBAS DE INTEGRACIÓN (Flujo Asíncrono & BD)
+   - CP-INT-01: Ingesta Asíncrona de Telemetría por Lotes (RF-01, RF-08).
+     * Prueba: Simulación de transmisión de lote (Clickstream + Dwell Time) a POST /api/v1/telemetry/event, respuesta HTTP 200 OK y verificación de persistencia en tabla 'telemetria_logs' (campo JSONB).
+     * Lenguaje/Herramienta: PyTest-Asyncio + HTTPX + SQLAlchemy Async.
+
+   - CP-INT-02: Flujo de Evaluación Diagnóstica Cold-Start (RF-04).
+     * Prueba: Envío de respuestas diagnósticas POST /api/v1/diagnostic para un usuario nuevo, retorno de HTTP 201 Created y actualización del perfil en 'usuarios_anonimizados'.
+     * Lenguaje/Herramienta: PyTest-Asyncio + HTTPX.
+
+3. PRUEBAS DEL SISTEMA Y FLUDO END-TO-END (E2E)
+   - CP-SYS-01: Flujo E2E de Inyección, Telemetría y Renderizado de Tarjetas.
+     * Prueba: Automatización en navegador headless que abra la URL de Google Classroom, verifique la inyección del Shadow DOM (#hcai-host-root), registre eventos conductuales y verifique la inyección de tarjetas adaptativas.
+     * Lenguaje/Herramienta: Playwright o Puppeteer en TypeScript/Node.js.
+
+4. PRUEBAS NO FUNCIONALES (RNF)
+   - CP-NF-01: Latencia de Entrega de Recomendaciones < 200 ms (RNF-01).
+     * Prueba: Medición de rendimiento tiempo punto a punto (End-to-End) con temporizadores de alta precisión (performance.now() o time.perf_counter()).
+     * Lenguaje/Herramienta: PyTest / Benchmark suite.
+
+   - CP-NF-02: Encapsulamiento Visual e Inmunidad de Estilos CSS (RNF-03).
+     * Prueba: Verificación de aislamiento de CSS mediante la comprobación del objeto shadowRoot en mode: 'open' y ausencia de colisión de clases con el documento principal.
+     * Lenguaje/Herramienta: Jest + DOM Testing Library.
+
+5. PRUEBAS DE ACEPTACIÓN DE USUARIO (UAT)
+   - CP-UAT-01: Evaluación de Usabilidad HCAI bajo escala SUS (System Usability Scale).
+     * Explicación: Metodología de aplicación del cuestionario SUS de 10 ítems, cálculo del puntaje ponderado y script en Python para tabular y verificar que el resultado sea > 80/100.
+
+==================================================
+REGLAS DE SALIDA
+==================================================
+- El código de cada test debe estar completo, formateado en bloques de código limpios, usando sintaxis moderna y profesional (ej. async/await en Python/TypeScript).
+- Todos los nombres de funciones de prueba deben comenzar con test_ (ej. test_anonymizer_sha256_integrity).
+- Incluye comentarios claros en el código indicando la precondición, ejecución y assertions.

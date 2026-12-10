@@ -1,0 +1,174 @@
+{
+ "id": "n2",
+ "titulo": "Valora las necesidades del cliente y especifica los requisitos software para satisfacer esas necesidades.",
+ "origen": "competencia_previa",
+ "explicacion": "Para asegurar la calidad del software desde el inicio de un proyecto, es fundamental valorar y comprender las necesidades reales del cliente. Esto implica escuchar activamente, analizar el contexto operativo y transformar requerimientos abstractos en especificaciones de software claras, precisas y verificables. En el nivel básico, este proceso requiere identificar qué funciones debe cumplir el sistema y qué restricciones posee, utilizando estándares de la industria como la IEEE Std 830 para documentar los requerimientos funcionales y no funcionales. Una correcta especificación evita malentendidos entre los desarrolladores y los usuarios finales, reduciendo futuros defectos y garantizando que el producto final satisfaga los objetivos estratégicos de la organización.",
+ "ejemplo": "Un cliente de una clínica veterinaria solicita un sistema para registrar mascotas y citas médicas. Al valorar su necesidad, se especifica el requisito funcional: 'El sistema debe permitir registrar una nueva mascota indicando nombre, especie y edad' y un requisito no funcional: 'La interfaz debe responder en menos de dos segundos'.",
+ "comprobar": [
+  {
+   "id": "n2-q1",
+   "concepto": "Necesidades del cliente",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un cliente solicita una aplicación móvil para registrar ventas de abarrotes de manera rápida, indicando que su principal problema es que las libretas se pierden. ¿Cómo debe aplicar un ingeniero esta necesidad para iniciar la especificación?",
+   "opciones": [
+    "Ignorar al cliente y asumir que solo necesita una base de datos SQL.",
+    "Diseñar la interfaz gráfica de usuario antes de saber qué funciones necesita.",
+    "Traducir la necesidad de evitar la pérdida de información en un requisito funcional de almacenamiento digital seguro.",
+    "Comprar un servidor físico costoso para la bodega del cliente."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Ignorar al cliente contradice el principio fundamental de valorar sus necesidades para satisfacerlas.",
+    "Incorrecto. Diseñar la interfaz sin antes analizar y comprender las funciones requeridas por el cliente genera retrabajo.",
+    "Correcto. La necesidad del cliente de no perder información se traduce directamente en un requisito del sistema para almacenar y respaldar datos de forma digital.",
+    "Incorrecto. Comprar hardware físico es una decisión técnica prematura que no aborda directamente la especificación del software solicitado."
+   ],
+   "pistas": [
+    "Piensa en cómo el problema de perder libretas se relaciona con las funciones del software.",
+    "Relaciona la queja del cliente con el almacenamiento digital de los datos.",
+    "La respuesta correcta convierte la queja del cliente en un requisito funcional del sistema."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q2",
+   "concepto": "Requisitos funcionales",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se requiere especificar las funciones que el sistema de software debe realizar para una biblioteca. ¿Cuál de los siguientes enunciados corresponde correctamente a la aplicación de un requisito funcional?",
+   "opciones": [
+    "La base de datos debe utilizar el motor PostgreSQL con encriptación AES.",
+    "El sistema debe permitir al bibliotecario registrar un nuevo préstamo de libro indicando el código del usuario y del libro.",
+    "El sistema debe estar disponible el 99.9% del tiempo durante las 24 horas del día.",
+    "El código fuente debe cumplir estrictamente con los estándares de estilo de la empresa."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El uso de un motor de base de datos específico pertenece a los requisitos técnicos o no funcionales.",
+    "Correcto. Describe una acción específica y un comportamiento que el sistema debe ejecutar para interactuar con el usuario.",
+    "Incorrecto. La disponibilidad del 99.9% es un requisito no funcional relacionado con la fiabilidad.",
+    "Incorrecto. Las normas de estilo del código son restricciones de implementación interna, no funciones del sistema."
+   ],
+   "pistas": [
+    "Busca la opción que describa una acción directa que el usuario realiza con el sistema.",
+    "Un requisito funcional detalla qué hace el software, no cómo está construido.",
+    "La opción correcta menciona una operación de registro que el sistema debe ejecutar."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q4",
+   "concepto": "Estándar IEEE Std 830",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un analista de calidad de software necesita redactar un documento de especificación utilizando buenas prácticas de la industria. Al aplicar la estructura recomendada por el estándar IEEE Std 830, ¿qué sección debe contener la descripción detallada de los requisitos funcionales y no funcionales?",
+   "opciones": [
+    "La sección de Requisitos Específicos.",
+    "El perfil detallado de los desarrolladores contratados.",
+    "La sección de Resumen Financiero del Proyecto.",
+    "El cronograma de entrega de las fases de pruebas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Según el estándar IEEE Std 830, la sección de Requisitos Específicos detalla exhaustivamente las funciones, rendimiento y restricciones del software.",
+    "Incorrecto. El perfil del personal es información administrativa ajena al documento de requisitos del sistema.",
+    "Incorrecto. El resumen financiero no forma parte de la especificación técnica de requerimientos de software del IEEE.",
+    "Incorrecto. El cronograma pertenece a la gestión del proyecto, no al documento de especificación de requerimientos."
+   ],
+   "pistas": [
+    "Piensa en el nombre del documento que se especifica mediante el estándar IEEE Std 830 (SRS).",
+    "El documento se enfoca en los requerimientos del software, no en aspectos financieros o de recursos humanos.",
+    "La opción correcta hace alusión directa a los requisitos detallados del sistema."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-q5",
+   "concepto": "Validación de requisitos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Una vez finalizada la especificación de los requisitos de un software educativo, el ingeniero de calidad debe verificar que el documento satisfaga verdaderamente las necesidades del cliente. ¿Qué acción demuestra la correcta aplicación de este proceso?",
+   "opciones": [
+    "Instalar inmediatamente el software en producción sin consultar al cliente.",
+    "Ocultar las restricciones del sistema para evitar que el cliente se preocupe.",
+    "Revisar y contrastar el documento de requisitos junto con el cliente para confirmar que reflejan exactamente lo que necesita.",
+    "Modificar los requisitos arbitrariamente según las preferencias del equipo de desarrollo."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Instalar sin validación previa puede generar un producto que no cumpla con las expectativas del usuario.",
+    "Incorrecto. Ocultar restricciones genera falsas expectativas y problemas graves de calidad y aceptación al final del proyecto.",
+    "Correcto. La validación implica revisar conjuntamente con el cliente y los interesados que el documento especificado cumple con sus expectativas y necesidades.",
+    "Incorrecto. Cambiar los requerimientos sin la aprobación del cliente vulnera el propósito de satisfacer sus necesidades."
+   ],
+   "pistas": [
+    "La validación de requisitos requiere la participación directa de un actor clave del proyecto.",
+    "Piensa en quién definió inicialmente las necesidades del software.",
+    "La respuesta correcta involucra una revisión colaborativa con el cliente."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n2-r1q1",
+   "concepto": "Valoración de necesidades y especificación de requisitos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un dueño de una clínica dental manifiesta que los pacientes olvidan sus citas porque las llamadas telefónicas no son efectivas. ¿Cómo debe aplicar un ingeniero de software esta necesidad para iniciar correctamente la especificación?",
+   "opciones": [
+    "Comprar un servidor físico de alto rendimiento para almacenar las historias clínicas de los pacientes.",
+    "Ejecutar pruebas de estrés al software para verificar cuántos usuarios soportará el sistema.",
+    "Transformar el problema en un requisito de software que indique que el sistema debe enviar notificaciones automáticas de recordatorio a los pacientes.",
+    "Diseñar inmediatamente la interfaz gráfica completa de la aplicación móvil de la clínica dental."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Adquirir hardware es una decisión de infraestructura que no responde directamente a la especificación funcional solicitada por el usuario.",
+    "Incorrecta. Las pruebas de estrés se realizan en etapas posteriores del desarrollo, no al inicio cuando se valoran las necesidades del cliente.",
+    "Correcta. Traducir el problema del cliente en una especificación funcional concreta (como enviar notificaciones) es el paso adecuado para satisfacer la necesidad de recordar las citas.",
+    "Incorrecta. Diseñar la interfaz sin antes haber especificado y validado los requisitos funcionales del sistema es un error metodológico."
+   ],
+   "pistas": [
+    "Piensa en cuál es la actividad principal que se realiza al inicio cuando un cliente expresa un problema.",
+    "El objetivo es conectar el dolor del cliente (olvido de citas) con una funcionalidad específica que el software debe realizar.",
+    "Busca la opción que mencione la creación de un requisito enfocado en solucionar el problema de comunicación con los pacientes."
+   ],
+   "tema": "n2",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "n2-q3",
+   "etapa": 3,
+   "motivo": "la resolución a ciegas no coincide con la clave"
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 6,
+  "aceptadas_primera_ronda": 4,
+  "aceptadas": 5,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.5-flash-lite",
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 21
+}

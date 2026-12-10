@@ -1,0 +1,225 @@
+{
+ "tema": "t18",
+ "explicacion": "La lógica de la generación de mallas 3D es el proceso mediante el cual se construyen estructuras tridimensionales en un entorno virtual utilizando elementos geométricos básicos como vértices, aristas y caras. En el desarrollo de videojuegos, las mallas 3D permiten representar objetos y escenarios con volumen y profundidad en el espacio tridimensional. Para lograr esto, se definen puntos en un plano cartesiano tridimensional (coordenadas X, Y y Z) que al unirse forman polígonos, comúnmente triángulos o cuadriláteros, creando así la superficie del objeto digital. Comprender esta lógica es fundamental para optimizar el rendimiento gráfico y asegurar que las formas geométricas interactúen correctamente con las reglas del motor del juego, la iluminación y las colisiones físicas.",
+ "ejemplo": "Para crear un cubo tridimensional básico mediante la lógica de generación de mallas 3D, se definen primero 8 vértices que representan las esquinas del cubo en coordenadas espaciales. Luego, estos puntos se conectan mediante aristas para formar 6 caras cuadradas, resultando en una estructura de malla poligonal cerrada que el motor gráfico puede renderizar.",
+ "comprobar": [
+  {
+   "id": "t18-q1",
+   "concepto": "Mallas 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué representa principalmente una malla 3D en el desarrollo de videojuegos?",
+   "opciones": [
+    "Un archivo de audio comprimido utilizado para reproducir música de fondo en los escenarios.",
+    "Un algoritmo de inteligencia artificial para controlar el comportamiento de los enemigos.",
+    "Una línea de código plano en 2D que solo permite el movimiento horizontal y vertical.",
+    "Una estructura geométrica compuesta por vértices, aristas y caras que forma objetos tridimensionales."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Los archivos de audio gestionan el sonido, no la geometría visual ni las mallas tridimensionales.",
+    "Incorrecta. La inteligencia artificial controla la lógica de comportamiento, no la geometría visual de las mallas.",
+    "Incorrecta. Las mallas operan en entornos tridimensionales con volumen, no son líneas planas exclusivas de 2D.",
+    "Correcta. Las mallas 3D son estructuras geométricas formadas por vértices, aristas y caras que dan forma a los objetos tridimensionales."
+   ],
+   "pistas": [
+    "Piensa en los elementos visuales que tienen volumen en un videojuego.",
+    "Relaciona el término con componentes geométricos y espaciales.",
+    "Se compone de puntos y polígonos que forman la superficie de un objeto."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q2",
+   "concepto": "Generación de estructuras tridimensionales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es el propósito principal de la generación de estructuras tridimensionales en un motor de juegos?",
+   "opciones": [
+    "Definir las reglas de puntaje y las condiciones de victoria del jugador.",
+    "Traducir los textos del juego a diferentes idiomas de manera automática.",
+    "Gestionar la red y la conexión multijugador en servidores remotos.",
+    "Permitir que los objetos y escenarios tengan volumen, profundidad y puedan ser renderizados en el espacio."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. Las reglas de puntaje corresponden a la lógica de la jugabilidad y la teoría de juegos.",
+    "Incorrecta. La traducción de textos es una tarea de localización, independiente de las estructuras tridimensionales.",
+    "Incorrecta. La gestión de redes corresponde a la arquitectura del servidor, no a la geometría 3D.",
+    "Correcta. La generación de estructuras tridimensionales otorga volumen y profundidad para el renderizado espacial."
+   ],
+   "pistas": [
+    "Considera qué dimensión adicional se añade al pasar de 2D a 3D.",
+    "Piensa en cómo se construyen visualmente los mundos virtuales.",
+    "Involucra dar volumen y profundidad a los elementos del juego."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q3",
+   "concepto": "Mallas 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el contexto de las mallas 3D, ¿a qué se refieren los vértices?",
+   "opciones": [
+    "A los puntos en el espacio tridimensional definidos por coordenadas X, Y y Z que sirven de unión para las aristas.",
+    "A los scripts de programación que detectan las colisiones físicas.",
+    "A las texturas de color aplicadas sobre la superficie del objeto.",
+    "A los archivos de animación que mueven los huesos de un personaje."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Los vértices son puntos exactos en el espacio 3D definidos por coordenadas cartesianas.",
+    "Incorrecta. Las colisiones se calculan mediante físicas, aunque usen la geometría de la malla.",
+    "Incorrecta. Las texturas son imágenes mapeadas sobre la superficie, no los puntos geométricos.",
+    "Incorrecta. Las animaciones controlan el movimiento, no la definición estática de los vértices."
+   ],
+   "pistas": [
+    "Son los puntos de encuentro fundamentales en cualquier geometría.",
+    "Utilizan coordenadas espaciales para ubicarse.",
+    "Conectan las aristas para formar polígonos."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q4",
+   "concepto": "Generación de estructuras tridimensionales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué polígono es el más comúnmente utilizado como unidad básica en la construcción de mallas 3D?",
+   "opciones": [
+    "El círculo, porque representa mejor las curvas complejas de los personajes.",
+    "El punto aislado, porque ocupa menos memoria en el sistema.",
+    "El triángulo, debido a su simplicidad matemática y estabilidad en el procesamiento gráfico.",
+    "La línea recta, ya que no requiere cálculos de área."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta. Los círculos no son polígonos básicos para construir mallas tridimensionales rígidas.",
+    "Incorrecta. Los puntos aislados no forman superficies con volumen por sí solos.",
+    "Correcta. El triángulo es la unidad básica estándar por su estabilidad matemática y eficiencia de renderizado.",
+    "Incorrecta. Las líneas rectas forman aristas, pero no caras con área para el sombreado."
+   ],
+   "pistas": [
+    "Es una figura geométrica de tres lados.",
+    "Garantiza que todas las caras de la malla sean planas.",
+    "Es la forma preferida por las tarjetas gráficas para procesar polígonos."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q5",
+   "concepto": "Mallas 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué función cumplen las caras dentro de una malla 3D?",
+   "opciones": [
+    "Controlar la velocidad de carga del nivel en la memoria RAM.",
+    "Almacenar el código fuente de los comportamientos del objeto.",
+    "Determinar el volumen de audio que emite el objeto al colisionar.",
+    "Cerrar el espacio entre las aristas para formar la superficie visible del objeto."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta. La velocidad de carga depende de la optimización general de recursos, no de la función de una cara.",
+    "Incorrecta. El código fuente se gestiona mediante scripts y no por las caras visuales.",
+    "Incorrecta. El audio no está determinado por las caras geométricas de la malla.",
+    "Correcta. Las caras son las superficies planas formadas entre aristas que permiten ver el objeto."
+   ],
+   "pistas": [
+    "Es lo que comúnmente percibimos como la 'piel' o superficie del objeto.",
+    "Se forman al unir las aristas y vértices.",
+    "Rellenan el espacio delimitado por la estructura alámbrica."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t18-q6",
+   "concepto": "Generación de estructuras tridimensionales",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es importante entender las coordenadas espaciales al generar estructuras tridimensionales?",
+   "opciones": [
+    "Porque permiten ubicar con precisión cada vértice en los ejes X, Y y Z dentro del entorno virtual.",
+    "Porque establecen el tipo de interfaz de usuario y los menús principales.",
+    "Porque definen el género y la temática narrativa del videojuego.",
+    "Porque regulan la cantidad de jugadores que pueden conectarse en red."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Las coordenadas espaciales (X, Y, Z) son esenciales para posicionar los vértices y construir la geometría.",
+    "Incorrecta. La interfaz de usuario pertenece al diseño de pantallas e interacción, no a la geometría espacial 3D.",
+    "Incorrecta. La narrativa y el género se definen en la etapa de diseño de conceptos y guiones.",
+    "Incorrecta. El número de jugadores depende de la arquitectura de red del juego."
+   ],
+   "pistas": [
+    "Involucra los ejes de un plano cartesiano avanzado.",
+    "Sirven para saber exactamente dónde se coloca cada punto del objeto.",
+    "Hacen referencia a las dimensiones de ancho, alto y profundidad."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t18-q7",
+   "concepto": "Mallas 3D",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué relación existe entre las aristas y los vértices en una malla 3D?",
+   "opciones": [
+    "Las aristas son las líneas que conectan un vértice con otro para delimitar la estructura.",
+    "Las aristas representan los sonidos generados por los vértices.",
+    "Las aristas son los puntos centrales donde inicia la animación.",
+    "Las aristas son los colores que se aplican sobre los vértices."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta. Las aristas actúan como segmentos de línea que unen los vértices.",
+    "Incorrecta. Las aristas no tienen relación directa con la generación de sonido.",
+    "Incorrecta. Las aristas son líneas delimitadoras, no puntos de inicio de animación.",
+    "Incorrecta. Los colores y texturas se aplican mediante procesos de mapeo, no por las aristas."
+   ],
+   "pistas": [
+    "Son los segmentos rectos que forman el esqueleto o estructura alámbrica.",
+    "Unen dos puntos específicos en el espacio.",
+    "Junto con los vértices y caras, forman los tres componentes principales de la malla."
+   ],
+   "tema": "t18",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 29
+}

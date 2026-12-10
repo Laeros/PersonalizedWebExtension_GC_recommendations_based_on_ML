@@ -1,0 +1,113 @@
+{
+ "unidad": "IV",
+ "caso": "Un equipo de ingeniería de software prepara la liberación de un sistema financiero modular. Para el despliegue, se generó un contenedor empaquetado y se configuró el entorno de producción. Durante el proceso, se aplican procesos ETL para la migración de datos desde el sistema heredado hacia la nueva base de datos, garantizando la integridad de bases de datos mediante restricciones transaccionales. El equipo redactó las Notas de versión (Release Notes) para informar los cambios, junto a un manual de instalación detallado. Además, ante posibles fallos de compatibilidad en la migración de datos, se diseñó una guía de migración y reversión con pasos de rollback para proteger la información.",
+ "preguntas": [
+  {
+   "id": "uIV-q2",
+   "concepto": "Guía de migración y reversión",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si durante el despliegue del sistema financiero ocurre una falla crítica e irrecuperable en la base de datos, ¿qué plan de acción estructurado en la guía de migración y reversión se debe diseñar para restaurar la operatividad sin perder datos?",
+   "opciones": [
+    "Eliminar las tablas afectadas manualmente en producción y redactar un nuevo manual de instalación durante la falla.",
+    "Ejecutar el procedimiento de rollback documentado, restaurar la copia de respaldo previa a la migración y validar la consistencia de los datos.",
+    "Ignorar la falla y continuar con la liberación, modificando únicamente las Notas de versión para notificar a los usuarios.",
+    "Reiniciar el servidor principal de producción inmediatamente sin realizar copias de respaldo ni verificar registros de error."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Borrar tablas manualmente degrada la integridad de bases de datos y no constituye una estrategia de reversión planificada.",
+    "Correcto. La guía de migración y reversión especifica pasos de rollback y restauración de copias de seguridad validadas ante fallos críticos.",
+    "Incorrecto. Notificar el fallo en release notes no resuelve la interrupción del servicio ni recupera la información.",
+    "Incorrecto. Reiniciar sin respaldo no soluciona la corrupción de datos y agrava el tiempo de inactividad."
+   ],
+   "pistas": [
+    "Piensa en el procedimiento formal que devuelve el sistema a su estado estable anterior.",
+    "Considera la importancia del respaldo y el proceso de rollback ante contingencias.",
+    "La opción correcta implica ejecutar el rollback documentado, restaurar el backup previo y comprobar la consistencia."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-q3",
+   "concepto": "Notas de versión (Release Notes)",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al finalizar la liberación del software financiero, ¿cuál es la estructura idónea al elaborar las Notas de versión (Release Notes) para informar de manera precisa a los interesados?",
+   "opciones": [
+    "Redactar solamente una lista de los nombres del equipo de desarrollo sin mencionar cambios técnicos ni funcionales.",
+    "Detallar el número de versión, resumen de nuevas funcionalidades, corrección de errores, requisitos del sistema y problemas conocidos.",
+    "Incluir únicamente el código fuente completo del sistema y las claves secretas de acceso a las bases de datos de producción.",
+    "Presentar exclusivamente los diagramas de arquitectura de hardware sin especificar la versión ni las modificaciones realizadas."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Listar al equipo no informa a los usuarios ni a los administradores sobre los cambios aplicados en la liberación.",
+    "Correcto. Las Notas de versión sintetizan el impacto del cambio, detallando versión, mejoras, errores corregidos y requisitos para los usuarios e implantadores.",
+    "Incorrecto. Incluir código fuente o credenciales compromete la seguridad y no responde a la función comunicativa de las release notes.",
+    "Incorrecto. Los diagramas de hardware corresponden a documentación de arquitectura, no al registro de cambios de una versión específica."
+   ],
+   "pistas": [
+    "Piensa en qué información funcional y técnica necesita el usuario y el equipo de soporte para conocer las novedades del producto.",
+    "Busca la opción que comunique qué cambió, qué se corrigió y en qué número de versión se encuentra.",
+    "La opción correcta incluye la identificación de versión, lista de funcionalidades, correcciones de fallos y requisitos."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uIV-r1q1",
+   "concepto": "Empaquetado de software",
+   "nivel_bloom": "Crear",
+   "enunciado": "Como diseñador de software a nivel básico, debes estructurar el plan de empaquetado para una aplicación empresarial que se ejecutará en distintos servidores sin generar conflictos por librerías faltantes. ¿Qué propuesta de empaquetado permite garantizar que el sistema funcione de forma idéntica en cualquier entorno de liberación?",
+   "opciones": [
+    "Exportar únicamente el código fuente comprimido sin dependencias y requerir la instalación manual de bibliotecas en cada servidor.",
+    "Diseñar contenedores ligeros que incluyan el ejecutable de la aplicación junto con sus bibliotecas, configuraciones y dependencias necesarias.",
+    "Crear copias de respaldo completas de todo el sistema operativo del servidor anfitrión para distribuirlas individualmente.",
+    "Modificar directamente la estructura del servidor de base de datos en producción antes de generar el compilado ejecutable."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Exportar solo código obliga a configuraciones manuales heterogéneas que causan fallas por inconsistencia de dependencias.",
+    "Correcto. Agrupar el ejecutable y todas sus dependencias en contenedores aislados asegura una ejecución homogénea y predecible en cualquier entorno.",
+    "Incorrecto. Copiar sistemas operativos completos es una práctica ineficiente y no constituye una técnica moderna de empaquetado de software.",
+    "Incorrecto. Alterar la base de datos no resuelve el problema de empaquetar los artefactos de software ni garantiza portabilidad."
+   ],
+   "pistas": [
+    "Piensa en una solución técnica que empaquetes todo el entorno de ejecución junto con el programa en una sola unidad portable.",
+    "Evalúa qué alternativa evita que dependas de los paquetes o programas que el servidor tenga instalados previamente.",
+    "La opción correcta propone el uso de contenedores ligeros con dependencias y configuraciones incluidas."
+   ],
+   "tema": "uIV",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [
+  {
+   "id": "uIV-q1",
+   "etapa": 4,
+   "motivo": "La pregunta aborda un concepto de procesos ETL, el cual pertenece a la fase de integración de datos o ingeniería de datos, no directamente a la Unidad IV sobre Administración de la liberación del software."
+  }
+ ],
+ "estado": "completo",
+ "registro": {
+  "generadas": 4,
+  "aceptadas_primera_ronda": 2,
+  "aceptadas": 3,
+  "rechazadas": 1,
+  "rondas_reparacion": 1,
+  "modelos": [
+   "gemini-3.6-flash",
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 52
+}

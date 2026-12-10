@@ -1,0 +1,246 @@
+{
+  "dataset": {
+    "tipo": "sintetico",
+    "estudiantes": 200,
+    "en_riesgo": 70,
+    "rasgos": [
+      "clicks",
+      "material_views",
+      "distinct_resources",
+      "mean_dwell_s",
+      "submission_retries",
+      "experiencia",
+      "confianza",
+      "horas_semana"
+    ],
+    "semilla": 2026
+  },
+  "protocolo": "RepeatedStratifiedKFold 5x5 (25 pliegues externos, mismos para todos los modelos)",
+  "criterios": {
+    "recall": ">= 0.88",
+    "f1_macro": ">= 0.85"
+  },
+  "variante_A_umbral_0_5": [
+    {
+      "name": "random_forest",
+      "label": "Random Forest",
+      "tuned_threshold": false,
+      "threshold_mean": 0.5,
+      "recall": 0.8,
+      "recall_std": 0.101,
+      "f1_macro": 0.79,
+      "f1_macro_std": 0.0556,
+      "precision": 0.6994,
+      "accuracy": 0.803,
+      "balanced_accuracy": 0.8023,
+      "roc_auc": 0.8971,
+      "fit_time_ms": 185.8371,
+      "meets_criteria": false
+    },
+    {
+      "name": "logistic_regression",
+      "label": "Regresión Logística",
+      "tuned_threshold": false,
+      "threshold_mean": 0.5,
+      "recall": 0.8314,
+      "recall_std": 0.0966,
+      "f1_macro": 0.7971,
+      "f1_macro_std": 0.0504,
+      "precision": 0.6996,
+      "accuracy": 0.808,
+      "balanced_accuracy": 0.8134,
+      "roc_auc": 0.9144,
+      "fit_time_ms": 3.9759,
+      "meets_criteria": false
+    },
+    {
+      "name": "svm_rbf",
+      "label": "SVM (kernel RBF)",
+      "tuned_threshold": false,
+      "threshold_mean": 0.5,
+      "recall": 0.74,
+      "recall_std": 0.1158,
+      "f1_macro": 0.805,
+      "f1_macro_std": 0.0518,
+      "precision": 0.7669,
+      "accuracy": 0.825,
+      "balanced_accuracy": 0.8054,
+      "roc_auc": 0.9026,
+      "fit_time_ms": 16.3606,
+      "meets_criteria": false
+    },
+    {
+      "name": "gradient_boosting",
+      "label": "Gradient Boosting",
+      "tuned_threshold": false,
+      "threshold_mean": 0.5,
+      "recall": 0.6857,
+      "recall_std": 0.1088,
+      "f1_macro": 0.766,
+      "f1_macro_std": 0.0454,
+      "precision": 0.7108,
+      "accuracy": 0.79,
+      "balanced_accuracy": 0.7659,
+      "roc_auc": 0.8658,
+      "fit_time_ms": 59.996,
+      "meets_criteria": false
+    },
+    {
+      "name": "knn",
+      "label": "K-Nearest Neighbors",
+      "tuned_threshold": false,
+      "threshold_mean": 0.5,
+      "recall": 0.7743,
+      "recall_std": 0.1119,
+      "f1_macro": 0.7873,
+      "f1_macro_std": 0.0459,
+      "precision": 0.7059,
+      "accuracy": 0.803,
+      "balanced_accuracy": 0.7964,
+      "roc_auc": 0.8963,
+      "fit_time_ms": 1.4573,
+      "meets_criteria": false
+    }
+  ],
+  "variante_B_umbral_ajustado_cv_anidada": [
+    {
+      "name": "random_forest",
+      "label": "Random Forest",
+      "tuned_threshold": true,
+      "threshold_mean": 0.3915,
+      "recall": 0.8771,
+      "recall_std": 0.0915,
+      "f1_macro": 0.7674,
+      "f1_macro_std": 0.0504,
+      "precision": 0.6314,
+      "accuracy": 0.774,
+      "balanced_accuracy": 0.7978,
+      "roc_auc": 0.8971,
+      "fit_time_ms": 1522.1111,
+      "meets_criteria": false
+    },
+    {
+      "name": "logistic_regression",
+      "label": "Regresión Logística",
+      "tuned_threshold": true,
+      "threshold_mean": 0.3791,
+      "recall": 0.8886,
+      "recall_std": 0.0785,
+      "f1_macro": 0.7847,
+      "f1_macro_std": 0.0573,
+      "precision": 0.656,
+      "accuracy": 0.791,
+      "balanced_accuracy": 0.8135,
+      "roc_auc": 0.9144,
+      "fit_time_ms": 441.0961,
+      "meets_criteria": false
+    },
+    {
+      "name": "svm_rbf",
+      "label": "SVM (kernel RBF)",
+      "tuned_threshold": true,
+      "threshold_mean": 0.2722,
+      "recall": 0.8857,
+      "recall_std": 0.0756,
+      "f1_macro": 0.7892,
+      "f1_macro_std": 0.0498,
+      "precision": 0.6587,
+      "accuracy": 0.796,
+      "balanced_accuracy": 0.8167,
+      "roc_auc": 0.9026,
+      "fit_time_ms": 513.3343,
+      "meets_criteria": false
+    },
+    {
+      "name": "gradient_boosting",
+      "label": "Gradient Boosting",
+      "tuned_threshold": true,
+      "threshold_mean": 0.0741,
+      "recall": 0.88,
+      "recall_std": 0.0984,
+      "f1_macro": 0.7126,
+      "f1_macro_std": 0.0506,
+      "precision": 0.5659,
+      "accuracy": 0.717,
+      "balanced_accuracy": 0.7546,
+      "roc_auc": 0.8658,
+      "fit_time_ms": 784.3104,
+      "meets_criteria": false
+    },
+    {
+      "name": "knn",
+      "label": "K-Nearest Neighbors",
+      "tuned_threshold": true,
+      "threshold_mean": 0.3259,
+      "recall": 0.86,
+      "recall_std": 0.1115,
+      "f1_macro": 0.7668,
+      "f1_macro_std": 0.05,
+      "precision": 0.6348,
+      "accuracy": 0.775,
+      "balanced_accuracy": 0.7946,
+      "roc_auc": 0.8963,
+      "fit_time_ms": 295.9531,
+      "meets_criteria": false
+    }
+  ],
+  "holdout_70_30_umbral_ajustado": {
+    "random_forest": {
+      "umbral": 0.3888,
+      "recall": 0.9048,
+      "f1_macro": 0.7466,
+      "matriz_confusion": {
+        "tn": 26,
+        "fp": 13,
+        "fn": 2,
+        "tp": 19
+      }
+    },
+    "logistic_regression": {
+      "umbral": 0.3685,
+      "recall": 0.9048,
+      "f1_macro": 0.7783,
+      "matriz_confusion": {
+        "tn": 28,
+        "fp": 11,
+        "fn": 2,
+        "tp": 19
+      }
+    },
+    "svm_rbf": {
+      "umbral": 0.2525,
+      "recall": 0.9048,
+      "f1_macro": 0.7624,
+      "matriz_confusion": {
+        "tn": 27,
+        "fp": 12,
+        "fn": 2,
+        "tp": 19
+      }
+    },
+    "gradient_boosting": {
+      "umbral": 0.0706,
+      "recall": 0.8571,
+      "f1_macro": 0.7442,
+      "matriz_confusion": {
+        "tn": 27,
+        "fp": 12,
+        "fn": 3,
+        "tp": 18
+      }
+    },
+    "knn": {
+      "umbral": 0.3993,
+      "recall": 0.8095,
+      "f1_macro": 0.7257,
+      "matriz_confusion": {
+        "tn": 27,
+        "fp": 12,
+        "fn": 4,
+        "tp": 17
+      }
+    }
+  },
+  "mejor_modelo": "logistic_regression",
+  "regla_seleccion": "cumple ambos criterios > mayor recall > mayor F1 macro (variante B)"
+}

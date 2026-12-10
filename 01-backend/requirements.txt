@@ -1,0 +1,14 @@
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.29
+sqlalchemy[asyncio]>=2.0.30,<2.1
+asyncpg>=0.29
+pydantic>=2.7,<3.0
+pydantic-settings>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+pypdf>=4.2
+sympy>=1.12
+python-multipart>=0.0.9
+google-auth>=2.30
+requests>=2.32

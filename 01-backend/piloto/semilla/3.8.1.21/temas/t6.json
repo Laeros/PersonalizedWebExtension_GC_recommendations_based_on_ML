@@ -1,0 +1,225 @@
+{
+ "tema": "t6",
+ "explicacion": "Los guiones gráficos y el storyboarding son herramientas visuales fundamentales en el diseño de videojuegos para planificar la secuencia de acciones, la interacción del jugador y el flujo narrativo o visual antes de iniciar la programación. Un guión gráfico o storyboard consiste en una serie de ilustraciones o bocetos presentados en secuencia, acompañados de notas explicativas sobre el comportamiento de la cámara, los eventos de interfaz, las acciones de los personajes y las transiciones entre escenas. En el desarrollo de software de entretenimiento, aplicar el storyboarding permite a los diseñadores e ingenieros visualizar cómo responderá el sistema ante las acciones del usuario, identificar problemas de flujo de juego de manera temprana y validar los requisitos de interacción antes de invertir recursos en código o modelos tridimensionales. Al elaborar un guión gráfico para una secuencia interactiva, se deben representar claramente las entradas del jugador, la respuesta visual del juego y la progresión temporal de la escena o menú.",
+ "ejemplo": "Para diseñar una secuencia de inicio de combate, el diseñador crea un guión gráfico de tres cuadros: el Cuadro 1 muestra al personaje caminando y detectando un enemigo con una nota de cámara acercándose; el Cuadro 2 muestra la interfaz de alerta parpadeando cuando el usuario presiona el botón de acción; el Cuadro 3 dibuja la posición de inicio del combate con el menú de comandos desplegado.",
+ "comprobar": [
+  {
+   "id": "t6-q1",
+   "concepto": "Storyboarding",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un diseñador necesita planificar la secuencia en la que el usuario pasa del menú principal a la selección de nivel. ¿Cómo debe aplicar la técnica de storyboarding para ilustrar esta transición?",
+   "opciones": [
+    "Programando los eventos directos en el motor para probar la velocidad de carga de la interfaz.",
+    "Dibujando una secuencia de viñetas que muestre la pantalla de menú, la acción del clic del jugador y la aparición gradual de la lista de niveles.",
+    "Creando las mallas tridimensionales completas del escenario final antes de definir los menús de navegación.",
+    "Redactando únicamente un documento extenso en texto con las especificaciones técnicas del servidor de datos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La programación directa omite la etapa de planificación visual y prototipado del storyboarding.",
+    "Correcto. El storyboarding aplica secuencias de cuadros visuales con notas de interacción para representar la transición entre pantallas.",
+    "Incorrecto. Modelar mallas 3D avanzadas antes de estructurar el flujo visual invierte el proceso de diseño e incrementa costos innecesariamente.",
+    "Incorrecto. Un documento solo de texto no aprovecha el enfoque secuencial gráfico que define al storyboarding."
+   ],
+   "pistas": [
+    "Piensa en la herramienta que representa visualmente una secuencia paso a paso.",
+    "Considera cómo se representan visualmente el estado inicial, la entrada del usuario y el resultado visual.",
+    "La respuesta correcta implica ilustrar en cuadros o viñetas la interacción entre pantallas."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q2",
+   "concepto": "Guión gráfico",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al elaborar un guión gráfico para la cinemática de introducción de un nivel de juego, ¿qué elemento fundamental se debe incorporar en cada viñeta para asegurar que los programadores comprendan la acción?",
+   "opciones": [
+    "El archivo comprimido con todos los sonidos y la música en formato de alta resolución.",
+    "Bocetos de la escena acompañados de notas sobre el movimiento de la cámara y las acciones del personaje.",
+    "La configuración exacta de la física de partículas en parámetros matemáticos.",
+    "El código fuente completo en lenguaje C++ de la función de renderizado."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los archivos finales de audio no se insertan en un guión gráfico en papel o digital visual.",
+    "Correcto. Un guión gráfico integra ilustraciones conceptuales junto con notas anotadas que guían la cámara y el comportamiento de los personajes.",
+    "Incorrecto. Los parámetros matemáticos de partículas pertenecen a la fase de programación y no a la representación del guión gráfico.",
+    "Incorrecto. El código fuente de renderizado corresponde a la implementación técnica, no al guión gráfico."
+   ],
+   "pistas": [
+    "Recuerda los elementos gráficos y descriptivos esenciales de este documento.",
+    "El guión gráfico combina componentes ilustrativos con anotaciones de movimiento o interacción.",
+    "Busca la opción que incluye bocetos visuales y notas de dirección para la cámara y los personajes."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q3",
+   "concepto": "Storyboarding",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Estás diseñando el flujo de una batalla contra un jefe en un videojuego 2D. ¿De qué manera te ayuda el storyboarding a estructurar el comportamiento del jefe durante el encuentro?",
+   "opciones": [
+    "Calcula de forma exacta el consumo de memoria RAM que requerirá la escena durante la ejecución.",
+    "Genera automáticamente la inteligencia artificial del enemigo mediante algoritmos predictivos.",
+    "Sustituye la necesidad de realizar pruebas de usuarios en las etapas finales del desarrollo.",
+    "Permite ilustrar cuadro a cuadro las distintas fases del jefe, sus patrones de ataque y la reacción visual del entorno."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La estimación técnica de memoria requiere herramientas de perfilado de software, no guiones gráficos.",
+    "Incorrecto. El storyboarding es un método de diseño visual y no genera código de inteligencia artificial de forma automática.",
+    "Incorrecto. El storyboarding ayuda a planificar, pero no reemplaza las pruebas con usuarios reales en el proyecto.",
+    "Correcto. El storyboarding permite secuenciar visualmente las etapas del jefe, sus expresiones, ataques y la respuesta de la escena."
+   ],
+   "pistas": [
+    "Considera el propósito del storyboarding para visualizar eventos en orden cronológico.",
+    "Piensa en cómo se descomponen los patrones de ataque en fases visuales.",
+    "Selecciona la opción que describe la representación gráfica paso a paso del comportamiento de la escena."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q4",
+   "concepto": "Guión gráfico",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo de desarrollo está diseñando la pantalla de inventario de un juego de rol. ¿Cómo deben utilizar el guión gráfico para comunicar la interacción de arrastrar un objeto?",
+   "opciones": [
+    "Exportando las mallas tridimensionales del objeto en diferentes ángulos sin contexto de interfaz.",
+    "Dibujando un solo cuadro estático del personaje sin mostrar la interfaz gráfica.",
+    "Escribiendo un script de automatización para simular clics continuos en la pantalla.",
+    "Creando una serie de cuadros que muestren el cursor seleccionando el objeto, la trayectoria del arrastre y el objeto ubicado en la nueva casilla."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las mallas 3D aisladas no explican el flujo de interacción del jugador con el inventario.",
+    "Incorrecto. Un solo cuadro estático no muestra la interacción de arrastre ni el comportamiento de la interfaz.",
+    "Incorrecto. Un script de prueba no es un guión gráfico ni sirve para planificar la interfaz visualmente.",
+    "Correcto. Representar el inicio, la trayectoria y el destino del objeto en varios cuadros comunica claramente la interacción pretendida."
+   ],
+   "pistas": [
+    "Para mostrar un movimiento o arrastre se requiere mostrar el estado inicial, intermedio y final.",
+    "El guión gráfico usa viñetas secuenciales para detallar el flujo de la interfaz.",
+    "Elige la opción que descompone la acción de arrastrar en una secuencia clara de cuadros."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q5",
+   "concepto": "Storyboarding",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un diseñador instruccional quiere validar si la secuencia de tutorial de un videojuego es comprensible antes de programarla. ¿Cuál es la forma correcta de aplicar el storyboarding para este objetivo?",
+   "opciones": [
+    "Compilar la versión final del ejecutable del videojuego sin incluir bocetos ni diseños previos.",
+    "Reemplazar los bocetos del storyboard por líneas de comandos de la base de datos del servidor.",
+    "Programar completamente el tutorial en el motor gráfico y luego dibujar el storyboard para documentarlo.",
+    "Presentar las viñetas del storyboard a un grupo de prueba para verificar si entienden los mensajes de ayuda y las acciones requeridas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Omitir el diseño visual previo aumenta los riesgos de fallos de usabilidad y costos.",
+    "Incorrecto. Las líneas de comando no cumplen la función de representación visual ni instruccional del tutorial.",
+    "Incorrecto. El storyboarding se aplica antes de la programación para evitar rehacer trabajo en el motor.",
+    "Correcto. Validar el storyboard con usuarios o con el equipo permite ajustar el flujo de aprendizaje antes de escribir código."
+   ],
+   "pistas": [
+    "El beneficio principal del storyboarding es la validación temprana de ideas visuales e interactivas.",
+    "Evaluar las viñetas antes de codificar ahorra tiempo y recursos.",
+    "Elige la opción que utiliza las viñetas para recibir retroalimentación previa a la programación."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t6-q6",
+   "concepto": "Guión gráfico",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al diseñar un guión gráfico para una escena de persecución en un juego de carreras, ¿qué tipo de anotaciones es crucial añadir debajo de las viñetas gráficos?",
+   "opciones": [
+    "La dirección del movimiento del vehículo, los cambios de ángulo de cámara y los disparadores de eventos de audio o choque.",
+    "Las fórmulas físicas de la aceleración angular expresadas en ecuaciones diferenciales.",
+    "La lista completa de precios de comercialización del videojuego en tiendas digitales.",
+    "El código binario correspondiente a la textura del automóvil."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las anotaciones en los guiones gráficos detallan movimientos, enfoques de cámara y eventos clave que acompañan la imagen.",
+    "Incorrecto. Las fórmulas físicas pertenecen a los modelos matemáticos del motor de físicas, no a la guía visual del storyboard.",
+    "Incorrecto. La comercialización y precios son aspectos de negocio ajenos a la planificación gráfica de la escena.",
+    "Incorrecto. El código binario de textura no aporta información útil para la comprensión visual de la secuencia."
+   ],
+   "pistas": [
+    "Busca información que complemente la imagen con indicaciones de acción y cámara.",
+    "Las notas del guión gráfico orientan al equipo sobre lo que sucede dinámicamente en la viñeta.",
+    "Selecciona la opción que menciona movimiento de vehículo, cámara y disparadores de eventos."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t6-q7",
+   "concepto": "Storyboarding",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En la etapa inicial de un proyecto de videojuegos, el equipo nota desacuerdos sobre cómo debe sentirse la transición entre la exploración y el diálogo con un personaje secundario. ¿Cómo resuelve el storyboarding este problema de aplicación?",
+   "opciones": [
+    "Eliminando por completo todas las escenas de diálogo para no tener que planificarlas.",
+    "Graficando secuencialmente la aproximación del jugador, el cambio de encuadre de la cámara y la interfaz del diálogo para alinear la visión del equipo.",
+    "Escribiendo de forma aleatoria diferentes funciones de renderizado 3D sin planificación.",
+    "Esperando a publicar el juego para ver si las reseñas de los usuarios mencionan el problema."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Eliminar contenido clave por falta de planificación demuestra una deficiente aplicación del diseño instruccional.",
+    "Correcto. El storyboarding sirve como comunicación clara para que todo el equipo visualice y acuerde la misma secuencia de interacción.",
+    "Incorrecto. Escribir funciones sin diseño previo incrementa el desorden y no resuelve la falta de alineación en la visión del juego.",
+    "Incorrecto. Esperar a la publicación genera costos altísimos si la experiencia de usuario resulta deficiente."
+   ],
+   "pistas": [
+    "El storyboarding funciona como una herramienta de comunicación visual para unificar criterios.",
+    "Graficar la secuencia permite al equipo discutir sobre una representación clara y concreta.",
+    "La opción correcta describe la representación secuencial de la cámara e interfaz para alinear al equipo."
+   ],
+   "tema": "t6",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 32
+}

@@ -1,0 +1,138 @@
+{
+ "unidad": "I",
+ "caso": "Un equipo de desarrollo de software modela la capacidad y los costos de infraestructura de un sistema de microservicios en la nube según el flujo de peticiones x por segundo, con x ≥ 0. La capacidad del servidor sigue una función exponencial f(x) = 2^(x+1) - 4, mientras que la carga de trabajo se transforma mediante una composición de funciones (f ∘ g)(x) con g(x) = 2x + 1. Asimismo, se analiza el comportamiento de las funciones crecientes y el dominio de estabilidad h(x) = √(x - 4) / (x - 7) para evitar fallos. El estudiante debe aplicar los conceptos de la unidad para evaluar el rendimiento del sistema y determinar sus restricciones operativas.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Composición de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En el modelo del servidor, la función de carga interna es g(x) = 2x + 1 y la función de respuesta del sistema es f(u) = u² + 3. ¿Cuál es el valor de la función compuesta (f ∘ g)(x) evaluada en x = 2?",
+   "opciones": [
+    "28",
+    "13",
+    "15",
+    "25"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! Primero se evalúa la función interna g(2) = 2(2) + 1 = 5. Luego se evalúa la función externa f(5) = 5² + 3 = 25 + 3 = 28.",
+    "Incorrecto. Ocurre al multiplicar u por 2 en lugar de elevar u al cuadrado al evaluar f(5).",
+    "Incorrecto. Este resultado proviene de invertir la composición calculando (g ∘ f)(2), donde f(2) = 7 y g(7) = 15.",
+    "Incorrecto. Este valor se obtiene al olvidar sumar la constante 3 al final del cálculo de f(5)."
+   ],
+   "pistas": [
+    "Recuerda que la composición (f ∘ g)(2) equivale a evaluar f(g(2)), resolviendo primero la función interna.",
+    "Sustituye x = 2 en g(x) = 2x + 1 para obtener el valor que se ingresará en la función f.",
+    "Con g(2) = 5, sustituye u = 5 en f(u) = u² + 3 para calcular el valor final."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(2*x + 1)**2 + 3",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "28",
+    "13",
+    "15",
+    "25"
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "28"
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "Función exponencial",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un módulo de escalado automático de servidores utiliza la función exponencial f(x) = 2^(x + 1) - 4 para estimar los recursos requeridos según el nivel de carga x. ¿Cuál es el valor de f(3)?",
+   "opciones": [
+    "20",
+    "8",
+    "12",
+    "4"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Ocurre si en lugar de restar 4 se suma 4 al resultado de la potencia 2⁴.",
+    "Incorrecto. Resulta de confundir la potenciación multiplicando la base por el exponente como 2 × 4 - 4 = 4 o sin completar la operación.",
+    "¡Correcto! Se evalúa el exponente 3 + 1 = 4, luego se calcula 2⁴ = 16 y finalmente se restan 4 unidades: 16 - 4 = 12.",
+    "Incorrecto. Este valor se obtiene al olvidar sumar 1 al exponente, calculando 2³ - 4 = 4."
+   ],
+   "pistas": [
+    "Sustituye la variable x por 3 en el exponente de la base 2.",
+    "Resuelve la potencia 2^(3+1) = 2⁴ antes de realizar la resta.",
+    "Resta 4 al resultado obtenido de 16 para encontrar la respuesta."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2**(x + 1) - 4",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "20",
+    "8",
+    "12",
+    "4"
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "12"
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Dominio",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para monitorear la latencia de la red, un ingeniero de software define la función h(x) = √(x - 4) / (x - 7), donde x representa el tiempo de respuesta. ¿Cuál es el dominio de la función h(x)?",
+   "opciones": [
+    "[4, 7) ∪ (7, ∞)",
+    "(-∞, 7) ∪ (7, ∞)",
+    "(4, ∞)",
+    "[4, ∞)"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! La raíz cuadrada exige que x - 4 ≥ 0 (es decir, x ≥ 4) y el denominador exige que x - 7 ≠ 0 (es decir, x ≠ 7). La intersección es [4, 7) ∪ (7, ∞).",
+    "Incorrecto. Solo se atiende la condición del denominador x ≠ 7, omitiendo la restricción de valores reales para la raíz cuadrada.",
+    "Incorrecto. Se excluye el valor x = 4, el cual sí pertenece al dominio porque √(4 - 4) = 0 es un número real válido.",
+    "Incorrecto. Se identifica la condición de la raíz cuadrada x ≥ 4, pero se omite la restricción del denominador que prohíbe x = 7."
+   ],
+   "pistas": [
+    "Analiza por separado los valores que hacen válida la raíz cuadrada y los valores que evitan la división por cero.",
+    "Establece las inecuaciones x - 4 ≥ 0 para el radicando y x - 7 ≠ 0 para el denominador.",
+    "Interseca el intervalo [4, ∞) con la condición de exclusión de x = 7."
+   ],
+   "operacion": "conceptual",
+   "expresion": "",
+   "punto": "",
+   "lado": "",
+   "opciones_sympy": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 90
+}

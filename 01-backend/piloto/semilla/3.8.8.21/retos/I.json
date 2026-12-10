@@ -1,0 +1,106 @@
+{
+ "unidad": "I",
+ "caso": "Una empresa de ingeniería de software está desarrollando un sistema de integración de datos médicos para un hospital. El equipo debe estructurar los requerimientos utilizando la arquitectura en capas del stack semántico y definir el ciclo de vida para la creación de un nuevo glosario. Para ello, analizan formalmente las reglas de diagnóstico médico mediante cálculo proposicional y cálculo de predicados, evaluando la decidibilidad y expresividad del sistema para asegurar que el motor de inferencia obtenga conclusiones precisas sin entrar en bucles infinitos. Asimismo, discuten si deben aplicar la metodología NeOn o METHONTOLOGY para estructurar adecuadamente la sintaxis y la semántica del conocimiento, garantizando la interoperabilidad total entre los diferentes servicios de salud distribuidos.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Arquitectura",
+   "nivel_bloom": "Comprender",
+   "enunciado": "En el contexto del caso integrador de software médico, ¿qué rol cumple la arquitectura en capas del stack semántico dentro de los fundamentos de la Web Semántica?",
+   "opciones": [
+    "Organiza de forma jerárquica los estándares y tecnologías que permiten estructurar, enlazar y razonar sobre los datos en la web.",
+    "Controla de manera aislada los protocolos de red TCP/IP sin relación con los metadatos o vocabularios controlados del hospital.",
+    "Establece las pautas gráficas y de interfaz de usuario para que los pacientes accedan a sus citas médicas mediante navegadores web tradicionales.",
+    "Define exclusivamente la infraestructura de servidores físicos y bases de datos relacionales necesarias para almacenar historias clínicas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La arquitectura en capas muestra cómo las tecnologías se apoyan mutuamente, desde la sintaxis base hasta la lógica y la confianza.",
+    "Incorrecto. El stack semántico opera en capas superiores a la red, enfocándose en la representación del conocimiento y metadatos.",
+    "Incorrecto. La interfaz gráfica corresponde al diseño de aplicaciones de software, no a la arquitectura en capas del stack semántico.",
+    "Incorrecto. Las bases de datos relacionales tradicionales pertenecen a la web convencional, no son el objetivo central de las capas semánticas."
+   ],
+   "pistas": [
+    "Piensa en cómo se estructuran jerárquicamente las tecnologías y estándares en la Web Semántica.",
+    "El stack semántico apila tecnologías desde la sintaxis hasta la lógica y la confianza.",
+    "La respuesta correcta relaciona los estándares y la estructuración de datos con la jerarquía del stack."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "Metodologías",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué el equipo de ingeniería de software debe considerar metodologías como METHONTOLOGY o NeOn Methodology durante el desarrollo del proyecto médico?",
+   "opciones": [
+    "Porque permiten compilar código fuente en lenguajes de programación imperativa como Java o C++ de forma automática.",
+    "Porque guían de manera estructurada las fases del ciclo de vida para la conceptualización, diseño y mantenimiento de ontologías.",
+    "Porque reemplazan por completo la necesidad de utilizar bases de datos o sistemas de gestión de información empresarial.",
+    "Porque eliminan la necesidad de definir la sintaxis y la semántica del dominio médico antes de implementar el software."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No compilan código de lenguajes imperativos tradicionales; su enfoque es la ingeniería ontológica.",
+    "Correcto. Estas metodologías proveen marcos de trabajo formales para gestionar el ciclo de vida de las ontologías de manera estructurada.",
+    "Incorrecto. Las ontologías complementan y estructuran datos, pero no eliminan los sistemas de gestión de bases de datos por completo.",
+    "Incorrecto. La definición de sintaxis y semántica es precisamente una parte fundamental abordada por estas metodologías."
+   ],
+   "pistas": [
+    "Analiza qué rol juegan las metodologías en la ingeniería ontológica.",
+    "Se relacionan directamente con el ciclo de vida y la creación estructurada de ontologías.",
+    "La opción correcta menciona el ciclo de vida y la conceptualización dentro de la ingeniería ontológica."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Decidibilidad",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Al evaluar el sistema de reglas lógicas para el diagnóstico médico, ¿qué implica que el sistema mantenga la decidibilidad junto con una alta expresividad?",
+   "opciones": [
+    "Que el sistema interpretará aleatoriamente los datos clínicos sin requerir una semántica formal ni validación previa.",
+    "Que el software se ejecutará más rápido eliminando cualquier tipo de lógica matemática o cálculo de predicados.",
+    "Que la interfaz gráfica del usuario se adaptará automáticamente a cualquier dispositivo móvil sin importar los datos.",
+    "Que el motor de inferencia siempre terminará de ejecutarse encontrando una respuesta, a pesar de usar un lenguaje rico en constructos lógicos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La semántica formal y la validación son indispensables para asegurar que el sistema sea decidible y correcto.",
+    "Incorrecto. La decidibilidad no se logra eliminando la lógica matemática, sino estudiando los límites de los sistemas formales.",
+    "Incorrecto. La decidibilidad es una propiedad lógica del razonamiento, no un aspecto de adaptabilidad de interfaces móviles.",
+    "Correcto. La decidibilidad garantiza que los algoritmos de inferencia concluyan en un tiempo finito, un aspecto clave al balancear la expresividad."
+   ],
+   "pistas": [
+    "Piensa en lo que significa que un algoritmo o sistema formal 'decida' o termine sus cálculos.",
+    "Se relaciona con evitar bucles infinitos en el motor de inferencia y la lógica de primer orden.",
+    "La respuesta correcta asocia la decidibilidad con la finalización garantizada de los procesos de inferencia."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

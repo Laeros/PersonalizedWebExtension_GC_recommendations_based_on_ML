@@ -1,0 +1,225 @@
+{
+ "tema": "t5",
+ "explicacion": "En el desarrollo de software, los desafíos de calidad y los aspectos económicos están estrechamente relacionados. Para entender este impacto financiero, utilizamos los costos de calidad, que se dividen en los costos de prevención y evaluación para asegurar un buen producto, y el costo de la no calidad, que representa las pérdidas económicas generadas por errores y fallas descubiertas tarde por los clientes o durante la producción. Asimismo, para lograr estos objetivos, es fundamental definir claramente los roles y responsabilidades en la gestión de calidad, asignando funciones específicas a los miembros del equipo de desarrollo, evaluadores y gestores. Analizar estos componentes permite a las organizaciones equilibrar la inversión inicial en prevención con la reducción de fallas futuras, logrando una operación eficiente y rentable dentro de la ingeniería de software.",
+ "ejemplo": "Una empresa de software decide invertir 5,000 dólares en capacitación y revisiones de código (costo de prevención). Gracias a esto, detecta y corrige un error crítico antes de lanzar el producto. Si no lo hubiera detectado, solucionar ese mismo error en producción le habría costado 25,000 dólares en penalizaciones y soporte técnico (costo de la no calidad). Esto demuestra cómo una inversión planificada reduce drásticamente las pérdidas económicas totales.",
+ "comprobar": [
+  {
+   "id": "t5-q1",
+   "concepto": "Costos de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál de las siguientes categorías representa un costo de calidad orientado a la prevención de defectos antes de liberar el software?",
+   "opciones": [
+    "Inversión en capacitación del personal en estándares de codificación.",
+    "Gastos por soporte técnico de emergencia tras el despliegue.",
+    "Costos derivados de corregir bugs reportados en producción.",
+    "Pago de indemnizaciones a clientes por fallas críticas."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. La capacitación en estándares es una actividad preventiva realizada para evitar la introducción de defectos.",
+    "Incorrecto. El soporte técnico de emergencia es una consecuencia de fallas posteriores a la entrega.",
+    "Incorrecto. Corregir bugs en producción pertenece al costo de la no calidad.",
+    "Incorrecto. Las indemnizaciones forman parte de los costos por fallas externas, no de prevención."
+   ],
+   "pistas": [
+    "Piensa en qué actividades se realizan antes de escribir código para evitar errores.",
+    "Busca la opción que implique una inversión anticipada en el equipo.",
+    "La respuesta correcta involucra la formación y estandarización del personal."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q2",
+   "concepto": "Costo de la no calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Si una organización sufre una pérdida financiera importante debido a que un cliente descubre fallas graves en el software ya entregado, ¿a qué concepto económico corresponde esta situación?",
+   "opciones": [
+    "Costo de la no calidad por fallas externas.",
+    "Costo de planificación de la arquitectura.",
+    "Costo operativo de desarrollo estándar.",
+    "Costo de prevención y evaluación."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los fallos encontrados por el cliente fuera de la organización forman parte del costo de la no calidad.",
+    "Incorrecto. La planificación arquitectónica es una actividad de diseño inicial.",
+    "Incorrecto. El desarrollo estándar forma parte del presupuesto base, no de pérdidas por fallas.",
+    "Incorrecto. La prevención y evaluación ocurren antes de entregar el producto al cliente."
+   ],
+   "pistas": [
+    "Analiza qué ocurre cuando el software falla en manos del usuario final.",
+    "Recuerda que los errores encontrados tarde generan gastos imprevistos.",
+    "Se relaciona con el impacto económico negativo de no hacer las cosas bien desde el inicio."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q3",
+   "concepto": "Roles de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Dentro de la gestión de calidad en un proyecto de software, ¿cuál es la responsabilidad principal asignada a los roles encargados de la evaluación y pruebas?",
+   "opciones": [
+    "Diseñar exclusivamente la estrategia de marketing y venta del sistema informático.",
+    "Programar todas las funcionalidades sin necesidad de revisar errores previos.",
+    "Verificar y validar que el producto cumpla con los requisitos y estándares establecidos.",
+    "Definir el presupuesto financiero total de la organización y los salarios del personal."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El marketing y las ventas están fuera del alcance técnico de la gestión de calidad de software.",
+    "Incorrecto. Programar sin revisar es una mala práctica que contradice los principios de calidad.",
+    "Correcto. Los roles de calidad enfocados en pruebas verifican el cumplimiento de estándares y requisitos.",
+    "Incorrecto. El presupuesto financiero general corresponde a la administración de la empresa, no al rol técnico de calidad."
+   ],
+   "pistas": [
+    "Piensa en qué hace un evaluador o analista de calidad en un equipo.",
+    "Relaciona el rol con la comprobación de que el software funcione según lo planeado.",
+    "La respuesta correcta menciona la verificación de requisitos y estándares."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q4",
+   "concepto": "Costos de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué tipo de costo de calidad se incurre al realizar auditorías, revisiones de código e inspecciones formales durante el ciclo de vida del software?",
+   "opciones": [
+    "Costo de pérdida de reputación.",
+    "Costo de fallas externas.",
+    "Costo de la no calidad por soporte.",
+    "Costo de evaluación."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La pérdida de reputación es un efecto indirecto de fallas graves, no una actividad de control.",
+    "Incorrecto. Las fallas externas ocurren después de la entrega al cliente.",
+    "Incorrecto. El soporte por fallas pertenece a los costos de no calidad.",
+    "Correcto. Las revisiones e inspecciones son actividades destinadas a evaluar el nivel de calidad alcanzado."
+   ],
+   "pistas": [
+    "Piensa en las actividades de revisión y control realizadas antes de lanzar el producto.",
+    "Se busca medir o inspeccionar si el producto tiene defectos.",
+    "Corresponde a la categoría de costos destinada a evaluar el software."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q5",
+   "concepto": "Costo de la no calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Cuál de las siguientes situaciones refleja un incremento directo en el costo de la no calidad interno?",
+   "opciones": [
+    "Invertir en herramientas automatizadas para prevenir errores de sintaxis en el código fuente.",
+    "Contratar una consultoría externa para capacitar en metodologías ágiles y calidad.",
+    "Definir las métricas de rendimiento y eficiencia en la fase inicial del proyecto.",
+    "Gastar horas de desarrollo en corregir defectos detectados por el equipo antes de que el cliente vea el software."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las herramientas automatizadas para prevenir errores forman parte de los costos de prevención.",
+    "Incorrecto. La consultoría de capacitación es una inversión en prevención.",
+    "Incorrecto. Definir métricas al inicio es parte de la planificación de calidad.",
+    "Correcto. Corregir defectos internamente antes de la entrega genera retrabajo, el cual forma parte de los costos de no calidad internos."
+   ],
+   "pistas": [
+    "Analiza qué ocurre cuando el equipo encuentra un error durante las pruebas internas y debe repararlo.",
+    "El retrabajo implica un gasto de tiempo y recursos que no añade valor nuevo.",
+    "Se trata de corregir fallas antes de que salgan al mercado."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t5-q6",
+   "concepto": "Roles de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En la estructura organizacional de un proyecto de software, ¿por qué es importante separar los roles de desarrollo y los roles de gestión o control de calidad?",
+   "opciones": [
+    "Para delegar la responsabilidad legal de las fallas exclusivamente al cliente.",
+    "Para evitar que el equipo de desarrollo participe en la fase de codificación y diseño.",
+    "Para reducir los costos salariales eliminando al personal de ingeniería de software.",
+    "Para garantizar una revisión objetiva e imparcial del código y de los procesos implementados."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La responsabilidad legal y de calidad recae en la organización que desarrolla el software.",
+    "Incorrecto. El equipo de desarrollo sigue programando; la calidad es una capa de verificación adicional.",
+    "Incorrecto. La separación de roles no busca eliminar personal, sino mejorar el control.",
+    "Correcto. La independencia de roles evita sesgos y permite una evaluación objetiva de la calidad del producto."
+   ],
+   "pistas": [
+    "Piensa en si es fácil para un programador encontrar sus propios errores sin sesgos.",
+    "La objetividad es clave al momento de auditar y probar un sistema.",
+    "La respuesta correcta enfatiza la imparcialidad en la revisión."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t5-q7",
+   "concepto": "Costos de calidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la relación económica entre los costos de calidad y los costos de la no calidad, ¿qué efecto se espera al incrementar de manera adecuada la inversión en prevención?",
+   "opciones": [
+    "Un incremento inevitable en el tiempo de entrega sin ningún beneficio económico.",
+    "Una disminución significativa en los costos totales por fallas y errores en el software.",
+    "Un aumento descontrolado de los costos por fallas externas en producción.",
+    "La eliminación total de la necesidad de contar con roles de calidad."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Una buena prevención optimiza los tiempos al evitar retrabajos costosos.",
+    "Correcto. Invertir más en prevención reduce drásticamente la aparición de defectos y, por ende, los costos de no calidad.",
+    "Incorrecto. Invertir en prevención reduce las fallas externas, no las aumenta.",
+    "Incorrecto. Los roles de calidad siguen siendo necesarios para supervisar los procesos preventivos."
+   ],
+   "pistas": [
+    "Relaciona gastar más en prevenir con la cantidad de errores futuros.",
+    "Si previenes bien los errores, ¿necesitas gastar tanto en corregir fallas graves después?",
+    "La inversión inteligente en calidad reduce las pérdidas globales."
+   ],
+   "tema": "t5",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

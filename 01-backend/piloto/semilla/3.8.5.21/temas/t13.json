@@ -1,0 +1,225 @@
+{
+ "tema": "t13",
+ "explicacion": "El diseño del marco operativo es la estructura práctica que detalla cómo se llevará a cabo la investigación, integrando los procedimientos, recursos y pasos necesarios para ejecutar el estudio de campo o laboratorio. Dentro de este marco, es fundamental definir las fuentes de información, que pueden ser primarias (datos obtenidos directamente de la realidad) o secundarias (documentos e investigaciones previas). Asimismo, se debe delimitar con precisión la población, entendida como el conjunto total de todos los elementos o individuos que comparten características comunes y que son objeto de estudio, y la muestra, que representa un subconjunto representativo de dicha población, seleccionado adecuadamente para facilitar la viabilidad de la investigación y permitir generalizaciones válidas sobre el fenómeno estudiado.",
+ "ejemplo": "Si investigamos el rendimiento de un nuevo algoritmo en sistemas de computación en la nube de una universidad, la población serán todos los servidores de la institución, la muestra serán 20 servidores seleccionados al azar, las fuentes primarias serán las mediciones directas de latencia y las secundarias los manuales técnicos previos.",
+ "comprobar": [
+  {
+   "id": "t13-q1",
+   "concepto": "Marco operativo",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Cuál de las siguientes acciones describe mejor la creación de un marco operativo para un proyecto de investigación sobre ingeniería de software?",
+   "opciones": [
+    "Redactar las teorías abstractas y los antecedentes históricos de la inteligencia artificial.",
+    "Establecer la calificación final del curso de metodología.",
+    "Definir únicamente los conceptos teóricos y las fórmulas matemáticas de la investigación.",
+    "Diseñar la secuencia detallada de pasos, recursos y cronograma para aplicar los instrumentos y recolectar los datos en el entorno de desarrollo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Eso corresponde al marco teórico o antecedentes, no al marco operativo.",
+    "Incorrecto. No tiene relación con la evaluación académica de un curso.",
+    "Incorrecto. El marco operativo va más allá de la teoría; se enfoca en la ejecución práctica y logística.",
+    "Correcto. El marco operativo se encarga de estructurar la parte práctica, procedimientos y recursos para ejecutar la investigación."
+   ],
+   "pistas": [
+    "Piensa en la diferencia entre la teoría abstracta y la ejecución práctica.",
+    "Busca la opción que hable de pasos, recursos y aplicación de instrumentos.",
+    "El marco operativo detalla el 'cómo' se hace el estudio en el campo."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q2",
+   "concepto": "Población",
+   "nivel_bloom": "Crear",
+   "enunciado": "Si estás diseñando una investigación para evaluar un sistema informático en una empresa con 500 empleados distribuidos en tres sedes, ¿cómo definirías correctamente la población?",
+   "opciones": [
+    "Todos los libros de la biblioteca de la universidad.",
+    "El conjunto total de los 500 empleados de las tres sedes que interactúan con el sistema informático.",
+    "El puntaje promedio obtenido en el examen parcial del curso.",
+    "Únicamente los 5 empleados del departamento de sistemas que crearon el software."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. No guarda relación con el problema planteado sobre la empresa y sus empleados.",
+    "Correcto. La población engloba a la totalidad de los elementos que comparten las características del estudio.",
+    "Incorrecto. Corresponde a una calificación y no a un grupo de estudio.",
+    "Incorrecto. Eso sería una muestra muy sesgada y reducida, no la población total de usuarios del sistema."
+   ],
+   "pistas": [
+    "Recuerda que la población es el conjunto total de elementos del estudio.",
+    "Considera a todos los involucrados en el problema de la empresa.",
+    "Incluye a la totalidad de los usuarios del sistema informático analizado."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q3",
+   "concepto": "Muestra",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para una investigación que analiza aplicaciones móviles en el mercado nacional con 10,000 apps registradas, ¿qué propuesta de diseño de muestra es la más adecuada?",
+   "opciones": [
+    "Tomar únicamente la primera aplicación desarrollada en el año 2010.",
+    "Seleccionar un subconjunto representativo de 300 aplicaciones mediante un criterio estadístico válido.",
+    "Analizar obligatoriamente las 10,000 aplicaciones sin omitir ninguna.",
+    "Inventar los datos de las aplicaciones que no se pudieron descargar."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Una muestra de un solo elemento no es representativa.",
+    "Correcto. La muestra es un subconjunto representativo que permite estudiar a la población de forma viable.",
+    "Incorrecto. Analizar el 100% sería trabajar con la población completa, lo cual contradice el concepto de muestra (cuando la población es muy grande).",
+    "Incorrecto. Inventar datos viola los principios éticos y metodológicos de la investigación científica."
+   ],
+   "pistas": [
+    "Piensa en la muestra como una parte representativa del total.",
+    "Busca una opción que reduzca el tamaño del grupo a estudiar de forma manejable.",
+    "Una muestra debe seleccionarse mediante criterios claros y no ser ni muy pequeña ni inventada."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q4",
+   "concepto": "Fuentes de información",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al estructurar el diseño metodológico de un estudio sobre rendimiento de redes, ¿cómo integrarías correctamente las fuentes primarias de información?",
+   "opciones": [
+    "Diseñando pruebas de medición de tráfico de red ejecutadas directamente por el investigador en el momento del estudio.",
+    "Utilizando exclusivamente libros de texto publicados hace veinte años.",
+    "Copiando los resultados de otra tesis sin realizar ninguna medición propia.",
+    "Leyendo artículos de opinión en redes sociales sin verificar su procedencia."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las fuentes primarias provienen de la recolección directa de datos originales de la realidad investigada.",
+    "Incorrecto. Los libros antiguos suelen considerarse fuentes secundarias o de referencia teórica general.",
+    "Incorrecto. Plagiar o usar datos ajenos sin verificar desvirtúa la investigación primaria.",
+    "Incorrecto. Las opiniones informales en redes sociales no constituyen una fuente de información científica rigurosa."
+   ],
+   "pistas": [
+    "Recuerda que las fuentes primarias son de primera mano.",
+    "Involucra la obtención de datos directos del fenómeno de estudio.",
+    "El investigador genera sus propios datos mediante instrumentos o mediciones."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q5",
+   "concepto": "Fuentes de información",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para fundamentar la sección de antecedentes en una investigación de software, ¿qué tipo de fuentes de información secundarias debes proponer en tu marco operativo?",
+   "opciones": [
+    "Registros de logs generados en tiempo real por el servidor de pruebas.",
+    "Artículos de revistas científicas indexadas, libros especializados y tesis previas que analizan el mismo fenómeno.",
+    "Fotografías tomadas por el investigador durante una observación de campo.",
+    "Entrevistas realizadas hoy mismo a los usuarios de la aplicación."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los logs en tiempo real son datos originales y primarios.",
+    "Correcto. Las fuentes secundarias procesan, analizan o compilan información de investigaciones previas (libros, artículos, tesis).",
+    "Incorrecto. Las fotografías de observación directa son evidencia primaria.",
+    "Incorrecto. Las entrevistas directas son fuentes primarias."
+   ],
+   "pistas": [
+    "Las fuentes secundarias ya han pasado por un proceso de publicación y análisis previo.",
+    "Incluyen literatura científica existente sobre el tema.",
+    "No son datos que tú midas por primera vez, sino trabajos ya elaborados por otros autores."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t13-q6",
+   "concepto": "Población",
+   "nivel_bloom": "Crear",
+   "enunciado": "¿Qué criterio debes establecer primero al formular la población para un estudio sobre vulnerabilidades en software educativo universitario?",
+   "opciones": [
+    "Calcular el presupuesto económico total del proyecto de tesis.",
+    "Redactar las conclusiones y recomendaciones finales antes de iniciar.",
+    "Seleccionar el color de la portada del informe final.",
+    "Delimitar el espacio, el tiempo y las características específicas que deben cumplir los programas de software educativo."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El presupuesto es parte de los recursos, pero no define el concepto metodológico de población.",
+    "Incorrecto. Las conclusiones se redactan al final del proceso, no al definir la población.",
+    "Incorrecto. Aspectos de formato como el color de portada son irrelevantes para definir la población.",
+    "Correcto. La población debe delimitarse claramente especificando características, contexto espacial y temporal."
+   ],
+   "pistas": [
+    "Piensa en quiénes o qué elementos exactos conforman tu universo de estudio.",
+    "Debes especificar el contexto, lugar y características del grupo objetivo.",
+    "La delimitación responde a criterios metodológicos precisos."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t13-q7",
+   "concepto": "Marco operativo",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al planificar el marco operativo de una investigación cuantitativa en ingeniería, ¿qué elemento no debe faltar para garantizar la replicabilidad del estudio?",
+   "opciones": [
+    "Un poema introductorio sobre la historia de la computación.",
+    "La biografía completa de todos los ingenieros famosos de la historia.",
+    "Una lista de deseos personales sobre los resultados esperados.",
+    "La descripción detallada de los instrumentos, técnicas de recolección y el plan de procesamiento de datos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los elementos literarios no forman parte de la metodología operativa.",
+    "Incorrecto. Biografías extensas no corresponden al diseño operativo de un trabajo técnico.",
+    "Incorrecto. Los deseos personales carecen de rigor científico y objetividad.",
+    "Correcto. El marco operativo requiere procedimientos claros, instrumentos y planes de análisis para que otros puedan replicar el estudio."
+   ],
+   "pistas": [
+    "El marco operativo busca la reproducibilidad y el rigor metodológico.",
+    "Incluye aspectos de medición, técnicas y análisis.",
+    "Detalla el camino técnico que se seguirá para procesar la información."
+   ],
+   "tema": "t13",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 13
+}

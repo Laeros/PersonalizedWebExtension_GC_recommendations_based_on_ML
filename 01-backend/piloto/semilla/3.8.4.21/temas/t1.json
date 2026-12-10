@@ -1,0 +1,225 @@
+{
+ "tema": "t1",
+ "explicacion": "El proceso de desarrollo de software es el conjunto estructurado de actividades, métodos y prácticas requeridas para concebir, diseñar, construir, validar y mantener un producto de software. Su objetivo primordial es organizar el trabajo técnico para producir sistemas fiables que cumplan los requerimientos establecidos. Dentro de este proceso, el ciclo de vida del software abarca la totalidad del periodo en el que el producto existe, comenzando desde la idea inicial y continuando a través de su desarrollo y explotación operativa hasta su retiro definitivo. Para gestionar este camino de forma ordenada, dicho ciclo se estructura en distintas fases de desarrollo, entre las que destacan la especificación de requisitos, el diseño arquitectónico, la implementación o codificación, las pruebas y el mantenimiento continuo. Finalmente, para articular estas actividades en un flujo coherente, se utilizan modelos de proceso, que son representaciones conceptuales que pautan el orden y la dinámica de ejecución de cada fase.",
+ "ejemplo": "Imaginemos que una institución educativa necesita un nuevo sistema de gestión de matrículas. Para organizar su construcción, el equipo primero define el ciclo de vida del software considerando desde la identificación de la necesidad hasta los años de operación y soporte en producción. A continuación, organiza el trabajo en fases de desarrollo sucesivas: recopilan requerimientos con los secretarios académicos, diseñan la base de datos y la arquitectura, programan los módulos de inscripción, ejecutan pruebas de verificación funcional y despliegan la aplicación. Para estructurar la interacción entre estas fases, seleccionan un modelo de proceso (por ejemplo, un modelo iterativo) que les permite entregar avances periódicos y corregir desviaciones con rapidez antes de la fecha límite.",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Ciclo de vida del software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué comprende fundamentalmente el ciclo de vida del software?",
+   "opciones": [
+    "El conjunto de reuniones semanales que realiza el equipo de desarrollo con los clientes.",
+    "El periodo completo que va desde la concepción inicial del sistema hasta su retiro definitivo.",
+    "El intervalo exclusivo en el cual el sistema ejecuta pruebas de carga en servidores de prueba.",
+    "El lapso temporal dedicado únicamente a escribir código en un lenguaje de programación."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las reuniones de seguimiento son prácticas de gestión de proyectos, pero no definen el concepto de ciclo de vida del producto.",
+    "Correcto. El ciclo de vida del software abarca todas las etapas de existencia del producto, desde su concepción hasta su desmantelamiento.",
+    "Incorrecto. Las pruebas de carga forman parte puntual de la fase de pruebas y no representan la totalidad de la vida del sistema.",
+    "Incorrecto. La escritura de código corresponde solo a la fase de implementación o codificación, no a la totalidad del ciclo de vida."
+   ],
+   "pistas": [
+    "Piensa en el horizonte temporal total de un producto, no únicamente en una actividad técnica puntual.",
+    "Recuerda que este concepto incluye tanto las etapas previas al código como los años en que el software opera en producción.",
+    "Identifica la opción que describe el trayecto completo desde el nacimiento de la idea hasta el fin del servicio del sistema."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Fases de desarrollo",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es la tarea primordial que define a la fase de especificación o análisis de requerimientos?",
+   "opciones": [
+    "Escribir las líneas de código fuente y compilar los archivos ejecutables del sistema.",
+    "Desinstalar las versiones obsoletas del software en las computadoras de los clientes.",
+    "Identificar, acordar y documentar las funciones y restricciones que el software debe satisfacer.",
+    "Configurar los conmutadores y servidores físicos donde correrá la base de datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La escritura de código fuente es la actividad central de la fase de implementación o construcción.",
+    "Incorrecto. Desinstalar software antiguo es parte del soporte técnico o transición de despliegue, no del análisis de necesidades.",
+    "Correcto. La fase de requerimientos tiene como objetivo principal comprender y documentar qué debe hacer el sistema y sus restricciones.",
+    "Incorrecto. La configuración de hardware e infraestructura corresponde al despliegue o soporte de operaciones."
+   ],
+   "pistas": [
+    "Esta fase ocurre antes de empezar a programar la solución.",
+    "Se enfoca en responder con precisión a la pregunta: ¿qué necesidades debe resolver el software para el usuario?",
+    "Busca la alternativa vinculada al levantamiento y redacción formal de las capacidades funcionales esperadas."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q3",
+   "concepto": "Modelos de proceso",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es un modelo de proceso de desarrollo de software?",
+   "opciones": [
+    "Una representación abstracta y estructurada que organiza la secuencia y flujo de las actividades de desarrollo.",
+    "Un contrato comercial que fija únicamente las tarifas por hora que cobrarán los programadores.",
+    "Un entorno de desarrollo integrado (IDE) que compila y depura automáticamente el código.",
+    "El estándar de conexión eléctrica utilizado en los centros de datos donde se alojan servidores."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Un modelo de proceso es una abstracción que define cómo se estructuran, ordenan y relacionan las actividades del desarrollo.",
+    "Incorrecto. Los acuerdos contractuales y tarifas son elementos legales y financieros, ajenos a la definición de modelo de proceso.",
+    "Incorrecto. Un IDE es una herramienta de software para programar, no un marco conceptual de proceso.",
+    "Incorrecto. Los estándares eléctricos son parte de la infraestructura física y no tienen que ver con los procesos de software."
+   ],
+   "pistas": [
+    "Considera el nivel de abstracción con el que se describe el modo en que trabaja un equipo de ingeniería.",
+    "Se trata de un marco conceptual o guía de trabajo para ordenar las fases, no de una herramienta física o de software.",
+    "Selecciona la opción que menciona la estructuración abstracta de las actividades y su flujo de ejecución."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Ciclo de vida del software",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál de las siguientes fases suele consumir la mayor proporción de tiempo y recursos a lo largo de todo el ciclo de vida del software?",
+   "opciones": [
+    "La firma del acta de inicio formal del proyecto de software.",
+    "La fase de mantenimiento y evolución del sistema en producción.",
+    "La instalación inicial del entorno de desarrollo en las máquinas de los programadores.",
+    "La elaboración del logotipo y los activos gráficos corporativos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El acta de inicio es un hito de gestión puntual que ocurre en un momento específico al principio.",
+    "Correcto. Una vez liberado, el software pasa la mayor parte de su existencia operativa siendo mantenido, corregido y adaptado a nuevos cambios.",
+    "Incorrecto. Instalar las herramientas de desarrollo es una tarea técnica inicial que toma pocas horas o días.",
+    "Incorrecto. El diseño gráfico o de marca es una actividad puntual que no representa un consumo significativo a lo largo de los años de vida útil."
+   ],
+   "pistas": [
+    "Piensa en qué etapa transcurre durante todos los años en que el software es utilizado activamente por los usuarios.",
+    "Considera la fase donde se aplican correcciones de fallos, adaptaciones legales y mejoras continuas con el sistema ya operando.",
+    "Identifica la opción que describe el sostenimiento continuo y la evolución del sistema a largo plazo."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Fases de desarrollo",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el objetivo principal de la fase de pruebas dentro del desarrollo de software?",
+   "opciones": [
+    "Escribir la arquitectura inicial del software antes de hablar con los usuarios.",
+    "Verificar que el sistema cumpla con los requisitos y descubrir defectos antes de su entrega.",
+    "Definir el costo salarial de los miembros del equipo de ingeniería.",
+    "Promocionar la aplicación en redes sociales para captar clientes potenciales."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La arquitectura del sistema se define en la fase de diseño, la cual precede a las pruebas.",
+    "Correcto. La fase de pruebas tiene por meta comprobar la calidad del producto, asegurar que cumpla lo acordado y localizar fallos.",
+    "Incorrecto. La estimación presupuestaria corresponde a la gestión del proyecto y no a las pruebas técnicas.",
+    "Incorrecto. Las campañas de marketing pertenecen al área comercial, no a las fases de ingeniería de software."
+   ],
+   "pistas": [
+    "Reflexiona sobre qué actividad busca comprobar que el código construido funciona como se esperaba.",
+    "Su meta es la validación técnica y el aseguramiento de la calidad mediante la detección temprana de errores.",
+    "Elige la alternativa que habla explícitamente de verificar requisitos y detectar fallas o defectos en el software."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q6",
+   "concepto": "Modelos de proceso",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué rasgo distingue esencialmente al modelo tradicional en cascada frente a otros modelos de proceso?",
+   "opciones": [
+    "El avance libre y desordenado sin documentar ningún requisito del cliente.",
+    "La omisión deliberada de la fase de pruebas para reducir costos de personal.",
+    "La entrega diaria de versiones en producción sin validación intermedia.",
+    "Su estructura estrictamente secuencial, donde cada fase debe completarse antes de iniciar la siguiente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El modelo en cascada es altamente disciplinado y dependiente de una rigurosa documentación en cada etapa.",
+    "Incorrecto. El modelo en cascada incluye explícitamente una fase formal e indispensable de pruebas y verificación.",
+    "Incorrecto. Las entregas diarias son típicas de enfoques ágiles y de integración continua, no del esquema secuencial en cascada.",
+    "Correcto. El modelo en cascada es un enfoque lineal y secuencial donde los resultados de una fase alimentan a la siguiente tras su culminación."
+   ],
+   "pistas": [
+    "Visualiza la metáfora de una cascada de agua: el agua no sube ni salta escalones arbitrariamente.",
+    "Este modelo clásico exige finalizar por completo una etapa formal para poder dar paso a la subsiguiente.",
+    "Busca la opción que resalta la naturaleza lineal y secuencial de su ejecución."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Fases de desarrollo",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿A qué fase del desarrollo de software corresponde determinar la estructura de componentes, módulos y conexiones globales del sistema?",
+   "opciones": [
+    "Fase de diseño del software.",
+    "Fase de pruebas unitarias.",
+    "Fase de soporte al usuario final.",
+    "Fase de retiro o desmantelamiento."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. En la fase de diseño se establece la arquitectura global del software, definiendo cómo interactúan sus componentes internos.",
+    "Incorrecto. Las pruebas unitarias se encargan de validar fragmentos individuales de código ya programados, no de concebir la estructura del sistema.",
+    "Incorrecto. El soporte al usuario es una tarea operativa de atención y resolución de incidencias en producción.",
+    "Incorrecto. El retiro es la última fase del ciclo de vida y consiste en apagar o sustituir un sistema ya en desuso."
+   ],
+   "pistas": [
+    "Esta actividad traduce los requisitos del usuario en un plano o esquema técnico de construcción.",
+    "Implica decidir la arquitectura del software, las interfaces internas y los esquemas de datos.",
+    "Selecciona la opción que nombra directamente la etapa de diseño de la solución técnica."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 104
+}

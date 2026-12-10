@@ -1,0 +1,302 @@
+{
+ "tema": "t3",
+ "explicacion": "Las operaciones con funciones permiten construir nuevas funciones a partir de dos o más funciones dadas, como f(x) y g(x). La suma de funciones, denotada por (f + g)(x), se define como la adición de sus reglas de correspondencia: f(x) + g(x). Del mismo modo, el producto de funciones, representado por (f · g)(x), consiste en multiplicar directamente las expresiones algebraicas f(x) y g(x). Por otro lado, la composición de funciones, denotada por (f ∘ g)(x), implica evaluar la función f en el resultado de la función g, es decir, f(g(x)). En la composición, la variable de entrada de la función externa es reemplazada por la regla completa de la función interna. Para evaluar estas operaciones en un valor numérico específico x = a, se puede calcular primero la expresión combinada y luego sustituir a, o bien evaluar f(a) y g(a) individualmente antes de realizar la suma, el producto o la sustitución correspondiente.",
+ "ejemplo": "Dadas f(x) = 2x + 3 y g(x) = x², halla (f ∘ g)(x) y evalúalo en x = 2. Solución: La composición es (f ∘ g)(x) = f(g(x)) = f(x²) = 2(x²) + 3 = 2x² + 3. Al evaluar en x = 2, se obtiene 2(2)² + 3 = 2(4) + 3 = 8 + 3 = 11.",
+ "comprobar": [
+  {
+   "id": "t3-q1",
+   "concepto": "Suma de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas las funciones f(x) = 3x + 2 y g(x) = x² - 1, halla el valor de (f + g)(3).",
+   "opciones": [
+    "19",
+    "17",
+    "21",
+    "15"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. f(3) = 3(3) + 2 = 11 y g(3) = 3² - 1 = 8. Sumando ambos resultados: 11 + 8 = 19.",
+    "Incorrecto. Este resultado proviene de restar en lugar de sumar los valores individuales: 11 + 6 = 17.",
+    "Incorrecto. Este valor resulta de cometer un error al evaluar g(3) como 3² + 1 = 10, dando 11 + 10 = 21.",
+    "Incorrecto. Se obtiene al calcular mal f(3) como 3 + 2 = 5, lo que resulta en 5 + 8 = 13 o errores similares de cálculo."
+   ],
+   "pistas": [
+    "Recuerda que (f + g)(3) es igual a f(3) + g(3).",
+    "Calcula f(3) evaluando 3(3) + 2 y g(3) evaluando 3² - 1.",
+    "Suma los resultados f(3) = 11 y g(3) = 8."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(3*x + 2) + (x**2 - 1)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "19",
+    "17",
+    "21",
+    "15"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "19"
+   }
+  },
+  {
+   "id": "t3-q2",
+   "concepto": "Suma de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas las funciones f(x) = 2x² - 3x y g(x) = 5x + 4, determina el valor de (f + g)(2).",
+   "opciones": [
+    "18",
+    "12",
+    "14",
+    "16"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Ocurre si se evalúa f(2) como 2(2)² = 8 sin restar 3(2), obteniendo 8 + 14 = 22, o al sumar mal los términos.",
+    "Incorrecto. Se obtiene al restar 2 de 14 en lugar de sumarlos.",
+    "Incorrecto. Corresponde solo al valor de g(2), olvidando sumar f(2).",
+    "Correcto. f(2) = 2(2)² - 3(2) = 8 - 6 = 2, y g(2) = 5(2) + 4 = 14. Por lo tanto, (f + g)(2) = 2 + 14 = 16."
+   ],
+   "pistas": [
+    "Aplica la propiedad (f + g)(2) = f(2) + g(2).",
+    "Evalúa f(2) y g(2) por separado.",
+    "Suma f(2) = 2 y g(2) = 14."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(2*x**2 - 3*x) + (5*x + 4)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "18",
+    "12",
+    "14",
+    "16"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "16"
+   }
+  },
+  {
+   "id": "t3-q3",
+   "concepto": "Producto de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si f(x) = x + 4 y g(x) = 2x - 3, halla el valor de (f · g)(3).",
+   "opciones": [
+    "12",
+    "18",
+    "25",
+    "21"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Corresponde a multiplicar los coeficientes incorrectamente.",
+    "Incorrecto. Este resultado proviene de sumar f(3) y g(3) (7 + 3 = 10) o de un error al evaluar g(3).",
+    "Incorrecto. Resulta de un error al evaluar g(3) como 2(3) - 1 = 5, obteniendo 7 · 5 = 35 o similar.",
+    "Correcto. f(3) = 3 + 4 = 7 y g(3) = 2(3) - 3 = 3. Multiplicando ambos valores se obtiene 7 · 3 = 21."
+   ],
+   "pistas": [
+    "Recuerda que (f · g)(3) equivale a f(3) multiplicado por g(3).",
+    "Calcula f(3) = 7 y g(3) = 3.",
+    "Multiplica ambos resultados: 7 por 3."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(x + 4)*(2*x - 3)",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "12",
+    "18",
+    "25",
+    "21"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "21"
+   }
+  },
+  {
+   "id": "t3-q4",
+   "concepto": "Producto de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas las funciones f(x) = x² - 2 y g(x) = 3x + 1, evalúa (f · g)(2).",
+   "opciones": [
+    "16",
+    "21",
+    "14",
+    "10"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Resulta de evaluar f(2) como 2² - 1 = 3, dando 3 · 7 = 21, o errores aritméticos.",
+    "Incorrecto. Corresponde a multiplicar f(2) = 2 por 8 por un error al evaluar g(2).",
+    "Correcto. f(2) = 2² - 2 = 2 y g(2) = 3(2) + 1 = 7. El producto es 2 · 7 = 14.",
+    "Incorrecto. Proviene de sumar f(2) y g(2) (2 + 7 = 9) o cometer un error de signo."
+   ],
+   "pistas": [
+    "La definición de producto de funciones establece que (f · g)(2) = f(2) · g(2).",
+    "Obtén el valor numérico de f(2) y de g(2).",
+    "Multiplica f(2) = 2 por g(2) = 7."
+   ],
+   "operacion": "evaluar",
+   "expresion": "(x**2 - 2)*(3*x + 1)",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "16",
+    "21",
+    "14",
+    "10"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "14"
+   }
+  },
+  {
+   "id": "t3-q5",
+   "concepto": "Composición de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si f(x) = 2x + 5 y g(x) = x² - 1, halla el valor de (f ∘ g)(3).",
+   "opciones": [
+    "23",
+    "21",
+    "19",
+    "35"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Resulta de un error aritmético al calcular 2(8) + 5.",
+    "Correcto. Primero calculamos g(3) = 3² - 1 = 8. Luego evaluamos f en 8: f(8) = 2(8) + 5 = 21.",
+    "Incorrecto. Ocurre si se evalúa g(3) como 3² = 9 sin restar 1, dando f(9) = 23, o al restar mal.",
+    "Incorrecto. Este resultado proviene de calcular (g ∘ f)(3), es decir, g(f(3)) = g(11) = 11² - 1 = 120, o de confundir el orden de composición."
+   ],
+   "pistas": [
+    "La composición (f ∘ g)(3) significa f(g(3)).",
+    "Primero halla el valor de g(3) sustituyendo x = 3 en g(x).",
+    "Con g(3) = 8, evalúa f(8)."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*(x**2 - 1) + 5",
+   "punto": "3",
+   "lado": "+-",
+   "opciones_sympy": [
+    "23",
+    "21",
+    "19",
+    "35"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "21"
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t3-q6",
+   "concepto": "Composición de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Dadas f(x) = x² + 3 y g(x) = 2x - 1, evalúa (g ∘ f)(2).",
+   "opciones": [
+    "27",
+    "13",
+    "11",
+    "15"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Se obtiene al calcular 2(7) + 1 en lugar de 2(7) - 1.",
+    "Correcto. Primero se calcula f(2) = 2² + 3 = 7. Luego se evalúa g(7) = 2(7) - 1 = 13.",
+    "Incorrecto. Ocurre al evaluar f(2) como 4 y olvidar sumar 3, obteniendo g(4) = 7.",
+    "Incorrecto. Proviene de calcular (f ∘ g)(2), es decir f(g(2)) = f(3) = 3² + 3 = 12, o al cometer un error en la suma final."
+   ],
+   "pistas": [
+    "La expresión (g ∘ f)(2) es equivalente a g(f(2)).",
+    "Calcula el valor interno f(2).",
+    "Evalúa g en el resultado obtenido de f(2) = 7."
+   ],
+   "operacion": "evaluar",
+   "expresion": "2*(x**2 + 3) - 1",
+   "punto": "2",
+   "lado": "+-",
+   "opciones_sympy": [
+    "27",
+    "13",
+    "11",
+    "15"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "13"
+   }
+  },
+  {
+   "id": "t3-q7",
+   "concepto": "Composición de funciones",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si f(x) = 3x - 4 y g(x) = x + 2, encuentra el valor de (f ∘ g)(4).",
+   "opciones": [
+    "18",
+    "16",
+    "14",
+    "10"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Corresponde solo al valor intermedio 3(6) antes de restar 4.",
+    "Incorrecto. Ocurre si se olvida restar 4 en la función f: 3(6) - 2 = 16.",
+    "Correcto. Primero g(4) = 4 + 2 = 6. Luego f(6) = 3(6) - 4 = 18 - 4 = 14.",
+    "Incorrecto. Proviene de evaluar f(4) = 8 y luego g(8) = 10, lo cual corresponde a (g ∘ f)(4)."
+   ],
+   "pistas": [
+    "Recuerda que (f ∘ g)(4) se evalúa como f(g(4)).",
+    "Encuentra primero g(4) reemplazando x por 4 en g(x).",
+    "Sustituye el resultado g(4) = 6 en la función f."
+   ],
+   "operacion": "evaluar",
+   "expresion": "3*(x + 2) - 4",
+   "punto": "4",
+   "lado": "+-",
+   "opciones_sympy": [
+    "18",
+    "16",
+    "14",
+    "10"
+   ],
+   "tema": "t3",
+   "verificacion": {
+    "metodo": "sympy",
+    "resultado": "ok",
+    "esperado": "14"
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 69
+}

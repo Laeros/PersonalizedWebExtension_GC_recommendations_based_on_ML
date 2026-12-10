@@ -1,0 +1,225 @@
+{
+ "tema": "t14",
+ "explicacion": "La Arquitectura Orientada a Servicios (SOA) es un estilo de diseño arquitectónico que permite organizar el software como un conjunto de servicios independientes, interoperables y reutilizables. En lugar de construir un sistema monolítico denso, SOA distribuye las funcionalidades del negocio en módulos autónomos llamados servicios. Estos servicios se comunican entre sí a través de interfaces estandarizadas y redes informáticas, utilizando frecuentemente tecnologías como los servicios web. Los servicios web proporcionan los mecanismos técnicos y protocolos de comunicación estándar para exponer y consumir estas funciones mediante mensajes. Para lograr procesos de negocio complejos donde intervienen múltiples servicios independientes, se emplea la orquestación de servicios, la cual coordina centralizadamente el flujo, el orden de ejecución y el intercambio de datos entre ellos. Analizar esta arquitectura permite entender cómo separar las responsabilidades del sistema para mejorar la flexibilidad, la integración y el mantenimiento en entornos distribuidos.",
+ "ejemplo": "Un sistema de comercio electrónico implementa SOA dividiendo su funcionalidad en servicios independientes: Servicio de Inventario, Servicio de Pago y Servicio de Envío. Cuando un cliente realiza una compra, un motor de orquestación de servicios coordina la secuencia: primero consulta y descuenta el producto en el Servicio de Inventario, luego procesa el cobro a través del Servicio de Pago mediante un servicio web, y finalmente solicita la generación de la guía al Servicio de Envío. Cada servicio opera de manera autónoma sin conocer la implementación interna de los demás.",
+ "comprobar": [
+  {
+   "id": "t14-q1",
+   "concepto": "SOA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En un sistema universitario se requiere integrar la gestión de matrícula, la facturación y el aula virtual. ¿Qué decisión estructural caracteriza mejor la adopción de una arquitectura SOA frente a una solución monolítica?",
+   "opciones": [
+    "Consolidar todo el código en un único ejecutable central para garantizar que no existan llamadas por red.",
+    "Eliminar la capa de negocio y conectar la interfaz gráfica de usuario directamente con la base de datos.",
+    "Crear copias idénticas del mismo programa monolítico en tres servidores distintos sin separación funcional.",
+    "Descomponer el sistema en servicios independientes y reutilizables comunicados mediante interfaces estandarizadas."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Consolidar el código en un único ejecutable describe un enfoque monolítico, lo opuesto a la modularidad distribuida de SOA.",
+    "Incorrecto. Conectar directamente la interfaz con la base de datos viola la separación de capas y no constituye un principio de arquitectura SOA.",
+    "Incorrecto. Duplicar la aplicación monolítica es una estrategia de escalado horizontal de monolitos, no una descomposición orientada a servicios.",
+    "Correcto. SOA propone organizar la solución en servicios autónomos e independientes que se comunican mediante contratos e interfaces estándar."
+   ],
+   "pistas": [
+    "Considera cómo SOA maneja la independencia de los componentes en comparación con un bloque único.",
+    "Identifica la opción que resalta la división del sistema en unidades autónomas e interconectadas.",
+    "La respuesta correcta implica descomponer el software en componentes independientes con interfaces estandarizadas."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q2",
+   "concepto": "Servicios web",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Una empresa necesita que su sistema interno en Java intercambie datos de facturación con el sistema de un proveedor externo desarrollado en .NET. ¿Por qué el uso de servicios web es la solución adecuada en la arquitectura?",
+   "opciones": [
+    "Porque aumentan el acoplamiento técnico permitiendo la ejecución de memoria compartida.",
+    "Porque obligan a ambos sistemas a compartir el mismo motor de base de datos relacional.",
+    "Porque proveen un mecanismo basado en protocolos estándares que abstrae las diferencias tecnológicas.",
+    "Porque reescriben automáticamente el código del proveedor para adaptarlo al lenguaje Java."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Los servicios web buscan el desacoplamiento técnico y la comunicación a través de la red, no el uso de memoria compartida.",
+    "Incorrecto. Los servicios web no requieren compartir una base de datos común; de hecho, fomentan la autonomía de datos.",
+    "Correcto. Los servicios web permiten la interoperabilidad entre distintas plataformas y lenguajes al comunicarse mediante protocolos e interfaces estándar.",
+    "Incorrecto. Los servicios web no traducen ni reescriben código fuente de una plataforma a otra."
+   ],
+   "pistas": [
+    "Piensa en cómo se logra la comunicación entre plataformas con tecnologías y lenguajes totalmente distintos.",
+    "Busca la opción que resalta la independencia tecnológica mediante el uso de protocolos universales.",
+    "La respuesta correcta menciona la abstracción de tecnologías heterogéneas mediante estándares comunes."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q3",
+   "concepto": "Orquestación de servicios",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al procesar una reserva de vuelo, un sistema debe verificar disponibilidad, cobrar con tarjeta y emitir el boleto. Si el cobro falla, el flujo debe detenerse y revertir la reserva. ¿Qué componente realiza este control estructurado del proceso?",
+   "opciones": [
+    "Un servicio web individual que procesa directamente la base de datos de todos los módulos.",
+    "Un controlador de interfaz de usuario que ejecuta todas las validaciones de red en el navegador cliente.",
+    "El motor de orquestación de servicios que coordina el orden, flujo y lógica del proceso de negocio.",
+    "El protocolo de comunicación de red encargado de transmitir paquetes de datos binarios."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Un servicio individual no debe asumir la lógica global de coordinación de todo el proceso de negocio transaccional.",
+    "Incorrecto. La interfaz cliente no debe ser responsable de coordinar transacciones complejas de lógica de negocio entre servicios distribuidos.",
+    "Correcto. La orquestación de servicios centraliza la lógica del proceso, dirigiendo la secuencia de llamadas y el manejo de excepciones entre servicios.",
+    "Incorrecto. Los protocolos de red solo transportan datos, no gestionan la lógica de procesos de negocio ni flujos de trabajo."
+   ],
+   "pistas": [
+    "Analiza qué elemento se encarga de dirigir la secuencia y tomar decisiones sobre el flujo global del proceso.",
+    "Busca la función que coordina centralizadamente la ejecución de múltiples servicios paso a paso.",
+    "La respuesta correcta hace referencia al concepto encargado de gestionar el flujo y la lógica del proceso coordinado."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q4",
+   "concepto": "SOA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Un analista evalúa un sistema legacy heterogéneo y propone migrar a SOA. ¿Cuál es la principal ventaja arquitectónica que justifica esta transición frente a mantener componentes estrechamente acoplados?",
+   "opciones": [
+    "El reemplazo automático de todos los lenguajes de programación por un único lenguaje estándar.",
+    "La obligación de empaquetar toda la base de código en un solo archivo binario ejecutable.",
+    "La reducción total de la latencia de red al eliminar las comunicaciones remotas.",
+    "La capacidad de reutilizar y combinar servicios existentes mediante contratos bien definidos."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. SOA no requiere un único lenguaje de programación; permite la convivencia de múltiples lenguajes.",
+    "Incorrecto. Empaquetar todo en un único binario es característico de un monolito, no de SOA.",
+    "Incorrecto. SOA introduce llamadas distribuidas por red, lo cual puede incrementar la latencia en lugar de eliminarla.",
+    "Correcto. La principal ventaja de SOA es la reutilización e interoperabilidad de servicios mediante contratos formalizados sin importar su implementación."
+   ],
+   "pistas": [
+    "Evalúa qué beneficio de diseño permite integrar sistemas diversos sin rehacer la lógica de cada uno.",
+    "Fíjate en cómo la estandarización de contratos facilita usar funciones existentes en nuevos procesos.",
+    "La opción correcta enfatiza la reutilización e integración a través de contratos claros."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q5",
+   "concepto": "Servicios web",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al analizar la arquitectura de una aplicación distribuida, se observa que la comunicación entre módulos falla cuando se cambia la estructura interna de una clase Java. ¿Qué característica de los servicios web se está infringiendo?",
+   "opciones": [
+    "El desacoplamiento a través de un contrato público estandarizado e independiente de la implementación.",
+    "El almacenamiento obligatorio de todos los datos en un servidor de archivos local.",
+    "La dependencia estricta de compilación en tiempo de desarrollo entre cliente y servicio.",
+    "La necesidad de compartir la misma memoria física entre el cliente y el servidor."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Los servicios web deben exponer contratos independientes de los detalles internos de implementación para mantener el desacoplamiento.",
+    "Incorrecto. El almacenamiento en archivos locales no es un principio de diseño ni una característica de los servicios web.",
+    "Incorrecto. Los servicios web buscan evitar el acoplamiento estricto en tiempo de compilación entre el cliente y el proveedor.",
+    "Incorrecto. Los servicios web operan en entornos distribuidos y no comparten memoria física."
+   ],
+   "pistas": [
+    "Piensa en el principio que protege a un cliente de los cambios internos realizados en el código del servidor.",
+    "Busca el concepto relacionado con exponer una interfaz estandarizada y separada de la implementación.",
+    "La respuesta correcta resalta el desacoplamiento logrado mediante contratos públicos."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t14-q6",
+   "concepto": "Orquestación de servicios",
+   "nivel_bloom": "Analizar",
+   "enunciado": "En una arquitectura SOA, se compara la orquestación centralizada frente a la comunicación directa punto a punto entre 10 servicios distintos. ¿Qué problema arquitectónico resuelve la orquestación en este escenario?",
+   "opciones": [
+    "La falta de protocolos de transporte en las redes locales corporativas.",
+    "La necesidad de convertir todos los servicios web en aplicaciones de escritorio.",
+    "La imposibilidad de ejecutar servicios en servidores físicos diferentes.",
+    "La alta complejidad de dependencias y acoplamiento generado por múltiples conexiones punto a punto."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Los protocolos de transporte ya existen y funcionan independientemente de la orquestación.",
+    "Incorrecto. La orquestación no transforma la naturaleza de los servicios en aplicaciones de escritorio.",
+    "Incorrecto. Los servicios en SOA ya pueden ejecutarse en servidores distintos sin necesidad de orquestación.",
+    "Correcto. La orquestación evita la malla compleja de llamadas punto a punto al centralizar la coordinación del flujo de trabajo."
+   ],
+   "pistas": [
+    "Analiza qué sucede con las conexiones cuando muchos servicios intentan llamarse directamente entre sí sin un coordinador.",
+    "Considera cómo influye un punto central de coordinación en el número y complejidad de las dependencias.",
+    "La opción correcta señala la reducción de la complejidad y acoplamiento del flujo respecto a las conexiones punto a punto."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t14-q7",
+   "concepto": "SOA",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Se analiza el fallo de un proceso en SOA donde un servicio cliente dejó de funcionar tras actualizar la base de datos de un servicio proveedor. ¿Qué principio de SOA se violó durante el diseño de estos servicios?",
+   "opciones": [
+    "El principio de obligatoriedad de uso de una única base de datos centralizada.",
+    "El principio de autonomía y ocultamiento de detalles de implementación de la base de datos.",
+    "La restricción de prohibir comunicaciones basadas en mensajes a través de red.",
+    "La regla de utilizar servidores con el mismo sistema operativo en todos los nodos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. SOA no promueve una única base de datos compartida centralizada, ya que genera alto acoplamiento.",
+    "Correcto. En SOA, cada servicio debe ser autónomo y encapsular sus datos e implementación; el cliente solo debe interactuar con el contrato del servicio.",
+    "Incorrecto. Las comunicaciones por mensajes a través de red son habituales y recomendadas en SOA.",
+    "Incorrecto. SOA es agnóstica a la plataforma y no exige el mismo sistema operativo en todos los nodos."
+   ],
+   "pistas": [
+    "Reflexiona sobre la relación entre el cliente y los detalles internos (como la base de datos) del servicio proveedor.",
+    "Identifica qué principio exige que un servicio encapsule su propio almacenamiento y solo exponga su interfaz.",
+    "La respuesta correcta está vinculada a la autonomía del servicio y al ocultamiento de la estructura interna de sus datos."
+   ],
+   "tema": "t14",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 127
+}

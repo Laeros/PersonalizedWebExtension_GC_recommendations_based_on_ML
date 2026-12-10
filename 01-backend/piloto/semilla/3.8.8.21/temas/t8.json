@@ -1,0 +1,225 @@
+{
+ "tema": "t8",
+ "explicacion": "En el contexto de la Web Semántica y las ontologías modeladas en OWL, el razonamiento y la validación son procesos fundamentales para garantizar la calidad del conocimiento. Los razonadores son motores de software especializados que aplican reglas lógicas para deducir nuevo conocimiento implícito y verificar la coherencia de los datos. Entre los motores más destacados se encuentran HermiT y Pellet, los cuales procesan las jerarquías de clases y las restricciones definidas en la ontología. Uno de los objetivos principales de ejecutar un razonador es la detección de inconsistencias, las cuales ocurren cuando las reglas lógicas se contradicen, volviendo imposible que una clase tenga instancias válidas (generando clases insatisfactibles). Comprender y aplicar estas herramientas permite diseñar modelos robustos y libres de contradicciones lógicas en aplicaciones semánticas avanzadas.",
+ "ejemplo": "Si una ontología define que la clase 'VehiculoAquatico' y la clase 'VehiculoAereo' son disjuntas, y un individuo llamado 'Hidroavion' es clasificado simultáneamente como instancia de ambas clases, el razonador (como HermiT o Pellet) detectará una inconsistencia lógica y marcará la ontología como insatisfactoria.",
+ "comprobar": [
+  {
+   "id": "t8-q1",
+   "concepto": "Razonadores",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal de un razonador en el contexto de ontologías OWL?",
+   "opciones": [
+    "Traducir consultas SQL a bases de datos relacionales tradicionales.",
+    "Inferir nuevo conocimiento y validar la consistencia lógica de la ontología.",
+    "Diseñar la interfaz gráfica para visualizar grafos RDF.",
+    "Almacenar permanentemente los datos enlazados en archivos planos."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Los razonadores procesan ontologías OWL y lógicas descriptivas, no bases de datos relacionales ni SQL.",
+    "Correcto. Los razonadores aplican lógica descriptiva para deducir conocimiento implícito y verificar la consistencia.",
+    "Incorrecto. La visualización de grafos corresponde a interfaces de herramientas como Protégé, no al razonador.",
+    "Incorrecto. El almacenamiento es tarea de bases de datos o triplestores, no del motor de razonamiento."
+   ],
+   "pistas": [
+    "Piensa en qué herramientas de software analizan la lógica detrás de las clases y propiedades.",
+    "El motor realiza tareas analíticas automáticas sobre el modelo semántico.",
+    "Busca la opción que mencione la deducción y la consistencia."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q2",
+   "concepto": "HermiT",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si estás utilizando Protégé y necesitas verificar si una ontología basada en DL (Description Logic) cumple con las reglas formales utilizando un motor optimizado basado en hiper-tableaux, ¿qué razonador deberías seleccionar?",
+   "opciones": [
+    "Un compilador de lenguaje C++",
+    "Un navegador web convencional",
+    "HermiT",
+    "Un motor de base de datos relacional MySQL"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Un compilador de C++ traduce código fuente de programación, no ontologías semánticas.",
+    "Incorrecto. Un navegador web sirve para visualizar páginas HTML, no para razonar sobre ontologías.",
+    "Correcto. HermiT es un razonador de ontologías conocido por utilizar el cálculo de hiper-tableaux para ontologías OWL.",
+    "Incorrecto. MySQL es un SGBD relacional que no soporta de forma nativa razonamiento de lógicas descriptivas OWL."
+   ],
+   "pistas": [
+    "Recuerda los nombres de los motores de razonamiento estudiados en clase.",
+    "Es uno de los motores integrados frecuentemente en entornos como Protégé.",
+    "Su nombre empieza con H y es ampliamente usado para pruebas de consistencia."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q3",
+   "concepto": "Pellet",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué característica distingue principalmente al razonador Pellet en el ecosistema de la Web Semántica?",
+   "opciones": [
+    "Es un razonador de código abierto basado en OWL 2 DL que soporta razonamiento con reglas y cajas de afirmaciones (ABox).",
+    "Es un lenguaje de programación orientado a objetos para crear páginas web dinámicas.",
+    "Es una metodología exclusiva para el diseño de bases de datos relacionales.",
+    "Es un protocolo de red para transferir archivos comprimidos en la nube."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Pellet es un conocido razonador OWL 2 DL con soporte avanzado para ABox y reglas semánticas.",
+    "Incorrecto. Pellet no es un lenguaje de programación web.",
+    "Incorrecto. Las bases de datos relacionales no utilizan razonadores OWL.",
+    "Incorrecto. No tiene relación con protocolos de transferencia de red."
+   ],
+   "pistas": [
+    "Piensa en los razonadores compatibles con OWL 2 DL vistos en el curso.",
+    "Es un motor capaz de procesar tanto clases (TBox) como individuos (ABox).",
+    "Su nombre coincide con una palabra en inglés relacionada con pequeñas esferas o perdigones."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q4",
+   "concepto": "Inconsistencias",
+   "nivel_bloom": "Evaluar",
+   "enunciado": "Durante la validación de una ontología, el razonador marca una clase específica como 'inconsistente' o insatisfactible. ¿Qué significa esto para el modelo?",
+   "opciones": [
+    "Que la ontología carece de comentarios descriptivos para los usuarios.",
+    "Que la clase tiene demasiados individuos y el archivo pesa mucho.",
+    "Que la clase no ha sido traducida correctamente al formato HTML.",
+    "Que las restricciones lógicas asociadas a la clase provocan una contradicción, haciendo imposible que existan instancias válidas en ella."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La falta de comentarios afecta la documentación, pero no genera inconsistencias lógicas en el razonador.",
+    "Incorrecto. El tamaño del archivo o la cantidad de individuos no genera inconsistencias lógicas por sí solo.",
+    "Incorrecto. HTML no tiene relación con la consistencia semántica de clases OWL.",
+    "Correcto. Una inconsistencia surge cuando las restricciones lógicas se contradicen, colapsando la satisfactibilidad de la clase."
+   ],
+   "pistas": [
+    "Piensa en qué ocurre cuando la lógica formal encuentra premisas contradictorias.",
+    "Tiene que ver con la imposibilidad matemática de que algo pertenezca a esa clase.",
+    "La contradicción impide que la clase posea instancias reales."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q5",
+   "concepto": "Razonadores",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para diseñar un sistema inteligente basado en ontologías que requiera la inferencia automática de relaciones jerárquicas no declaradas explícitamente, ¿qué paso metodológico debes implementar en el desarrollo?",
+   "opciones": [
+    "Escribir consultas SQL complejas para unir tablas relacionales en un servidor web.",
+    "Crear un archivo de texto plano sin ningún tipo de axioma lógico.",
+    "Diseñar un sitio web en HTML5 con estilos CSS para mostrar texto estático.",
+    "Integrar y ejecutar un razonador compatible con OWL para que derive la subsunción de clases automáticamente."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. SQL y tablas relacionales no resuelven inferencias basadas en lógicas descriptivas semánticas.",
+    "Incorrecto. Un archivo sin axiomas lógicos no contiene información procesable por un razonador.",
+    "Incorrecto. HTML y CSS no realizan inferencias ni manejan ontologías.",
+    "Correcto. La inferencia automática de jerarquías (subsunción) se logra integrando un razonador OWL en el flujo de trabajo."
+   ],
+   "pistas": [
+    "Piensa en cómo lograr que el sistema descubra relaciones por sí mismo.",
+    "Se requiere el uso de motores especializados cubiertos en la unidad.",
+    "La integración del software de inferencia es clave para este propósito."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t8-q6",
+   "concepto": "HermiT",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué ventaja principal ofrece el uso de HermiT al trabajar con ontologías complejas en entornos de desarrollo?",
+   "opciones": [
+    "Permite comprobar rápidamente si la ontología es consistente y clasifica las jerarquías de manera eficiente mediante hiper-tableaux.",
+    "Permite diseñar interfaces de usuario móviles con Android Studio.",
+    "Permite compilar código fuente en lenguaje Java para microcontroladores.",
+    "Permite generar automáticamente claves primarias en bases de datos relacionales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. HermiT destaca en la comprobación de consistencia y clasificación eficiente usando hiper-tableaux.",
+    "Incorrecto. Android Studio es para aplicaciones móviles, no para razonamiento ontológico.",
+    "Incorrecto. No compila código para microcontroladores.",
+    "Incorrecto. No interactúa con la creación de claves en bases de datos relacionales."
+   ],
+   "pistas": [
+    "Es una herramienta analítica orientada a la validación lógica.",
+    "Su algoritmo principal se basa en hiper-tableaux.",
+    "Ayuda a verificar la consistencia y la clasificación de clases."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t8-q7",
+   "concepto": "Inconsistencias",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si al ejecutar el razonador en tu ontología obtienes una advertencia sobre una inconsistencia debido a una restricción de disjointness (disjunción) violada, ¿qué acción correctiva debes realizar?",
+   "opciones": [
+    "Revisar los axiomas y las instancias para eliminar la pertenencia simultánea de un individuo a clases que son disjuntas.",
+    "Aumentar el tamaño de la memoria RAM del servidor web.",
+    "Cambiar el color de fondo en la interfaz gráfica de Protégé.",
+    "Aumentar la velocidad del procesador de la computadora."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Resolver una inconsistencia por disjunción requiere corregir los axiomas o la clasificación de los individuos afectados.",
+    "Incorrecto. La memoria RAM no soluciona errores conceptuales o contradicciones lógicas en el modelo.",
+    "Incorrecto. La interfaz visual no afecta las reglas lógicas de disjunción.",
+    "Incorrecto. El problema es lógico, no de hardware o velocidad de procesamiento."
+   ],
+   "pistas": [
+    "El origen del problema es conceptual y lógico dentro del modelo.",
+    "Debes modificar los axiomas o la asignación de individuos en las clases.",
+    "Examina qué clases no deberían compartir individuos según tus definiciones."
+   ],
+   "tema": "t8",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 14
+}

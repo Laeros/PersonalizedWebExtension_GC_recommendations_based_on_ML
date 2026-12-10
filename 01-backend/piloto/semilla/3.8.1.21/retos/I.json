@@ -1,0 +1,106 @@
+{
+ "unidad": "I",
+ "caso": "Un equipo de desarrollo de software en una empresa de entretenimiento digital está diseñando un nuevo videojuego de acción y estrategia. Durante la fase de preproducción, los ingenieros y diseñadores deben definir la estructura de reglas que regirá las interacciones del usuario, asegurando una adecuada jugabilidad. Asimismo, discuten la implementación de cámaras virtuales y los sistemas de representación visual para que la perspectiva transmita la tensión adecuada en las escenas clave. Paralelamente, analizan cómo el tratamiento de la iluminación afectará la atmósfera del juego y evalúan posibles controversias éticas relacionadas con el contenido interactivo antes de presentar el guión gráfico al cliente.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Jugabilidad",
+   "nivel_bloom": "Analizar",
+   "enunciado": "¿Qué aspecto del diseño de software de entretenimiento se evalúa principalmente al analizar cómo el usuario interactúa de manera fluida y satisfactoria con las reglas y mecánicas del videojuego?",
+   "opciones": [
+    "El guión gráfico",
+    "La jugabilidad",
+    "El sistema de representación",
+    "La plataforma de entretenimiento"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El guión gráfico se enfoca en la planeación visual secuencial de las escenas, no en la interacción directa.",
+    "Correcto. La jugabilidad se centra en la experiencia del usuario y en cómo interactúa de forma fluida con las mecánicas del juego.",
+    "Incorrecto. El sistema de representación alude a cómo se visualizan los elementos gráficos en el espacio virtual.",
+    "Incorrecto. Las plataformas se refieren al hardware o soporte técnico donde se ejecuta el software, no a la interacción del usuario."
+   ],
+   "pistas": [
+    "Piensa en el término que describe la calidad de la experiencia interactiva del usuario.",
+    "Está relacionado directamente con la satisfacción y la fluidez al ejecutar las reglas del juego.",
+    "Es un concepto clave que abarca las interacciones del jugador con las mecánicas."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "Cámaras virtuales",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Durante la estructuración de las escenas del videojuego, el equipo decide modificar la posición y el ángulo de visión para transmitir mayor tensión dramática al jugador. ¿Qué elemento técnico permite gestionar este comportamiento visual dentro del entorno virtual?",
+   "opciones": [
+    "Las controversias en videojuegos",
+    "La iluminación dinámica",
+    "El análisis de juegos existentes",
+    "Las cámaras virtuales"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las controversias se refieren a debates éticos o sociales sobre el contenido, no a elementos técnicos de visualización.",
+    "Incorrecto. La iluminación afecta las sombras y la atmósfera, pero no define directamente la posición del punto de vista del usuario.",
+    "Incorrecto. El análisis de juegos existentes es un proceso metodológico de estudio, no un componente técnico de la escena.",
+    "Correcto. Las cámaras virtuales controlan la perspectiva, el encuadre y el ángulo de visión dentro del espacio tridimensional."
+   ],
+   "pistas": [
+    "Se relaciona con el punto de vista que tiene el jugador dentro del entorno digital.",
+    "Funciona de manera análoga a una cámara cinematográfica dentro del software.",
+    "Su manejo define qué se muestra en la pantalla y desde qué ángulo."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Controversias en videojuegos",
+   "nivel_bloom": "Analizar",
+   "enunciado": "Al revisar el diseño del videojuego, el comité de calidad identifica que ciertos elementos temáticos podrían generar debates éticos y sociales complejos entre los usuarios y la crítica especializada. ¿A qué categoría de estudio corresponde esta evaluación dentro de los fundamentos del software de entretenimiento?",
+   "opciones": [
+    "Estructura de reglas",
+    "Clasificación de juegos",
+    "Controversias en videojuegos",
+    "Sistemas de representación"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La estructura de reglas define la lógica y las restricciones operativas de la jugabilidad, no los aspectos éticos.",
+    "Incorrecto. La clasificación de juegos agrupa los títulos por géneros o tipos, sin centrarse en los debates morales.",
+    "Correcto. Las controversias en videojuegos analizan los debates éticos, sociales y culturales generados por el contenido del software.",
+    "Incorrecto. Los sistemas de representación se enfocan en la manera gráfica de mostrar los objetos y escenarios."
+   ],
+   "pistas": [
+    "Considera el impacto social y ético que puede tener el contenido de un software de entretenimiento.",
+    "Este aspecto es analizado frecuentemente por la crítica y los comités de regulación.",
+    "Se asocia con los debates generados en torno a la temática o narrativa del producto."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 15
+}

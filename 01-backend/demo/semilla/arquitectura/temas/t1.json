@@ -1,0 +1,225 @@
+{
+ "tema": "t1",
+ "explicacion": "Las decisiones de diseño arquitectónico constituyen el núcleo del desarrollo de arquitectura de software. Estas decisiones implican seleccionar las estructuras principales, estilos y soluciones técnicas fundamentales que guiarán la construcción de un sistema. Su importancia radica en que determinan cómo el sistema satisfará tanto los requisitos funcionales como las propiedades fundamentales de calidad, tales como el rendimiento, la mantenibilidad y la seguridad. Tomar buenas decisiones desde las etapas iniciales reduce significativamente los costos de cambio y evita fallas críticas durante la evolución del software. Para guiar este proceso, los ingenieros utilizan diversos criterios de diseño, los cuales sirven como pautas cuantitativas y cualitativas para evaluar y justificar cada alternativa disponible. Al comprender el impacto de cada elección, los equipos de software pueden estructurar sistemas sólidos, coherentes y capaces de adaptarse a las necesidades del cliente y a las exigencias operativas a largo plazo.",
+ "ejemplo": "Un equipo de desarrollo debe definir la arquitectura de un sistema bancario. Deciden utilizar una arquitectura distribuida por capas para separar la interfaz del cliente, la lógica de negocio y el almacenamiento de datos. Esta decisión arquitectónica se fundamenta en criterios de diseño como la seguridad y la escalabilidad, asegurando que el sistema responda a las expectativas del usuario sin comprometer el desempeño ni la mantenibilidad a largo plazo.",
+ "comprobar": [
+  {
+   "id": "t1-q1",
+   "concepto": "Decisiones arquitectónicas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la característica principal de las decisiones arquitectónicas en el desarrollo de software?",
+   "opciones": [
+    "Definen únicamente la sintaxis del lenguaje de programación a utilizar.",
+    "Son elecciones menores que no afectan la calidad ni el mantenimiento del software.",
+    "Se limitan a la corrección de errores sintácticos durante la codificación.",
+    "Determinan la estructura fundamental y las decisiones de alto nivel del sistema."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La sintaxis del lenguaje es una regla predefinida por el lenguaje de programación, no una decisión arquitectónica.",
+    "Incorrecto. Las decisiones arquitectónicas son de alto impacto y determinan la calidad y mantenibilidad del software a largo plazo.",
+    "Incorrecto. La corrección de errores de código corresponde a la depuración en la fase de implementación.",
+    "¡Correcto! Las decisiones arquitectónicas establecen la estructura global, los componentes clave y las reglas de alto nivel que rigen el sistema."
+   ],
+   "pistas": [
+    "Piensa en el nivel de abstracción que abarca la arquitectura de software.",
+    "Considera si estas decisiones afectan a todo el sistema o solo a detalles concretos de código.",
+    "La respuesta correcta resalta la estructura global y el alto nivel conceptual."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q2",
+   "concepto": "Criterios de diseño",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué función cumplen los criterios de diseño durante el proceso de elaboración de la arquitectura de software?",
+   "opciones": [
+    "Generar automáticamente la documentación UML sin intervención humana.",
+    "Reemplazar los requisitos funcionales por requerimientos únicamente estéticos.",
+    "Servir como pautas para evaluar, comparar y seleccionar alternativas de solución.",
+    "Eliminar la necesidad de realizar pruebas de software en el proyecto."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La documentación UML requiere análisis y modelado por parte de los ingenieros.",
+    "Incorrecto. Los criterios de diseño complementan y ayudan a cumplir los requisitos, no reemplazan las funciones del sistema.",
+    "¡Correcto! Los criterios de diseño orientan al equipo para sopesar opciones y elegir la solución que mejor responda a las necesidades.",
+    "Incorrecto. Ningún criterio de diseño sustituye la etapa de verificación y validación mediante pruebas."
+   ],
+   "pistas": [
+    "Piensa en cómo los arquitectos eligen entre dos opciones técnicas distintas.",
+    "Los criterios ayudan a medir qué opción satisface mejor los atributos de calidad deseados.",
+    "Busca la opción que menciona evaluar y seleccionar alternativas de solución."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q3",
+   "concepto": "Importancia del diseño",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Por qué es crucial realizar un adecuado diseño arquitectónico en las fases iniciales del proyecto?",
+   "opciones": [
+    "Porque garantiza que el código fuente no necesite ser compilado.",
+    "Porque permite mitigar riesgos, reducir costos de cambio y guiar la evolución del sistema.",
+    "Porque sustituye la fase de pruebas de calidad por diagramas estáticos.",
+    "Porque elimina totalmente la necesidad de interactuar con el cliente."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La compilación es un proceso técnico independiente de la arquitectura.",
+    "¡Correcto! Tomar decisiones arquitectónicas tempranas evita reestructuraciones costosas y asegura una base firme para el desarrollo.",
+    "Incorrecto. Los diagramas no sustituyen la ejecución de pruebas sobre el software en funcionamiento.",
+    "Incorrecto. La interacción con el cliente sigue siendo esencial para validar requisitos."
+   ],
+   "pistas": [
+    "Reflexiona sobre lo que sucede cuando se debe modificar una estructura mal diseñada al final del proyecto.",
+    "Un buen diseño anticipa problemas y facilita el crecimiento del sistema.",
+    "La opción correcta menciona la mitigación de riesgos y la reducción de costos de cambio."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q4",
+   "concepto": "Decisiones arquitectónicas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué impacto tiene la toma de decisiones arquitectónicas en las propiedades no funcionales del software?",
+   "opciones": [
+    "No produce ningún impacto en el rendimiento o la seguridad del sistema.",
+    "Garantiza que el software nunca requiera actualizaciones futuras.",
+    "Determina cómo el sistema satisface atributos como escalabilidad, rendimiento y mantenibilidad.",
+    "Afecta únicamente la apariencia visual del sistema de cara al usuario final."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El rendimiento y la seguridad dependen directamente de la estructura elegida.",
+    "Incorrecto. Todo software evoluciona y requiere mantenimiento con el tiempo.",
+    "¡Correcto! Las decisiones de alto nivel condicionan fuertemente los atributos de calidad del sistema.",
+    "Incorrecto. La interfaz gráfica es un aspecto de diseño detallado/UI, no el núcleo de la arquitectura."
+   ],
+   "pistas": [
+    "Recuerda qué son las propiedades no funcionales o atributos de calidad.",
+    "Analiza si la estructura elegida influye en la rapidez o la facilidad de modificar el sistema.",
+    "Elige la opción que incluye la escalabilidad, el rendimiento y la mantenibilidad."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q5",
+   "concepto": "Criterios de diseño",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál de las siguientes afirmaciones describe mejor cómo se aplican los criterios de diseño al seleccionar una arquitectura?",
+   "opciones": [
+    "Se utilizan para ponderar compromisos (trade-offs) entre diferentes atributos de calidad deseados.",
+    "Se eligen al azar según la preferencia personal del desarrollador sin justificación.",
+    "Se aplican únicamente para decidir qué tipo de hardware comprar.",
+    "Se ignoran si el cliente exige terminar el proyecto antes de lo previsto."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! La selección de una arquitectura exige balancear pros y contras (compromisos) según los criterios de diseño.",
+    "Incorrecto. Las decisiones deben estar justificadas con base en requisitos y criterios claros.",
+    "Incorrecto. Los criterios abarcan la estructura lógica del software, no solo la infraestructura física.",
+    "Incorrecto. Omitir criterios por apresuramiento degrada gravemente la calidad técnica."
+   ],
+   "pistas": [
+    "A veces mejorar la seguridad puede afectar ligeramente el rendimiento; hay que balancear ambos aspectos.",
+    "El proceso implica analizar ventajas y desventajas de cada opción.",
+    "Busca la alternativa que habla de ponderar compromisos o trade-offs."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t1-q6",
+   "concepto": "Importancia del diseño",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Si un equipo omite el análisis y las decisiones de diseño arquitectónico, ¿cuál es la consecuencia más probable a largo plazo?",
+   "opciones": [
+    "Automatización completa del proceso de pruebas unitarias.",
+    "El sistema tendrá una estructura altamente flexible y fácil de modificar.",
+    "Dificultad para escalar, alto costo de mantenimiento y fallas en atributos de calidad.",
+    "Aumento inmediato de la velocidad de procesamiento en el servidor de base de datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La automatización de pruebas requiere esfuerzo técnico consciente y no surge al omitir diseño.",
+    "Incorrecto. Omitir el diseño genera acoplamiento rígido e inflexibilidad.",
+    "¡Correcto! La falta de decisiones arquitectónicas previas genera sistemas frágiles, difíciles de mantener y poco escalables.",
+    "Incorrecto. No planificar la arquitectura no mejora el desempeño de la base de datos."
+   ],
+   "pistas": [
+    "Imagina construir un edificio sin planos y luego intentar agregarle más pisos.",
+    "Considera los problemas de costo y mantenimiento cuando el código no tiene estructura.",
+    "La opción correcta señala dificultades para escalar y altos costos de mantenimiento."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t1-q7",
+   "concepto": "Decisiones arquitectónicas",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿En qué se diferencian las decisiones arquitectónicas de las decisiones de diseño detallado a nivel de implementación?",
+   "opciones": [
+    "Las decisiones arquitectónicas tienen un alcance global y de alto impacto estructural en el sistema.",
+    "No existe ninguna diferencia, ambos términos significan exactamente lo mismo.",
+    "Las decisiones de diseño detallado reemplazan por completo las estructuras arquitectónicas.",
+    "Las decisiones arquitectónicas se enfocan únicamente en la nomenclatura de variables locales."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "¡Correcto! Mientras las decisiones arquitectónicas definen la macroestructura y relaciones globales, el diseño detallado resuelve aspectos locales o internos de componentes.",
+    "Incorrecto. Existen marcadas diferencias de alcance y nivel de abstracción entre ambos conceptos.",
+    "Incorrecto. El diseño detallado complementa la arquitectura, no la reemplaza.",
+    "Incorrecto. El nombramiento de variables es una regla de codificación a nivel muy bajo."
+   ],
+   "pistas": [
+    "Piensa en la diferencia entre diseñar el mapa general de una ciudad y diseñar el interior de una habitación.",
+    "El aspecto clave es el alcance global versus el alcance local.",
+    "Elige la opción que resalta el alcance global y el alto impacto estructural."
+   ],
+   "tema": "t1",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 92
+}

@@ -1,0 +1,225 @@
+{
+ "tema": "t19",
+ "explicacion": "La medición de atributos de calidad en la arquitectura de software consiste en asignar valores cuantitativos o cualitativos a las propiedades no funcionales de un sistema, tales como la modificabilidad, el rendimiento, la disponibilidad o la seguridad. Este proceso permite determinar si una arquitectura satisface las necesidades del usuario y las exigencias del negocio de manera confiable. Para llevar a cabo esta tarea, se emplean métricas de arquitectura, las cuales son instrumentos de cálculo o indicadores específicos que analizan la estructura, acoplamiento, cohesión o tiempo de respuesta. Finalmente, la evaluación de calidad utiliza estas mediciones y métricas para juzgar objetivamente el estado del diseño arquitectónico, identificando riesgos, puntos de sensibilidad y compromisos antes de la fase de implementación final. En conjunto, estos elementos facilitan tomar decisiones informadas sobre el rediseño o ajuste de la arquitectura.",
+ "ejemplo": "Ejemplo: Si deseamos medir el atributo de calidad de modificabilidad en una arquitectura de software, definimos la métrica 'tiempo promedio para implementar un cambio de módulo'. Si al evaluar el diseño obtenemos un tiempo estimado de 2 horas para agregar una funcionalidad simple, se concluye que el diseño facilita la mantenibilidad.",
+ "comprobar": [
+  {
+   "id": "t19-q1",
+   "concepto": "Medición de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué se entiende por medición de calidad en el contexto del diseño arquitectónico de software?",
+   "opciones": [
+    "Es la redacción de los requerimientos funcionales junto con el cliente.",
+    "Es el proceso de asignar valores numéricos o cualitativos a los atributos no funcionales de un sistema.",
+    "Es la compilación del código fuente para verificar que no existan errores de sintaxis.",
+    "Es el despliegue automático del software en servidores de producción."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Redactar requerimientos funcionales corresponde a la fase de captura de requisitos.",
+    "Correcto. La medición de calidad busca cuantificar o calificar las propiedades no funcionales como rendimiento o modificabilidad.",
+    "Incorrecto. La compilación verifica la sintaxis del código, no la medición de atributos de calidad del diseño.",
+    "Incorrecto. El despliegue de software es una tarea operativa de infraestructura, no de medición de calidad del diseño."
+   ],
+   "pistas": [
+    "Recuerda qué tipo de atributos o propiedades no funcionales examina este proceso.",
+    "Piensa en cómo se le asigna un valor o dato a una propiedad del diseño.",
+    "La respuesta correcta define la asignación de valores cuantitativos o cualitativos a atributos del sistema."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q2",
+   "concepto": "Métricas de arquitectura",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué es una métrica de arquitectura en el desarrollo de software?",
+   "opciones": [
+    "Una medida cuantitativa empleada para evaluar características estructurales o cualitativas de la arquitectura.",
+    "Un conjunto de casos de prueba unitarios escritos en el lenguaje de programación.",
+    "Un diagrama UML que representa únicamente la vista física de los servidores.",
+    "Una herramienta para compilar automáticamente el código fuente."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Las métricas de arquitectura permiten cuantificar aspectos como acoplamiento, cohesión o rendimiento.",
+    "Incorrecto. Las pruebas unitarias validan funcionalidad a nivel de código, no son métricas arquitectónicas.",
+    "Incorrecto. Un diagrama representa una vista estructural, pero no es en sí mismo una métrica.",
+    "Incorrecto. La herramienta de compilación no es una medida cuantitativa."
+   ],
+   "pistas": [
+    "Considera la definición básica de una métrica como instrumento cuantitativo.",
+    "Identifica la opción que menciona la cuantificación de características de la arquitectura.",
+    "Busca la alternativa que habla explícitamente de una medida cuantitativa para la arquitectura."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q3",
+   "concepto": "Evaluación de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuál es el objetivo principal de la evaluación de calidad en la arquitectura de software?",
+   "opciones": [
+    "Generar automáticamente la base de datos relacional del sistema.",
+    "Calcular el salario del equipo de desarrollo del proyecto.",
+    "Analizar y juzgar el diseño arquitectónico para identificar riesgos y verificar que cumpla las expectativas.",
+    "Escribir las líneas de código fuente en la fase de implementación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La generación de la base de datos es un paso de persistencia o despliegue, no de evaluación de calidad.",
+    "Incorrecto. El cálculo de salarios es una tarea de gestión administrativa o de recursos humanos.",
+    "Correcto. La evaluación de calidad busca valorar el diseño identificando riesgos y puntos de sensibilidad.",
+    "Incorrecto. Escribir código pertenece a la fase de construcción o codificación."
+   ],
+   "pistas": [
+    "Piensa en el propósito de revisar o evaluar un diseño antes de construirlo.",
+    "Fíjate en la opción que menciona identificar riesgos y verificar cumplimiento de expectativas.",
+    "La respuesta correcta señala el análisis del diseño para juzgar sus atributos de calidad."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q4",
+   "concepto": "Medición de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Cuáles de las siguientes corresponden a propiedades o atributos no funcionales evaluados en la medición de calidad?",
+   "opciones": [
+    "Nombres de las variables globales del sistema.",
+    "Rendimiento, modificabilidad, disponibilidad y seguridad.",
+    "Cantidad de impresoras conectadas en la red de la empresa.",
+    "Uso de condicionales y bucles en el código."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La nomenclatura de variables es un estándar de codificación, no un atributo arquitectónico.",
+    "Correcto. Rendimiento, modificabilidad, disponibilidad y seguridad son atributos de calidad clave.",
+    "Incorrecto. El hardware externo conectado a la red no define los atributos de calidad de la arquitectura.",
+    "Incorrecto. Las estructuras de control del lenguaje son detalles de implementación concreta."
+   ],
+   "pistas": [
+    "Recuerda cuáles son los atributos de calidad clásicos de una arquitectura.",
+    "Identifica términos relacionados con las características no funcionales del software.",
+    "Busca la opción que enumera cualidades como disponibilidad, rendimiento y seguridad."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q5",
+   "concepto": "Métricas de arquitectura",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Qué aspecto del diseño suele medir una métrica de arquitectura como el acoplamiento entre módulos?",
+   "opciones": [
+    "El costo monetario del sistema operativo de los usuarios.",
+    "El grado de interdependencia entre los diferentes componentes del sistema.",
+    "El número total de desarrolladores contratados en el proyecto.",
+    "La velocidad del procesador donde se ejecuta el programa."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. El costo de licencias es una métrica financiera o administrativa.",
+    "Correcto. El acoplamiento mide qué tan interconectados o dependientes están los módulos entre sí.",
+    "Incorrecto. El número de desarrolladores es una métrica de gestión de personal.",
+    "Incorrecto. La velocidad del procesador es una especificación de hardware, no una métrica de acoplamiento."
+   ],
+   "pistas": [
+    "Recuerda la definición de acoplamiento en el diseño de software.",
+    "Piensa en cómo se relacionan o dependen unas partes de la arquitectura con otras.",
+    "La respuesta correcta habla sobre el grado de interdependencia entre módulos."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t19-q6",
+   "concepto": "Evaluación de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿En qué momento del ciclo de vida del software es especialmente recomendable realizar la evaluación de calidad de la arquitectura?",
+   "opciones": [
+    "Antes de la construcción o implementación masiva del sistema.",
+    "Solo después de haber entregado el producto final al cliente de forma definitiva.",
+    "Únicamente cuando el software ha sido retirado del mercado.",
+    "Durante la contratación de los programadores."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Evaluar la arquitectura tempranamente permite detectar y corregir fallas de diseño antes de codificar.",
+    "Incorrecto. Esperar hasta la entrega final hace que corregir defectos arquitectónicos sea sumamente costoso.",
+    "Incorrecto. Cuando se retira el software ya no tiene sentido evaluar su arquitectura para mitigar riesgos.",
+    "Incorrecto. La contratación de personal no es la fase adecuada para evaluar la calidad del diseño arquitectónico."
+   ],
+   "pistas": [
+    "Considera el beneficio de detectar errores cuando aún son baratos de corregir.",
+    "Reflexiona sobre si conviene evaluar la arquitectura antes o después de escribir todo el código.",
+    "La opción correcta indica realizar la evaluación en etapas tempranas, previo a la implementación."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t19-q7",
+   "concepto": "Medición de calidad",
+   "nivel_bloom": "Recordar",
+   "enunciado": "¿Por qué es importante medir la calidad en el diseño de la arquitectura de software?",
+   "opciones": [
+    "Porque incrementa automáticamente la velocidad del procesador del cliente.",
+    "Porque permite tomar decisiones objetivas basadas en datos sobre si la arquitectura satisface las necesidades.",
+    "Porque garantiza que no sea necesario realizar pruebas de software en el futuro.",
+    "Porque reemplaza completamente la necesidad de documentar la arquitectura."
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Las mediciones de software no modifican las capacidades físicas del hardware.",
+    "Correcto. Medir la calidad da datos objetivos para validar que la arquitectura cumpla con las expectativas exigidas.",
+    "Incorrecto. Medir la calidad no elimina la necesidad de realizar pruebas de software posteriores.",
+    "Incorrecto. La medición no sustituye la documentación, sino que la complementa."
+   ],
+   "pistas": [
+    "Piensa en cómo los datos objetivos benefician al arquitecto al tomar decisiones.",
+    "Fíjate en qué opción resalta la toma de decisiones informadas para cumplir requisitos.",
+    "La opción correcta se refiere a tomar decisiones objetivas fundadas en datos de la arquitectura."
+   ],
+   "tema": "t19",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 348
+}

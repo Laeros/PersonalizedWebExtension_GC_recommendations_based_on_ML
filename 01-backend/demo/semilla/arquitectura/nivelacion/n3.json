@@ -1,0 +1,167 @@
+{
+ "id": "n3",
+ "titulo": "El estudiante debe elaborar diagramas de UML de diseño.",
+ "origen": "competencia_previa",
+ "explicacion": "Elaborar diagramas de UML de diseño es una competencia previa esencial para la arquitectura de software. En la etapa de diseño de software, el Lenguaje Unificado de Modelado (UML) permite transformar los requerimientos en especificaciones técnicas detalladas y comprensibles. A través de diagramas estructurales, como el diagrama de clases, se definen los tipos de datos, atributos, métodos y las relaciones fundamentales como asociación, agregación, composición y herencia. Por otro lado, mediante diagramas de comportamiento e interacción, como los diagramas de secuencia o de estados, se describe cómo colaboran los objetos a lo largo del tiempo para ejecutar tareas específicas del sistema. Para un estudiante de nivel inicial, aplicar UML implica representar visualmente los componentes del software antes de codificar, garantizando una base sólida para decisiones arquitectónicas avanzadas.",
+ "ejemplo": "Diseño de un módulo de pagos: Se elabora un diagrama de clases donde la clase abstracta 'MedioPago' define la operación '+procesarPago(monto: Real)'. Las clases 'TarjetaCredito' y 'Transferencia' heredan de 'MedioPago' mediante una relación de generalización (flecha con triángulo hueco). La clase 'OrdenCompra' tiene una relación de agregación con 'MedioPago', permitiendo delegar el cobro sin acoplarse a una implementación fija.",
+ "comprobar": [
+  {
+   "id": "n3-q1",
+   "concepto": "Diagrama de clases y relaciones de dependencia estructural",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En el diseño de un sistema de pedidos, una Factura se compone obligatoriamente de varias LíneasDeFactura, de modo que si se destruye la Factura, sus líneas asociadas dejan de existir. ¿Qué relación de UML de diseño se debe aplicar entre Factura y LíneaDeFactura?",
+   "opciones": [
+    "Agregación simple, graficada con un rombo hueco del lado de Factura.",
+    "Generalización, graficada con una flecha con punta triangular hacia LíneaDeFactura.",
+    "Composición, graficada con un rombo relleno del lado de Factura.",
+    "Dependencia de uso, graficada con una línea punteada y flecha simple hacia LíneaDeFactura."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La agregación simple representa una relación 'todo-parte' débil donde los elementos pueden existir independientemente del contenedor.",
+    "Incorrecto. La generalización representa herencia o especialización entre clases, no una relación de pertenencia de ciclo de vida dependiente.",
+    "Correcto. La composición denota una relación 'todo-parte' fuerte donde las partes dependen del ciclo de vida del contenedor, representada por un rombo relleno en el extremo del contenedor.",
+    "Incorrecto. La dependencia describe una relación transitoria de uso, no un vínculo estructural de ciclo de vida compartido."
+   ],
+   "pistas": [
+    "Identifica si las partes pueden existir de manera independiente cuando el elemento contenedor es eliminado.",
+    "Busca el tipo de relación 'todo-parte' que implica propiedad estricta y coincidencia en el ciclo de vida.",
+    "Recuerda cuál relación se simboliza visualmente con un rombo totalmente sombreado o relleno en el extremo del propietario."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q2",
+   "concepto": "Diagrama de secuencia y flujo de mensajes",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Al modelar la autenticación de un usuario con un diagrama de secuencia, el objeto 'ControladorLogin' invoca de manera bloqueante el método 'validarCredenciales()' del objeto 'ServicioAutenticacion', esperando su resultado antes de continuar. ¿Qué elemento de UML debe aplicarse para este mensaje?",
+   "opciones": [
+    "Un mensaje asincrónico, dibujado con una línea continua y punta de flecha abierta.",
+    "Un mensaje de respuesta, dibujado con una línea punteada y punta de flecha rellena.",
+    "Un mensaje sincrónico, dibujado con una línea continua y punta de flecha rellena.",
+    "Un mensaje recursivo, dibujado como un lazo con punta de flecha abierta."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. El mensaje asincrónico no bloquea al emisor para esperar la respuesta, lo cual contradice el requerimiento planteado.",
+    "Incorrecto. La respuesta suele dibujarse con línea punteada y punta abierta, y corresponde al retorno del valor, no a la invocación inicial.",
+    "Correcto. Los mensajes sincrónicos indican que el emisor cede el control esperando la respuesta del receptor antes de continuar, representados con línea continua y punta rellena.",
+    "Incorrecto. Un mensaje recursivo es una llamada a la propia instancia y no hacia otro objeto receptor."
+   ],
+   "pistas": [
+    "Analiza si el emisor se detiene a la espera de que el receptor complete la operación.",
+    "Distingue la representación visual entre llamadas concurrentes no bloqueantes y llamadas procedimentales de bloqueo.",
+    "Elige la notación que utiliza una línea sólida que culmina en una flecha con triángulo relleno."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q3",
+   "concepto": "Visibilidad de miembros en diagramas de clases",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En el diseño orientado a objetos con UML, se desea ocultar el atributo 'saldo' de la clase 'CuentaBancaria' para que solo sea accesible dentro de la misma clase, aplicando encapsulamiento. ¿Qué notación de visibilidad de diseño UML debe asignarse?",
+   "opciones": [
+    "~ saldo : Real",
+    "# saldo : Real",
+    "+ saldo : Real",
+    "- saldo : Real"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. El signo '~' representa visibilidad de paquete, permitiendo el acceso a clases pertenecientes al mismo paquete.",
+    "Incorrecto. El signo '#' denota visibilidad protegida, que permite acceso a la propia clase y a sus subclases.",
+    "Incorrecto. El signo '+' define visibilidad pública, permitiendo el acceso libre desde cualquier clase.",
+    "Correcto. El signo '-' indica visibilidad privada en UML, restringiendo el acceso exclusivamente a las operaciones de la propia clase."
+   ],
+   "pistas": [
+    "Recuerda las convenciones de símbolos estándar de un solo carácter que preceden el nombre del atributo en UML.",
+    "Considera el nivel de protección que impide el acceso a subclases y a clases externas.",
+    "El símbolo matemático de sustracción o guion denota el acceso privado en la notación de clases."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q4",
+   "concepto": "Generalización y polimorfismo en UML de diseño",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se requiere diseñar un subsistema donde 'NotificadorCorreo' y 'NotificadorSMS' implementen de forma concreta la operación abstracta 'enviar()' definida en la clase base 'Notificador'. ¿Cómo debe representarse esta relación en el diagrama de clases?",
+   "opciones": [
+    "Con flechas continuas con punta en V simple desde 'Notificador' hacia las derivadas.",
+    "Con líneas continuas sin flechas que conectan las tres clases con multiplicidad 1..*.",
+    "Con flechas punteadas con punta triangular hueca desde 'Notificador' hacia las clases derivadas.",
+    "Con flechas continuas con punta triangular hueca desde las clases derivadas hacia 'Notificador'."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Una flecha con punta en V simple denota navegabilidad en una asociación o dependencia, no generalización.",
+    "Incorrecto. Una línea continua sin flecha representa una asociación no dirigida, que no expresa herencia ni polimorfismo.",
+    "Incorrecto. La flecha punteada con triángulo hueco indica realización de interfaz, y el sentido debe ir de la clase implementadora a la interfaz, nunca de la base a las hijas.",
+    "Correcto. La generalización/herencia entre clases se representa con una línea continua y un triángulo hueco que apunta hacia la superclase abstracta."
+   ],
+   "pistas": [
+    "Determina el tipo de relación estructural correspondiente al concepto de herencia en la orientación a objetos.",
+    "Verifica hacia qué elemento apunta la cabeza de la flecha en la jerarquía de herencia de clases.",
+    "El símbolo estándar de generalización es una línea sólida con un triángulo cerrado hueco orientado a la clase padre."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n3-q5",
+   "concepto": "Modelado de comportamiento con diagramas de estados",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En el diseño de la entidad 'Pedido', se necesita modelar que la transición desde el estado 'EnPreparacion' hacia 'Despachado' solo debe ocurrir si el evento 'empacar' sucede y se cumple la condición de que el pago esté confirmado. ¿Cómo se debe etiquetar esta transición en el diagrama de estados?",
+   "opciones": [
+    "empacar {pagoConfirmado} --> registrarDespacho",
+    "registrarDespacho() (pagoConfirmado) -> empacar",
+    "empacar [pagoConfirmado] / registrarDespacho()",
+    "[pagoConfirmado] / empacar : registrarDespacho()"
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Emplea llaves en lugar de corchetes para la condición de guardia y una notación de flecha dentro de la etiqueta que no corresponde a UML.",
+    "Incorrecto. No respeta el formato estándar de evento seguido de guardia entre corchetes y acción precedida por barra.",
+    "Correcto. La sintaxis oficial de UML para una transición es: 'evento [guardia] / acción'. En este caso, el evento es 'empacar', la condición de guardia va entre corchetes '[pagoConfirmado]' y la acción posterior a la barra.",
+    "Incorrecto. Invierte el orden del evento y la condición de guardia, además de usar delimitadores incompatibles con la convención estándar."
+   ],
+   "pistas": [
+    "Recuerda la sintaxis estándar de etiquetado de transiciones en los diagramas de máquina de estados de UML.",
+    "Revisa cómo se representan respectivamente el desencadenador (trigger), la condición de guarda y el efecto.",
+    "La estructura obligatoria sigue la regla textual: desencadenador seguido de corchetes para la guarda y barra oblicua para la acción."
+   ],
+   "tema": "n3",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 42
+}

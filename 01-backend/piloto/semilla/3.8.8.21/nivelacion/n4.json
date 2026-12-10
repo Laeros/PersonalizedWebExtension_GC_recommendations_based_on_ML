@@ -1,0 +1,167 @@
+{
+ "id": "n4",
+ "titulo": "Competencia en matemáticas discretas y estructuras de datos.",
+ "origen": "competencia_previa",
+ "explicacion": "Las matemáticas discretas y las estructuras de datos son pilares fundamentales para organizar, almacenar y procesar información de manera eficiente en sistemas computacionales. En el contexto de la Web Semántica y las ontologías, las matemáticas discretas proporcionan las bases formales a través de la teoría de conjuntos, grafos y relaciones, las cuales permiten modelar dominios de conocimiento complejos. Por su parte, las estructuras de datos, como los árboles y los grafos dirigidos, son esenciales para representar redes de información interconectadas, similares a cómo los grafos RDF estructuran los datos en la web semántica. Aplicar estos conceptos teóricos permite comprender cómo las máquinas pueden navegar, consultar y realizar inferencias sobre grandes volúmenes de datos estructurados de forma lógica y coherente, optimizando tanto el rendimiento como la interoperabilidad entre diferentes sistemas distribuidos.",
+ "ejemplo": "Ejemplo aplicado: Para representar una jerarquía de clases en una ontología, se utiliza una estructura de datos de árbol o grafo dirigido acíclico, donde los nodos representan conceptos (clases) y las aristas representan relaciones de subclasificación (subClaseDe), basándose en la teoría de conjuntos discretos.",
+ "comprobar": [
+  {
+   "id": "n4-q1",
+   "concepto": "Teoría de conjuntos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si en una ontología el conjunto de clases 'Vehículo' contiene 50 elementos y el conjunto 'Automóvil' contiene 20 elementos, siendo este último un subconjunto estricto del primero, ¿cuál es el resultado de la intersección entre ambos conjuntos?",
+   "opciones": [
+    "El conjunto de 'Automóvil' (20 elementos)",
+    "El conjunto vacío",
+    "El conjunto de 'Vehículo' (50 elementos)",
+    "La unión de ambos conjuntos (70 elementos)"
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. Al ser 'Automóvil' un subconjunto de 'Vehículo', todos los elementos de 'Automóvil' pertenecen a 'Vehículo', por lo que la intersección resulta en el conjunto más pequeño.",
+    "Incorrecto. La intersección solo es vacía si no comparten elementos, pero en este caso uno está contenido en el otro.",
+    "Incorrecto. Eso correspondería a la unión si se tratara de conjuntos disjuntos, o al resultado de la unión en este caso específico.",
+    "Incorrecto. La unión de ambos conjuntos daría como resultado el conjunto 'Vehículo' (50 elementos), no 70."
+   ],
+   "pistas": [
+    "Piensa en la definición lógica de intersección de conjuntos.",
+    "Recuerda que si un conjunto A está contenido dentro de un conjunto B, los elementos comunes son los de A.",
+    "La respuesta es el conjunto que representa la categoría más específica de las dos."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q2",
+   "concepto": "Teoría de grafos",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En la representación de un grafo RDF, se tienen 3 nodos (A, B, C) y 2 aristas dirigidas (A -> B y B -> C). ¿Qué tipo de estructura representa este recorrido en matemáticas discretas?",
+   "opciones": [
+    "Un árbol binario completo",
+    "Un ciclo cerrado",
+    "Un grafo no dirigido",
+    "Un camino dirigido"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Un árbol binario requiere que cada nodo padre tenga a lo sumo dos hijos, lo cual no define la linealidad de este ejemplo.",
+    "Incorrecto. Para ser un ciclo, se necesitaría una arista que conecte el nodo C de regreso al nodo A.",
+    "Incorrecto. Las aristas en RDF tienen dirección definida, por lo que el grafo no es no dirigido.",
+    "Correcto. La secuencia de nodos conectados por aristas con una dirección específica sin retornar al inicio forma un camino dirigido."
+   ],
+   "pistas": [
+    "Observa la dirección de las aristas entre los nodos.",
+    "El recorrido va desde un punto inicial hasta uno final pasando por un nodo intermedio sin cerrarse.",
+    "La estructura conecta elementos de manera secuencial unidireccional."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q3",
+   "concepto": "Relaciones binarias",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Si una propiedad en una ontología establece que la relación 'esHermanoDe' es simétrica, y sabemos que Juan es hermano de Pedro, ¿qué relación se puede inferir aplicando propiedades de relaciones?",
+   "opciones": [
+    "Juan es padre de Pedro",
+    "Pedro es hermano de Juan",
+    "Juan es hermano de sí mismo",
+    "Pedro es hijo único"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. La fraternidad no implica una relación de paternidad.",
+    "Correcto. Una relación simétrica implica que si R(x, y) es verdadera, entonces R(y, x) también lo es.",
+    "Incorrecto. Eso describiría una relación reflexiva, no necesariamente simétrica en este contexto.",
+    "Incorrecto. La simetría no altera la existencia de hermanos, solo invierte los sujetos de la relación."
+   ],
+   "pistas": [
+    "Recuerda el significado matemático de una relación simétrica.",
+    "Si la relación va del elemento A al B, en una relación simétrica también debe ir de B a A.",
+    "Intercambia los roles de Juan y Pedro en la relación original."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q4",
+   "concepto": "Estructura de datos tipo Árbol",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Para modelar la jerarquía de clases de una ontología donde una clase raíz 'Animal' tiene dos subclases 'Mamífero' y 'Ave', y 'Mamífero' tiene a su vez la subclase 'Perro', ¿qué estructura de datos es la más adecuada para representarla en memoria?",
+   "opciones": [
+    "Una pila LIFO",
+    "Un árbol o jerarquía",
+    "Una tabla hash plana",
+    "Una cola FIFO"
+   ],
+   "correcta": 1,
+   "explicaciones": [
+    "Incorrecto. Una pila sigue el principio de último en entrar, primero en salir, inadecuado para representar taxonomías.",
+    "Correcto. Las jerarquías de clases se representan naturalmente mediante árboles, donde la raíz es la clase general y las ramas son las subclases.",
+    "Incorrecto. Una tabla hash no preserva ni muestra relaciones jerárquicas directas entre clases y subclases.",
+    "Incorrecto. Una cola procesa elementos bajo el principio de primero en entrar, primero en salir, lo cual no modela herencia."
+   ],
+   "pistas": [
+    "Piensa en estructuras que manejen relaciones padre-hijo.",
+    "La estructura debe permitir ramificaciones desde un elemento principal hacia varios subelementos.",
+    "Es la estructura estándar utilizada para representar taxonomías y organigramas."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "n4-q5",
+   "concepto": "Tablas de verdad y lógica",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "En la evaluación de condiciones lógicas para filtrar datos en una consulta, dada la proposición P ('El recurso es una Clase') y Q ('El recurso tiene una etiqueta'), si ambas son verdaderas, ¿cuál es el valor de verdad de la conjunción P AND Q?",
+   "opciones": [
+    "Nulo",
+    "Falso",
+    "Indeterminado",
+    "Verdadero"
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. En lógica proposicional clásica, el resultado de una conjunción es un valor booleano (verdadero o falso).",
+    "Incorrecto. Sería falso si al menos una de las proposiciones fuera falsa.",
+    "Incorrecto. Con valores de verdad definidos para P y Q, el resultado no es indeterminado.",
+    "Correcto. En la conjunción lógica (AND), el resultado es verdadero únicamente cuando todas las proposiciones individuales son verdaderas."
+   ],
+   "pistas": [
+    "Analiza la tabla de verdad del operador lógico AND (conjunción).",
+    "El operador exige que se cumplan ambas condiciones simultáneamente.",
+    "Si P es verdadero y Q es verdadero, su combinación mediante AND da como resultado..."
+   ],
+   "tema": "n4",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 5,
+  "aceptadas_primera_ronda": 5,
+  "aceptadas": 5,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.5-flash-lite"
+  ]
+ },
+ "segundos": 12
+}

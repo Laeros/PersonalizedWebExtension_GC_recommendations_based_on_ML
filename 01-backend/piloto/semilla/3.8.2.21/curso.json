@@ -1,0 +1,444 @@
+{
+ "id": "3.8.2.21",
+ "codigo": "3.8.2.21",
+ "nombre": "Calidad de Software",
+ "periodo": "2025-II",
+ "tipo": "conceptual",
+ "prerrequisitos": [
+  "Evaluación y Mejora de Procesos de Software"
+ ],
+ "competencias_previas": [
+  "Valora las necesidades del cliente y especifica los requisitos software para satisfacer esas necesidades.",
+  "Conoce la especificación sistemática, diseño, construcción, prueba y verificación del producto de software final, así como sus productos asociados.",
+  "Utiliza métodos de software incorporando las técnicas y actividades requeridas en el ciclo de vida del desarrollo de software."
+ ],
+ "lectura": null,
+ "hash_texto": "b693777a1256b67fdf24d3d6a20e1d22c5448276308b89ef86d01116300875ea",
+ "unidades": [
+  {
+   "numero": "I",
+   "nombre": "FUNDAMENTOS DE CALIDAD Y ASEGURAMIENTO DE SOFTWARE",
+   "semanas": "Del 18/8/2025 al 13/9/2025",
+   "desempenos": [
+    "Identifica los conceptos básicos de la calidad de software y aseguramiento de software.",
+    "Realiza práctica del uso de estándar de trazabilidad de requerimientos"
+   ],
+   "temas": [
+    {
+     "id": "t1",
+     "nombre": "Conceptos y principios de la calidad de software",
+     "cita": "Conceptos y principios de la calidad de software",
+     "desempeno": "Identifica los conceptos básicos de la calidad de software y aseguramiento de software.",
+     "semana": "1",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Calidad de software",
+      "Principios de calidad",
+      "Ingeniería de software"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t2",
+     "nombre": "Importancia estratégica de la calidad y ciclo de vida",
+     "cita": "Importancia estratégica de la calidad en ingeniería de software",
+     "desempeno": "Identifica los conceptos básicos de la calidad de software y aseguramiento de software.",
+     "semana": "1",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Estrategia de calidad",
+      "Errores",
+      "Defectos",
+      "Fallas"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t3",
+     "nombre": "Procesos de aseguramiento de calidad de software (SQA)",
+     "cita": "Procesos de aseguramiento de calidad de software",
+     "desempeno": "Identifica los conceptos básicos de la calidad de software y aseguramiento de software.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t2"
+     ],
+     "conceptos": [
+      "SQA",
+      "Ciclo de vida del software",
+      "Integración de calidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t4",
+     "nombre": "Práctica de uso de estándar IEEE.Std 830",
+     "cita": "Práctica de uso de estándar IEEE.Std 830",
+     "desempeno": "Realiza práctica del uso de estándar de trazabilidad de requerimientos",
+     "semana": "2",
+     "prerrequisitos": [
+      "t3"
+     ],
+     "conceptos": [
+      "IEEE.Std 830",
+      "Especificación de requerimientos",
+      "Trazabilidad"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t5",
+     "nombre": "Desafíos de calidad y aspectos económicos",
+     "cita": "Desafíos de calidad y aspectos económicos",
+     "desempeno": "Identifica los conceptos básicos de la calidad de software y aseguramiento de software.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t3"
+     ],
+     "conceptos": [
+      "Costos de calidad",
+      "Costo de la no calidad",
+      "Roles de calidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t6",
+     "nombre": "Diseño de calidad de software y atributos",
+     "cita": "Diseño de calidad de software",
+     "desempeno": "Identifica los conceptos básicos de la calidad de software y aseguramiento de software.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t3"
+     ],
+     "conceptos": [
+      "Atributos de diseño",
+      "Niveles de clases de diseño",
+      "Documentación"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "II",
+   "nombre": "MODELOS Y MÉTRICAS DE CALIDAD DE SOFTWARE",
+   "semanas": "Del 15/9/2025 al 18/10/2025",
+   "desempenos": [
+    "Identifica el proceso de utilización de los modelos y estándares de la calidad de software.",
+    "Realiza práctica de métricas de calidad de software.",
+    "Propone la solución de un problema utilizando modelos o estándares de calidad."
+   ],
+   "temas": [
+    {
+     "id": "t7",
+     "nombre": "Modelos de madurez CMMI y SPICE",
+     "cita": "Modelos de madurez: CMMI, ISO/IEC 15504",
+     "desempeno": "Identifica el proceso de utilización de los modelos y estándares de la calidad de software.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t6"
+     ],
+     "conceptos": [
+      "CMMI",
+      "ISO/IEC 15504",
+      "SPICE",
+      "Madurez"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t8",
+     "nombre": "Normas ISO/IEC 25000 SQuaRE",
+     "cita": "Normas ISO/IEC 25000",
+     "desempeno": "Identifica el proceso de utilización de los modelos y estándares de la calidad de software.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t7"
+     ],
+     "conceptos": [
+      "ISO/IEC 25000",
+      "SQuaRE",
+      "Subseries"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t9",
+     "nombre": "Métodos de medición y métricas de software",
+     "cita": "Métodos de medición y métricas de software",
+     "desempeno": "Realiza práctica de métricas de calidad de software.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t8"
+     ],
+     "conceptos": [
+      "Métricas de producto",
+      "Métricas de proceso",
+      "Medición"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t10",
+     "nombre": "Métricas orientadas al tamaño y defectos",
+     "cita": "Métricas orientadas al tamaño: LOC, Puntos de Función",
+     "desempeno": "Realiza práctica de métricas de calidad de software.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "LOC",
+      "Puntos de Función",
+      "Confiabilidad",
+      "Rendimiento"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t11",
+     "nombre": "Selección e interpretación de métricas",
+     "cita": "Selección e interpretación de métricas",
+     "desempeno": "Propone la solución de un problema utilizando modelos o estándares de calidad.",
+     "semana": "8",
+     "prerrequisitos": [
+      "t10"
+     ],
+     "conceptos": [
+      "Toma de decisiones",
+      "Revisión formal",
+      "Revisión informal"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "HERRAMIENTAS DE CALIDAD Y PRUEBAS DE SOFTWARE",
+   "semanas": "Del 20/10/2025 al 15/11/2025",
+   "desempenos": [
+    "Identifica los tipos de pruebas de software",
+    "Utiliza herramientas pruebas de software estático y automático."
+   ],
+   "temas": [
+    {
+     "id": "t12",
+     "nombre": "Buenas prácticas y tipos de pruebas de software",
+     "cita": "Tipos de pruebas de software: unitarias, integración, sistema y aceptación",
+     "desempeno": "Identifica los tipos de pruebas de software",
+     "semana": "10",
+     "prerrequisitos": [
+      "t11"
+     ],
+     "conceptos": [
+      "Pruebas unitarias",
+      "Integración",
+      "Sistema",
+      "Aceptación"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t13",
+     "nombre": "Pruebas funcionales y no funcionales",
+     "cita": "Pruebas funcionales y no funcionales",
+     "desempeno": "Identifica los tipos de pruebas de software",
+     "semana": "10",
+     "prerrequisitos": [
+      "t12"
+     ],
+     "conceptos": [
+      "Pruebas funcionales",
+      "Pruebas no funcionales",
+      "Calidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t14",
+     "nombre": "Herramientas estáticas para control de calidad",
+     "cita": "Herramientas estáticas para control de calidad: TestLink, SonarQube",
+     "desempeno": "Utiliza herramientas pruebas de software estático y automático.",
+     "semana": "11",
+     "prerrequisitos": [
+      "t13"
+     ],
+     "conceptos": [
+      "TestLink",
+      "SonarQube",
+      "Análisis estático"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t15",
+     "nombre": "Automatización de pruebas y gestión de incidencias",
+     "cita": "Automatización de pruebas: ventajas y herramientas",
+     "desempeno": "Utiliza herramientas pruebas de software estático y automático.",
+     "semana": "12",
+     "prerrequisitos": [
+      "t14"
+     ],
+     "conceptos": [
+      "Automatización",
+      "Gestión de incidencias",
+      "Defectos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t16",
+     "nombre": "Integración de pruebas en entornos ágiles y DevOps",
+     "cita": "Integración de pruebas en entornos ágiles y DevOps",
+     "desempeno": "Utiliza herramientas pruebas de software estático y automático.",
+     "semana": "13",
+     "prerrequisitos": [
+      "t15"
+     ],
+     "conceptos": [
+      "Entornos ágiles",
+      "DevOps",
+      "Casos de prueba"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  },
+  {
+   "numero": "IV",
+   "nombre": "MEJORA CONTINUA Y GESTIÓN DE CALIDAD DE SOFTWARE",
+   "semanas": "Del 17/11/2025 al 3/12/2025",
+   "desempenos": [
+    "Identifica los principio y seguimiento del proceso de mejora continua.",
+    "Desarrolla el caso de gestión de configuración de software, gestión de cambio y gestión de riesgos.",
+    "Desarrolla la solución de un problema utilizando modelos o estándares de calidad."
+   ],
+   "temas": [
+    {
+     "id": "t17",
+     "nombre": "Principios de mejora continua y análisis de causas",
+     "cita": "Principios de mejora continua (PDCA, Kaizen)",
+     "desempeno": "Identifica los principio y seguimiento del proceso de mejora continua.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t16"
+     ],
+     "conceptos": [
+      "PDCA",
+      "Kaizen",
+      "Causas raíz"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t18",
+     "nombre": "Gestión de la calidad según ISO 9001",
+     "cita": "Gestión de la calidad según ISO 9001 aplicada al software",
+     "desempeno": "Desarrolla la solución de un problema utilizando modelos o estándares de calidad.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t17"
+     ],
+     "conceptos": [
+      "ISO 9001",
+      "Planificación de mejoras",
+      "KPIs"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t19",
+     "nombre": "Calidad de las personas y modelos asociados",
+     "cita": "Calidad de las personas. People CMM (P-CMM), PSP, TSP",
+     "desempeno": "Identifica los principio y seguimiento del proceso de mejora continua.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t17"
+     ],
+     "conceptos": [
+      "People CMM",
+      "PSP",
+      "TSP"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "verbo"
+    },
+    {
+     "id": "t20",
+     "nombre": "Auditorías y gestión de configuración y riesgos",
+     "cita": "Auditorías internas y externas de calidad",
+     "desempeno": "Desarrolla el caso de gestión de configuración de software, gestión de cambio y gestión de riesgos.",
+     "semana": "16",
+     "prerrequisitos": [
+      "t18",
+      "t19"
+     ],
+     "conceptos": [
+      "Auditorías",
+      "Gestión del cambio",
+      "Gestión de configuración",
+      "Gestión de riesgos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "verbo"
+    }
+   ]
+  }
+ ],
+ "autocorreccion_estructura": {
+  "rondas": 0,
+  "problemas_por_ronda": [
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_estructura": "gemini-3.5-flash-lite",
+ "segundos_estructura": 8
+}

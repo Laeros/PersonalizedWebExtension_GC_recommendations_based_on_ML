@@ -1,0 +1,225 @@
+{
+ "tema": "t7",
+ "explicacion": "En el proceso de control de la configuración del software, las aprobaciones de cambio garantizan que cualquier modificación a una línea base sea analizada y gestionada correctamente. Para esto se establece un Comité de Control de Cambios (CCB), un equipo multidisciplinario responsable de evaluar el impacto, los costos, los riesgos y la viabilidad técnica de las solicitudes de cambio. Durante la evaluación, el CCB utiliza criterios claros como la urgencia del cambio, el impacto en la programación del proyecto, la disponibilidad de recursos y la alineación con las necesidades del cliente. Finalmente, el proceso concluye con la decisión y autorización formal, donde el cambio es aprobado, rechazado o diferido. Si se autoriza, el equipo de desarrollo procede con su implementación bajo supervisión. Este procedimiento previene modificaciones no controladas que podrían desestabilizar el sistema software y asegura la trazabilidad del proyecto.",
+ "ejemplo": "Un cliente solicita añadir un módulo de facturación electrónica a la versión actual del software. La solicitud se envía al Comité de Control de Cambios (CCB). El CCB evalúa la solicitud aplicando criterios como el costo extra, el retraso de dos semanas en la entrega y el beneficio legal. Tras el análisis, el CCB toma la decisión de aprobar formalmente el cambio autorizando la actualización de la línea base y la asignación de recursos al desarrollador.",
+ "comprobar": [
+  {
+   "id": "t7-q1",
+   "concepto": "Comité de Control de Cambios (CCB)",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Cuál es la función principal del Comité de Control de Cambios (CCB) en un proyecto de software?",
+   "opciones": [
+    "Evaluar, revisar y aprobar o rechazar las solicitudes de cambio propuestas a la línea base.",
+    "Escribir directamente el código fuente y corregir los errores reportados por los usuarios.",
+    "Realizar las pruebas unitarias automatizadas antes de cada despliegue.",
+    "Diseñar la interfaz gráfica del sistema según las preferencias del diseñador."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El CCB es el órgano responsable de analizar el impacto de los cambios y decidir su aprobación o rechazo.",
+    "Incorrecto. La programación y corrección de errores la realizan los desarrolladores, no el CCB como comité de gestión.",
+    "Incorrecto. Las pruebas unitarias son ejecutadas por el equipo de desarrollo o de aseguramiento de calidad (QA).",
+    "Incorrecto. El diseño de interfaces corresponde a los diseñadores UX/UI o desarrolladores frontend."
+   ],
+   "pistas": [
+    "Piensa en el órgano encargado de tomar decisiones formales sobre modificaciones al proyecto.",
+    "El término 'Control de Cambios' indica gobernar qué entra y qué no a la línea base.",
+    "Busca la opción que mencione la evaluación, revisión y toma de decisiones sobre las solicitudes de cambio."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q2",
+   "concepto": "Comité de Control de Cambios (CCB)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un líder de proyecto detecta que los programadores están modificando funcionalidades del sistema sin registro ni autorización. ¿Cómo debe actuar el Comité de Control de Cambios (CCB) para corregir esta situación?",
+   "opciones": [
+    "Permitir que las modificaciones sigan haciéndose de forma informal si los programadores terminan a tiempo.",
+    "Reemplazar al líder de proyecto por un programador con más experiencia en desarrollo.",
+    "Exigir que toda solicitud de cambio sea documentada y formalmente evaluada por el CCB antes de ser implementada.",
+    "Aprobar automáticamente todos los cambios realizados durante la última semana para regularizarlos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. Permitir cambios informales destruye la trazabilidad y la estabilidad de la línea base.",
+    "Incorrecto. Cambiar de líder no resuelve la falta de disciplina en el proceso de gestión de cambios.",
+    "Correcto. Para mantener el control de la configuración, todos los cambios deben pasar por el proceso formal de registro y evaluación del CCB.",
+    "Incorrecto. Aprobar a ciegas rompe los principios de evaluación e impacto del control de configuración."
+   ],
+   "pistas": [
+    "Considera qué mecanismo restaura el control y el orden en la gestión de configuración.",
+    "Cualquier modificación a la línea base requiere un flujo de trabajo controlado.",
+    "Elige la opción que establece la obligación de documentar y evaluar las solicitudes formalmente antes de implementarlas."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q3",
+   "concepto": "Criterios de evaluación",
+   "nivel_bloom": "Comprender",
+   "enunciado": "Al evaluar una solicitud de cambio, ¿cuál de los siguientes factores constituye un criterio clave de evaluación para el equipo?",
+   "opciones": [
+    "La marca de las computadoras utilizadas por el equipo de desarrollo.",
+    "El número de líneas de código escritas durante la fase inicial del proyecto.",
+    "El impacto del cambio en el costo, tiempo, riesgos y calidad de la línea base existente.",
+    "La preferencia personal del desarrollador sobre el lenguaje de programación."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. La marca del hardware no influye en la evaluación técnica y de negocio del cambio solicitado.",
+    "Incorrecto. La cantidad de líneas de código iniciales no es un criterio pertinente para evaluar un cambio específico.",
+    "Correcto. Evaluar el impacto en costo, cronograma, riesgos y calidad permite determinar la viabilidad del cambio.",
+    "Incorrecto. Las preferencias personales no forman parte de los criterios objetivos de impacto del cambio."
+   ],
+   "pistas": [
+    "Identifica los elementos del proyecto que se ven afectados negativamente o positivamente al hacer una modificación.",
+    "Piensa en la 'tríada del proyecto' (tiempo, costo, alcance) más la calidad y los riesgos.",
+    "La opción correcta analiza las consecuencias integrales del cambio sobre el proyecto."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q4",
+   "concepto": "Criterios de evaluación",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Se solicita añadir un nuevo reporte financiero a dos días del lanzamiento del software. El cambio requiere 40 horas de trabajo adicional y puede alterar la estabilidad de la versión final. Aplicando los criterios de evaluación de cambios, ¿qué análisis debe realizar el evaluador?",
+   "opciones": [
+    "Rechazar automáticamente cualquier solicitud que requiera más de 10 horas sin importar su urgencia.",
+    "Ignorar el impacto técnico y financiero y aceptar el cambio de inmediato por ser de un reporte.",
+    "Aprobar el cambio únicamente si el desarrollador acepta trabajar durante el fin de semana.",
+    "Ponderar el riesgo de inestabilidad y el retraso en la entrega frente al beneficio y urgencia del reporte."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. Las decisiones no deben basarse en reglas arbitrarias sin evaluar el contexto y la urgencia.",
+    "Incorrecto. No se debe ignorar el impacto en la estabilidad y el cronograma.",
+    "Incorrecto. Someter al equipo a sobretrabajo sin un análisis formal de riesgos no constituye una práctica de evaluación rigurosa.",
+    "Correcto. La evaluación debe equilibrar los riesgos técnicos y el impacto en el tiempo contra el valor que aporta la modificación."
+   ],
+   "pistas": [
+    "El proceso de evaluación exige analizar las ventajas contra las desventajas y riesgos.",
+    "A pocos días del lanzamiento, el riesgo de inestabilidad y el tiempo adicional son factores críticos.",
+    "Selecciona la opción que contemple balanza entre riesgo, tiempo, costo y necesidad del cliente."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q5",
+   "concepto": "Decisión y autorización",
+   "nivel_bloom": "Comprender",
+   "enunciado": "¿Qué ocurre formalmente una vez que se emite la autorización de una solicitud de cambio?",
+   "opciones": [
+    "Se desecha la documentación del cambio para no saturar el repositorio.",
+    "Se suspende indefinidamente el desarrollo del proyecto hasta la siguiente revisión trimestral.",
+    "Se deshacen todos los cambios realizados en versiones anteriores del software.",
+    "Se notifica a los interesados, se asignan recursos y se procede a la implementación planificada."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecto. La documentación debe conservarse para mantener la trazabilidad e historial.",
+    "Incorrecto. La autorización impulsa la ejecución del cambio, no congela el proyecto.",
+    "Incorrecto. Autorizar un cambio nuevo no implica revertir el historial existente de versiones.",
+    "Correcto. La autorización da luz verde para comunicar la decisión, asignar recursos y comenzar la ejecución del cambio."
+   ],
+   "pistas": [
+    "Piensa en la consecuencia inmediata de dar una aprobación formal a una tarea.",
+    "Una autorización permite poner en marcha el trabajo planeado comunicándolo al equipo.",
+    "Busca la alternativa que describe el paso a la acción planificada y la comunicación a los involucrados."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "practicar": [
+  {
+   "id": "t7-q6",
+   "concepto": "Decisión y autorización",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Un equipo recibe una solicitud de cambio útil pero riesgosa. Tras el análisis, el CCB determina que la modificación es necesaria pero debe postergarse hasta la siguiente versión comercial. ¿Qué decisión y autorización corresponde registrar en este caso?",
+   "opciones": [
+    "Aprobar para implementación inmediata sin realizar pruebas previas.",
+    "Aprobar el cambio en secreto sin avisar al cliente ni al equipo de pruebas.",
+    "Diferir (o posponer) la solicitud de cambio registrando la justificación y fecha de reevaluación.",
+    "Eliminar el registro de la solicitud para evitar confusiones en el sistema de gestión."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecto. No corresponde la aprobación inmediata porque pone en riesgo la versión actual.",
+    "Incorrecto. Las decisiones deben ser transparentes y registradas formalmente.",
+    "Correcto. Diferir es la decisión adecuada cuando un cambio es válido pero no debe implementarse en la iteración actual.",
+    "Incorrecto. No se debe borrar la solicitud; debe quedar registrada con el estado correspondiente."
+   ],
+   "pistas": [
+    "Existen tres estados típicos de resolución: aprobar, rechazar o posponer.",
+    "Cuando el cambio no es para ahora pero se usará a futuro, la decisión no es un rechazo definitivo.",
+    "Busca la opción que menciona postergar o diferir la solicitud manteniendo el registro explicativo."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "t7-q7",
+   "concepto": "Comité de Control de Cambios (CCB)",
+   "nivel_bloom": "Aplicar",
+   "enunciado": "Durante una reunión del CCB se analiza un cambio urgente en la pasarela de pagos. Participan el gerente de proyecto, el arquitecto de software y el representante del cliente. Para aplicar un control de cambios efectivo, ¿cuál debe ser el producto inmediato de esta reunión?",
+   "opciones": [
+    "Un documento de decisión firmado o registrado formalmente que indique el estado (aprobado, rechazado o diferido) y los pasos a seguir.",
+    "La cancelación del contrato del proveedor de la pasarela de pagos sin evaluación previa.",
+    "Un manual completo de usuario sobre cómo utilizar la pasarela de pagos actual.",
+    "Un nuevo cronograma de proyecto que reemplace a la línea base sin requerir aprobación formal."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcto. El resultado clave del CCB es el acta o registro formal con la resolución tomada y sus justificaciones.",
+    "Incorrecto. Cancelar contratos de proveedores no es la salida formal de una evaluación puntual de cambio.",
+    "Incorrecto. La reunión del CCB genera decisiones de control de cambios, no manuales de usuario.",
+    "Incorrecto. Modificar la línea base del cronograma sin aprobación formal viola los principios de la GCS."
+   ],
+   "pistas": [
+    "Reflexiona sobre qué evidencia formal deja una reunión de toma de decisiones en gestión de proyectos.",
+    "El CCB debe dejar constancia clara del dictamen sobre la solicitud.",
+    "Elige la opción que especifica un documento o registro formal de la decisión adoptada."
+   ],
+   "tema": "t7",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 7,
+  "aceptadas_primera_ronda": 7,
+  "aceptadas": 7,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.6-flash"
+  ]
+ },
+ "segundos": 78
+}

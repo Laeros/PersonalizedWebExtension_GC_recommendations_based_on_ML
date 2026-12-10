@@ -1,0 +1,106 @@
+{
+ "unidad": "I",
+ "caso": "Una empresa de salud requiere crear una familia de sistemas hospitalarios personalizados para diversas clínicas. El equipo de arquitectura debe definir la estructura base del sistema reutilizando un framework de aplicaciones web y módulos comerciales COTS para facturación y pasarela de pagos. Además, deben modelar la solución usando diseño orientado a objetos con diagramas UML que representen las vistas arquitectónicas clave. Para sustentar el proyecto ante los directores, el arquitecto líder debe tomar decisiones arquitectónicas fundamentales que equilibren el costo de integración de componentes externos con la flexibilidad de configurar una línea de productos de software institucional eficiente.",
+ "preguntas": [
+  {
+   "id": "uI-q1",
+   "concepto": "Líneas de productos",
+   "nivel_bloom": "Crear",
+   "enunciado": "A partir del caso presentado, ¿cómo debe estructurar el equipo una estrategia de líneas de productos de software para dar soporte a las diferentes clínicas?",
+   "opciones": [
+    "Desarrollar un código fuente totalmente independiente y aislado para cada clínica sin compartir componentes para evitar dependencias.",
+    "Limitar la solución al framework de aplicación web genérico eliminando cualquier personalización requerida por las instituciones de salud.",
+    "Adquirir múltiples soluciones COTS distintas para cada hospital sin establecer una arquitectura base ni modelos UML unificados.",
+    "Definir una plataforma arquitectónica con un núcleo común reutilizable e incorporar puntos de variación para las particularidades de cada clínica."
+   ],
+   "correcta": 3,
+   "explicaciones": [
+    "Incorrecta: El desarrollo independiente y aislado para cada variante contradice los principios de reutilización y economía de una línea de productos de software.",
+    "Incorrecta: Omitir la personalización impide satisfacer las necesidades particulares de cada clínica, frustrando el objetivo de una línea de productos configurable.",
+    "Incorrecta: Integrar soluciones COTS dispares para cada hospital sin una arquitectura común genera silos tecnológicos y anula la gestión de una familia de software coherente.",
+    "Correcta: Una línea de productos de software se basa en establecer un núcleo de activos y arquitectura común junto con mecanismos o puntos de variación para atender los requerimientos específicos de cada cliente o clínica."
+   ],
+   "pistas": [
+    "Analiza cómo se gestionan simultáneamente los elementos compartidos y los requisitos específicos en una familia de sistemas.",
+    "Identifica la necesidad de contar con una base común complementada por puntos de adaptación según el hospital.",
+    "Busca la opción que articula un núcleo compartido con elementos configurables o puntos de variación."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q2",
+   "concepto": "Componentes COTS",
+   "nivel_bloom": "Crear",
+   "enunciado": "Al integrar los componentes comerciales COTS de facturación y pasarela de pagos en la arquitectura hospitalaria, ¿qué decisión de diseño arquitectónico formula la mejor solución de integración?",
+   "opciones": [
+    "Eliminar el modelado UML de las vistas arquitectónicas ya que los componentes comerciales no requieren especificación previa.",
+    "Reemplazar el framework de aplicaciones web por el código propio del proveedor COTS para evitar discrepancias estructurales.",
+    "Diseñar interfaces adaptadoras orientadas a objetos que desacoplen los módulos COTS del núcleo del sistema hospitalario.",
+    "Modificar directamente el código fuente interno cerrado del software COTS para acoplarlo de manera rígida a la base de datos."
+   ],
+   "correcta": 2,
+   "explicaciones": [
+    "Incorrecta: Los componentes COTS deben representarse y documentarse rigurosamente en las vistas arquitectónicas para garantizar su adecuada integración con el resto del software.",
+    "Incorrecta: Sustituir el framework de la aplicación por software de terceros desvirtúa la estructura base requerida para la familia hospitalaria.",
+    "Correcta: El uso de interfaces adaptadoras orientadas a objetos protege la arquitectura base contra cambios en los componentes COTS externos y preserva la modularidad del sistema.",
+    "Incorrecta: El software COTS comercial suele ser de código cerrado o no modificable, e intentar alterarlo genera problemas graves de mantenimiento y pérdida de soporte."
+   ],
+   "pistas": [
+    "Considera el impacto de acoplar directamente componentes externos comerciales al núcleo de tu aplicación.",
+    "Recuerda las técnicas de diseño orientado a objetos para intermediar entre componentes con interfaces heterogéneas.",
+    "Elige la alternativa que propone desacoplar los servicios comerciales mediante capas o adaptadores de interfaz."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  },
+  {
+   "id": "uI-q3",
+   "concepto": "Decisiones arquitectónicas",
+   "nivel_bloom": "Crear",
+   "enunciado": "Para proponer una arquitectura coherente sustentada en vistas arquitectónicas y diseño orientado a objetos con UML, ¿qué enfoque debe adoptar el equipo en sus decisiones de diseño arquitectónico?",
+   "opciones": [
+    "Elaborar vistas arquitectónicas mediante diagramas UML que justifiquen cómo el framework y los componentes satisfacen los requerimientos del dominio.",
+    "Elegir tecnologías al azar sin evaluar el impacto de la reutilización en la estructura y evolución del sistema hospitalario.",
+    "Delegar la toma de decisiones arquitectónicas exclusivamente a los proveedores externos de los componentes COTS seleccionados.",
+    "Prescindir de las vistas arquitectónicas y enfocarse únicamente en codificar los módulos particulares de cada clínica."
+   ],
+   "correcta": 0,
+   "explicaciones": [
+    "Correcta: Las decisiones arquitectónicas deben formalizarse y comunicarse a través de vistas arquitectónicas modeladas con diagramas UML, evidenciando el rol de los frameworks y componentes integrados.",
+    "Incorrecta: Adoptar tecnologías sin evaluación compromete los atributos de calidad, la mantenibilidad y la viabilidad del proyecto a largo plazo.",
+    "Incorrecta: El arquitecto del sistema debe liderar las decisiones estructurales globales; transferir esa responsabilidad a terceros fragmenta el diseño del software.",
+    "Incorrecta: Omitir la documentación de vistas arquitectónicas dificulta la comprensión global, la trazabilidad del diseño y la sustentación ante los interesados."
+   ],
+   "pistas": [
+    "Piensa en cómo se documentan y comunican de forma rigurosa las decisiones de diseño a los diferentes interesados.",
+    "Recuerda los instrumentos de la unidad que combinan abstracción estructural y modelos orientados a objetos.",
+    "Identifica la alternativa que vincula el diseño deliberado con diagramas UML que respaldan las opciones técnicas tomadas."
+   ],
+   "tema": "uI",
+   "verificacion": {
+    "metodo": "resolucion_a_ciegas",
+    "coincide": true
+   }
+  }
+ ],
+ "rechazadas": [],
+ "estado": "completo",
+ "registro": {
+  "generadas": 3,
+  "aceptadas_primera_ronda": 3,
+  "aceptadas": 3,
+  "rechazadas": 0,
+  "rondas_reparacion": 0,
+  "modelos": [
+   "gemini-3.8-flash"
+  ]
+ },
+ "segundos": 108
+}

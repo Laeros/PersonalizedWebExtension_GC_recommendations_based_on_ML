@@ -1,0 +1,398 @@
+{
+ "id": "3.8.1.21",
+ "codigo": "3.8.1.21",
+ "nombre": "Desarrollo de Videojuegos",
+ "periodo": "2025-II",
+ "tipo": "conceptual",
+ "prerrequisitos": [
+  "Ingeniería Web"
+ ],
+ "competencias_previas": [
+  "El estudiante cuenta con conocimientos respecto al desarrollo de los principales procesos de análisis, diseño y construcción de desarrollo de software."
+ ],
+ "lectura": null,
+ "hash_texto": "4d187ddcde10b9dd1815b1f114e60442025a6ef979d87d47935f643860e3a28b",
+ "unidades": [
+  {
+   "numero": "I",
+   "nombre": "Fundamentos del software de entretenimiento",
+   "semanas": "Del 18/8/2025 al 13/9/2025",
+   "desempenos": [
+    "Los estudiantes entienden la diversidad del entretenimiento de videojuegos."
+   ],
+   "temas": [
+    {
+     "id": "t1",
+     "nombre": "Introducción al software de entretenimiento y sus técnicas",
+     "cita": "Introducción al software de entretenimiento y sus técnicas.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "1",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Software de entretenimiento",
+      "Técnicas de desarrollo de juegos"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t2",
+     "nombre": "Tipos de software de entretenimiento",
+     "cita": "Tipos de software de entretenimiento.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "1",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Clasificación de juegos",
+      "Plataformas de entretenimiento"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t3",
+     "nombre": "Teoría de juegos",
+     "cita": "Teoría de juegos.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Teoría de juegos",
+      "Estructura de reglas"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t4",
+     "nombre": "Mecánica y jugabilidad en videojuegos",
+     "cita": "Mecánica y jugabilidad en videojuegos.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "2",
+     "prerrequisitos": [
+      "t3"
+     ],
+     "conceptos": [
+      "Mecánicas de juego",
+      "Jugabilidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t5",
+     "nombre": "Análisis de juegos existentes y sus controversias",
+     "cita": "Análisis de juegos existentes y sus controversias.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t4"
+     ],
+     "conceptos": [
+      "Análisis de videojuegos",
+      "Controversias en videojuegos"
+     ],
+     "nivel_propuesto": "Analizar",
+     "nivel_esperado": "Analizar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t6",
+     "nombre": "Guiones gráficos y storyboarding",
+     "cita": "Guiones gráficos y storyboarding",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "3",
+     "prerrequisitos": [
+      "t4"
+     ],
+     "conceptos": [
+      "Guión gráfico",
+      "Storyboarding"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t7",
+     "nombre": "Sistemas de representación y perspectiva",
+     "cita": "Sistemas de representación y perspectiva.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "4",
+     "prerrequisitos": [],
+     "conceptos": [
+      "Sistemas de representación",
+      "Perspectiva visual"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t8",
+     "nombre": "Iluminación y cámaras",
+     "cita": "Iluminación y cámaras.",
+     "desempeno": "Los estudiantes entienden la diversidad del entretenimiento de videojuegos.",
+     "semana": "4",
+     "prerrequisitos": [
+      "t7"
+     ],
+     "conceptos": [
+      "Iluminación",
+      "Cámaras virtuales"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    }
+   ]
+  },
+  {
+   "numero": "II",
+   "nombre": "Fundamentos de la programación en2D y 3D",
+   "semanas": "Del 15/9/2025 al 11/10/2025",
+   "desempenos": [
+    "Los estudiantes entienden la importancia de las matemáticas y el uso de patrones de diseño en videojuegos."
+   ],
+   "temas": [
+    {
+     "id": "t9",
+     "nombre": "Aplicación de matemática en la programación 2D",
+     "cita": "Aplicación de matemática en la programación 2D.",
+     "desempeno": "Los estudiantes entienden la importancia de las matemáticas y el uso de patrones de diseño en videojuegos.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t7"
+     ],
+     "conceptos": [
+      "Matemáticas en 2D",
+      "Transformaciones geométricas"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t10",
+     "nombre": "Creación, materiales y texturas de objetos simples y complejos",
+     "cita": "Creación, materiales y texturas de objetos simples y complejos.",
+     "desempeno": "Los estudiantes entienden la importancia de las matemáticas y el uso de patrones de diseño en videojuegos.",
+     "semana": "5",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Materiales",
+      "Texturizado",
+      "Modelado de objetos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t11",
+     "nombre": "Uso de patrones de diseño",
+     "cita": "Uso de patrones de diseño",
+     "desempeno": "Los estudiantes entienden la importancia de las matemáticas y el uso de patrones de diseño en videojuegos.",
+     "semana": "6",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Patrones de diseño",
+      "Arquitectura de software para juegos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t12",
+     "nombre": "Introducción al desarrollo 3D y coordenadas espaciales",
+     "cita": "Introducción al desarrollo 3D y coordenadas espaciales.",
+     "desempeno": "Los estudiantes entienden la importancia de las matemáticas y el uso de patrones de diseño en videojuegos.",
+     "semana": "7",
+     "prerrequisitos": [
+      "t9"
+     ],
+     "conceptos": [
+      "Desarrollo 3D",
+      "Coordenadas espaciales"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    }
+   ]
+  },
+  {
+   "numero": "III",
+   "nombre": "Diseño de interfaces gráficas para juegos 3D",
+   "semanas": "Del 20/10/2025 al 15/11/2025",
+   "desempenos": [
+    "Los estudiantes comprenden que se debe tomar en cuenta para el diseño gráfico 3D en videojuegos e incrementar la jugabilidad."
+   ],
+   "temas": [
+    {
+     "id": "t13",
+     "nombre": "Importancia de las interfaces en el software de entretenimiento",
+     "cita": "Importancia de las interfaces en el software de entretenimiento.",
+     "desempeno": "Los estudiantes comprenden que se debe tomar en cuenta para el diseño gráfico 3D en videojuegos e incrementar la jugabilidad.",
+     "semana": "10",
+     "prerrequisitos": [
+      "t1"
+     ],
+     "conceptos": [
+      "Interfaces de usuario",
+      "Diseño de UI para entretenimiento"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t14",
+     "nombre": "Semiótica y jugabilidad",
+     "cita": "Semiótica y jugabilidad.",
+     "desempeno": "Los estudiantes comprenden que se debe tomar en cuenta para el diseño gráfico 3D en videojuegos e incrementar la jugabilidad.",
+     "semana": "10",
+     "prerrequisitos": [
+      "t4",
+      "t13"
+     ],
+     "conceptos": [
+      "Semiótica visual",
+      "Diseño de jugabilidad"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t15",
+     "nombre": "Estética y creación de personajes e ítems",
+     "cita": "Estética. Creación de personajes e ítems.",
+     "desempeno": "Los estudiantes comprenden que se debe tomar en cuenta para el diseño gráfico 3D en videojuegos e incrementar la jugabilidad.",
+     "semana": "11",
+     "prerrequisitos": [
+      "t10"
+     ],
+     "conceptos": [
+      "Estética de videojuegos",
+      "Diseño de personajes",
+      "Diseño de ítems"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t16",
+     "nombre": "Recreación de escenarios",
+     "cita": "Recreación de escenarios.",
+     "desempeno": "Los estudiantes comprenden que se debe tomar en cuenta para el diseño gráfico 3D en videojuegos e incrementar la jugabilidad.",
+     "semana": "11",
+     "prerrequisitos": [
+      "t12",
+      "t15"
+     ],
+     "conceptos": [
+      "Escenarios 3D",
+      "Ambientación visual"
+     ],
+     "nivel_propuesto": "Crear",
+     "nivel_esperado": "Crear",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t17",
+     "nombre": "Interacción de game objects y niveles del juego",
+     "cita": "Interacción de game objects, niveles del juego.",
+     "desempeno": "Los estudiantes comprenden que se debe tomar en cuenta para el diseño gráfico 3D en videojuegos e incrementar la jugabilidad.",
+     "semana": "12",
+     "prerrequisitos": [
+      "t11",
+      "t16"
+     ],
+     "conceptos": [
+      "Game objects",
+      "Diseño de niveles",
+      "Interacciones 3D"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    }
+   ]
+  },
+  {
+   "numero": "IV",
+   "nombre": "Funcionamiento de mallas 3D y aplicación de IA en videojuegos",
+   "semanas": "Del 17/11/2025 al 3/12/2025",
+   "desempenos": [
+    "Los estudiantes comprenden la lógica de generación de mallas 3D como estructuras complejas y las posibles aplicaciones de la IA."
+   ],
+   "temas": [
+    {
+     "id": "t18",
+     "nombre": "Lógica de la generación de mallas 3D",
+     "cita": "Lógica de la generación de mallas 3D.",
+     "desempeno": "Los estudiantes comprenden la lógica de generación de mallas 3D como estructuras complejas y las posibles aplicaciones de la IA.",
+     "semana": "14",
+     "prerrequisitos": [
+      "t12"
+     ],
+     "conceptos": [
+      "Mallas 3D",
+      "Generación de estructuras tridimensionales"
+     ],
+     "nivel_propuesto": "Comprender",
+     "nivel_esperado": "Comprender",
+     "fuente_nivel": "ia"
+    },
+    {
+     "id": "t19",
+     "nombre": "Inteligencia artificial y su aplicación",
+     "cita": "Inteligencia artificial y su aplicación.",
+     "desempeno": "Los estudiantes comprenden la lógica de generación de mallas 3D como estructuras complejas y las posibles aplicaciones de la IA.",
+     "semana": "15",
+     "prerrequisitos": [
+      "t11",
+      "t18"
+     ],
+     "conceptos": [
+      "Inteligencia artificial en juegos",
+      "Comportamientos autónomos"
+     ],
+     "nivel_propuesto": "Aplicar",
+     "nivel_esperado": "Aplicar",
+     "fuente_nivel": "ia"
+    }
+   ]
+  }
+ ],
+ "autocorreccion_estructura": {
+  "rondas": 0,
+  "problemas_por_ronda": [
+   0
+  ],
+  "descartados": [],
+  "detalle": [
+   {
+    "ronda": 0,
+    "problemas": []
+   }
+  ]
+ },
+ "modelo_estructura": "gemini-3.6-flash",
+ "segundos_estructura": 33
+}
