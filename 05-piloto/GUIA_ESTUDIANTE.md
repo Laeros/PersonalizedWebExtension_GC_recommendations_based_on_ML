@@ -25,6 +25,16 @@ Chrome puede mostrar un aviso sobre extensiones en modo de desarrollador al abri
 5. En **Mis cursos**, marca los cursos de este semestre que aparezcan como «Listo» y pulsa «Agregar».
 6. Si quieres, elige temas de nivelación. Después, en **Mi ruta**, pulsa «Continuar» para empezar el primer tema.
 
+## 4. Si un tema te cuesta
+
+Al terminar las preguntas de un tema verás tu nivel frente al esperado y los conceptos por reforzar. **Repasar** no te devuelve al mismo texto:
+
+1. Te explica cada concepto fallado de otra manera, con un ejemplo por pasos (la primera vez puede tardar 1 a 3 minutos en prepararse) y te hace preguntas que todavía no has visto.
+2. Si vuelve a costar, el siguiente repaso trae pistas en cada pregunta.
+3. Si sigue costando, te sugiere repasar los temas en los que se apoya, la nivelación y la lectura del sílabo, y consultar a tu docente o a un compañero.
+
+Nada de esto bloquea tu ruta: puedes seguir y volver cuando quieras desde **Para repasar**, en Mi ruta. Lo que recuperes volverá a preguntarse unos días después para que no se olvide.
+
 ## Preguntas frecuentes
 
 - **Cambié de computadora o reinstalé la extensión.** Vuelve a pulsar «Continuar con Google» con tu cuenta institucional: tu avance te acompaña.

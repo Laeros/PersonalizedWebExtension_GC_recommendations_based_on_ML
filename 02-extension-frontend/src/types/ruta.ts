@@ -3,7 +3,7 @@
 export const NIVELES = ['Recordar', 'Comprender', 'Aplicar', 'Analizar', 'Evaluar', 'Crear'] as const;
 export type Nivel = (typeof NIVELES)[number];
 
-export type TipoQuiz = 'comprobar' | 'practicar' | 'suficiencia' | 'nivelacion' | 'reto';
+export type TipoQuiz = 'comprobar' | 'practicar' | 'suficiencia' | 'nivelacion' | 'reto' | 'repaso';
 export type EleccionNivelacion = 'claro' | 'repasar' | 'comprobar';
 
 export type EstadoGeneracion = 'generando' | 'listo' | 'sin_cuota' | 'error';
@@ -80,6 +80,8 @@ export interface Ruta {
   siguiente: { id: string; nombre: string; paso: string } | null;
   unidades: UnidadRuta[];
   nivelacion: ItemNivelacion[];
+  /** Temas con conceptos por reforzar o con un repaso espaciado que ya toca. */
+  repasos?: RepasoPendiente[];
 }
 
 export interface PreguntaPublica {
@@ -107,6 +109,8 @@ export interface Contenido {
   comprobar?: PreguntaPublica[];
   practicar?: PreguntaPublica[];
   caso?: string;
+  /** Conceptos por reforzar de los temas prerrequisito: se sugiere repasarlos antes (sin bloquear). */
+  apoyo_previo?: { tema_id: string; nombre: string; concepto: string }[];
   preguntas?: PreguntaPublica[];
 }
 
@@ -146,4 +150,56 @@ export interface RutaApiResult {
   status: number | null;
   data: unknown;
   error: string | null;
+}
+
+// --------------------------------------------------------------------------- aprendizaje adaptativo
+
+export interface RepasoPendiente {
+  tema_id: string;
+  nombre: string;
+  conceptos: string[];
+  /** reforzar: conceptos fallados; espaciado: toca recordar un concepto ya recuperado. */
+  motivo: 'reforzar' | 'espaciado';
+}
+
+export interface PreguntaRepaso extends PreguntaPublica {
+  /** Contenido de origen (tema o material de repaso): se envía con la respuesta. */
+  clave: string;
+  /** Solo se repite una pregunta ya vista si no quedan nuevas de ese concepto. */
+  vista: boolean;
+}
+
+export interface ConceptoRepaso {
+  concepto: string;
+  motivo: 'reforzar' | 'espaciado';
+  /** 1: otra explicación; 2: práctica guiada; 3: ir a la causa (prerrequisitos, nivelación, lectura, consulta). */
+  escalon: number;
+  estado: string;
+  material: { explicacion: string; ejemplo: string; nivel?: string } | null;
+  generando: boolean;
+  falladas: { enunciado: string; explicacion: string }[];
+}
+
+export interface PlanRepaso {
+  tema: { id: string; nombre: string; nivel_esperado: Nivel; explicacion: string; ejemplo: string };
+  escalon: number;
+  conceptos: ConceptoRepaso[];
+  preguntas: PreguntaRepaso[];
+  apoyos: {
+    prerrequisitos: { id: string; nombre: string }[];
+    nivelacion: { id: string; titulo: string }[];
+    lectura: string | null;
+    cita: string | null;
+  };
+}
+
+export interface CierreRepaso {
+  tema: { id: string; nombre: string };
+  resultados: { concepto: string; aciertos: number; total: number; recuperado: boolean; escalon: number; proximo_repaso: string | null }[];
+  aciertos: number;
+  total: number;
+  nivel_esperado: Nivel;
+  nivel_anterior: Nivel | null;
+  nivel_alcanzado: Nivel;
+  pendientes: string[];
 }

@@ -25,11 +25,14 @@ export function PantallaCierre({ nav, silaboId, clave, tipo, titulo, cierre }: P
     nav.volverA('ruta');
     if (cierre.siguiente) nav.ir({ p: 'tema', silaboId, clave: `tema:${cierre.siguiente.id}` });
   };
-  const repasar = (): void => nav.reemplazar({ p: 'tema', silaboId, clave });
+  // En un tema, el repaso es adaptativo (otra explicación de lo fallado y preguntas nuevas); en lo demás, se relee.
+  const repasar = (): void => (clave.startsWith('tema:')
+    ? nav.reemplazar({ p: 'repaso', silaboId, temaId: clave.split(':')[1] })
+    : nav.reemplazar({ p: 'tema', silaboId, clave }));
 
   const botonRepaso = cierre.repaso && cierre.reforzar.length > 0 && (
     <button type="button" className={`r-btn ${cierre.repaso === 'principal' ? '' : 'ghost'}`} onClick={repasar}>
-      Repasar {cierre.reforzar[0]}
+      {cierre.reforzar.length === 1 ? `Repasar ${cierre.reforzar[0]}` : `Repasar ${cierre.reforzar.length} conceptos`}
     </button>
   );
   const botonSeguir = (
@@ -71,7 +74,8 @@ export function PantallaCierre({ nav, silaboId, clave, tipo, titulo, cierre }: P
             <div className="r-expl">
               Fallaste preguntas sobre {cierre.reforzar.join(', ')}.
               {cierre.siguiente_depende && cierre.siguiente ? ` El siguiente tema, ${cierre.siguiente.nombre}, se apoya en lo que viste aquí.` : ''}
-              {' '}Puedes seguir sin repasar: tu ruta no se bloquea.
+              {' '}El repaso te explica esos conceptos de otra manera y te pregunta lo que todavía no has visto.
+              {' '}Puedes seguir sin repasar: tu ruta no se bloquea y el repaso queda en «Para repasar».
             </div>
           )}
         </>

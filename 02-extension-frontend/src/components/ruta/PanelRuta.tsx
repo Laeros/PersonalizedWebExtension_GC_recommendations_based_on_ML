@@ -7,7 +7,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import type { ClassroomContext } from '../../content/domObserver';
 import type { TrackFn } from '../../types/telemetry';
-import type { Cierre, CursoRegistrado, TipoQuiz } from '../../types/ruta';
+import type { Cierre, CierreRepaso, CursoRegistrado, PreguntaRepaso, TipoQuiz } from '../../types/ruta';
 import { ErrorApi, get, mensajeError, post } from './api';
 import { CONSENTIMIENTO_KEY, PantallaConsentimiento, VERSION_CONSENTIMIENTO } from './PantallaConsentimiento';
 import { PantallaSUS } from './PantallaSUS';
@@ -15,6 +15,7 @@ import { PantallaCierre } from './PantallaCierre';
 import { PantallaCursos } from './PantallaCursos';
 import { PantallaNivelacion } from './PantallaNivelacion';
 import { PantallaQuiz } from './PantallaQuiz';
+import { PantallaRepaso } from './PantallaRepaso';
 import { PantallaRuta } from './PantallaRuta';
 import { PantallaTema } from './PantallaTema';
 
@@ -28,7 +29,8 @@ export type Vista =
   | { p: 'nivelacion'; silaboId: number }
   | { p: 'ruta'; silaboId: number }
   | { p: 'tema'; silaboId: number; clave: string }
-  | { p: 'quiz'; silaboId: number; clave: string; tipo: TipoQuiz; titulo: string }
+  | { p: 'quiz'; silaboId: number; clave: string; tipo: TipoQuiz; titulo: string; repaso?: { temaId: string; preguntas: PreguntaRepaso[] } }
+  | { p: 'repaso'; silaboId: number; temaId: string; resultado?: CierreRepaso }
   | { p: 'cierre'; silaboId: number; clave: string; tipo: TipoQuiz; titulo: string; cierre: Cierre }
   | { p: 'sus' };
 
@@ -195,6 +197,9 @@ export function PanelRuta({ context }: PanelRutaProps): JSX.Element | null {
         break;
       case 'cierre':
         cuerpo = <PantallaCierre nav={nav} {...vista} />;
+        break;
+      case 'repaso':
+        cuerpo = <PantallaRepaso key={`${vista.temaId}-${vista.resultado ? 'r' : 'p'}`} nav={nav} {...vista} />;
         break;
       case 'sus':
         cuerpo = <PantallaSUS nav={nav} />;

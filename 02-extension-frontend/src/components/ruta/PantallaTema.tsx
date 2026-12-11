@@ -85,6 +85,18 @@ export function PantallaTema({ nav, silaboId, clave }: { nav: Navegacion; silabo
         })}
       </nav>
 
+      {(c.apoyo_previo?.length ?? 0) > 0 && (
+        <section className="r-box r-warn-box">
+          <div className="r-small">
+            Este tema se apoya en <b>{c.apoyo_previo!.map((a) => a.concepto).join(', ')}</b>, que te quedó por reforzar en
+            «{c.apoyo_previo![0].nombre}». Repasarlo primero te puede ayudar; no es obligatorio.
+          </div>
+          <button type="button" className="r-btn ghost" onClick={() => nav.ir({ p: 'repaso', silaboId, temaId: c.apoyo_previo![0].tema_id })}>
+            Repasar primero
+          </button>
+        </section>
+      )}
+
       <div className="r-meta r-small r-muted">
         <span>Lectura de {minutos} min</span>
         {conceptos.length > 0 && <span>{conceptos.length} conceptos clave</span>}

@@ -67,3 +67,90 @@ def test_la_pregunta_publica_no_revela_la_clave():
     publica = L.pregunta_publica(q, con_pistas=True)
     assert "correcta" not in publica and "explicaciones" not in publica
     assert publica["pistas"] == ["p1", "p2", "p3"] and publica["verificacion"] == "sympy"
+
+
+# --------------------------------------------------------------------------- aprendizaje adaptativo
+
+HOY = date(2027, 4, 5)
+
+
+def test_un_concepto_nunca_fallado_queda_dominado_con_el_primer_acierto():
+    d = L.actualizar_dominio(None, True, HOY)
+    assert d["estado"] == "dominado" and d["proximo_repaso"] is None
+    assert L.motivo_repaso(d, HOY) is None
+
+
+def test_un_fallo_deja_el_concepto_por_reforzar_y_disponible_desde_hoy():
+    d = L.actualizar_dominio(None, False, HOY)
+    assert d["estado"] == "por_reforzar" and d["proximo_repaso"] == HOY
+    assert L.motivo_repaso(d, HOY) == "reforzar"
+    assert L.escalon(d) == 1
+
+
+def test_recuperar_un_concepto_fallado_exige_aciertos_seguidos():
+    d = L.actualizar_dominio(None, False, HOY)
+    d = L.actualizar_dominio(d, True, HOY)
+    assert d["estado"] == "en_progreso"  # un acierto tras el fallo aún no basta
+    d = L.actualizar_dominio(d, True, HOY)
+    assert d["estado"] == "dominado" and d["racha"] == L.RACHA_DOMINIO
+
+
+def test_la_escalera_sube_con_cada_ronda_que_no_recupera_el_concepto():
+    d = L.actualizar_dominio(None, False, HOY)
+    assert L.escalon(d) == 1
+    d = L.cerrar_ronda(L.actualizar_dominio(d, False, HOY), HOY)
+    assert L.escalon(d) == 2 and d["proximo_repaso"] == HOY
+    d = L.cerrar_ronda(L.actualizar_dominio(d, False, HOY), HOY)
+    assert L.escalon(d) == 3
+    d = L.cerrar_ronda(L.actualizar_dominio(d, False, HOY), HOY)
+    assert L.escalon(d) == 3  # el último escalón no sube más
+
+
+def test_un_concepto_recuperado_vuelve_con_repaso_espaciado_creciente():
+    from datetime import timedelta
+
+    d = L.actualizar_dominio(None, False, HOY)
+    for _ in range(L.RACHA_DOMINIO):
+        d = L.actualizar_dominio(d, True, HOY)
+    d = L.cerrar_ronda(d, HOY)
+    assert d["proximo_repaso"] == HOY + timedelta(days=L.INTERVALOS_REPASO_DIAS[0])
+    assert L.motivo_repaso(d, HOY) is None
+    assert L.motivo_repaso(d, HOY + timedelta(days=1)) == "espaciado"
+    assert L.escalon(d) == 1
+    d = L.cerrar_ronda(L.actualizar_dominio(d, True, HOY), HOY)
+    assert d["proximo_repaso"] == HOY + timedelta(days=L.INTERVALOS_REPASO_DIAS[1])
+    for _ in range(len(L.INTERVALOS_REPASO_DIAS)):
+        d = L.cerrar_ronda(L.actualizar_dominio(d, True, HOY), HOY)
+    assert d["proximo_repaso"] is None  # consolidado: ya no se programa
+
+
+def test_fallar_en_el_repaso_espaciado_lo_devuelve_a_reforzar():
+    d = L.cerrar_ronda(L.actualizar_dominio(L.actualizar_dominio(L.actualizar_dominio(None, False, HOY), True, HOY), True, HOY), HOY)
+    d = L.actualizar_dominio(d, False, HOY)
+    assert d["estado"] == "por_reforzar" and L.escalon(d) == 2  # recaída: no empieza de cero
+
+
+def _q(pid, concepto):
+    return {"id": pid, "concepto": concepto, "enunciado": pid, "opciones": ["a", "b", "c", "d"], "pistas": ["p1", "p2", "p3"]}
+
+
+def test_el_repaso_prefiere_preguntas_no_vistas_y_solo_repite_si_no_quedan():
+    banco = [
+        ("repaso:t1:aaaaaaaa", _q("rp1", "X"), "Sesgo"),       # material de repaso: el concepto lo fija la fila
+        ("tema:t1", _q("q1", "Sesgo"), "Sesgo"),
+        ("tema:t1", _q("q2", "Sesgo"), "Sesgo"),
+        ("tema:t1", _q("q3", "Pesos"), "Pesos"),
+    ]
+    elegidas = L.elegir_preguntas(["Sesgo", "Pesos"], banco, respondidas={"q1", "q3"})
+    assert [(e["id"], e["clave"], e["vista"]) for e in elegidas] == [
+        ("rp1", "repaso:t1:aaaaaaaa", False), ("q2", "tema:t1", False), ("q3", "tema:t1", True)]
+    assert all(e["pistas"] for e in elegidas) and all("correcta" not in e for e in elegidas)
+
+
+def test_claves_de_repaso():
+    clave = L.clave_repaso("t13", "Función de activación")
+    assert clave.startswith("repaso:t13:") and len(clave) <= 40
+    assert clave == L.clave_repaso("t13", "  función de activación ")
+    assert L.clave_de_dominio(clave) == "tema:t13"
+    assert L.clave_de_dominio("tema:t2") == "tema:t2"
+    assert L.preguntas_de({"comprobar": [1], "practicar": [2], "preguntas": [3]}, "repaso") == [1, 2, 3]

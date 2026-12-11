@@ -71,10 +71,14 @@ try {
   await panel().getByText('Nivel alcanzado').waitFor({ timeout: 15_000 });
   await foto('cierre-de-tema');
 
-  // Repasar: vuelve al tema; Practicar con pistas.
+  // Repasar: abre el repaso adaptativo (el recorrido completo está en demo-repaso.mjs). Luego, Practicar con pistas.
   const repasar = panel().getByRole('button', { name: /^Repasar/ });
   if (await repasar.count()) {
     await repasar.click();
+    await panel().getByRole('button', { name: 'Seguir con mi ruta' }).last().waitFor({ timeout: 30_000 });
+    await foto('repaso-adaptativo');
+    await panel().getByRole('button', { name: 'Seguir con mi ruta' }).last().click();
+    await panel().getByRole('button', { name: 'Continuar' }).click({ timeout: 15_000 });
     await panel().getByRole('button', { name: /Practicar/ }).first().click();
     await panel().getByRole('button', { name: 'Pedir una pista' }).click();
     await foto('practicar-con-pista');

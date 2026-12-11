@@ -1,9 +1,10 @@
 /**
  * Una pregunta a la vez. El backend corrige y devuelve la explicación de la opción elegida.
- * Tipos: comprobar, practicar (con pistas), suficiencia («Ya lo sé»), nivelacion y reto (caso integrador).
+ * Tipos: comprobar, practicar (con pistas), suficiencia («Ya lo sé»), nivelacion, reto (caso integrador) y repaso
+ * (preguntas no vistas de los conceptos por reforzar, con pistas; cada una trae la clave del contenido de origen).
  */
 import { useEffect, useRef, useState } from 'react';
-import type { Cierre, Contenido, Correccion, PreguntaPublica, TipoQuiz } from '../../types/ruta';
+import type { Cierre, CierreRepaso, Contenido, Correccion, PreguntaPublica, PreguntaRepaso, TipoQuiz } from '../../types/ruta';
 import { get, mensajeError, post } from './api';
 import type { Navegacion } from './PanelRuta';
 
@@ -13,14 +14,17 @@ interface Props {
   clave: string;
   tipo: TipoQuiz;
   titulo: string;
+  repaso?: { temaId: string; preguntas: PreguntaRepaso[] };
 }
 
 const ENCABEZADO: Record<TipoQuiz, string> = {
   comprobar: 'Comprobar', practicar: 'Practicar', suficiencia: 'Prueba de suficiencia',
-  nivelacion: 'Comprobar nivelación', reto: 'Demostrar',
+  nivelacion: 'Comprobar nivelación', reto: 'Demostrar', repaso: 'Comprobar el repaso',
 };
+// Tipos en los que se ofrecen las pistas graduadas de cada pregunta.
+const CON_PISTAS: TipoQuiz[] = ['practicar', 'repaso'];
 
-export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX.Element {
+export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo, repaso }: Props): JSX.Element {
   const [caso, setCaso] = useState<string | null>(null);
   const [preguntas, setPreguntas] = useState<PreguntaPublica[] | null>(null);
   const [i, setI] = useState(0);
@@ -32,13 +36,17 @@ export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX
   const inicio = useRef(Date.now());
 
   useEffect(() => {
+    if (repaso) {
+      setPreguntas(repaso.preguntas);
+      return;
+    }
     get<Contenido>(`/ruta/${nav.idHash}/${silaboId}/contenido/${clave}`)
       .then((c) => {
         setCaso(c.caso ?? null);
         setPreguntas((tipo === 'practicar' ? c.practicar : tipo === 'reto' ? c.preguntas : c.comprobar) ?? []);
       })
       .catch((e: unknown) => setError(mensajeError(e)));
-  }, [nav.idHash, silaboId, clave, tipo]);
+  }, [nav.idHash, silaboId, clave, tipo, repaso]);
 
   useEffect(() => {
     if (preguntas) nav.cabecera(ENCABEZADO[tipo], `${titulo} · pregunta ${Math.min(i + 1, preguntas.length)} de ${preguntas.length}`);
@@ -63,13 +71,15 @@ export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX
 
   const q = preguntas[i];
   const r = respuestas[q.id];
+  // En el repaso cada pregunta puede venir del tema o del material de repaso: se responde con su propia clave.
+  const claveDe = (p: PreguntaPublica): string => (p as Partial<PreguntaRepaso>).clave ?? clave;
 
   const responder = async (elegida: number): Promise<void> => {
     if (r || enviando) return;
     setEnviando(true);
     try {
       const c = await post<Correccion>('/ruta/respuestas', {
-        id_hash: nav.idHash, silabo_id: silaboId, clave, pregunta_id: q.id, tipo, elegida,
+        id_hash: nav.idHash, silabo_id: silaboId, clave: claveDe(q), pregunta_id: q.id, tipo, elegida,
         pistas_usadas: pistas, tiempo_ms: Date.now() - inicio.current,
       });
       setRespuestas((x) => ({ ...x, [q.id]: { elegida, c } }));
@@ -85,6 +95,17 @@ export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX
       nav.volverA('ruta');
       return;
     }
+    if (repaso) {
+      try {
+        const resultado = await post<CierreRepaso>('/ruta/repaso/cerrar', {
+          id_hash: nav.idHash, silabo_id: silaboId, tema_id: repaso.temaId, preguntas: Object.keys(respuestas),
+        });
+        nav.reemplazar({ p: 'repaso', silaboId, temaId: repaso.temaId, resultado });
+      } catch (e) {
+        setError(mensajeError(e));
+      }
+      return;
+    }
     try {
       const cierre = await post<Cierre>('/ruta/cerrar', { id_hash: nav.idHash, silabo_id: silaboId, clave, tipo });
       nav.reemplazar({ p: 'cierre', silaboId, clave, tipo, titulo, cierre });
@@ -95,7 +116,7 @@ export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX
 
   const reportar = async (): Promise<void> => {
     setReportada((x) => ({ ...x, [q.id]: true }));
-    await post('/ruta/reportes', { id_hash: nav.idHash, silabo_id: silaboId, clave, pregunta_id: q.id, motivo: '' }).catch(() => undefined);
+    await post('/ruta/reportes', { id_hash: nav.idHash, silabo_id: silaboId, clave: claveDe(q), pregunta_id: q.id, motivo: '' }).catch(() => undefined);
   };
 
   const verif = q.verificacion === 'sympy' ? 'Verificada con SymPy' : 'Verificada a ciegas';
@@ -130,7 +151,7 @@ export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX
         })}
       </div>
 
-      {!r && tipo === 'practicar' && (q.pistas?.length ?? 0) > 0 && (
+      {!r && CON_PISTAS.includes(tipo) && (q.pistas?.length ?? 0) > 0 && (
         <>
           {q.pistas!.slice(0, pistas).map((p, k) => (
             <div key={k} className="r-hint"><b>Pista {k + 1}:</b> {p}</div>
@@ -142,7 +163,11 @@ export function PantallaQuiz({ nav, silaboId, clave, tipo, titulo }: Props): JSX
           )}
         </>
       )}
-      {!r && tipo !== 'practicar' && <div className="r-small r-muted">Concepto: {q.concepto}</div>}
+      {!r && tipo !== 'practicar' && (
+        <div className="r-small r-muted">
+          Concepto: {q.concepto}{(q as Partial<PreguntaRepaso>).vista ? ' · ya la viste antes' : ''}
+        </div>
+      )}
 
       {r && (
         <>

@@ -27,6 +27,12 @@ Arquitectura del piloto (todo en planes gratuitos):
    .venv\Scripts\python -m scripts.cargar_semilla --env .env.produccion piloto/semilla demo/semilla
    ```
 
+5. Guarda la preparación (etapa 0, sin IA) de esos sílabos a partir de los PDF. Sin ella, el repaso adaptativo funciona con el material del propio tema pero no puede pedir a Gemini la explicación alternativa de un concepto fallado. Solo se guarda si el hash del texto coincide con el sílabo cargado:
+
+   ```powershell
+   .venv\Scripts\python -m scripts.completar_preparacion --env .env.produccion ../00-especificaciones/Silabos
+   ```
+
 ## 2. Código en GitHub (repositorio privado)
 
 Render despliega desde un repositorio. El `.gitignore` de la raíz deja fuera los sílabos en PDF (tienen datos de los docentes), la tesis en PDF, los `.env`, los entornos virtuales y las exportaciones del piloto.
@@ -102,7 +108,10 @@ Antes de entregarla, pruébala con tu propia cuenta en classroom.google.com: que
   cd 01-backend
   .venv\Scripts\python -m scripts.generar_silabos <carpeta con PDFs> piloto/semilla
   .venv\Scripts\python -m scripts.cargar_semilla --env .env.produccion piloto/semilla
+  .venv\Scripts\python -m scripts.completar_preparacion --env .env.produccion <carpeta con PDFs>
   ```
+
+- **Repaso adaptativo.** Cuando un estudiante falla un concepto, el servidor pide a Gemini (con las claves del proyecto) una explicación alternativa y preguntas nuevas de ese concepto, una sola vez por sílabo. Tarda de 1 a 3 minutos; mientras tanto el panel muestra lo esencial del tema. Si no hay cuota, se reintenta pasados 30 minutos.
 
 - **Exportar los datos para el análisis:**
 

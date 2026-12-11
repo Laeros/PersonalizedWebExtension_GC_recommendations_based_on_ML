@@ -16,13 +16,14 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Optional
 
-from sqlalchemy import select
+from sqlalchemy import func, select
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.ext.asyncio import AsyncSession
 from starlette.concurrency import run_in_threadpool
 
 from app.core.database import SessionLocal
 from app.models.ruta import ContenidoRuta, Silabo
+from app.services.ruta_logica import clave_repaso
 from app.services.ruta_service import get_malla
 from app.services.silabo import gemini
 from app.services.silabo.preparacion import MetadatosSilabo, SilaboPreparado, preparar
@@ -60,9 +61,13 @@ async def cargar_semilla(session: AsyncSession, dir_curso: Path, institucion: st
     stmt = pg_insert(Silabo).values(institucion=institucion, codigo=curso["codigo"], periodo=curso["periodo"],
                                     hash_texto=curso["hash_texto"], nombre=curso["nombre"], tipo=curso["tipo"],
                                     estado="listo", version_pipeline=VERSION_PIPELINE, datos=datos)
+    # Al recargar la semilla se conserva la preparación ya guardada (scripts/completar_preparacion.py): sin ella no se
+    # puede generar el material de repaso adaptativo.
+    conservar = func.jsonb_strip_nulls(func.jsonb_build_object("preparacion", Silabo.datos["preparacion"]))
     fila = await session.execute(stmt.on_conflict_do_update(
         constraint="uq_silabo_identidad",
-        set_={"datos": stmt.excluded.datos, "nombre": stmt.excluded.nombre, "estado": "listo"}).returning(Silabo.id))
+        set_={"datos": stmt.excluded.datos.op("||")(conservar), "nombre": stmt.excluded.nombre, "estado": "listo"},
+    ).returning(Silabo.id))
     silabo_id = fila.scalar_one()
     n = 0
     for carpeta, tipo in (("temas", "tema"), ("nivelacion", "nivelacion"), ("retos", "reto")):
@@ -267,11 +272,85 @@ async def mantener_despierto(url_publica: Optional[str] = None, intervalo: float
     async with httpx.AsyncClient(timeout=30) as cliente:
         while True:
             await asyncio.sleep(intervalo)
-            if _EN_CURSO:
+            if _EN_CURSO or _REPASOS_EN_CURSO:
                 try:
                     await cliente.get(f"{url.rstrip('/')}/vivo")
                 except httpx.HTTPError:
                     logger.warning("No se pudo mantener despierto el servicio.")
+
+
+# --------------------------------------------------------------------------- repaso adaptativo
+
+# Material de repaso en generación en este proceso, por (sílabo, clave): evita pedir dos veces lo mismo a Gemini.
+_REPASOS_EN_CURSO: set[tuple[int, str]] = set()
+# Si un repaso falló (sin cuota, Gemini caído), no se vuelve a intentar hasta pasado este tiempo.
+ESPERA_TRAS_FALLO_S = 1800
+_REPASOS_FALLIDOS: dict[tuple[int, str], float] = {}
+
+
+def asegurar_repasos(silabo_id: int, tema_id: str, conceptos: list[str]) -> list[str]:
+    """Lanza en segundo plano el material de repaso de los conceptos que aún no lo tienen. Devuelve las claves lanzadas.
+
+    Se usa solo con las claves del proyecto. Si no hay cuota o el sílabo no guarda su preparación, el repaso funciona
+    igual con el material del propio tema (sin IA).
+    """
+    import time
+
+    lanzadas = []
+    for concepto in conceptos:
+        clave = clave_repaso(tema_id, concepto)
+        if (silabo_id, clave) in _REPASOS_EN_CURSO:
+            continue
+        if time.monotonic() - _REPASOS_FALLIDOS.get((silabo_id, clave), -ESPERA_TRAS_FALLO_S) < ESPERA_TRAS_FALLO_S:
+            continue
+        _REPASOS_EN_CURSO.add((silabo_id, clave))
+        tarea = asyncio.create_task(_generar_repaso(silabo_id, tema_id, concepto, clave))
+        _TAREAS.add(tarea)
+        tarea.add_done_callback(_TAREAS.discard)
+        lanzadas.append(clave)
+    return lanzadas
+
+
+def _ahora() -> float:
+    import time
+
+    return time.monotonic()
+
+
+def repaso_en_curso(silabo_id: int, clave: str) -> bool:
+    return (silabo_id, clave) in _REPASOS_EN_CURSO
+
+
+async def _generar_repaso(silabo_id: int, tema_id: str, concepto: str, clave: str) -> None:
+    from app.services.silabo.contenido import repaso_concepto
+
+    try:
+        async with SessionLocal() as s:
+            if await s.get(ContenidoRuta, (silabo_id, clave)) is not None:
+                return
+            silabo = await s.get(Silabo, silabo_id)
+            datos = dict(silabo.datos) if silabo else {}
+        tema = next((t for u in datos.get("unidades", []) for t in u["temas"] if t["id"] == tema_id), None)
+        if "preparacion" not in datos or tema is None:
+            # Sílabo de una semilla sin preparación: el repaso usa el material del tema y no se reintenta enseguida.
+            _REPASOS_FALLIDOS[(silabo_id, clave)] = _ahora()
+            return
+        prep = _prep_de_dict(datos["preparacion"])
+        huella = clave.rsplit(":", 1)[1]
+        resultado = await _con_espera(
+            silabo_id, lambda: run_in_threadpool(repaso_concepto, prep, tema, concepto, huella))
+        async with SessionLocal() as s:
+            await _guardar_contenido(s, silabo_id, clave, "repaso", resultado)
+            await s.commit()
+        logger.info("Repaso generado: sílabo %s, %s (%s).", silabo_id, clave, resultado["estado"])
+    except (gemini.CuotaAgotada, gemini.ClaveInvalida):
+        logger.warning("Sin cuota para el repaso %s del sílabo %s: se usa el material del tema.", clave, silabo_id)
+        _REPASOS_FALLIDOS[(silabo_id, clave)] = _ahora()
+    except Exception:
+        logger.exception("Falló el repaso %s del sílabo %s.", clave, silabo_id)
+        _REPASOS_FALLIDOS[(silabo_id, clave)] = _ahora()
+    finally:
+        _REPASOS_EN_CURSO.discard((silabo_id, clave))
 
 
 async def estado_silabo(session: AsyncSession, silabo_id: int) -> dict:

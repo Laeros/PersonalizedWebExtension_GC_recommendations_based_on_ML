@@ -205,19 +205,40 @@ Un modelo distinto como revisor reduce el riesgo de que repita los errores del g
 
 - **Saltar:** se puede con la prueba de suficiencia ("Ya lo sé"). Si el estudiante alcanza el nivel esperado o uno mayor, el tema queda como `saltado_por_suficiencia` y desbloquea a los que dependen de él.
 - **Nivelar:** los temas de nivelación se agregan al registrar el curso o cuando un quiz revela vacíos en una competencia previa (4.1). Nunca bloquean los temas del curso.
-- **Repasar:** si el nivel alcanzado queda por debajo del esperado, se ofrece un repaso centrado en los conceptos fallados. El Random Forest decide si el repaso aparece como **opción recomendada** o solo como opción secundaria.
+- **Repasar:** si el nivel alcanzado queda por debajo del esperado, se ofrece un repaso centrado en los conceptos fallados (7.1). El Random Forest decide si el repaso aparece como **opción recomendada** o solo como opción secundaria.
 - **Reordenar:** si el siguiente tema depende de uno que quedó por debajo de lo esperado, se sugiere primero el repaso o un tema disponible sin esa dependencia.
 - **El estudiante siempre decide** (cuadrante Q4 de Shneiderman): todo repaso se puede omitir y cada decisión se registra.
+
+### 7.1 Repaso adaptativo: modelo por concepto y escalera de apoyo (implementado el 2026-12-11)
+
+Repetir el mismo tema con las mismas preguntas no enseña nada nuevo y permite aprobar memorizando. Por eso el repaso trabaja **por concepto** y cambia la forma de enseñar cada vez que el estudiante no lo logra.
+
+- **Modelo del estudiante por concepto** (tabla `dominio_concepto`). Cada respuesta actualiza el concepto que evalúa la pregunta. Un concepto que nunca se falló queda dominado con el primer acierto. Uno fallado queda «por reforzar» y para recuperarlo hacen falta **2 aciertos seguidos**.
+- **Material alternativo por concepto.** La primera vez que alguien falla un concepto, Gemini genera en segundo plano otra explicación de ese concepto, más simple, con una analogía y nombrando el error frecuente. Incluye un ejemplo resuelto por pasos y 4 preguntas un nivel de Bloom por debajo del esperado. Pasa por la misma autocorrección de la sección 5. Queda en caché para todos los estudiantes del sílabo, así que el costo crece con los conceptos difíciles, no con los estudiantes. Sin cuota, o mientras se genera, el repaso usa lo que el propio tema dice del concepto y las explicaciones de las preguntas falladas.
+- **Preguntas no vistas.** Cada ronda toma 2 preguntas por concepto: primero las del material de repaso, luego las del tema que el estudiante no ha respondido. Solo repite una ya vista si no quedan nuevas, y lo indica.
+- **Escalera de apoyo.** Cada ronda que no recupera el concepto sube un escalón, sin bloquear nunca la ruta:
+
+| Escalón | Qué se agrega |
+|---|---|
+| 1. Otra explicación | Explicación alternativa, ejemplo por pasos y preguntas nuevas |
+| 2. Práctica guiada | Primero las preguntas con pistas graduadas, y el ejemplo del tema |
+| 3. Ir a la causa | Temas prerrequisito del grafo, nivelación, lectura del sílabo y la sugerencia de consultar a una persona |
+
+- **Repaso espaciado.** Un concepto recuperado vuelve a preguntarse a los **1, 3, 7 y 14 días**. Si se falla, vuelve a «por reforzar» en el escalón siguiente. La ruta muestra «Para repasar» con lo pendiente y lo que toca recordar.
+- **Apoyo previo.** Al abrir un tema cuyos temas prerrequisito dejaron conceptos por reforzar, se sugiere repasarlos primero (regla «Reordenar», sin bloquear).
+- **Nivel tras el repaso.** Al cerrar una ronda se recalcula el nivel alcanzado del tema con las respuestas del repaso; nunca baja. Las respuestas se guardan con `tipo = 'repaso'`, lo que permite medir en el piloto cuántos estudiantes alcanzan el nivel esperado después del repaso.
 
 ## 8. Rol de cada componente
 
 | Componente | Dónde actúa | Entrada | Salida |
 |---|---|---|---|
-| Gemini (nivel gratuito) | Pipeline de generación (sección 5), una vez por sílabo, más lotes extra puntuales | Sílabo | Grafo de temas, explicaciones por nivel, banco de preguntas y ejercicios |
+| Gemini (nivel gratuito) | Pipeline de generación (sección 5), una vez por sílabo, más lotes extra puntuales: el material de repaso de cada concepto fallado (7.1) | Sílabo | Grafo de temas, explicaciones, banco de preguntas y ejercicios; explicación alternativa por concepto |
 | Validadores deterministas | Entre las etapas de generación | JSON generado y texto del sílabo | Ítems aceptados o rechazados con su motivo |
 | TF-IDF + coseno | Al elegir el material del paso 1 y del repaso | Vector de vacíos = conceptos de las preguntas falladas | El material más cercano, en la variante del nivel |
 | Random Forest | En el cierre de tema y antes de abrir el siguiente | Intentos fallidos, tiempo atascado, pistas pedidas, nota del quiz, temas de nivelación tomados | Si el repaso va como recomendación principal (nunca se muestra como "riesgo") |
 | Nivelación opcional (cold-start) | Registro del curso | Autoevaluación por competencia previa y, si la pide, una comprobación corta | Temas de nivelación agregados; punto de partida del estudiante |
+
+En la implementación, el material del repaso se elige por el concepto fallado (coincidencia directa con el concepto de cada pregunta), no por TF-IDF: los conceptos ya vienen etiquetados en cada pregunta, así que no hace falta una búsqueda por similitud.
 
 El piloto genera **etiquetas reales** (¿aprobó el siguiente quiz después del repaso?) para volver a entrenar y validar el Random Forest, que hoy usa un dataset sintético.
 
@@ -231,7 +252,8 @@ El piloto genera **etiquetas reales** (¿aprobó el siguiente quiz después del 
 - `materiales` (tema, nivel, origen `ia|web|classroom`, texto o url, vector_tfidf)
 - `preguntas` (tema, nivel, concepto, Bloom, opciones, correcta, explicación por opción, estado `activa|retirada`, reportes, tasa de error)
 - `progreso_tema` (id_hash, tema, estado, nivel_alcanzado, fecha)
-- `resultados_quiz` (id_hash, pregunta, opción elegida, correcta, intento, tiempo_ms, tipo `nivelacion|tema|suficiencia`)
+- `resultados_quiz` (id_hash, pregunta, opción elegida, correcta, intento, tiempo_ms, tipo `nivelacion|tema|suficiencia|repaso`)
+- `dominio_concepto` (id_hash, sílabo, tema, concepto, aciertos, fallos, aciertos seguidos, estado `dominado|en_progreso|por_reforzar`, rondas de repaso, próximo repaso espaciado): el modelo del estudiante por concepto (7.1). El material de repaso de cada concepto se guarda en `contenido_ruta` con la clave `repaso:<tema>:<huella del concepto>`.
 - Se mantienen `usuarios_anonimizados` y `telemetria_logs`. Se agregan eventos `SYLLABUS_UPLOADED`, `STEP_STARTED`, `STEP_COMPLETED`, `QUIZ_ANSWERED`, `HINT_REQUESTED`, `REVIEW_ACCEPTED`, `REVIEW_SKIPPED` y `QUESTION_REPORTED`.
 
 ## 10. Retroalimentación
@@ -276,5 +298,5 @@ Consecuencias de diseño:
 
 1. **Momento del piloto.** Según el calendario del sílabo de Arquitectura, el semestre I va de marzo a julio, así que a mediados de noviembre el 2026-II está por terminar. Si el piloto es en 2027-I, los participantes cargarán los sílabos de ese periodo al registrar sus cursos.
 2. **Participantes.** Conviene reclutarlos de uno o pocos semestres para que compartan cursos. Así la caché por sílabo rinde y hay datos de pares suficientes.
-3. Umbrales: qué cuenta como "nivel alcanzado" en cada paso, cuántas preguntas tiene la prueba de suficiencia, el mínimo de preguntas válidas por tema y la similitud mínima para considerar equivalentes dos temas entre versiones.
+3. Umbrales: los del repaso adaptativo (2 aciertos seguidos para recuperar un concepto, 2 preguntas por concepto en cada ronda, intervalos de 1, 3, 7 y 14 días, 3 escalones), qué cuenta como "nivel alcanzado" en cada paso, cuántas preguntas tiene la prueba de suficiencia, el mínimo de preguntas válidas por tema y la similitud mínima para considerar equivalentes dos temas entre versiones.
 4. Selectores del DOM de Classroom para leer las tarjetas de cursos (el README ya los lista como pendientes).

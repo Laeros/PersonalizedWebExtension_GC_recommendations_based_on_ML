@@ -18,7 +18,7 @@ from app.core.config import settings
 from app.core.google_auth import LoginInvalido, correo_verificado
 from app.core.security import AnonymizerService
 from app.models.ruta import (
-    ContenidoRuta, CursoEstudiante, Participante, ProgresoTema, ReportePregunta, RespuestaSUS, ResultadoQuiz,
+    ContenidoRuta, CursoEstudiante, DominioConcepto, Participante, ProgresoTema, ReportePregunta, RespuestaSUS, ResultadoQuiz,
     SesionExtension, Silabo,
 )
 from app.models.telemetry import TelemetriaLog
@@ -263,6 +263,7 @@ class RutaService:
             "semana_actual": semana, "total": len(estados), "hechos": hechos,
             "siguiente": {"id": siguiente["id"], "nombre": siguiente["nombre"], "paso": paso} if siguiente else None,
             "unidades": temas_salida, "nivelacion": nivelacion,
+            "repasos": await self.repasos_pendientes(id_hash, silabo_id, silabo, hoy or date.today()),
         }
 
     async def contenido(self, id_hash: str, silabo_id: int, clave: str) -> dict:
@@ -278,11 +279,21 @@ class RutaService:
             return {**base, "caso": c.datos["caso"],
                     "preguntas": [L.pregunta_publica(q) for q in c.datos["preguntas"] if q["id"] not in retiradas]}
         tema = None
+        apoyo_previo: list[dict] = []
         if c.tipo == "tema":
             tid = clave.split(":", 1)[1]
             tema = next((t for t in L.temas_en_orden(silabo.datos["unidades"]) if t["id"] == tid), None)
+            # Si un tema prerrequisito dejó conceptos por reforzar, se sugiere repasarlos antes (sin bloquear).
+            if tema and tema.get("prerrequisitos"):
+                nombres = {t["id"]: t["nombre"] for t in L.temas_en_orden(silabo.datos["unidades"])}
+                hoy = date.today()
+                for (clave_p, concepto), d in (await self._dominio(id_hash, silabo_id)).items():
+                    pid = clave_p.split(":", 1)[1]
+                    if clave_p.startswith("tema:") and pid in tema["prerrequisitos"] and L.motivo_repaso(d, hoy) == "reforzar":
+                        apoyo_previo.append({"tema_id": pid, "nombre": nombres.get(pid, pid), "concepto": concepto})
         return {
             **base,
+            "apoyo_previo": apoyo_previo[:3],
             "nombre": tema["nombre"] if tema else c.datos.get("titulo", ""),
             "unidad": tema["unidad"] if tema else None,
             "cita": tema["cita"] if tema else None,
@@ -314,6 +325,8 @@ class RutaService:
         q = next((q for q in L.preguntas_de(c.datos, tipo) if q["id"] == pregunta_id), None)
         if q is None:
             raise NoEncontrado("pregunta")
+        if c.tipo == "repaso":  # todas las preguntas del material de repaso evalúan su concepto
+            q = {**q, "concepto": c.datos["concepto"]}
         return q
 
     async def responder(self, id_hash: str, silabo_id: int, clave: str, pregunta_id: str, tipo: str, elegida: int,
@@ -329,6 +342,11 @@ class RutaService:
         self.s.add(ResultadoQuiz(id_hash=id_hash, silabo_id=silabo_id, clave=clave, pregunta_id=pregunta_id, tipo=tipo,
                                  elegida=elegida, correcta=correcta, intento=previos + 1, pistas_usadas=pistas_usadas,
                                  tiempo_ms=tiempo_ms))
+        # Modelo del estudiante por concepto: cada respuesta actualiza el concepto que evalúa la pregunta.
+        clave_dominio = L.clave_de_dominio(clave)
+        previo = (await self._dominio(id_hash, silabo_id, clave_dominio)).get(q["concepto"][:200])
+        await self._guardar_dominio(id_hash, silabo_id, clave_dominio, q["concepto"],
+                                    L.actualizar_dominio(previo, correcta, date.today()))
         await self.s.commit()
         return {"correcta": correcta, "indice_correcto": q["correcta"],
                 "explicacion_elegida": q["explicaciones"][elegida],
@@ -414,3 +432,160 @@ class RutaService:
             .on_conflict_do_nothing())
         await self.s.commit()
         return {"retirada": pregunta_id in await self._retiradas(silabo_id, clave)}
+
+    # ------------------------------------------------------------------ aprendizaje adaptativo
+
+    async def _dominio(self, id_hash: str, silabo_id: int, clave: Optional[str] = None) -> dict:
+        """Conceptos del estudiante en un sílabo (o en un tema), como diccionarios {concepto: estado}."""
+        consulta = select(DominioConcepto).where(DominioConcepto.id_hash == id_hash,
+                                                 DominioConcepto.silabo_id == silabo_id)
+        if clave:
+            consulta = consulta.where(DominioConcepto.clave == clave)
+        filas = (await self.s.execute(consulta)).scalars().all()
+        campos = ("aciertos", "fallos", "racha", "estado", "repasos", "proximo_repaso")
+        if clave:
+            return {f.concepto: {k: getattr(f, k) for k in campos} for f in filas}
+        return {(f.clave, f.concepto): {k: getattr(f, k) for k in campos} for f in filas}
+
+    async def _guardar_dominio(self, id_hash: str, silabo_id: int, clave: str, concepto: str, d: dict) -> None:
+        valores = {k: d[k] for k in ("aciertos", "fallos", "racha", "estado", "repasos", "proximo_repaso")}
+        stmt = pg_insert(DominioConcepto).values(id_hash=id_hash, silabo_id=silabo_id, clave=clave,
+                                                 concepto=concepto[:200], **valores)
+        await self.s.execute(stmt.on_conflict_do_update(
+            index_elements=["id_hash", "silabo_id", "clave", "concepto"], set_=valores))
+
+    async def repasos_pendientes(self, id_hash: str, silabo_id: int, silabo: Silabo, hoy: date) -> list[dict]:
+        """Temas con conceptos por reforzar o con un repaso espaciado que ya toca, para «Para repasar» en la ruta."""
+        nombres = {f"tema:{t['id']}": t["nombre"] for t in L.temas_en_orden(silabo.datos["unidades"])}
+        por_tema: dict[str, dict] = {}
+        for (clave, concepto), d in (await self._dominio(id_hash, silabo_id)).items():
+            motivo = L.motivo_repaso(d, hoy)
+            if not motivo or clave not in nombres:
+                continue
+            t = por_tema.setdefault(clave, {"tema_id": clave.split(":", 1)[1], "nombre": nombres[clave],
+                                            "conceptos": [], "motivo": "espaciado"})
+            t["conceptos"].append(concepto)
+            if motivo == "reforzar":
+                t["motivo"] = "reforzar"
+        return sorted(por_tema.values(), key=lambda t: (t["motivo"] != "reforzar", t["nombre"]))
+
+    async def plan_repaso(self, id_hash: str, silabo_id: int, tema_id: str, hoy: Optional[date] = None) -> dict:
+        """Plan de repaso de un tema: conceptos pendientes, escalón de apoyo, material y preguntas no vistas."""
+        from app.services import silabo_service  # importación diferida: silabo_service importa este módulo
+
+        hoy = hoy or date.today()
+        silabo = await self._silabo(silabo_id)
+        await self._curso(id_hash, silabo_id)
+        clave_tema = f"tema:{tema_id}"
+        tema = next((t for t in L.temas_en_orden(silabo.datos["unidades"]) if t["id"] == tema_id), None)
+        c = await self.s.get(ContenidoRuta, (silabo_id, clave_tema))
+        if tema is None or c is None:
+            raise NoEncontrado("tema")
+        dominio = await self._dominio(id_hash, silabo_id, clave_tema)
+        pendientes = [(k, d, L.motivo_repaso(d, hoy)) for k, d in dominio.items() if L.motivo_repaso(d, hoy)]
+        pendientes.sort(key=lambda x: (x[2] != "reforzar", -x[1]["fallos"]))
+
+        contenidos = await self._contenidos(silabo_id)
+        reforzar = [k for k, _, m in pendientes if m == "reforzar"]
+        faltan = [k for k in reforzar if L.clave_repaso(tema_id, k) not in contenidos]
+        if faltan and "preparacion" in silabo.datos:  # sin preparación guardada no se puede pedir a Gemini
+            silabo_service.asegurar_repasos(silabo_id, tema_id, faltan)
+
+        retiradas = set(await self._retiradas(silabo_id, clave_tema))
+        respuestas = (await self.s.execute(select(ResultadoQuiz).where(
+            ResultadoQuiz.id_hash == id_hash, ResultadoQuiz.silabo_id == silabo_id).order_by(ResultadoQuiz.id))).scalars().all()
+        respondidas = {r.pregunta_id for r in respuestas}
+        falladas = {r.pregunta_id for r in respuestas if not r.correcta}
+
+        banco: list[tuple[str, dict, str]] = []
+        conceptos_salida = []
+        for concepto, d, motivo in pendientes:
+            clave_rp = L.clave_repaso(tema_id, concepto)
+            rp = contenidos.get(clave_rp)
+            if rp is not None:
+                retiradas |= set(await self._retiradas(silabo_id, clave_rp))
+                banco += [(clave_rp, q, concepto) for q in rp.datos.get("preguntas", []) if q["id"] not in retiradas]
+            propias = [q for q in c.datos.get("comprobar", []) + c.datos.get("practicar", [])
+                       if q["concepto"] == concepto]
+            conceptos_salida.append({
+                "concepto": concepto, "motivo": motivo, "escalon": L.escalon(d), "estado": d["estado"],
+                "material": ({"explicacion": rp.datos.get("explicacion", ""), "ejemplo": rp.datos.get("ejemplo", ""),
+                              "nivel": rp.datos.get("nivel")} if rp is not None and rp.datos.get("explicacion") else None),
+                "generando": rp is None and silabo_service.repaso_en_curso(silabo_id, clave_rp),
+                "falladas": [{"enunciado": q["enunciado"], "explicacion": q["explicaciones"][q["correcta"]]}
+                             for q in propias if q["id"] in falladas][:3],
+            })
+        escalon = max((x["escalon"] for x in conceptos_salida), default=1)
+        # Tras el material de repaso, las del tema; desde el escalón 2, primero las de Practicar (traen pistas).
+        tema_banco = ([("practicar", q) for q in c.datos.get("practicar", [])] + [("comprobar", q) for q in c.datos.get("comprobar", [])]
+                      if escalon >= 2 else
+                      [("comprobar", q) for q in c.datos.get("comprobar", [])] + [("practicar", q) for q in c.datos.get("practicar", [])])
+        banco += [(clave_tema, q, q["concepto"]) for _, q in tema_banco if q["id"] not in retiradas]
+        preguntas = L.elegir_preguntas([x["concepto"] for x in conceptos_salida], banco, respondidas)
+
+        nombres = {t["id"]: t["nombre"] for t in L.temas_en_orden(silabo.datos["unidades"])}
+        nivelacion = [{"id": k.split(":", 1)[1], "titulo": v.datos.get("titulo", "")}
+                      for k, v in sorted(contenidos.items()) if v.tipo == "nivelacion"]
+        return {
+            "tema": {"id": tema_id, "nombre": tema["nombre"], "nivel_esperado": tema["nivel_esperado"],
+                     "explicacion": c.datos.get("explicacion", ""), "ejemplo": c.datos.get("ejemplo", "")},
+            "escalon": escalon, "conceptos": conceptos_salida, "preguntas": preguntas,
+            "apoyos": {"prerrequisitos": [{"id": p, "nombre": nombres[p]} for p in tema.get("prerrequisitos", []) if p in nombres],
+                       "nivelacion": nivelacion, "lectura": silabo.datos.get("lectura"), "cita": tema.get("cita")},
+        }
+
+    async def cerrar_repaso(self, id_hash: str, silabo_id: int, tema_id: str, pregunta_ids: list[str],
+                            hoy: Optional[date] = None) -> dict:
+        """Cierra una ronda de repaso: qué conceptos se recuperaron, el nivel tras el repaso y el próximo repaso."""
+        hoy = hoy or date.today()
+        silabo = await self._silabo(silabo_id)
+        await self._curso(id_hash, silabo_id)
+        clave_tema = f"tema:{tema_id}"
+        tema = next((t for t in L.temas_en_orden(silabo.datos["unidades"]) if t["id"] == tema_id), None)
+        if tema is None:
+            raise NoEncontrado("tema")
+        filas = (await self.s.execute(select(ResultadoQuiz).where(
+            ResultadoQuiz.id_hash == id_hash, ResultadoQuiz.silabo_id == silabo_id, ResultadoQuiz.tipo == "repaso",
+            ResultadoQuiz.pregunta_id.in_(pregunta_ids)).order_by(ResultadoQuiz.id))).scalars().all()
+        ultima = {f.pregunta_id: f for f in filas}
+        if not ultima:
+            raise ValueError("Responde al menos una pregunta antes de cerrar el repaso.")
+        contenidos = await self._contenidos(silabo_id)
+        por_concepto: dict[str, list[bool]] = {}
+        for pid, f in ultima.items():
+            c = contenidos.get(f.clave)
+            if c is None:
+                continue
+            if c.tipo == "repaso":
+                concepto = c.datos["concepto"]
+            else:
+                q = next((q for q in L.preguntas_de(c.datos, "repaso") if q["id"] == pid), None)
+                if q is None:
+                    continue
+                concepto = q["concepto"]
+            por_concepto.setdefault(concepto, []).append(f.correcta)
+
+        dominio = await self._dominio(id_hash, silabo_id, clave_tema)
+        resultados = []
+        for concepto, aciertos in por_concepto.items():
+            d = L.cerrar_ronda(dominio.get(concepto[:200]) or L.actualizar_dominio(None, all(aciertos), hoy), hoy)
+            await self._guardar_dominio(id_hash, silabo_id, clave_tema, concepto, d)
+            resultados.append({"concepto": concepto, "aciertos": sum(aciertos), "total": len(aciertos),
+                               "recuperado": d["estado"] == "dominado", "escalon": L.escalon(d),
+                               "proximo_repaso": d["proximo_repaso"].isoformat() if d["proximo_repaso"] else None})
+
+        n_ok = sum(sum(a) for a in por_concepto.values())
+        total = sum(len(a) for a in por_concepto.values())
+        esperado = tema["nivel_esperado"]
+        progreso = (await self._progreso(id_hash, silabo_id)).get(clave_tema)
+        anterior = progreso.nivel_alcanzado if progreso else None
+        tras = L.nivel_alcanzado(n_ok, total, esperado)
+        nivel = tras if not anterior or L.NIVELES.index(tras) > L.NIVELES.index(anterior) else anterior
+        if progreso is not None:
+            progreso.nivel_alcanzado = nivel
+            progreso.repaso_recomendado = not all(r["recuperado"] for r in resultados)
+        await self.s.commit()
+        pendientes = [r["concepto"] for r in resultados if not r["recuperado"]]
+        return {"tema": {"id": tema_id, "nombre": tema["nombre"]}, "resultados": resultados,
+                "aciertos": n_ok, "total": total, "nivel_esperado": esperado, "nivel_anterior": anterior,
+                "nivel_alcanzado": nivel, "pendientes": pendientes}

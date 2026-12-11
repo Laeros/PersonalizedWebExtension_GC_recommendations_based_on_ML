@@ -12,10 +12,11 @@ from sqlalchemy.ext.asyncio import AsyncSession
 from app.core.database import get_db_session
 from app.core.security import AnonymizerService, InvalidUserIdentifierError, get_anonymizer_service
 from app.schemas.ruta import (
-    AvanzarRequest, CerrarRequest, EmparejarRequest, NivelacionRequest, RegistrarRequest, ReporteRequest,
+    AvanzarRequest, CerrarRepasoRequest, CerrarRequest, EmparejarRequest, NivelacionRequest, RegistrarRequest, ReporteRequest,
     RespuestaRequest, RetiroRequest, SesionRequest, SesionResponse, SUSRequest,
 )
 from app.core.google_auth import LoginInvalido
+from app.services import silabo_service
 from app.services.ruta_service import LoginRequerido, NoAutorizado, NoEncontrado, RutaService, SinConsentimiento
 
 router = APIRouter(prefix="/ruta", tags=["ruta"])
@@ -144,7 +145,27 @@ async def responder(req: RespuestaRequest, svc: RutaService = Depends(get_ruta_s
 async def cerrar(req: CerrarRequest, svc: RutaService = Depends(get_ruta_service),
                  x_ruta_token: Optional[str] = Header(None)) -> Dict[str, Any]:
     await _autorizado(svc, req.id_hash, x_ruta_token)
-    return await _ejecutar(svc.cerrar(req.id_hash, req.silabo_id, req.clave, req.tipo))
+    cierre = await _ejecutar(svc.cerrar(req.id_hash, req.silabo_id, req.clave, req.tipo))
+    if req.clave.startswith("tema:") and cierre["reforzar"]:
+        # El material de repaso de los conceptos fallados se prepara mientras el estudiante lee su cierre.
+        silabo_service.asegurar_repasos(req.silabo_id, req.clave.split(":", 1)[1], cierre["reforzar"])
+    return cierre
+
+
+@router.get("/{id_hash}/{silabo_id}/repaso/{tema_id}")
+async def plan_repaso(silabo_id: int, tema_id: str = Path(..., pattern=r"^[A-Za-z0-9]{1,10}$"),
+                      id_hash: str = _HASH, svc: RutaService = Depends(get_ruta_service),
+                      x_ruta_token: Optional[str] = Header(None)) -> Dict[str, Any]:
+    """Plan de repaso adaptativo de un tema: conceptos pendientes, escalón de apoyo, material y preguntas no vistas."""
+    await _autorizado(svc, id_hash, x_ruta_token)
+    return await _ejecutar(svc.plan_repaso(id_hash, silabo_id, tema_id))
+
+
+@router.post("/repaso/cerrar")
+async def cerrar_repaso(req: CerrarRepasoRequest, svc: RutaService = Depends(get_ruta_service),
+                        x_ruta_token: Optional[str] = Header(None)) -> Dict[str, Any]:
+    await _autorizado(svc, req.id_hash, x_ruta_token)
+    return await _ejecutar(svc.cerrar_repaso(req.id_hash, req.silabo_id, req.tema_id, req.preguntas))
 
 
 @router.post("/reportes")

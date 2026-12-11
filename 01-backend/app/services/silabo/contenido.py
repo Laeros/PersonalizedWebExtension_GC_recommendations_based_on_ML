@@ -93,3 +93,39 @@ def reto_unidad(prep: SilaboPreparado, unidad: dict) -> dict:
         "unidad": unidad["numero"], "caso": r["explicacion"], "preguntas": r["aceptadas"], "rechazadas": r["rechazadas"],
         "estado": "completo" if len(r["aceptadas"]) >= 2 else "contenido_limitado", "registro": r["registro"],
     }
+
+
+# --------------------------------------------------------------------------- repaso adaptativo
+
+OBJETIVO_REPASO = 4  # dos rondas de repaso con preguntas nuevas
+MINIMO_REPASO = 2
+_NIVELES = ["Recordar", "Comprender", "Aplicar", "Analizar", "Evaluar", "Crear"]
+
+_ENCARGO_REPASO = (
+    "Este material es un REPASO para un estudiante que falló preguntas sobre el concepto «{concepto}» del tema. "
+    "Ya leyó la explicación general del tema y no le bastó, así que no la repitas:\n"
+    "- \"explicacion\": explica SOLO ese concepto de otra manera, en 90 a 140 palabras: más simple, con una analogía "
+    "cotidiana o propia de la Ingeniería de Software, y nombrando el error más frecuente al aplicarlo.\n"
+    "- \"ejemplo\": un ejemplo resuelto en pasos numerados (\"1. ...\", \"2. ...\", \"3. ...\"), cada paso en una "
+    "oración.\nTodas las preguntas deben evaluar ese concepto, empezando por comprenderlo antes de aplicarlo.\n\n"
+)
+
+
+def repaso_concepto(prep: SilaboPreparado, tema: dict, concepto: str, huella: str) -> dict:
+    """Material de repaso de un concepto fallado: explicación alternativa, ejemplo por pasos y preguntas nuevas.
+
+    Se genera la primera vez que algún estudiante falla el concepto y queda en caché para todos los del sílabo.
+    Las preguntas apuntan un nivel de Bloom por debajo del esperado del tema (escalón de apoyo) y pasan por la misma
+    verificación y crítica que el resto; lo que no la supera se descarta.
+    """
+    esperado = tema.get("nivel_esperado", "Aplicar")
+    nivel = _NIVELES[max(1, _NIVELES.index(esperado) - 1)] if esperado in _NIVELES else "Comprender"
+    base = {"id": f"{tema['id']}-rp{huella}", "nombre": f"{tema['nombre']}: {concepto}", "cita": tema["cita"],
+            "conceptos": [concepto], "nivel_esperado": nivel}
+    r = _con_reparacion(prep, base, OBJETIVO_REPASO, encargo=_ENCARGO_REPASO.format(concepto=concepto))
+    return {
+        "tema": tema["id"], "concepto": concepto, "nivel": nivel, "explicacion": r["explicacion"],
+        "ejemplo": r["ejemplo"], "preguntas": r["aceptadas"], "rechazadas": r["rechazadas"],
+        "estado": "completo" if len(r["aceptadas"]) >= MINIMO_REPASO else "contenido_limitado",
+        "registro": r["registro"],
+    }

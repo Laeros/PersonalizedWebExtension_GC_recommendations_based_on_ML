@@ -126,3 +126,8 @@ button.r-pill:disabled { opacity: .5; cursor: default; }
 .r-cta { border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 8px; }
 .r-cta .r-btn.link { justify-self: center; }
 .r-source { font-size: .78rem; color: var(--muted); background: var(--sunken); border-radius: 10px; padding: 10px 12px; display: grid; gap: 2px; }
+
+/* Repaso adaptativo (PantallaRepaso). */
+.r-concept { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 8px; }
+.r-p { margin: 0; line-height: 1.6; }
+.r-warn-box { background: var(--warn-soft); border-color: #f0dca8; }

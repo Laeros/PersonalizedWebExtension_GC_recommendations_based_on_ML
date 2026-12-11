@@ -4,8 +4,9 @@ Los umbrales están marcados como provisionales: la especificación (sección 13
 """
 from __future__ import annotations
 
+import hashlib
 import re
-from datetime import date
+from datetime import date, timedelta
 from typing import Any, Iterable, Mapping, Optional
 
 NIVELES = ["Recordar", "Comprender", "Aplicar", "Analizar", "Evaluar", "Crear"]
@@ -135,4 +136,114 @@ def preguntas_de(contenido: Mapping[str, Any], tipo: str) -> list[dict]:
         return list(contenido.get("practicar", []))
     if tipo == "reto":
         return list(contenido.get("preguntas", []))
+    if tipo == "repaso":  # el repaso puede usar cualquier pregunta del tema o del material de repaso
+        return list(contenido.get("comprobar", [])) + list(contenido.get("practicar", [])) + list(contenido.get("preguntas", []))
     raise ValueError(f"tipo desconocido: {tipo}")
+
+
+# --------------------------------------------------------------------------- aprendizaje adaptativo
+#
+# Modelo del estudiante por concepto y escalera de repaso. Umbrales provisionales (sección 13).
+
+RACHA_DOMINIO = 2                        # aciertos seguidos para recuperar un concepto que se falló
+INTERVALOS_REPASO_DIAS = (1, 3, 7, 14)   # repaso espaciado de un concepto recuperado
+PREGUNTAS_POR_CONCEPTO = 2               # preguntas de cada concepto en una ronda de repaso
+
+# Escalera de apoyo: cada ronda de repaso que no recupera el concepto sube un escalón. Nunca bloquea la ruta.
+ESCALONES = {
+    1: "explicacion_alternativa",  # otra explicación del concepto, ejemplo por pasos y preguntas nuevas
+    2: "practica_guiada",          # además, preguntas con pistas graduadas y el ejemplo del tema
+    3: "ir_a_la_causa",            # además, temas prerrequisito, nivelación, lectura del sílabo y consulta humana
+}
+
+PENDIENTES = {"por_reforzar", "en_progreso"}
+
+
+def clave_repaso(tema_id: str, concepto: str) -> str:
+    """Clave del material de repaso de un concepto (cabe en contenido_ruta.clave, 40 caracteres)."""
+    huella = hashlib.sha1(concepto.strip().lower().encode("utf-8")).hexdigest()[:8]
+    return f"repaso:{tema_id}:{huella}"
+
+
+def clave_de_dominio(clave: str) -> str:
+    """Las respuestas del material de repaso cuentan para el tema al que pertenecen."""
+    if clave.startswith("repaso:"):
+        return "tema:" + clave.split(":")[1]
+    return clave
+
+
+def actualizar_dominio(previo: Optional[Mapping[str, Any]], correcta: bool, hoy: date) -> dict:
+    """Actualiza un concepto con una respuesta.
+
+    Un concepto que nunca se falló queda dominado con el primer acierto. Si se falló, hacen falta RACHA_DOMINIO
+    aciertos seguidos para recuperarlo. Un fallo lo deja por reforzar y disponible para repasar desde hoy.
+    """
+    d = {"aciertos": 0, "fallos": 0, "racha": 0, "estado": "en_progreso", "repasos": 0, "proximo_repaso": None}
+    d.update(previo or {})
+    if correcta:
+        d["aciertos"] += 1
+        d["racha"] += 1
+        if d["fallos"] == 0 or d["racha"] >= RACHA_DOMINIO or d["estado"] == "dominado":
+            d["estado"] = "dominado"
+        else:
+            d["estado"] = "en_progreso"
+    else:
+        d["fallos"] += 1
+        d["racha"] = 0
+        d["estado"] = "por_reforzar"
+        d["proximo_repaso"] = hoy
+    return d
+
+
+def cerrar_ronda(previo: Mapping[str, Any], hoy: date) -> dict:
+    """Al cerrar una ronda de repaso: si el concepto se recuperó, se programa el siguiente repaso espaciado."""
+    d = dict(previo)
+    d["repasos"] = d.get("repasos", 0) + 1
+    if d["estado"] == "dominado":
+        i = d["repasos"] - 1
+        d["proximo_repaso"] = hoy + timedelta(days=INTERVALOS_REPASO_DIAS[i]) if i < len(INTERVALOS_REPASO_DIAS) else None
+    else:
+        d["proximo_repaso"] = hoy
+    return d
+
+
+def motivo_repaso(d: Mapping[str, Any], hoy: date) -> Optional[str]:
+    """'reforzar' si el concepto está pendiente; 'espaciado' si toca recordarlo; None si no hace falta."""
+    if d["estado"] in PENDIENTES:
+        return "reforzar"
+    proximo = d.get("proximo_repaso")
+    if d["estado"] == "dominado" and d.get("fallos", 0) > 0 and proximo and proximo <= hoy:
+        return "espaciado"
+    return None
+
+
+def escalon(d: Mapping[str, Any]) -> int:
+    """Escalón de apoyo de un concepto: 1 la primera vez; sube con cada ronda que no lo recupera (máximo 3)."""
+    if d["estado"] == "dominado":
+        return 1  # repaso espaciado: solo recordar
+    return min(3, 1 + d.get("repasos", 0))
+
+
+def elegir_preguntas(conceptos: list[str], banco: list[tuple[str, Mapping[str, Any], str]], respondidas: set[str],
+                     por_concepto: int = PREGUNTAS_POR_CONCEPTO) -> list[dict]:
+    """Preguntas de una ronda de repaso: primero las que el estudiante no ha visto, para medir aprendizaje y no memoria.
+
+    `banco`: (clave de origen, pregunta, concepto) en orden de preferencia. Solo si no quedan preguntas nuevas de un
+    concepto se repiten las ya vistas, marcadas como tales.
+    """
+    elegidas: list[dict] = []
+    usadas: set[str] = set()
+    for concepto in conceptos:
+        propias = [(c, q) for c, q, k in banco if k.strip().lower() == concepto.strip().lower()]
+        nuevas = [(c, q, False) for c, q in propias if q["id"] not in respondidas]
+        vistas = [(c, q, True) for c, q in propias if q["id"] in respondidas]
+        n = 0
+        for c, q, vista in nuevas + vistas:
+            if n >= por_concepto:
+                break
+            if q["id"] in usadas:
+                continue
+            usadas.add(q["id"])
+            elegidas.append({**pregunta_publica(q, con_pistas=True), "clave": c, "concepto": concepto, "vista": vista})
+            n += 1
+    return elegidas

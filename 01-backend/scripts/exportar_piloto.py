@@ -27,6 +27,11 @@ CONSULTAS = {
                                  r.pistas_usadas, r.tiempo_ms, r.creado
                           FROM resultados_quiz r JOIN silabos s ON s.id = r.silabo_id ORDER BY r.creado""",
     "respuestas_sus": "SELECT id_hash, respuestas, puntaje, creado FROM respuestas_sus ORDER BY creado",
+    # Aprendizaje adaptativo: estado de cada concepto por estudiante y rondas de repaso (las respuestas de repaso
+    # están en resultados_quiz con tipo = 'repaso').
+    "dominio_concepto": """SELECT d.id_hash, s.codigo, d.clave, d.concepto, d.estado, d.aciertos, d.fallos, d.racha,
+                                  d.repasos, d.proximo_repaso, d.actualizado
+                           FROM dominio_concepto d JOIN silabos s ON s.id = d.silabo_id ORDER BY d.actualizado""",
     "reportes_pregunta": """SELECT r.id_hash, s.codigo, r.clave, r.pregunta_id, r.motivo, r.creado
                             FROM reportes_pregunta r JOIN silabos s ON s.id = r.silabo_id ORDER BY r.creado""",
     "telemetria_resumen": """SELECT id_hash, curso_id, tipo_evento, count(*) AS eventos, min(timestamp) AS primero,

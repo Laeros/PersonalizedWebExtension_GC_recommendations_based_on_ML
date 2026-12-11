@@ -148,3 +148,26 @@ class ReportePregunta(Base):
     creado: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
     __table_args__ = (UniqueConstraint("id_hash", "silabo_id", "pregunta_id", name="uq_reporte_unico"),)
+
+
+class DominioConcepto(Base):
+    """Modelo del estudiante por concepto (aprendizaje adaptativo).
+
+    Cada respuesta actualiza el concepto evaluado dentro de su tema. Un concepto fallado queda «por reforzar» y abre
+    la escalera de repaso; uno que se recupera se vuelve a preguntar con repaso espaciado (proximo_repaso).
+    """
+
+    __tablename__ = "dominio_concepto"
+
+    id_hash: Mapped[str] = mapped_column(String(64), _usuario_fk(), primary_key=True)
+    silabo_id: Mapped[int] = mapped_column(_silabo_fk(), primary_key=True)
+    clave: Mapped[str] = mapped_column(String(40), primary_key=True)  # tema:<id> (o nivelacion/reto)
+    concepto: Mapped[str] = mapped_column(String(200), primary_key=True)
+    aciertos: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    fallos: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    racha: Mapped[int] = mapped_column(Integer, nullable=False, default=0)  # aciertos seguidos
+    estado: Mapped[str] = mapped_column(String(20), nullable=False)  # dominado | en_progreso | por_reforzar
+    repasos: Mapped[int] = mapped_column(Integer, nullable=False, default=0)  # rondas de repaso cerradas
+    proximo_repaso: Mapped[Optional[date]] = mapped_column(Date, nullable=True)
+    actualizado: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now(), onupdate=func.now(), nullable=False)

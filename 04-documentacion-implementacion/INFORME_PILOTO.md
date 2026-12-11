@@ -13,7 +13,7 @@ Se eligieron servicios en planes gratuitos que se suspenden cuando no hay uso, d
 | Backend (FastAPI) | Render, servicio web | API de la ruta por temas, corrección de respuestas y registro de progreso |
 | Base de datos (PostgreSQL) | Neon, región AWS US East 2 | Sílabos y su contenido generado; progreso y respuestas por estudiante seudonimizado |
 | Extensión (Chrome, Manifest V3) | Instalación en modo desarrollador | Panel de la ruta dentro de Classroom |
-| Generación de contenido | Gemini, nivel gratuito | Se ejecutó antes del piloto; durante el piloto solo se usa si un estudiante sube un sílabo nuevo |
+| Generación de contenido | Gemini, nivel gratuito | Se ejecutó antes del piloto; durante el piloto se usa para los sílabos nuevos y para el material de repaso de los conceptos que los estudiantes fallan |
 
 El despliegue se define en un archivo de configuración versionado (`render.yaml`) y el código se publica desde un repositorio privado. El servidor y la base de datos se ubicaron en la misma región para reducir la latencia.
 
@@ -42,21 +42,32 @@ Se procesaron los sílabos del periodo 2025-II del VIII semestre, además de los
 
 En total se cargaron 124 temas y 176 elementos de contenido (temas, temas de nivelación y retos de unidad). Los sílabos de 2027-I se procesarán del mismo modo cuando estén disponibles.
 
-## 5. Instrumentos de medición
+## 5. Adaptación cuando el estudiante no domina un tema
 
-- **Registro de uso:** respuestas a cada pregunta (acierto, intento, pistas usadas y tiempo), avance por tema, nivel alcanzado frente al esperado y decisiones de repaso.
+El repaso no repite el mismo tema con las mismas preguntas, porque eso no enseña nada nuevo y permite aprobar memorizando. Trabaja por concepto:
+
+- **Modelo del estudiante por concepto.** Cada respuesta actualiza el concepto que evalúa la pregunta. Un concepto fallado queda «por reforzar» y para recuperarlo hacen falta dos aciertos seguidos.
+- **Otra explicación del concepto.** La primera vez que alguien falla un concepto, Gemini genera una explicación alternativa (más simple, con una analogía y el error frecuente), un ejemplo por pasos y preguntas nuevas, que pasan por la misma autocorrección. Se guarda para todos los estudiantes del sílabo.
+- **Preguntas no vistas**, para medir aprendizaje y no memoria.
+- **Escalera de apoyo** de tres escalones: otra explicación, práctica guiada con pistas e «ir a la causa» (temas prerrequisito, nivelación, lectura del sílabo y consulta a una persona). Nunca bloquea la ruta.
+- **Repaso espaciado** a los 1, 3, 7 y 14 días de recuperar un concepto, y sugerencia de repasar antes de un tema cuyos prerrequisitos quedaron por reforzar.
+
+## 6. Instrumentos de medición
+
+- **Registro de uso:** respuestas a cada pregunta (acierto, intento, pistas usadas y tiempo), avance por tema, nivel alcanzado frente al esperado, decisiones de repaso, estado de cada concepto y resultado de cada ronda de repaso. Esto permite medir cuántos estudiantes alcanzan el nivel esperado después del repaso.
 - **Cuestionario SUS:** integrado en el panel (10 afirmaciones), para la prueba de aceptación CP-UAT-01.
 - **Exportación:** un script genera archivos CSV con seudónimos para el análisis estadístico.
 
-## 6. Verificación
+## 7. Verificación
 
-- Pruebas automatizadas: 99 del backend (pipeline del sílabo, reglas de la ruta, manejo de claves de Gemini y verificación del inicio de sesión) y 12 de la extensión, todas aprobadas.
-- Recorrido completo con la extensión real en Chromium: consentimiento, registro de cursos, ruta, tema, quiz, cierre de tema, práctica, encuesta SUS y retiro.
+- Pruebas automatizadas: 126 del backend (pipeline del sílabo, reglas de la ruta y del repaso adaptativo, manejo de claves de Gemini, reanudación de la generación y verificación del inicio de sesión) y 20 de la extensión, todas aprobadas.
+- Recorridos con la extensión real en Chromium: consentimiento, registro de cursos, ruta, tema, quiz, cierre de tema, práctica, encuesta SUS y retiro; y el repaso adaptativo completo, con el material alternativo generado por Gemini en el momento.
+- Prueba con Classroom real y una cuenta institucional: inicio de sesión con Google, lectura de las tarjetas de cursos y generación de cuatro sílabos del X semestre subidos desde el panel.
 - Sobre el despliegue: el backend responde en Render y está conectado a Neon; los cursos se emparejan con sus sílabos; en producción se rechaza cualquier acceso sin inicio de sesión con Google; y la pantalla de inicio de sesión de Google se abre sin errores de configuración.
 
-## 7. Limitaciones y pendientes
+## 8. Limitaciones y pendientes
 
-- La lectura de las tarjetas de cursos y del correo se validó en una réplica de Classroom; falta confirmarla en Classroom real antes de distribuir la extensión.
-- El servidor gratuito se suspende tras 15 minutos sin uso y tarda cerca de un minuto en reactivarse; se mitiga con una consulta periódica durante el horario de clases.
+- El servidor gratuito se suspende tras 15 minutos sin uso y tarda cerca de un minuto en reactivarse. Mientras genera contenido se mantiene activo solo, y si se reinicia retoma la generación donde quedó.
 - La distribución en modo desarrollador requiere que cada estudiante cargue la extensión manualmente; la publicación en la Chrome Web Store queda como alternativa.
-- Los umbrales del nivel alcanzado y el clasificador de riesgo (entrenado con datos sintéticos) se ajustarán con los datos del piloto.
+- Los umbrales del nivel alcanzado y del repaso (aciertos para recuperar un concepto, intervalos del repaso espaciado) y el clasificador de riesgo (entrenado con datos sintéticos) se ajustarán con los datos del piloto.
+- Gemini gratuito se satura en ciertos horarios: la generación espera y reintenta, pero un sílabo nuevo puede tardar más de una hora.

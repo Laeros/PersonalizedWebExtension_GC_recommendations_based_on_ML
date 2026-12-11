@@ -43,6 +43,23 @@ export function PantallaRuta({ nav, silaboId }: { nav: Navegacion; silaboId: num
         <div className="r-box hero"><div style={{ fontWeight: 700 }}>Terminaste todos los temas disponibles.</div></div>
       )}
 
+      {(ruta.repasos?.length ?? 0) > 0 && (
+        <section className="r-box">
+          <div className="r-label">Para repasar</div>
+          {ruta.repasos!.slice(0, 4).map((r) => (
+            <button key={r.tema_id} type="button" className="r-topic" onClick={() => nav.ir({ p: 'repaso', silaboId, temaId: r.tema_id })}>
+              <span className={`r-ico ${r.motivo === 'reforzar' ? 'nivel' : 'disponible'}`}>{r.motivo === 'reforzar' ? '!' : '↻'}</span>
+              <span className="r-grow">
+                <span style={{ display: 'block', fontWeight: 600 }}>{r.nombre}</span>
+                <span className="r-small r-muted">
+                  {r.motivo === 'reforzar' ? 'Por reforzar: ' : 'Para recordar: '}{r.conceptos.slice(0, 3).join(', ')}
+                </span>
+              </span>
+            </button>
+          ))}
+        </section>
+      )}
+
       <div className="r-row r-small">
         <div className="r-grow"><div className="r-bar"><i style={{ width: `${Math.round((100 * ruta.hechos) / Math.max(1, ruta.total))}%` }} /></div></div>
         <span className="r-muted">{ruta.hechos} de {ruta.total}</span>
