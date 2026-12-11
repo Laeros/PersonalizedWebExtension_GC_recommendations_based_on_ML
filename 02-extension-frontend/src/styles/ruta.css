@@ -97,3 +97,32 @@ details.r-more[open] summary { margin-bottom: 6px; }
 .r-input { width: 100%; border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; font: inherit; background: var(--surface); color: var(--fg); }
 /* El selector de archivo nativo tiene un ancho fijo grande: sin esto desborda la tarjeta en Classroom real. */
 .r-root input[type="file"] { display: block; width: 100%; max-width: 100%; margin-top: 6px; font: inherit; font-size: .8rem; }
+
+/* Paso Aprender: el texto de Gemini dividido en piezas cortas (presentacion.ts). */
+.r-stepper { display: flex; gap: 6px; flex-wrap: wrap; }
+.r-pill { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 4px 11px 4px 5px; font-size: .8rem; font-weight: 600; color: var(--muted); }
+.r-pill-n { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: .7rem; background: var(--sunken); color: var(--muted); }
+.r-pill.cur { border-color: var(--head-bg); background: var(--accent-soft); color: var(--accent-ink); }
+.r-pill.cur .r-pill-n { background: var(--head-bg); color: #fff; }
+.r-pill.done .r-pill-n { background: var(--ok); color: #fff; }
+button.r-pill:hover:not(:disabled) { border-color: var(--head-bg); }
+button.r-pill:disabled { opacity: .5; cursor: default; }
+.r-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: -4px; }
+.r-meta span + span::before { content: "·"; margin-right: 12px; color: var(--faint); }
+.r-idea { background: var(--accent-soft); border: 1px solid #d6defc; border-radius: 14px; padding: 14px; display: grid; gap: 6px; }
+.r-idea p { margin: 0; font-size: 1rem; line-height: 1.5; font-weight: 600; color: var(--fg); }
+.r-sec { display: grid; gap: 8px; }
+.r-read p { margin: 0; line-height: 1.65; }
+.r-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.r-chip { font-size: .78rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: var(--sunken); color: var(--accent-ink); }
+.r-key { font-weight: 700; color: var(--accent-ink); }
+.r-example { border: 1px solid var(--line); border-left: 4px solid var(--ok); border-radius: 12px; padding: 12px 14px; display: grid; gap: 8px; background: #fbfcfe; }
+.r-example p { margin: 0; line-height: 1.6; }
+.r-example-head { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em; font-weight: 700; color: var(--ok); }
+.r-plant { font-style: italic; color: var(--muted); }
+.r-pasos { list-style: none; counter-reset: paso; margin: 0; padding: 0; display: grid; gap: 8px; }
+.r-pasos li { counter-increment: paso; display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; line-height: 1.55; overflow-wrap: anywhere; }
+.r-pasos li::before { content: counter(paso); width: 22px; height: 22px; border-radius: 50%; background: var(--ok-soft); color: var(--ok); font-size: .72rem; font-weight: 700; display: grid; place-items: center; }
+.r-cta { border-top: 1px solid var(--line); padding-top: 14px; display: grid; gap: 8px; }
+.r-cta .r-btn.link { justify-self: center; }
+.r-source { font-size: .78rem; color: var(--muted); background: var(--sunken); border-radius: 10px; padding: 10px 12px; display: grid; gap: 2px; }

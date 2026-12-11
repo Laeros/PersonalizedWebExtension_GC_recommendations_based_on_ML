@@ -55,7 +55,7 @@ try {
   await foto('mi-ruta');
 
   await panel().getByRole('button', { name: 'Continuar' }).click();
-  await panel().getByText('Paso 1 · Aprender').waitFor({ timeout: 15_000 });
+  await panel().getByText('La idea en una frase').waitFor({ timeout: 15_000 });
   await foto('tema');
 
   await panel().getByRole('button', { name: 'Comprobar lo aprendido' }).click();
