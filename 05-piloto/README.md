@@ -119,7 +119,9 @@ Antes de entregarla, pruébala con tu propia cuenta en classroom.google.com: que
   .venv\Scripts\python -m scripts.exportar_piloto --env .env.produccion ../05-piloto/exportaciones/<fecha>
   ```
 
-  Genera `participantes.csv`, `cursos_estudiante.csv`, `progreso_tema.csv`, `resultados_quiz.csv`, `respuestas_sus.csv`, `reportes_pregunta.csv` y `telemetria_resumen.csv`, solo con seudónimos.
+  Genera `participantes.csv`, `cursos_estudiante.csv`, `progreso_tema.csv`, `resultados_quiz.csv`, `dominio_concepto.csv`, `respuestas_sus.csv`, `reportes_pregunta.csv` y `telemetria_resumen.csv`, solo con seudónimos. También `consumo_gemini.csv` y `consumo_gemini_por_modelo.csv`: tokens de entrada, salida y razonamiento que Gemini informó al generar cada sílabo (estructura, temas, nivelación, retos y repaso), para calcular el costo real por sílabo con la tarifa de cada modelo. Solo hay datos de lo generado desde el 2026-12-13.
+
+- **Límites de Neon (plan gratuito).** Lo que más se gasta es la **transferencia de salida** (5 GB al mes), no el almacenamiento (la base pesa unos 2 MB). En diciembre de 2026 se llegó al 90 % durante las pruebas: cada consulta del estado de un sílabo en generación (el panel la repetía cada 5 s) descargaba el documento completo del sílabo, y abrir «Mi ruta» descargaba todo el contenido del curso (unos 250 KB). Desde el 2026-12-13 esas consultas traen solo lo que se muestra y el panel consulta cada 15 s. El uso se ve en la consola de Neon, en *Usage*; el contador se reinicia cada mes. Durante una generación larga, no dejes Classroom abierto en «Mis cursos» si no hace falta.
 
 ## Sílabos cargados
 

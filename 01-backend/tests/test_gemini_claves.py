@@ -101,3 +101,41 @@ def test_ningun_mensaje_de_error_contiene_la_clave(monkeypatch):
                                           ("con espacio " * 3, False), ("", False)])
 def test_formato_de_clave(clave, valida):
     assert gemini.clave_con_formato_valido(clave) is valida
+
+
+# --------------------------------------------------------------------------- consumo de tokens
+
+USO = {"promptTokenCount": 1200, "candidatesTokenCount": 300, "thoughtsTokenCount": 50, "totalTokenCount": 1550}
+OK_CON_USO = {**OK, "usageMetadata": USO}
+
+
+def test_se_suman_los_tokens_de_cada_llamada_por_modelo(monkeypatch):
+    simular(monkeypatch, lambda c, m: (503, {}) if m == gemini.MODELO_GENERADOR else (200, OK_CON_USO))
+    consumo = gemini.Consumo()
+
+    def dos_llamadas():
+        gemini.generar_json("p", {})
+        gemini.generar_json("p", {}, modelo=gemini.MODELO_REVISOR)
+
+    gemini.medir(consumo, dos_llamadas)
+    d = consumo.a_dict()
+    assert (d["llamadas"], d["entrada"], d["salida"], d["pensamiento"]) == (2, 2400, 600, 100)
+    assert d["fallidas"] == 2  # los dos 503 del generador antes de pasar al siguiente modelo de la cadena
+    assert d["por_modelo"]["gemini-3.6-flash"] == {"llamadas": 1, "entrada": 1200, "salida": 300, "pensamiento": 50}
+    assert d["por_modelo"][gemini.MODELO_REVISOR]["llamadas"] == 1
+
+
+def test_los_tokens_se_cuentan_aunque_la_respuesta_no_traiga_json(monkeypatch):
+    malo = {"candidates": [{"content": {"parts": [{"text": "no es json"}]}}], "usageMetadata": USO}
+    simular(monkeypatch, lambda c, m: (200, malo))
+    consumo = gemini.Consumo()
+    with pytest.raises(gemini.ErrorGemini):
+        gemini.medir(consumo, gemini.generar_json, "p", {}, modelo=gemini.MODELO_REVISOR)
+    assert consumo.llamadas == 4 and consumo.entrada == 4 * 1200  # 2 intentos × 2 modelos de la cadena
+
+
+def test_sin_medicion_activa_no_se_registra_nada(monkeypatch):
+    simular(monkeypatch, lambda c, m: (200, OK_CON_USO))
+    consumo = gemini.Consumo()
+    gemini.generar_json("p", {})
+    assert consumo.llamadas == 0

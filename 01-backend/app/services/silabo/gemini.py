@@ -15,6 +15,7 @@ import os
 import re
 import time
 from contextvars import ContextVar
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Callable, TypeVar
 
@@ -93,6 +94,64 @@ def con_clave(clave: str | None, funcion: Callable[..., T], *args: Any, **kwargs
         _clave_estudiante.reset(token)
 
 
+@dataclass
+class Consumo:
+    """Tokens que Gemini informa en `usageMetadata`, para medir el costo real de generar cada elemento.
+
+    `fallidas` cuenta los intentos sin respuesta útil (saturación, límite por minuto, tiempo agotado): no consumen
+    tokens, pero muestran cuánto se esperó a Gemini.
+    """
+    llamadas: int = 0
+    fallidas: int = 0
+    entrada: int = 0
+    salida: int = 0
+    pensamiento: int = 0
+    por_modelo: dict[str, dict[str, int]] = field(default_factory=dict)
+
+    def sumar(self, modelo: str, uso: dict) -> None:
+        fila = self.por_modelo.setdefault(modelo, {"llamadas": 0, "entrada": 0, "salida": 0, "pensamiento": 0})
+        valores = {"entrada": int(uso.get("promptTokenCount") or 0),
+                   "salida": int(uso.get("candidatesTokenCount") or 0),
+                   "pensamiento": int(uso.get("thoughtsTokenCount") or 0)}
+        self.llamadas += 1
+        fila["llamadas"] += 1
+        for k, v in valores.items():
+            setattr(self, k, getattr(self, k) + v)
+            fila[k] += v
+
+    def a_dict(self) -> dict:
+        return {"llamadas": self.llamadas, "fallidas": self.fallidas, "entrada": self.entrada, "salida": self.salida,
+                "pensamiento": self.pensamiento, "por_modelo": self.por_modelo}
+
+
+# Acumulador de la tarea en curso (por hilo/tarea, como la clave del estudiante).
+_consumo: ContextVar[Consumo | None] = ContextVar("consumo_gemini", default=None)
+
+
+def medir(consumo: Consumo, funcion: Callable[..., T], *args: Any, **kwargs: Any) -> T:
+    """Ejecuta `funcion` sumando en `consumo` los tokens de todas las llamadas a Gemini que haga.
+
+    El mismo `consumo` puede pasarse en varios reintentos: así se cuentan también los tokens de un intento que falló.
+    """
+    token = _consumo.set(consumo)
+    try:
+        return funcion(*args, **kwargs)
+    finally:
+        _consumo.reset(token)
+
+
+def _anotar_uso(modelo: str, uso: dict | None) -> None:
+    consumo = _consumo.get()
+    if consumo is not None:
+        consumo.sumar(modelo, uso or {})
+
+
+def _anotar_fallo() -> None:
+    consumo = _consumo.get()
+    if consumo is not None:
+        consumo.fallidas += 1
+
+
 def _claves() -> list[str]:
     propia = _clave_estudiante.get()
     if propia:
@@ -169,13 +228,19 @@ def _llamar(prompt: str, esquema: dict, modelo: str, clave: str, sistema: str | 
             r = httpx.post(_URL.format(modelo=modelo), headers={"x-goog-api-key": clave}, json=cuerpo, timeout=timeout)
         except httpx.TimeoutException:
             ultimo_error = "tiempo de espera agotado"
+            _anotar_fallo()
             continue
         except httpx.TransportError as e:  # conexión reiniciada o caída: se reintenta como un 503
             ultimo_error = f"error de red ({type(e).__name__})"
+            _anotar_fallo()
             time.sleep(min(60, 10 * (intento + 1)))
             continue
+        if r.status_code != 200:
+            _anotar_fallo()
         if r.status_code == 200:
             datos = r.json()
+            # Los tokens se cobran aunque la respuesta no traiga un JSON válido: se anotan antes de leerla.
+            _anotar_uso(modelo, datos.get("usageMetadata"))
             try:
                 partes = datos["candidates"][0]["content"]["parts"]
                 texto = "".join(p.get("text", "") for p in partes if not p.get("thought"))

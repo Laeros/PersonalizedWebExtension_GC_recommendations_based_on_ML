@@ -48,8 +48,9 @@ class Generador:
         if ruta.exists():
             return True
         inicio = time.time()
+        consumo = gemini.Consumo()
         try:
-            datos = funcion()
+            datos = gemini.medir(consumo, funcion)
         except Exception as e:  # cuota, red, JSON inválido: se registra y se sigue
             self.log(f"FALLO {nombre}: {type(e).__name__}: {str(e)[:300]}")
             with (self.salida / "errores.log").open("a", encoding="utf-8") as f:
@@ -57,6 +58,7 @@ class Generador:
             return False
         if isinstance(datos, dict):
             datos["segundos"] = round(time.time() - inicio)
+            datos["consumo"] = consumo.a_dict()
         self.guardar(ruta, datos)
         n = len(datos.get("comprobar", datos.get("preguntas", []))) if isinstance(datos, dict) else 0
         self.log(f"ok {nombre}: {n} preguntas, estado {datos.get('estado') if isinstance(datos, dict) else '-'}, "
@@ -74,8 +76,9 @@ class Generador:
         if not ruta_curso.exists():
             self.log(f"== {pdf.name}: generando estructura de {md.codigo}")
             inicio = time.time()
+            consumo = gemini.Consumo()
             try:
-                estructura, registro = generar_estructura(prep)
+                estructura, registro = gemini.medir(consumo, generar_estructura, prep)
             except Exception as e:
                 self.log(f"FALLO estructura {md.codigo}: {type(e).__name__}: {str(e)[:300]}")
                 return
@@ -87,6 +90,7 @@ class Generador:
                 "competencias_previas": md.competencias_previas, "lectura": None, "hash_texto": prep.hash_texto,
                 "unidades": estructura["unidades"], "autocorreccion_estructura": registro.__dict__,
                 "modelo_estructura": gemini.ultimo_modelo_usado, "segundos_estructura": round(time.time() - inicio),
+                "consumo_estructura": consumo.a_dict(),
             })
             temas = sum(len(u["temas"]) for u in estructura["unidades"])
             self.log(f"ok estructura {md.codigo}: {temas} temas en {len(estructura['unidades'])} unidades, "

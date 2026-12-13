@@ -7,7 +7,8 @@ import { ClaveGemini } from './ClaveGemini';
 import type { Navegacion } from './PanelRuta';
 
 const CACHE_KEY = 'ruta.cursosClassroom';
-const INTERVALO_MS = 5000;
+// La generación tarda más de 10 min: consultar más seguido solo gasta transferencia de la base de datos.
+const INTERVALO_MS = 15_000;
 
 async function cursosClassroom(enInicio: boolean): Promise<CursoClassroom[]> {
   let guardados: CursoClassroom[] = [];

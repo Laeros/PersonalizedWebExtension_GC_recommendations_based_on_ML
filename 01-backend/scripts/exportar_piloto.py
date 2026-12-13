@@ -14,6 +14,11 @@ import os
 import sys
 from pathlib import Path
 
+_ELEMENTOS_CON_CONSUMO = """WITH elementos AS (
+        SELECT silabo_id, tipo, datos->'consumo' AS c FROM contenido_ruta WHERE datos ? 'consumo'
+        UNION ALL
+        SELECT id, 'estructura', datos->'consumo_estructura' FROM silabos WHERE datos ? 'consumo_estructura')"""
+
 CONSULTAS = {
     "participantes": """SELECT u.id_hash, u.fecha_registro, p.consentimiento_version, p.consentimiento_fecha,
                                (SELECT count(*) FROM sesiones_extension x WHERE x.id_hash = u.id_hash) AS sesiones
@@ -34,7 +39,25 @@ CONSULTAS = {
                            FROM dominio_concepto d JOIN silabos s ON s.id = d.silabo_id ORDER BY d.actualizado""",
     "reportes_pregunta": """SELECT r.id_hash, s.codigo, r.clave, r.pregunta_id, r.motivo, r.creado
                             FROM reportes_pregunta r JOIN silabos s ON s.id = r.silabo_id ORDER BY r.creado""",
-    "telemetria_resumen": """SELECT id_hash, curso_id, tipo_evento, count(*) AS eventos, min(timestamp) AS primero,
+    # Costo de la IA: tokens que Gemini informó al generar cada elemento (estructura del sílabo, temas, nivelación,
+    # retos y material de repaso). Solo hay datos de lo generado desde que se registra el consumo (2026-12-13).
+    "consumo_gemini": f"""{_ELEMENTOS_CON_CONSUMO}
+                          SELECT s.codigo, s.nombre AS curso, s.periodo, e.tipo, count(*) AS elementos,
+                                 sum((e.c->>'llamadas')::int) AS llamadas, sum((e.c->>'fallidas')::int) AS fallidas,
+                                 sum((e.c->>'entrada')::bigint) AS tokens_entrada,
+                                 sum((e.c->>'salida')::bigint) AS tokens_salida,
+                                 sum((e.c->>'pensamiento')::bigint) AS tokens_pensamiento
+                          FROM elementos e JOIN silabos s ON s.id = e.silabo_id
+                          GROUP BY s.codigo, s.nombre, s.periodo, e.tipo ORDER BY s.codigo, e.tipo""",
+    "consumo_gemini_por_modelo": f"""{_ELEMENTOS_CON_CONSUMO}
+                          SELECT s.codigo, m.key AS modelo, sum((m.value->>'llamadas')::int) AS llamadas,
+                                 sum((m.value->>'entrada')::bigint) AS tokens_entrada,
+                                 sum((m.value->>'salida')::bigint) AS tokens_salida,
+                                 sum((m.value->>'pensamiento')::bigint) AS tokens_pensamiento
+                          FROM elementos e JOIN silabos s ON s.id = e.silabo_id,
+                               jsonb_each(e.c->'por_modelo') AS m
+                          GROUP BY s.codigo, m.key ORDER BY s.codigo, m.key""",
+    "telemetria_resumen":"""SELECT id_hash, curso_id, tipo_evento, count(*) AS eventos, min(timestamp) AS primero,
                                     max(timestamp) AS ultimo
                              FROM telemetria_logs GROUP BY id_hash, curso_id, tipo_evento ORDER BY id_hash""",
 }

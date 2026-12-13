@@ -128,18 +128,27 @@ async def test_la_cuota_agotada_no_se_reintenta(monkeypatch):
     assert len(intentos) == 1
 
 
-class _SilaboFalso:
+class _FilaEstado:
+    """Lo que devuelve la consulta ligera del estado (los campos se calculan en PostgreSQL)."""
+
     def __init__(self, estado, datos):
-        self.id, self.nombre, self.codigo, self.periodo = 8, "Curso", "3.10.5.21", "2026-II"
-        self.estado, self.datos = estado, datos
+        self._fila = {"id": 8, "nombre": "Curso", "codigo": "3.10.5.21", "periodo": "2026-II", "estado": estado,
+                      "motivo": datos.get("motivo"), "avance": datos.get("avance"),
+                      "tiene_preparacion": "preparacion" in datos, "temas": 0, "unidades": 0}
+
+    def mappings(self):
+        return self
+
+    def first(self):
+        return self._fila
 
 
 class _SesionConSilabo:
-    def __init__(self, silabo):
-        self._silabo = silabo
+    def __init__(self, fila):
+        self._fila = fila
 
-    async def get(self, _modelo, _id):
-        return self._silabo
+    async def execute(self, _consulta):
+        return self._fila
 
 
 @pytest.mark.parametrize("estado,en_curso,datos,retoma", [
@@ -153,6 +162,6 @@ async def test_consultar_el_estado_retoma_una_generacion_huerfana(monkeypatch, e
     monkeypatch.setattr(silabo_service, "_EN_CURSO", set(en_curso))
     monkeypatch.setattr(silabo_service, "_lanzar", lanzados.append)
 
-    r = await silabo_service.estado_silabo(_SesionConSilabo(_SilaboFalso(estado, datos)), 8)
+    r = await silabo_service.estado_silabo(_SesionConSilabo(_FilaEstado(estado, datos)), 8)
     assert r["estado"] == estado
     assert lanzados == ([8] if retoma else [])

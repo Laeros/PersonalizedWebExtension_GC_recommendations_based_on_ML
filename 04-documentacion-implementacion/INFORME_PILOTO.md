@@ -57,10 +57,11 @@ El repaso no repite el mismo tema con las mismas preguntas, porque eso no enseñ
 - **Registro de uso:** respuestas a cada pregunta (acierto, intento, pistas usadas y tiempo), avance por tema, nivel alcanzado frente al esperado, decisiones de repaso, estado de cada concepto y resultado de cada ronda de repaso. Esto permite medir cuántos estudiantes alcanzan el nivel esperado después del repaso.
 - **Cuestionario SUS:** integrado en el panel (10 afirmaciones), para la prueba de aceptación CP-UAT-01.
 - **Exportación:** un script genera archivos CSV con seudónimos para el análisis estadístico.
+- **Costo de la IA:** cada elemento generado guarda los tokens que Gemini informa en cada llamada (entrada, salida y razonamiento, por modelo) y los intentos fallidos por saturación. Así se mide el costo real de generar un sílabo y del material de repaso, base del análisis de escalabilidad: el costo de la IA crece con los sílabos distintos, no con los estudiantes.
 
 ## 7. Verificación
 
-- Pruebas automatizadas: 126 del backend (pipeline del sílabo, reglas de la ruta y del repaso adaptativo, manejo de claves de Gemini, reanudación de la generación y verificación del inicio de sesión) y 20 de la extensión, todas aprobadas.
+- Pruebas automatizadas: 129 del backend (pipeline del sílabo, reglas de la ruta y del repaso adaptativo, manejo de claves de Gemini, reanudación de la generación y verificación del inicio de sesión) y 20 de la extensión, todas aprobadas.
 - Recorridos con la extensión real en Chromium: consentimiento, registro de cursos, ruta, tema, quiz, cierre de tema, práctica, encuesta SUS y retiro; y el repaso adaptativo completo, con el material alternativo generado por Gemini en el momento.
 - Prueba con Classroom real y una cuenta institucional: inicio de sesión con Google, lectura de las tarjetas de cursos y generación de cuatro sílabos del X semestre subidos desde el panel.
 - Sobre el despliegue: el backend responde en Render y está conectado a Neon; los cursos se emparejan con sus sílabos; en producción se rechaza cualquier acceso sin inicio de sesión con Google; y la pantalla de inicio de sesión de Google se abre sin errores de configuración.
@@ -71,3 +72,4 @@ El repaso no repite el mismo tema con las mismas preguntas, porque eso no enseñ
 - La distribución en modo desarrollador requiere que cada estudiante cargue la extensión manualmente; la publicación en la Chrome Web Store queda como alternativa.
 - Los umbrales del nivel alcanzado y del repaso (aciertos para recuperar un concepto, intervalos del repaso espaciado) y el clasificador de riesgo (entrenado con datos sintéticos) se ajustarán con los datos del piloto.
 - Gemini gratuito se satura en ciertos horarios: la generación espera y reintenta, pero un sílabo nuevo puede tardar más de una hora.
+- El plan gratuito de Neon limita la transferencia de salida a 5 GB al mes. Durante las pruebas previas se llegó al 90 %, porque algunas consultas frecuentes descargaban documentos completos; se redujeron para traer solo lo que el panel muestra. Para una institución completa harían falta planes de pago (sección de escalabilidad).

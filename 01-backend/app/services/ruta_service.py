@@ -5,6 +5,7 @@ import hashlib
 import hmac
 import logging
 import secrets
+from dataclasses import dataclass
 from datetime import date
 from functools import lru_cache
 from pathlib import Path
@@ -18,8 +19,8 @@ from app.core.config import settings
 from app.core.google_auth import LoginInvalido, correo_verificado
 from app.core.security import AnonymizerService
 from app.models.ruta import (
-    ContenidoRuta, CursoEstudiante, DominioConcepto, Participante, ProgresoTema, ReportePregunta, RespuestaSUS, ResultadoQuiz,
-    SesionExtension, Silabo,
+    SQL_DATOS_LIGEROS, SQL_TEMAS, SQL_TIENE_PREPARACION, SQL_UNIDADES, ContenidoRuta, CursoEstudiante, DominioConcepto,
+    Participante, ProgresoTema, ReportePregunta, RespuestaSUS, ResultadoQuiz, SesionExtension, Silabo,
 )
 from app.models.telemetry import TelemetriaLog
 from app.models.user import UsuarioAnonimizado
@@ -30,6 +31,29 @@ logger = logging.getLogger(__name__)
 
 RUTA_MALLA = Path(__file__).resolve().parents[3] / "00-especificaciones" / "Malla" / "malla-ingenieria-software-plan21.json"
 PASOS = ("aprender", "comprobar", "practicar")
+
+
+@dataclass
+class SilaboLigero:
+    """Un sílabo sin el texto de su preparación ni el registro de la generación (lo que la ruta no necesita)."""
+    id: int
+    codigo: str
+    nombre: str
+    periodo: str
+    tipo: str
+    estado: str
+    datos: dict
+    tiene_preparacion: bool
+
+
+@dataclass
+class ResumenContenido:
+    """Lo que la ruta muestra de un elemento generado, sin sus preguntas ni su explicación."""
+    clave: str
+    tipo: str
+    estado: str
+    titulo: str
+    origen: str
 
 
 class NoEncontrado(LookupError):
@@ -147,11 +171,14 @@ class RutaService:
                                   .where(RespuestaSUS.id_hash == id_hash))).scalar_one()
         return n > 0
 
-    async def _silabo(self, silabo_id: int) -> Silabo:
-        silabo = await self.s.get(Silabo, silabo_id)
-        if silabo is None:
+    async def _silabo(self, silabo_id: int) -> SilaboLigero:
+        fila = (await self.s.execute(select(
+            Silabo.id, Silabo.codigo, Silabo.nombre, Silabo.periodo, Silabo.tipo, Silabo.estado,
+            SQL_DATOS_LIGEROS.label("datos"), SQL_TIENE_PREPARACION.label("tiene_preparacion"),
+        ).where(Silabo.id == silabo_id))).mappings().first()
+        if fila is None:
             raise NoEncontrado("sílabo")
-        return silabo
+        return SilaboLigero(**fila)
 
     async def emparejar(self, nombres: list[str]) -> list[dict]:
         """Empareja los nombres de las tarjetas de Classroom con la malla y con los sílabos en caché."""
@@ -162,12 +189,12 @@ class RutaService:
             silabo = None
             if m:
                 fila = (await self.s.execute(
-                    select(Silabo).where(Silabo.codigo == m.codigo).order_by(Silabo.periodo.desc(), Silabo.id.desc())
-                )).scalars().first()
+                    select(Silabo.id, Silabo.periodo, Silabo.estado, Silabo.tipo, SQL_TEMAS.label("temas"),
+                           SQL_UNIDADES.label("unidades"))
+                    .where(Silabo.codigo == m.codigo).order_by(Silabo.periodo.desc(), Silabo.id.desc())
+                )).mappings().first()
                 if fila:
-                    silabo = {"id": fila.id, "periodo": fila.periodo, "estado": fila.estado, "tipo": fila.tipo,
-                              "temas": sum(len(u["temas"]) for u in fila.datos["unidades"]),
-                              "unidades": len(fila.datos["unidades"])}
+                    silabo = dict(fila)
             salida.append({"nombre_classroom": nombre, "codigo": m.codigo if m else None,
                            "nombre_malla": m.nombre if m else None, "silabo": silabo})
         return salida
@@ -200,29 +227,42 @@ class RutaService:
         return {f.clave: f for f in filas}
 
     async def mis_cursos(self, id_hash: str) -> list[dict]:
-        filas = (await self.s.execute(select(CursoEstudiante, Silabo).join(Silabo, Silabo.id == CursoEstudiante.silabo_id)
-                                      .where(CursoEstudiante.id_hash == id_hash))).all()
+        filas = (await self.s.execute(
+            select(CursoEstudiante.curso_classroom, Silabo.id, Silabo.codigo, Silabo.nombre, Silabo.periodo,
+                   SQL_TEMAS.label("temas"))
+            .join(Silabo, Silabo.id == CursoEstudiante.silabo_id).where(CursoEstudiante.id_hash == id_hash))).all()
         salida = []
-        for curso, silabo in filas:
-            progreso = await self._progreso(id_hash, silabo.id)
-            total = sum(len(u["temas"]) for u in silabo.datos["unidades"])
+        for curso_classroom, silabo_id, codigo, nombre, periodo, total in filas:
+            progreso = await self._progreso(id_hash, silabo_id)
             hechos = sum(1 for k, p in progreso.items() if k.startswith("tema:") and p.estado in L.HECHO)
-            salida.append({"silabo_id": silabo.id, "codigo": silabo.codigo, "nombre": silabo.nombre,
-                           "periodo": silabo.periodo, "curso_classroom": curso.curso_classroom,
+            salida.append({"silabo_id": silabo_id, "codigo": codigo, "nombre": nombre,
+                           "periodo": periodo, "curso_classroom": curso_classroom,
                            "temas": total, "hechos": hechos})
         return salida
 
     # ------------------------------------------------------------------ ruta y contenido
 
-    async def _contenidos(self, silabo_id: int) -> dict[str, ContenidoRuta]:
-        filas = (await self.s.execute(select(ContenidoRuta).where(ContenidoRuta.silabo_id == silabo_id))).scalars().all()
+    async def _contenidos(self, silabo_id: int, claves: set[str]) -> dict[str, ContenidoRuta]:
+        """Elementos completos (con preguntas), solo los pedidos: un sílabo entero pesa unos 250 KB."""
+        if not claves:
+            return {}
+        filas = (await self.s.execute(select(ContenidoRuta).where(
+            ContenidoRuta.silabo_id == silabo_id, ContenidoRuta.clave.in_(claves)))).scalars().all()
         return {f.clave: f for f in filas}
+
+    async def _resumen_contenidos(self, silabo_id: int) -> dict[str, ResumenContenido]:
+        filas = (await self.s.execute(select(
+            ContenidoRuta.clave, ContenidoRuta.tipo, ContenidoRuta.estado,
+            func.coalesce(ContenidoRuta.datos["titulo"].astext, "").label("titulo"),
+            func.coalesce(ContenidoRuta.datos["origen"].astext, "").label("origen"),
+        ).where(ContenidoRuta.silabo_id == silabo_id))).mappings().all()
+        return {f["clave"]: ResumenContenido(**f) for f in filas}
 
     async def ruta(self, id_hash: str, silabo_id: int, hoy: Optional[date] = None) -> dict:
         silabo = await self._silabo(silabo_id)
         curso = await self._curso(id_hash, silabo_id)
         progreso = await self._progreso(id_hash, silabo_id)
-        contenidos = await self._contenidos(silabo_id)
+        contenidos = await self._resumen_contenidos(silabo_id)
         unidades = silabo.datos["unidades"]
         estados = L.estados_temas(unidades, {k: p.estado for k, p in progreso.items()})
         semana = L.semana_actual(curso.fecha_inicio, hoy or date.today())
@@ -251,7 +291,7 @@ class RutaService:
                 continue
             nid = clave.split(":", 1)[1]
             p = progreso.get(clave)
-            nivelacion.append({"id": nid, "titulo": c.datos["titulo"], "origen": c.datos["origen"],
+            nivelacion.append({"id": nid, "titulo": c.titulo, "origen": c.origen,
                                "eleccion": curso.nivelacion.get(nid, "claro"),
                                "estado": p.estado if p else "pendiente"})
         hechos = sum(1 for e in estados.values() if e in ("completado", "saltado"))
@@ -454,7 +494,7 @@ class RutaService:
         await self.s.execute(stmt.on_conflict_do_update(
             index_elements=["id_hash", "silabo_id", "clave", "concepto"], set_=valores))
 
-    async def repasos_pendientes(self, id_hash: str, silabo_id: int, silabo: Silabo, hoy: date) -> list[dict]:
+    async def repasos_pendientes(self, id_hash: str, silabo_id: int, silabo: SilaboLigero, hoy: date) -> list[dict]:
         """Temas con conceptos por reforzar o con un repaso espaciado que ya toca, para «Para repasar» en la ruta."""
         nombres = {f"tema:{t['id']}": t["nombre"] for t in L.temas_en_orden(silabo.datos["unidades"])}
         por_tema: dict[str, dict] = {}
@@ -485,10 +525,11 @@ class RutaService:
         pendientes = [(k, d, L.motivo_repaso(d, hoy)) for k, d in dominio.items() if L.motivo_repaso(d, hoy)]
         pendientes.sort(key=lambda x: (x[2] != "reforzar", -x[1]["fallos"]))
 
-        contenidos = await self._contenidos(silabo_id)
+        resumen = await self._resumen_contenidos(silabo_id)
+        contenidos = await self._contenidos(silabo_id, {L.clave_repaso(tema_id, k) for k, _, _ in pendientes})
         reforzar = [k for k, _, m in pendientes if m == "reforzar"]
         faltan = [k for k in reforzar if L.clave_repaso(tema_id, k) not in contenidos]
-        if faltan and "preparacion" in silabo.datos:  # sin preparación guardada no se puede pedir a Gemini
+        if faltan and silabo.tiene_preparacion:  # sin preparación guardada no se puede pedir a Gemini
             silabo_service.asegurar_repasos(silabo_id, tema_id, faltan)
 
         retiradas = set(await self._retiradas(silabo_id, clave_tema))
@@ -524,8 +565,8 @@ class RutaService:
         preguntas = L.elegir_preguntas([x["concepto"] for x in conceptos_salida], banco, respondidas)
 
         nombres = {t["id"]: t["nombre"] for t in L.temas_en_orden(silabo.datos["unidades"])}
-        nivelacion = [{"id": k.split(":", 1)[1], "titulo": v.datos.get("titulo", "")}
-                      for k, v in sorted(contenidos.items()) if v.tipo == "nivelacion"]
+        nivelacion = [{"id": k.split(":", 1)[1], "titulo": v.titulo}
+                      for k, v in sorted(resumen.items()) if v.tipo == "nivelacion"]
         return {
             "tema": {"id": tema_id, "nombre": tema["nombre"], "nivel_esperado": tema["nivel_esperado"],
                      "explicacion": c.datos.get("explicacion", ""), "ejemplo": c.datos.get("ejemplo", "")},
@@ -550,7 +591,7 @@ class RutaService:
         ultima = {f.pregunta_id: f for f in filas}
         if not ultima:
             raise ValueError("Responde al menos una pregunta antes de cerrar el repaso.")
-        contenidos = await self._contenidos(silabo_id)
+        contenidos = await self._contenidos(silabo_id, {f.clave for f in ultima.values()})
         por_concepto: dict[str, list[bool]] = {}
         for pid, f in ultima.items():
             c = contenidos.get(f.clave)

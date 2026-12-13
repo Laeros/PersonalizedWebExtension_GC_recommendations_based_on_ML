@@ -7,7 +7,7 @@ from datetime import date, datetime
 from typing import Any, Dict, Optional
 
 from sqlalchemy import (
-    BigInteger, Boolean, Date, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint, func,
+    BigInteger, Boolean, Date, DateTime, Float, ForeignKey, Integer, String, Text, UniqueConstraint, func, literal_column,
 )
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import Mapped, mapped_column
@@ -41,6 +41,18 @@ class Silabo(Base):
     creado: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), nullable=False)
 
     __table_args__ = (UniqueConstraint("institucion", "codigo", "periodo", "hash_texto", name="uq_silabo_identidad"),)
+
+
+# Consultas ligeras sobre `silabos.datos`. El documento completo pesa 15-25 KB, sobre todo por el texto del sílabo
+# (`preparacion`), que solo necesita la generación. Neon cobra la transferencia de salida, así que lo que se consulta
+# a menudo (estado, Mis cursos, la ruta) se calcula dentro de PostgreSQL y solo viaja lo que se muestra.
+_UNIDADES = "coalesce(silabos.datos->'unidades', '[]'::jsonb)"
+SQL_UNIDADES = literal_column(f"jsonb_array_length({_UNIDADES})", Integer)
+SQL_TEMAS = literal_column(
+    f"(SELECT coalesce(sum(jsonb_array_length(u->'temas')), 0) FROM jsonb_array_elements({_UNIDADES}) AS u)", Integer)
+SQL_DATOS_LIGEROS = literal_column(
+    "(silabos.datos - ARRAY['preparacion', 'autocorreccion', 'consumo_estructura']::text[])", JSONB)
+SQL_TIENE_PREPARACION = literal_column("(silabos.datos->'preparacion') IS NOT NULL", Boolean)
 
 
 class ContenidoRuta(Base):

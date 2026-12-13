@@ -16,13 +16,14 @@ from dataclasses import asdict
 from pathlib import Path
 from typing import Any, Optional
 
-from sqlalchemy import func, select
+from sqlalchemy import bindparam, func, select, update
+from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.dialects.postgresql import insert as pg_insert
 from sqlalchemy.ext.asyncio import AsyncSession
 from starlette.concurrency import run_in_threadpool
 
 from app.core.database import SessionLocal
-from app.models.ruta import ContenidoRuta, Silabo
+from app.models.ruta import SQL_TEMAS, SQL_TIENE_PREPARACION, SQL_UNIDADES, ContenidoRuta, Silabo
 from app.services.ruta_logica import clave_repaso
 from app.services.ruta_service import get_malla
 from app.services.silabo import gemini
@@ -58,6 +59,8 @@ async def cargar_semilla(session: AsyncSession, dir_curso: Path, institucion: st
     curso = json.loads((dir_curso / "curso.json").read_text(encoding="utf-8"))
     datos = {k: curso[k] for k in ("unidades", "competencias_previas", "prerrequisitos", "lectura")}
     datos["autocorreccion"] = curso.get("autocorreccion_estructura", {})
+    if curso.get("consumo_estructura"):
+        datos["consumo_estructura"] = curso["consumo_estructura"]
     stmt = pg_insert(Silabo).values(institucion=institucion, codigo=curso["codigo"], periodo=curso["periodo"],
                                     hash_texto=curso["hash_texto"], nombre=curso["nombre"], tipo=curso["tipo"],
                                     estado="listo", version_pipeline=VERSION_PIPELINE, datos=datos)
@@ -148,15 +151,14 @@ async def preparar_reanudacion(session: AsyncSession, silabo_id: int) -> None:
 
 
 async def _actualizar(silabo_id: int, **cambios: Any) -> None:
+    """Cambia el estado y mezcla claves en `datos` sin descargar el documento (se escribe con `||` en PostgreSQL)."""
+    valores: dict[str, Any] = {}
+    if "estado" in cambios:
+        valores["estado"] = cambios.pop("estado")
+    if cambios:
+        valores["datos"] = Silabo.datos.op("||", return_type=JSONB)(bindparam("cambios", cambios, type_=JSONB))
     async with SessionLocal() as s:
-        silabo = await s.get(Silabo, silabo_id)
-        datos = dict(silabo.datos)
-        for k, v in cambios.items():
-            if k == "estado":
-                silabo.estado = v
-            else:
-                datos[k] = v
-        silabo.datos = datos
+        await s.execute(update(Silabo).where(Silabo.id == silabo_id).values(**valores))
         await s.commit()
 
 
@@ -196,14 +198,16 @@ async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] =
             datos = dict(silabo.datos)
         prep = _prep_de_dict(datos["preparacion"])
 
-        def ia(funcion, *args):
-            return run_in_threadpool(gemini.con_clave, clave_gemini, funcion, *args)
+        def ia(consumo, funcion, *args):
+            return run_in_threadpool(gemini.con_clave, clave_gemini, gemini.medir, consumo, funcion, *args)
 
         unidades = datos.get("unidades") or []
         if not unidades:  # etapas 1, 2 y 5 sobre la estructura (solo si no se generó antes)
-            estructura, registro = await _con_espera(silabo_id, lambda: ia(generar_estructura, prep))
+            consumo = gemini.Consumo()
+            estructura, registro = await _con_espera(silabo_id, lambda: ia(consumo, generar_estructura, prep))
             unidades = estructura["unidades"]
-            await _actualizar(silabo_id, unidades=unidades, autocorreccion=registro.__dict__)
+            await _actualizar(silabo_id, unidades=unidades, autocorreccion=registro.__dict__,
+                              consumo_estructura=consumo.a_dict())
 
         temas = [t for u in unidades for t in u["temas"]]
         niveles = [(f"n{i + 1}", f"Repaso de {p}", "curso_prerrequisito") for i, p in enumerate(datos.get("prerrequisitos", []))]
@@ -219,7 +223,9 @@ async def generar_en_segundo_plano(silabo_id: int, clave_gemini: Optional[str] =
         for clave, tipo, (funcion, *args) in pendientes:
             if clave in hechos:
                 continue
-            resultado = await _con_espera(silabo_id, lambda: ia(funcion, *args))
+            consumo = gemini.Consumo()
+            resultado = await _con_espera(silabo_id, lambda: ia(consumo, funcion, *args))
+            resultado["consumo"] = consumo.a_dict()
             async with SessionLocal() as s:
                 await _guardar_contenido(s, silabo_id, clave, tipo, resultado)
                 await s.commit()
@@ -337,8 +343,10 @@ async def _generar_repaso(silabo_id: int, tema_id: str, concepto: str, clave: st
             return
         prep = _prep_de_dict(datos["preparacion"])
         huella = clave.rsplit(":", 1)[1]
+        consumo = gemini.Consumo()
         resultado = await _con_espera(
-            silabo_id, lambda: run_in_threadpool(repaso_concepto, prep, tema, concepto, huella))
+            silabo_id, lambda: run_in_threadpool(gemini.medir, consumo, repaso_concepto, prep, tema, concepto, huella))
+        resultado["consumo"] = consumo.a_dict()
         async with SessionLocal() as s:
             await _guardar_contenido(s, silabo_id, clave, "repaso", resultado)
             await s.commit()
@@ -354,14 +362,18 @@ async def _generar_repaso(silabo_id: int, tema_id: str, concepto: str, clave: st
 
 
 async def estado_silabo(session: AsyncSession, silabo_id: int) -> dict:
-    silabo = await session.get(Silabo, silabo_id)
-    if silabo is None:
+    """Estado de la generación. El panel lo consulta cada pocos segundos: solo se leen los campos que muestra."""
+    fila = (await session.execute(select(
+        Silabo.id, Silabo.nombre, Silabo.codigo, Silabo.periodo, Silabo.estado,
+        Silabo.datos["motivo"].astext.label("motivo"), Silabo.datos["avance"].label("avance"),
+        SQL_TIENE_PREPARACION.label("tiene_preparacion"), SQL_TEMAS.label("temas"), SQL_UNIDADES.label("unidades"),
+    ).where(Silabo.id == silabo_id))).mappings().first()
+    if fila is None:
         raise LookupError("sílabo")
-    if silabo.estado == "generando" and silabo_id not in _EN_CURSO and "preparacion" in silabo.datos:
+    if fila["estado"] == "generando" and silabo_id not in _EN_CURSO and fila["tiene_preparacion"]:
         # Figura en curso pero ningún proceso lo está generando (el proceso se cortó): se retoma desde lo guardado.
         logger.info("Se retoma la generación huérfana del sílabo %s.", silabo_id)
         _lanzar(silabo_id)
-    return {"silabo_id": silabo.id, "nombre": silabo.nombre, "codigo": silabo.codigo, "periodo": silabo.periodo,
-            "estado": silabo.estado, "motivo": silabo.datos.get("motivo"), "avance": silabo.datos.get("avance"),
-            "temas": sum(len(u["temas"]) for u in silabo.datos.get("unidades", [])),
-            "unidades": len(silabo.datos.get("unidades", []))}
+    return {"silabo_id": fila["id"], "nombre": fila["nombre"], "codigo": fila["codigo"], "periodo": fila["periodo"],
+            "estado": fila["estado"], "motivo": fila["motivo"], "avance": fila["avance"],
+            "temas": fila["temas"], "unidades": fila["unidades"]}
